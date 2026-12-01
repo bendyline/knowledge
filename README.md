@@ -95,7 +95,12 @@ approval step. Added restrictions, unrecognized terms, and changed nonstandard
 notices remain errors. See [content licensing](CONTENT-LICENSES.md).
 
 Manual catalogs are edited directly. For synchronized catalogs, local changes
-that disagree with `sources.lock.json` stop sync instead of being overwritten.
+that disagree with `sources.lock.json` stop that catalog instead of being overwritten.
+Bulk sync reports each catalog separately and retains the last accepted snapshot
+for a failed source. The nightly job still validates and proposes successful
+changes for review, uploads its report, and marks the run failed if any catalog
+could not refresh. A completed sync command with one or more catalog failures
+exits with status 2; a fatal command error exits with status 1.
 Change the source or its normalization policy, or maintain a separate manual
 catalog, for deliberate local editorial changes.
 

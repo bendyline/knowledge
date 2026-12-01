@@ -7,7 +7,7 @@ import { syncCatalog, importDocument, prepareCatalog } from './sync.mjs';
 import { publishRelease } from './publish.mjs';
 import { verifyRelease } from './verify.mjs';
 import { proposeGilde } from './gilde.mjs';
-import { proposeChanges, workingChanges } from './github-pr.mjs';
+import { proposeChanges, pushCatalogCommit, workingChanges } from './github-pr.mjs';
 import { json, writeJson } from './files.mjs';
 import { listPackages } from './news-packages.mjs';
 
@@ -32,8 +32,12 @@ try {
   const selected = await catalogs(root, values.catalog, { disabled: ['list', 'validate'].includes(command) });
   const results = [];
   if (command === 'sync-pr') {
-    const changes = await workingChanges(root, (path) => /^catalogs\/[a-z0-9-]+\/[a-z0-9-]+\/(content\/|LICENSES\/|provenance.jsonl$|sources.lock.json$)/.test(path));
-    results.push(await proposeChanges({ repository: process.env.GITHUB_REPOSITORY ?? 'bendyline/knowledge', branch: 'codex/knowledge-sync', title: 'Synchronize knowledge catalog sources', body: 'Updates normalized Markdown, source revisions, attribution, and approved source notices. Source staging and catalog validation passed.\n\nManaged by the nightly knowledge sync workflow.', baseSha: sourceCommit(root), changes }));
+    const repository = process.env.GITHUB_REPOSITORY ?? 'bendyline/knowledge';
+    if (!/^[a-z0-9_.-]+\/[a-z0-9_.-]+$/i.test(repository)) throw new Error('Invalid GitHub repository');
+    const token = process.env.GH_TOKEN ?? process.env.GITHUB_TOKEN;
+    const changes = await workingChanges(root, (path) => /^catalogs\/[a-z0-9-]+\/[a-z0-9-]+\/(content\/|LICENSES\/|provenance.jsonl$|sources.lock.json$)/.test(path), { includeBytes: false });
+    results.push(await proposeChanges({ repository, token, branch: 'codex/knowledge-sync', title: 'Synchronize knowledge catalog sources', body: 'Updates normalized Markdown, source revisions, attribution, and approved source notices. Source staging and catalog validation passed.\n\nManaged by the nightly knowledge sync workflow.', baseSha: sourceCommit(root), changes,
+      writeBranch: args => pushCatalogCommit({ ...args, root, remote: `https://github.com/${repository}.git`, token }) }));
   } else for (const catalog of selected) {
     if (command === 'list') results.push({ catalog: catalog.key, id: catalog.manifest.id, source: catalog.manifest.source.type, contentStorage: catalog.manifest.contentStorage ?? 'git', enabled: catalog.manifest.enabled, publish: catalog.manifest.publish.enabled });
     else if (command === 'packages') results.push({ catalog: catalog.key, packages: await listPackages(catalog) });
@@ -41,7 +45,14 @@ try {
     else if (command === 'prepare') results.push(await prepareCatalog(catalog));
     else if (command === 'sync') {
       if (catalog.manifest.contentStorage === 'workspace' && (!values.catalog || values.catalog === 'all')) results.push({ catalog: catalog.key, status: 'on-demand content; skipped by bulk sync' });
-      else results.push(await syncCatalog(catalog, { apply: values.apply, allowDeletions: values['allow-deletions'] }));
+      else {
+        try {
+          results.push(await syncCatalog(catalog, { apply: values.apply, allowDeletions: values['allow-deletions'] }));
+        } catch (error) {
+          results.push({ catalog: catalog.key, status: 'failed', changed: false, applied: false,
+            error: error instanceof Error ? error.message : String(error) });
+        }
+      }
     }
     else if (command === 'import') {
       if (!values.file || !values['source-url']) throw new Error('import requires --file and --source-url');
@@ -56,6 +67,9 @@ try {
   }
   console.log(json(results));
   if (values.report) await writeJson(resolve(root, values.report), results);
+  // Only a completed sync pass with catalog-level failures gets this status.
+  // Workflow validation and review may proceed; other errors remain fatal.
+  if (command === 'sync' && results.some(result => result.status === 'failed')) process.exitCode = 2;
 } catch (error) {
   console.error(error instanceof Error ? error.message : String(error));
   process.exitCode = 1;

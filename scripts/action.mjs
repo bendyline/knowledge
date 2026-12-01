@@ -1,18 +1,26 @@
 // The workflow files only select an operation and supply inputs. All workflow
 // logic lives in Node and is also available through src/cli.mjs locally.
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { appendFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
 import { catalogs } from '../src/catalogs.mjs';
 import { releaseDir } from '../src/build.mjs';
 const operation = process.argv[2];
 const catalog = process.env.CATALOG;
 const version = process.env.CATALOG_VERSION;
 const packageArgs = process.env.PACKAGE_KEY ? ['--package', process.env.PACKAGE_KEY] : [];
-const run = (...args) => execFileSync(process.execPath, ['src/cli.mjs', ...args], { stdio: 'inherit' });
+const cli = fileURLToPath(new URL('../src/cli.mjs', import.meta.url));
+const run = (...args) => execFileSync(process.execPath, [cli, ...args], { stdio: 'inherit' });
 if (operation === 'sync') {
-  run('sync', '--apply', '--report', '.work/sync-report.json');
+  const sync = spawnSync(process.execPath, [cli, 'sync', '--apply', '--report', '.work/sync-report.json'], { stdio: 'inherit' });
+  if (sync.error) throw sync.error;
+  if (sync.status !== 0 && sync.status !== 2) throw new Error(`Catalog sync did not complete: ${sync.signal ?? sync.status}`);
   run('validate');
   run('sync-pr');
+  if (sync.status === 2) {
+    console.error('One or more catalog refreshes failed. See the sync-report artifact.');
+    process.exitCode = 1;
+  }
 } else if (operation === 'build') {
   run('prepare', '--catalog', catalog);
   run('build', '--catalog', catalog, '--version', version, ...packageArgs);
