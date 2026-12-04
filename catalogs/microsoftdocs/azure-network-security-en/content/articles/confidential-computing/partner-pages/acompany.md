@@ -8,7 +8,7 @@ ms.topic: concept-article
 ms.date: 11/13/2025 
 ms.author: magifford 
 # Customer intent: Customers use their technology to operate privacy-preserving data clean rooms for a Fortune Global 500 telecom company, optimize manufacturing analytics, and support mission-critical national security initiatives. 
---- 
+---
 
 # Acompany 
 
