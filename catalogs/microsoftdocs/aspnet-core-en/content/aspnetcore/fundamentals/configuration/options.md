@@ -7,7 +7,7 @@ monikerRange: '>= aspnetcore-3.1'
 ms.author: tdykstra
 ms.date: 09/21/2026
 uid: fundamentals/configuration/options
---- 
+---
 # Options pattern in ASP.NET Core
 
 **Applies to: < aspnetcore-10.0**
