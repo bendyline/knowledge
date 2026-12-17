@@ -28,7 +28,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Bug Fixes | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.8 | 2025-08-05 | No | No | 1.8.18 | 2026-12-10 | <https://github.com/phoenixframework/phoenix/releases/tag/v1.8.18> |
+| 1.8 | 2025-08-05 | No | No | 1.8.19 | 2026-12-14 | <https://github.com/phoenixframework/phoenix/releases/tag/v1.8.19> |
 | 1.7 | 2023-02-24 | 2025-08-05 | No | 1.7.26 | 2026-12-10 | <https://github.com/phoenixframework/phoenix/releases/tag/v1.7.26> |
 | 1.6 | 2021-08-26 | 2023-02-24 | No | 1.6.19 | 2026-12-10 | <https://github.com/phoenixframework/phoenix/releases/tag/v1.6.19> |
 | 1.5 | 2020-04-22 | 2021-08-26 | No | 1.5.17 | 2026-12-10 | <https://github.com/phoenixframework/phoenix/releases/tag/v1.5.17> |

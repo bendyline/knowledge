@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Maven package com.liferay\:com.li
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-6qcg-28jh-hm7r](https://github.com/advisories/GHSA-6qcg-28jh-hm7r) (CVE-2025-4576) | MODERATE | Liferay Portal Reflected XSS in blogs-web | introduced 0, fixed 6.0.139 | 6.0.139 | 2025-08-08 |
+| [GHSA-6qcg-28jh-hm7r](https://github.com/advisories/GHSA-6qcg-28jh-hm7r) (CVE-2025-4576) (known exploited: [CVE-2025-4576](../../../kev/2026/CVE-2025-4576.md)) | MODERATE | Liferay Portal Reflected XSS in blogs-web | introduced 0, fixed 6.0.139 | 6.0.139 | 2025-08-08 |

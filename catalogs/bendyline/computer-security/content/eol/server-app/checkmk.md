@@ -23,8 +23,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 2.5 | 2026-04-28 | 2028-04-28 | 2.5.0p22 | 2026-11-30 | <https://docs.checkmk.com/2.5.0/en/release_notes.html> |
-| 2.4 | 2025-05-06 | 2027-05-06 | 2.4.0p42 | 2026-11-24 | <https://checkmk.com/company/newsroom/checkmk-24-integrates-opentelemetry-and-synthetic-testing> |
+| 2.5 | 2026-04-28 | 2028-04-28 | 2.5.0p24 | 2026-12-14 | <https://docs.checkmk.com/2.5.0/en/release_notes.html> |
+| 2.4 | 2025-05-06 | 2027-05-06 | 2.4.0p44 | 2026-12-14 | <https://checkmk.com/company/newsroom/checkmk-24-integrates-opentelemetry-and-synthetic-testing> |
 | 2.3 | 2024-04-29 | 2026-10-29 | 2.3.0p52 | 2026-10-26 | <https://checkmk.com/company/newsroom/checkmk-takes-application-monitoring-next-level-synthetic-monitoring> |
 | 2.2 | 2023-05-23 | 2025-11-23 | 2.2.0p46 | 2026-06-12 | <https://docs.checkmk.com/2.2.0/en/release_notes.html> |
 | 2.1 | 2022-05-24 | 2024-11-24 | 2.1.0p49 | 2024-11-20 | <https://docs.checkmk.com/2.1.0/en/cmk_versions.html> |

@@ -34,7 +34,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Label | Codename | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27 |  |  | 2026-12-08 | No | 27.0.0 | 2026-12-08 | <https://www.truenas.com/docs/scale/27/gettingstarted/versionnotes/#27.0.0> |
-| 25.10 | \_\_RELEASE_CYCLE\_\_ (\_\_CODENAME\_\_) | Goldeye | 2025-10-28 | No | 25.10.8 | 2026-11-05 | <https://www.truenas.com/docs/scale/25.10/gettingstarted/versionnotes/> |
+| 25.10 | \_\_RELEASE_CYCLE\_\_ (\_\_CODENAME\_\_) | Goldeye | 2025-10-28 | No | 25.10.9 | 2026-12-15 | <https://www.truenas.com/docs/scale/25.10/gettingstarted/versionnotes/> |
 | 25.04 | \_\_RELEASE_CYCLE\_\_ (\_\_CODENAME\_\_) | Fangtooth | 2025-04-15 | 2025-10-30 | 25.04.2.6 | 2025-10-30 | <https://www.truenas.com/docs/scale/25.04/gettingstarted/scalereleasenotes/> |
 | 24.10 | \_\_RELEASE_CYCLE\_\_ (\_\_CODENAME\_\_) | Electric Eel | 2024-10-29 | 2025-08-07 | 24.10.2.4 | 2025-08-07 | <https://www.truenas.com/docs/scale/24.10/gettingstarted/scalereleasenotes/> |
 | 24.04 | \_\_RELEASE_CYCLE\_\_ (\_\_CODENAME\_\_) | Dragonfish | 2024-04-23 | Yes | 24.04.2.5 | 2024-11-08 | <https://www.truenas.com/docs/scale/24.04/gettingstarted/scalereleasenotes/> |

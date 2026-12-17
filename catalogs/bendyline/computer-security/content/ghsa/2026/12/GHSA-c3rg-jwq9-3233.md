@@ -9,7 +9,7 @@ ghsa:
   id: "GHSA-c3rg-jwq9-3233"
   severity: "HIGH"
   published: "2026-12-02T21:14:18Z"
-  modified: "2026-12-02T21:14:18Z"
+  modified: "2026-12-14T17:51:07Z"
   ecosystems:
     - "npm"
   packages:
@@ -28,9 +28,9 @@ ghsa:
 | CVSS_V3 | `CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N` |
 | Weaknesses | [CWE-307](https://cwe.mitre.org/data/definitions/307.html) |
 | Published | 2026-12-02T21:14:18Z |
-| Modified | 2026-12-02T21:14:18Z |
+| Modified | 2026-12-14T17:51:07Z |
 | Reviewed by GitHub | 2026-12-02T21:14:18Z |
-| Published by NVD | null |
+| Published by NVD | 2026-12-11T23:17:49Z |
 | GitHub reviewed | true |
 | OSV schema | 1.4.0 |
 
@@ -57,6 +57,8 @@ If unable to patch, ensuring `generateVerificationToken` returns a minimum 8 dig
 
 ## References
 
+- WEB: <https://github.com/convex/convex-auth/security/advisories/GHSA-c3rg-jwq9-3233>
 - WEB: <https://github.com/get-convex/convex-auth/security/advisories/GHSA-c3rg-jwq9-3233>
+- ADVISORY: <https://nvd.nist.gov/vuln/detail/CVE-2026-141544>
 - WEB: <https://github.com/convex/convex-auth/releases/tag/v0.0.95>
 - PACKAGE: <https://github.com/get-convex/convex-auth>

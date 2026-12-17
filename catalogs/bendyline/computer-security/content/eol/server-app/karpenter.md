@@ -27,8 +27,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Support | Latest version | Latest release date | supportedKubernetesVersion | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1.15 | 2026-10-10 |  | No | 1.15.2 | 2026-12-04 | 1.37 | <https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.2> |
-| 1.14 | 2026-07-11 | Yes | 2027-07-11 | 1.14.4 | 2026-12-04 | 1.29 - 1.36 | <https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.4> |
+| 1.15 | 2026-10-10 |  | No | 1.15.3 | 2026-12-15 | 1.37 | <https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.15.3> |
+| 1.14 | 2026-07-11 | Yes | 2027-07-11 | 1.14.5 | 2026-12-15 | 1.29 - 1.36 | <https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.14.5> |
 | 1.13 | 2026-06-10 |  | 2026-07-11 | 1.13.0 | 2026-06-10 | 1.29 - 1.36 | <https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.13.0> |
 | 1.12 | 2026-04-24 |  | 2026-06-10 | 1.12.1 | 2026-05-28 | 1.29 - 1.35 | <https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.12.1> |
 | 1.11 | 2026-04-06 |  | 2026-04-24 | 1.11.2 | 2026-07-08 | 1.29 - 1.35 | <https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.11.2> |

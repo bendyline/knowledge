@@ -41,7 +41,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026.5 | 2026-09-29 | Yes | 2027-10-01 | 2028-03-01 | 2026.5.6 | 2026-11-25 | <https://community.sonarsource.com/t/sonarqube-server-2026-5-lta/189075> |
+| 2026.6 | 2026-12-10 |  | 2027-03-31 | 2027-03-31 | 2026.6.0 | 2026-12-10 | <https://community.sonarsource.com/t/sonarqube-server-2026-6/193212> |
+| 2026.5 | 2026-09-29 | Yes | 2027-10-01 | 2028-03-01 | 2026.5.7 | 2026-12-15 | <https://community.sonarsource.com/t/sonarqube-server-2026-5-lta/189075> |
 | 2026.4 | 2026-07-23 |  | 2026-09-29 | 2026-09-29 | 2026.4.1 | 2026-08-07 | <https://community.sonarsource.com/t/sonarqube-server-2026-release-4/186483> |
 | 2026.3 | 2026-05-21 |  | 2026-07-23 | 2026-07-23 | 2026.3.1 | 2026-06-02 | <https://community.sonarsource.com/t/sonarqube-server-2026-release-3-1/183153> |
 | 2026.2 | 2026-03-24 |  | 2026-05-21 | 2026-05-21 | 2026.2.1 | 2026-03-30 | <https://community.sonarsource.com/t/sonarqube-server-2026-release-2-1/180528> |

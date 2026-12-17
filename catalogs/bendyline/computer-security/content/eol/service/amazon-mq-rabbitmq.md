@@ -31,7 +31,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | --- | --- | --- | --- |
 | 4.3 | 2026-09-09 | No | <https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-mq-rabbitmq-43/> |
 | 4.2 | 2025-11-20 | No | <https://aws.amazon.com/about-aws/whats-new/2025/11/amazon-mq-rabbitmq-42/> |
-| 3.13 | 2024-07-02 | No |  |
+| 3.13 | 2024-07-02 | 2027-06-15 |  |
 | 3.12 | 2023-05-09 | 2025-03-17 |  |
 
 ## Product details

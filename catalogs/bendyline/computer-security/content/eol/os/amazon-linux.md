@@ -84,8 +84,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | Standard Support | Security Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2023 |  | 2023-03-01 | 2027-06-30 | 2029-06-30 | 2023.12.20261209.0 | 2026-12-12 | <https://aws.amazon.com/about-aws/whats-new/2023/03/amazon-linux-2023/> |
-| 2 |  | 2018-06-26 | 2026-06-30 | 2026-06-30 | 2.0.20261209.0 | 2026-12-12 | <https://aws.amazon.com/about-aws/whats-new/2018/06/announcing-amazon-linux-2-with-long-term-support/> |
+| 2023 |  | 2023-03-01 | 2027-06-30 | 2029-06-30 | 2023.12.20261209.0 | 2026-12-16 | <https://aws.amazon.com/about-aws/whats-new/2023/03/amazon-linux-2023/> |
+| 2 |  | 2018-06-26 | 2026-06-30 | 2026-06-30 | 2.0.20261209.0 | 2026-12-16 | <https://aws.amazon.com/about-aws/whats-new/2018/06/announcing-amazon-linux-2-with-long-term-support/> |
 | 2018.03 | AMI 2018.03 | 2018-04-25 | 2020-12-31 | 2023-12-31 | 2018.03.0.20231218.0 | 2026-06-16 | <https://aws.amazon.com/amazon-linux-ami/2018.03-release-notes/> |
 | 2017.09 | AMI 2017.09 | 2017-11-03 | 2020-12-31 | 2023-12-31 | 2017.09.1.20180409 | 2018-04-10 | <https://aws.amazon.com/blogs/aws/now-available-amazon-linux-ami-2017-09/> |
 | 2017.03 | AMI 2017.03 | 2017-04-07 | 2020-12-31 | 2023-12-31 | 2017.03.1.20170812 | 2017-11-03 | <https://aws.amazon.com/blogs/aws/amazon-inspector-update-assessment-reporting-proxy-support-and-more/> |

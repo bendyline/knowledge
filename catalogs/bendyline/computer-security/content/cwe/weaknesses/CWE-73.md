@@ -21,7 +21,7 @@ The product allows user input to control or influence paths or file names that a
 | Abstraction | Base |
 | Structure | Simple |
 | Status | Draft |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

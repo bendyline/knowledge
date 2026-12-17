@@ -9,7 +9,7 @@ ghsa:
   id: "GHSA-mp7h-j8pr-w35w"
   severity: "HIGH"
   published: "2026-12-04T21:24:58Z"
-  modified: "2026-12-04T21:24:58Z"
+  modified: "2026-12-15T19:06:54Z"
   ecosystems:
     - "npm"
   packages:
@@ -32,7 +32,7 @@ ghsa:
 | CVSS_V3 | `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L` |
 | Weaknesses | [CWE-1321](https://cwe.mitre.org/data/definitions/1321.html), [CWE-915](https://cwe.mitre.org/data/definitions/915.html) |
 | Published | 2026-12-04T21:24:58Z |
-| Modified | 2026-12-04T21:24:58Z |
+| Modified | 2026-12-15T19:06:54Z |
 | Reviewed by GitHub | 2026-12-04T21:24:58Z |
 | Published by NVD | 2026-12-03T20:17:48Z |
 | GitHub reviewed | true |
@@ -44,8 +44,7 @@ Ranges list OSV events: a version is affected from each "introduced" version up 
 
 | Ecosystem | Package | Affected ranges | Last known affected |
 | --- | --- | --- | --- |
-| npm | vue-i18n | introduced 7.0.0 | \< 9.0.0 |
-| npm | vue-i18n | introduced 9.0.0, fixed 11.4.14 | \<= 11.4.13 |
+| npm | vue-i18n | introduced 7.0.0, fixed 11.4.14 | \<= 11.4.13 |
 | npm | vue-i18n | introduced 12.0.0-alpha.1, fixed 12.0.0-alpha.5 | \<= 12.0.0-alpha.4 |
 | npm | petite-vue-i18n | introduced 9.2.0-alpha.7, fixed 11.4.14 | \<= 11.4.13 |
 | npm | petite-vue-i18n | introduced 12.0.0-alpha.1, fixed 12.0.0-alpha.5 | \<= 12.0.0-alpha.4 |

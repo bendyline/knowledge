@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the NuGet package Steeltoe.Discovery.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-67c9-f6v2-qv86](../../2026/09/GHSA-67c9-f6v2-qv86.md) (CVE-2026-81516) | HIGH | Steeltoe.Discovery.Consul: malformed 'secure' metadata aborts service instance lookup (DoS) | introduced 4.0.0, fixed 4.3.0 | 4.3.0 | 2026-09-17 |
+| [GHSA-67c9-f6v2-qv86](https://github.com/advisories/GHSA-67c9-f6v2-qv86) (CVE-2026-81516) | HIGH | Steeltoe.Discovery.Consul: malformed 'secure' metadata aborts service instance lookup (DoS) | introduced 4.0.0, fixed 4.3.0 | 4.3.0 | 2026-09-17 |

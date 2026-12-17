@@ -4,7 +4,7 @@ ms.service: azure-api-management
 ms.topic: include
 ms.date: 02/21/2025
 ms.author: patricka
----   
+---
 
 ### Configure access to key vault
 

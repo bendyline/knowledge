@@ -27,8 +27,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | Long Term Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 6 | 2026-11-23 | No | No | 6.0.0 | 2026-11-23 | <https://github.com/matomo-org/matomo/releases/tag/6.0.0> |
-| 5 | 2023-12-18 | 2026-11-23 | 2027-11-23 | 5.14.3 | 2026-11-17 | <https://github.com/matomo-org/matomo/releases/tag/5.14.3> |
+| 6 | 2026-11-23 | No | No | 6.0.1 | 2026-12-15 | <https://github.com/matomo-org/matomo/releases/tag/6.0.1> |
+| 5 | 2023-12-18 | 2026-11-23 | 2027-11-23 | 5.14.4 | 2026-12-15 | <https://github.com/matomo-org/matomo/releases/tag/5.14.4> |
 | 4 | 2020-11-24 | 2023-12-18 | 2024-12-19 | 4.16.2 | 2025-11-20 | <https://github.com/matomo-org/matomo/releases/tag/4.16.2> |
 | 3 | 2016-12-19 | 2020-11-24 | 2021-12-01 | 3.14.1 | 2020-09-11 | <https://github.com/matomo-org/matomo/releases/tag/3.14.1> |
 | 2 | 2013-12-17 | 2016-12-19 | 2017-12-18 | 2.18.1 | 2020-07-01 | <https://github.com/matomo-org/matomo/releases/tag/2.18.1> |

@@ -9,20 +9,23 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "drupal/core"
-  advisories: 257
-  critical: 40
+  advisories: 260
+  critical: 43
   moderate: 128
   low: 20
   high: 69
-  latest: "2026-05-20"
+  latest: "2026-11-26"
 ---
 
 # drupal/core
 
-Security advisories reviewed by GitHub for the Packagist package drupal/core: 257 advisories (40 critical, 69 high, 128 moderate, 20 low), most recently published 2026-05-20. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=drupal%2Fcore>.
+Security advisories reviewed by GitHub for the Packagist package drupal/core: 260 advisories (43 critical, 69 high, 128 moderate, 20 low), most recently published 2026-11-26. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=drupal%2Fcore>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-rxxp-22w8-2353](../../2026/11/GHSA-rxxp-22w8-2353.md) (CVE-2026-132165) (known exploited: [CVE-2026-132165](../../../kev/2026/CVE-2026-132165.md)) | CRITICAL | Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels | introduced 0, fixed 10.6.22 | 10.6.22 | 2026-11-26 |
+| [GHSA-rxxp-22w8-2353](../../2026/11/GHSA-rxxp-22w8-2353.md) (CVE-2026-132165) (known exploited: [CVE-2026-132165](../../../kev/2026/CVE-2026-132165.md)) | CRITICAL | Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels | introduced 11.0.0, fixed 11.3.22 | 11.3.22 | 2026-11-26 |
+| [GHSA-rxxp-22w8-2353](../../2026/11/GHSA-rxxp-22w8-2353.md) (CVE-2026-132165) (known exploited: [CVE-2026-132165](../../../kev/2026/CVE-2026-132165.md)) | CRITICAL | Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels | introduced 11.4.0, fixed 11.4.13 | 11.4.13 | 2026-11-26 |
 | [GHSA-ghwc-95x2-682j](https://github.com/advisories/GHSA-ghwc-95x2-682j) (CVE-2026-9082) (known exploited: [CVE-2026-9082](../../../kev/2026/CVE-2026-9082.md)) | CRITICAL | Drupal Core has a SQL Injection issue | introduced 8.9.0, fixed 10.4.10 | 10.4.10 | 2026-05-20 |
 | [GHSA-ghwc-95x2-682j](https://github.com/advisories/GHSA-ghwc-95x2-682j) (CVE-2026-9082) (known exploited: [CVE-2026-9082](../../../kev/2026/CVE-2026-9082.md)) | CRITICAL | Drupal Core has a SQL Injection issue | introduced 10.5.0, fixed 10.5.10 | 10.5.10 | 2026-05-20 |
 | [GHSA-ghwc-95x2-682j](https://github.com/advisories/GHSA-ghwc-95x2-682j) (CVE-2026-9082) (known exploited: [CVE-2026-9082](../../../kev/2026/CVE-2026-9082.md)) | CRITICAL | Drupal Core has a SQL Injection issue | introduced 10.6.0, fixed 10.6.9 | 10.6.9 | 2026-05-20 |

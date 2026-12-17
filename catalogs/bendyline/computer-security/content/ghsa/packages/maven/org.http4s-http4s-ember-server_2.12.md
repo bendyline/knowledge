@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Maven package org.http4s\:http4s-
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-fm4g-76c9-7w69](../../2026/09/GHSA-fm4g-76c9-7w69.md) (CVE-2026-69208) | HIGH | Http4s: DigestAuth nonce map grows unbounded | introduced 0, fixed 0.23.35 | 0.23.35 | 2026-09-15 |
+| [GHSA-fm4g-76c9-7w69](https://github.com/advisories/GHSA-fm4g-76c9-7w69) (CVE-2026-69208) | HIGH | Http4s: DigestAuth nonce map grows unbounded | introduced 0, fixed 0.23.35 | 0.23.35 | 2026-09-15 |

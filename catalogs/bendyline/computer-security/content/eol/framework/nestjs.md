@@ -26,8 +26,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12 | 2026-08-27 | No | No | 12.6.3 | 2026-11-26 | <https://github.com/nestjs/nest/releases/tag/v12.6.3> |
-| 11 | 2025-01-16 | 2026-08-27 | No | 11.2.12 | 2026-11-25 | <https://github.com/nestjs/nest/releases/tag/v11.2.12> |
+| 12 | 2026-08-27 | No | No | 12.7.2 | 2026-12-16 | <https://github.com/nestjs/nest/releases/tag/v12.7.2> |
+| 11 | 2025-01-16 | 2026-08-27 | No | 11.2.14 | 2026-12-16 | <https://github.com/nestjs/nest/releases/tag/v11.2.14> |
 | 10 | 2023-06-15 | 2025-01-16 | Yes | 10.4.22 | 2026-01-10 | <https://github.com/nestjs/nest/releases/tag/v10.4.22> |
 | 9 | 2022-07-08 | 2023-06-15 | Yes | 9.4.3 | 2023-06-12 | <https://github.com/nestjs/nest/releases/tag/v9.4.3> |
 | 8 | 2021-07-07 | 2022-07-08 | Yes | 8.4.7 | 2022-06-14 | <https://github.com/nestjs/nest/releases/tag/v8.4.7> |

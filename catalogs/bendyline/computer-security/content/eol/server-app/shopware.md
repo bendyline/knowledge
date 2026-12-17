@@ -36,8 +36,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | Security Support | Latest version | Latest release date | Changelog | supportedPhpVersions | staleReleaseThresholdDays |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 6.7 | 2025-06-17 | No | 2031-06-01 | 6.7.17.0 | 2026-12-03 | <https://github.com/shopware/shopware/releases/tag/v6.7.17.0> | 8.2 - 8.5 |  |
-| 6.6 | 2024-03-21 | 2025-06-17 | 2029-06-01 | 6.6.10.33 | 2026-12-07 | <https://github.com/shopware/shopware/releases/tag/v6.6.10.33> | 8.2 - 8.5 |  |
+| 6.7 | 2025-06-17 | No | 2031-06-01 | 6.7.17.1 | 2026-12-11 | <https://github.com/shopware/shopware/releases/tag/v6.7.17.1> | 8.2 - 8.5 |  |
+| 6.6 | 2024-03-21 | 2025-06-17 | 2029-06-01 | 6.6.10.34 | 2026-12-15 | <https://github.com/shopware/shopware/releases/tag/v6.6.10.34> | 8.2 - 8.5 |  |
 | 6.5 | 2023-05-03 | 2024-03-28 | 2027-06-01 | 6.5.8.19 | 2026-06-02 | <https://github.com/shopware/shopware/releases/tag/v6.5.8.19> | 8.1 - 8.3 | 500 |
 | 5.7 | 2021-05-26 | Yes | 2024-07-31 | 5.7.20 | 2025-06-05 | <https://github.com/shopware5/shopware/releases/tag/v5.7.20> | N/A |  |
 | 6.4 | 2021-05-04 | 2023-05-03 | 2025-05-14 | 6.4.20.2 | 2023-05-05 | <https://github.com/shopware/shopware/releases/tag/v6.4.20.2> | 7.4 - 8.3 |  |

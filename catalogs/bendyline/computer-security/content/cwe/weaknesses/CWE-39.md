@@ -21,7 +21,7 @@ The product accepts input that contains a drive letter or Windows volume letter 
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Draft |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

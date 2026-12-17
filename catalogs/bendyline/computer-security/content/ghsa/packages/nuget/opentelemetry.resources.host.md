@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the NuGet package OpenTelemetry.Resou
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-v8pv-4842-x354](../../2026/09/GHSA-v8pv-4842-x354.md) (CVE-2026-81192) | HIGH | OpenTelemetry.Resources.Host vulnerable to arbitrary code execution via local PATH hijacking on macOS | introduced 0, fixed 1.16.0-beta.2 | 1.16.0-beta.2 | 2026-09-16 |
+| [GHSA-v8pv-4842-x354](https://github.com/advisories/GHSA-v8pv-4842-x354) (CVE-2026-81192) | HIGH | OpenTelemetry.Resources.Host vulnerable to arbitrary code execution via local PATH hijacking on macOS | introduced 0, fixed 1.16.0-beta.2 | 1.16.0-beta.2 | 2026-09-16 |

@@ -20,9 +20,9 @@ Security advisories reviewed by GitHub for the NuGet package Umbraco.Cms: 30 adv
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-wr57-hqmp-fgvh](../../2026/09/GHSA-wr57-hqmp-fgvh.md) (CVE-2026-69197) | HIGH | Umbraco: Delivery API leaks protected (Public Access) content through Content Picker / Multi-Node Tree Picker expansion | introduced 12.0.0, fixed 13.15.1 | 13.15.1 | 2026-09-17 |
-| [GHSA-wr57-hqmp-fgvh](../../2026/09/GHSA-wr57-hqmp-fgvh.md) (CVE-2026-69197) | HIGH | Umbraco: Delivery API leaks protected (Public Access) content through Content Picker / Multi-Node Tree Picker expansion | introduced 14.0.0-rc1, fixed 17.5.3 | 17.5.3 | 2026-09-17 |
-| [GHSA-wr57-hqmp-fgvh](../../2026/09/GHSA-wr57-hqmp-fgvh.md) (CVE-2026-69197) | HIGH | Umbraco: Delivery API leaks protected (Public Access) content through Content Picker / Multi-Node Tree Picker expansion | introduced 18.0.0, fixed 18.0.2 | 18.0.2 | 2026-09-17 |
+| [GHSA-wr57-hqmp-fgvh](https://github.com/advisories/GHSA-wr57-hqmp-fgvh) (CVE-2026-69197) | HIGH | Umbraco: Delivery API leaks protected (Public Access) content through Content Picker / Multi-Node Tree Picker expansion | introduced 12.0.0, fixed 13.15.1 | 13.15.1 | 2026-09-17 |
+| [GHSA-wr57-hqmp-fgvh](https://github.com/advisories/GHSA-wr57-hqmp-fgvh) (CVE-2026-69197) | HIGH | Umbraco: Delivery API leaks protected (Public Access) content through Content Picker / Multi-Node Tree Picker expansion | introduced 14.0.0-rc1, fixed 17.5.3 | 17.5.3 | 2026-09-17 |
+| [GHSA-wr57-hqmp-fgvh](https://github.com/advisories/GHSA-wr57-hqmp-fgvh) (CVE-2026-69197) | HIGH | Umbraco: Delivery API leaks protected (Public Access) content through Content Picker / Multi-Node Tree Picker expansion | introduced 18.0.0, fixed 18.0.2 | 18.0.2 | 2026-09-17 |
 | [GHSA-vr9v-27gg-qgx4](https://github.com/advisories/GHSA-vr9v-27gg-qgx4) (CVE-2026-46609) | MODERATE | Umbraco.Cms: XSS/HTML Injection in Umbraco Backoffice confirmation dialog | introduced 14.0.0, fixed 17.4.0 | 17.4.0 | 2026-05-21 |
 | [GHSA-2qjj-h6wp-c7h7](https://github.com/advisories/GHSA-2qjj-h6wp-c7h7) (CVE-2026-46616) | MODERATE | Umbraco.Cms: Open Redirect Vulnerability in Surface Controllers | introduced 0, fixed 13.14.0 | 13.14.0 | 2026-05-21 |
 | [GHSA-2qjj-h6wp-c7h7](https://github.com/advisories/GHSA-2qjj-h6wp-c7h7) (CVE-2026-46616) | MODERATE | Umbraco.Cms: Open Redirect Vulnerability in Surface Controllers | introduced 17.3.0-rc, fixed 17.4.0 | 17.4.0 | 2026-05-21 |

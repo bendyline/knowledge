@@ -11,7 +11,7 @@ misp:
 
 # Stealth Mango and Tangelo
 
-This threat actor targets organizations in the satellite communications, telecommunications, geospatial-imaging, and defense sectors in the United States and Southeast Asia for espionage purposes.
+This threat actor, which consists of Stealth Mango (Android) and Tangelo (iOS), targets government officials, diplomats, military personnel, and activists in primarily Afghanistan, India, Iraq, Pakistan, and the United Arab Emirates for espionage.
 
 | Field | Value |
 | --- | --- |
@@ -40,5 +40,5 @@ This threat actor targets organizations in the satellite communications, telecom
 
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/stealth-mango-and-tangelo>
-- <https://www.lookout.com/blog/stealth-mango>
+- <https://www.cfr.org/cyber-operations/stealth-mango-and-tangelo>
+- <https://www.lookout.com/threat-intelligence/article/stealth-mango>

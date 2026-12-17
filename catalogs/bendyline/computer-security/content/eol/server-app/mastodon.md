@@ -27,11 +27,11 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 5.0 | 2026-12-02 | No | 5.0.1 | 2026-12-10 | <https://github.com/mastodon/mastodon/releases/tag/v5.0.1> |
-| 4.7 | 2026-08-20 | No | 4.7.8 | 2026-12-10 | <https://github.com/mastodon/mastodon/releases/tag/v4.7.8> |
-| 4.6 | 2026-06-17 | 2027-02-20 | 4.6.14 | 2026-12-10 | <https://github.com/mastodon/mastodon/releases/tag/v4.6.14> |
-| 4.5 | 2025-11-06 | 2027-02-20 | 4.5.24 | 2026-12-10 | <https://github.com/mastodon/mastodon/releases/tag/v4.5.24> |
-| 4.4 | 2025-07-08 | 2026-12-17 | 4.4.31 | 2026-12-10 | <https://github.com/mastodon/mastodon/releases/tag/v4.4.31> |
+| 5.0 | 2026-12-02 | No | 5.0.2 | 2026-12-14 | <https://github.com/mastodon/mastodon/releases/tag/v5.0.2> |
+| 4.7 | 2026-08-20 | No | 4.7.9 | 2026-12-14 | <https://github.com/mastodon/mastodon/releases/tag/v4.7.9> |
+| 4.6 | 2026-06-17 | 2027-02-20 | 4.6.15 | 2026-12-14 | <https://github.com/mastodon/mastodon/releases/tag/v4.6.15> |
+| 4.5 | 2025-11-06 | 2027-02-20 | 4.5.25 | 2026-12-14 | <https://github.com/mastodon/mastodon/releases/tag/v4.5.25> |
+| 4.4 | 2025-07-08 | 2026-12-17 | 4.4.32 | 2026-12-14 | <https://github.com/mastodon/mastodon/releases/tag/v4.4.32> |
 | 4.3 | 2024-10-08 | 2026-05-06 | 4.3.23 | 2026-05-20 | <https://github.com/mastodon/mastodon/releases/tag/v4.3.23> |
 | 4.2 | 2023-09-21 | 2026-01-08 | 4.2.29 | 2026-01-07 | <https://github.com/mastodon/mastodon/releases/tag/v4.2.29> |
 | 4.1 | 2023-02-10 | 2025-04-08 | 4.1.25 | 2025-04-02 | <https://github.com/mastodon/mastodon/releases/tag/v4.1.25> |

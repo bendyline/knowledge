@@ -19,6 +19,6 @@ Security advisories reviewed by GitHub for the NuGet package Marten: 3 advisorie
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-rfx3-98h7-v3xp](../../2026/09/GHSA-rfx3-98h7-v3xp.md) (CVE-2026-75513) | CRITICAL | Marten's LINQ provider has SQL injection via unescaped string literals | introduced 7.0.0, fixed 8.37.4 | 8.37.4 | 2026-09-17 |
-| [GHSA-rfx3-98h7-v3xp](../../2026/09/GHSA-rfx3-98h7-v3xp.md) (CVE-2026-75513) | CRITICAL | Marten's LINQ provider has SQL injection via unescaped string literals | introduced 9.0.0, fixed 9.13.0 | 9.13.0 | 2026-09-17 |
+| [GHSA-rfx3-98h7-v3xp](https://github.com/advisories/GHSA-rfx3-98h7-v3xp) (CVE-2026-75513) | CRITICAL | Marten's LINQ provider has SQL injection via unescaped string literals | introduced 7.0.0, fixed 8.37.4 | 8.37.4 | 2026-09-17 |
+| [GHSA-rfx3-98h7-v3xp](https://github.com/advisories/GHSA-rfx3-98h7-v3xp) (CVE-2026-75513) | CRITICAL | Marten's LINQ provider has SQL injection via unescaped string literals | introduced 9.0.0, fixed 9.13.0 | 9.13.0 | 2026-09-17 |
 | [GHSA-vmw2-qwm8-x84c](https://github.com/advisories/GHSA-vmw2-qwm8-x84c) (CVE-2026-45288) | CRITICAL | Marten has an injection vulnerability in its full-text search regConfig parameter | introduced 0, fixed 8.37.0 | 8.37.0 | 2026-05-14 |

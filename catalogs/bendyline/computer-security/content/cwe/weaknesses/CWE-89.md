@@ -24,7 +24,7 @@ The product constructs all or part of an SQL command using externally-influenced
 | Structure | Simple |
 | Status | Stable |
 | Diagram | [Diagram](https://cwe.mitre.org/data/images/CWE-89-Diagram.png) |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Dimensions
 
@@ -1190,6 +1190,14 @@ While the programmer applies an allowlist to the user input, it has shortcomings
   - **Modification Version**: 5.0
   - **Modification ReleaseDate**: 2026-10-28
   - **Modification Comment**: updated Applicable_Platforms, Demonstrative_Examples, Dimensions, Name, References, Relationships, Taxonomy_Mappings
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2026-12-16
+  - **Modification Version**: 5.1
+  - **Modification ReleaseDate**: 2026-12-16
+  - **Modification Comment**: updated Relationships
 - **Contribution**:
 
   Type: Content

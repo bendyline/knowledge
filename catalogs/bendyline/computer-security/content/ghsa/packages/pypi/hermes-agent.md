@@ -8,20 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "hermes-agent"
-  advisories: 12
+  advisories: 13
   high: 2
-  low: 4
+  low: 5
   moderate: 6
   latest: "2026-12-10"
 ---
 
 # hermes-agent
 
-Security advisories reviewed by GitHub for the PyPI package hermes-agent: 12 advisories (2 high, 6 moderate, 4 low), most recently published 2026-12-10. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=hermes-agent>.
+Security advisories reviewed by GitHub for the PyPI package hermes-agent: 13 advisories (2 high, 6 moderate, 5 low), most recently published 2026-12-10. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=hermes-agent>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-8hwc-9vw4-p6q9](../../2026/12/GHSA-8hwc-9vw4-p6q9.md) (CVE-2026-144411) | HIGH | Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add | introduced 0.20.1, fixed 0.21.1 | 0.21.1 | 2026-12-10 |
+| [GHSA-xq87-v97r-jw5g](https://github.com/advisories/GHSA-xq87-v97r-jw5g) (CVE-2026-14783) | LOW | hermes-agent path traversal in \`skill_view\` can disclose files outside the skills directory | introduced 0.13.0, fixed 0.17.0 | 0.17.0 | 2026-07-06 |
 | [GHSA-5p65-6hm5-c89p](https://github.com/advisories/GHSA-5p65-6hm5-c89p) (CVE-2026-14625) | LOW | Hermes Agent shell.exec bypasses the pre-execution security scanner | introduced 0.15.0, last_affected 0.19.0 |  | 2026-07-04 |
 | [GHSA-4pqm-j46f-795x](https://github.com/advisories/GHSA-4pqm-j46f-795x) (CVE-2026-53869) | HIGH | Hermes Agent contains a DNS rebinding vulnerability in WebSocket endpoints that allows remote attackers to bypass Host and Origin validation | introduced 0, fixed 0.16.0 | 0.16.0 | 2026-06-17 |
 | [GHSA-99f9-j8r3-p853](https://github.com/advisories/GHSA-99f9-j8r3-p853) (CVE-2026-53870) | MODERATE | Hermes Agent creates response_store.db and webhook_subscriptions.json with world-readable permissions (mode 0o644) | introduced 0, fixed 0.16.0 | 0.16.0 | 2026-06-17 |

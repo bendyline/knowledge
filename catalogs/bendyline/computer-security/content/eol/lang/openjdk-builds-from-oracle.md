@@ -32,7 +32,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 27 | 2026-09-15 | 2027-03-23 | 27 | 2026-09-15 | <https://openjdk.org/projects/jdk/27/> |
+| 27 | 2026-09-15 | 2027-03-09 | 27 | 2026-09-15 | <https://openjdk.org/projects/jdk/27/> |
 | 26 | 2026-03-17 | 2026-09-15 | 26 | 2026-03-17 | <https://openjdk.org/projects/jdk/26/> |
 | 25 | 2025-09-16 | 2026-03-17 | 25 | 2025-09-16 | <https://openjdk.org/projects/jdk/25/> |
 | 24 | 2025-03-18 | 2025-09-16 | 24 | 2025-03-18 | <https://openjdk.org/projects/jdk/24/> |

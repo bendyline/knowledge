@@ -23,7 +23,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 5.2 | 2026-11-09 | No | 5.2.1 | 2026-11-25 | <https://github.com/fluent/fluent-bit/releases/tag/v5.2.1> |
+| 5.2 | 2026-11-09 | No | 5.2.2 | 2026-12-15 | <https://github.com/fluent/fluent-bit/releases/tag/v5.2.2> |
 | 5.1 | 2026-08-06 | 2027-02-09 | 5.1.5 | 2026-10-21 | <https://github.com/fluent/fluent-bit/releases/tag/v5.1.5> |
 | 5.0 | 2026-03-31 | 2026-11-06 | 5.0.11 | 2026-10-09 | <https://github.com/fluent/fluent-bit/releases/tag/v5.0.11> |
 | 4.2 | 2025-11-11 | 2026-06-30 | 4.2.8 | 2026-08-04 | <https://github.com/fluent/fluent-bit/releases/tag/v4.2.8> |

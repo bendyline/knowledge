@@ -8,20 +8,22 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "vllm"
-  advisories: 96
+  advisories: 98
+  high: 29
+  moderate: 54
   low: 5
-  moderate: 53
-  high: 28
   critical: 10
-  latest: "2026-10-28"
+  latest: "2026-12-16"
 ---
 
 # vllm
 
-Security advisories reviewed by GitHub for the PyPI package vllm: 96 advisories (10 critical, 28 high, 53 moderate, 5 low), most recently published 2026-10-28. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=vllm>.
+Security advisories reviewed by GitHub for the PyPI package vllm: 98 advisories (10 critical, 29 high, 54 moderate, 5 low), most recently published 2026-12-16. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=vllm>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-v267-gpq6-pvhv](../../2026/12/GHSA-v267-gpq6-pvhv.md) (CVE-2026-59719) | HIGH | vllm: Oversized images can exhaust server memory and disrupt service | introduced 0, fixed 0.25.0 | 0.25.0 | 2026-12-16 |
+| [GHSA-984c-w4rc-mv87](https://github.com/advisories/GHSA-984c-w4rc-mv87) (CVE-2026-59718) | MODERATE | vllm explicit truncation-side handling can cause excessive tokenizer resource consumption | introduced 0.22.0, fixed 0.25.0 | 0.25.0 | 2026-12-16 |
 | [GHSA-vvpg-rrww-wpmh](https://github.com/advisories/GHSA-vvpg-rrww-wpmh) (CVE-2026-115917) | LOW | vLLM: Permissive default CORS origins allow cross-origin requests to the vLLM HTTP server | introduced 0, fixed 0.32.0 | 0.32.0 | 2026-10-28 |
 | [GHSA-8397-8qf6-f2gm](https://github.com/advisories/GHSA-8397-8qf6-f2gm) (CVE-2026-115913) | MODERATE | vLLM: Phi-4 multimodal audio encoder materializes and retains full attention matrices: a single max-length audio OOM-crashes the vLLM engine | introduced 0, fixed 0.32.0 | 0.32.0 | 2026-10-28 |
 | [GHSA-gq5q-89c7-vhvx](https://github.com/advisories/GHSA-gq5q-89c7-vhvx) (CVE-2026-115914) | MODERATE | vLLM DeepSeek-OCR image processing vulnerable to denial of service | introduced 0.11.1, fixed 0.32.0 | 0.32.0 | 2026-10-28 |

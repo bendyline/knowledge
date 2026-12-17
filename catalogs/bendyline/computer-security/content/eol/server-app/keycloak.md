@@ -38,7 +38,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Supported | Latest version | Latest release date |
 | --- | --- | --- | --- | --- |
-| 26.8 | 2026-10-01 | No | 26.8.2 | 2026-11-05 |
+| 26.8 | 2026-10-01 | No | 26.8.3 | 2026-12-15 |
 | 26.7 | 2026-07-09 | 2026-10-01 | 26.7.5 | 2026-09-30 |
 | 26.6 | 2026-04-08 | 2026-07-09 | 26.6.4 | 2026-06-26 |
 | 26.5 | 2026-01-06 | 2026-04-08 | 26.5.7 | 2026-04-02 |

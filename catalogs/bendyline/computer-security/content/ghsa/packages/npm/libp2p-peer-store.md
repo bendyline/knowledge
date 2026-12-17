@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package @libp2p/peer-store: 1
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-vrf4-mx87-p53w](../../2026/09/GHSA-vrf4-mx87-p53w.md) (CVE-2026-86039) | HIGH | libp2p: PeerStore accepts attacker-signed PeerRecords for a victim peer ID and stores certified attacker addresses | introduced 8.0.0, fixed 12.0.24 | 12.0.24 | 2026-09-17 |
+| [GHSA-vrf4-mx87-p53w](https://github.com/advisories/GHSA-vrf4-mx87-p53w) (CVE-2026-86039) | HIGH | libp2p: PeerStore accepts attacker-signed PeerRecords for a victim peer ID and stores certified attacker addresses | introduced 8.0.0, fixed 12.0.24 | 12.0.24 | 2026-09-17 |

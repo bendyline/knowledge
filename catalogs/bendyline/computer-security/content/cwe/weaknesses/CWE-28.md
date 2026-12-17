@@ -21,7 +21,7 @@ The product uses external input to construct a pathname that should be within a 
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Incomplete |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Extended Description
 
@@ -109,7 +109,7 @@ Inputs should be decoded and canonicalized to the application's current internal
 ## Observed Examples
 
 - [CVE-2002-0661](https://www.cve.org/CVERecord?id=CVE-2002-0661): "\\" not in denylist for web server, allowing path traversal attacks when the server is run in Windows and other OSes.
-- [CVE-2002-0946](https://www.cve.org/CVERecord?id=CVE-2002-0946): Arbitrary files may be read files via ..\\ (dot dot) sequences in an HTTP request.
+- [CVE-2002-0946](https://www.cve.org/CVERecord?id=CVE-2002-0946): Arbitrary files may be read via ..\\ (dot dot) sequences in an HTTP request.
 - [CVE-2002-1042](https://www.cve.org/CVERecord?id=CVE-2002-1042): Directory traversal vulnerability in search engine for web server allows remote attackers to read arbitrary files via "..\\" sequences in queries.
 - [CVE-2002-1209](https://www.cve.org/CVERecord?id=CVE-2002-1209): Directory traversal vulnerability in FTP server allows remote attackers to read arbitrary files via "..\\" sequences in a GET request.
 - [CVE-2002-1178](https://www.cve.org/CVERecord?id=CVE-2002-1178): Directory traversal vulnerability in servlet allows remote attackers to execute arbitrary commands via "..\\" sequences in an HTTP request.
@@ -303,6 +303,14 @@ Inputs should be decoded and canonicalized to the application's current internal
   - **Modification Version**: 5.0
   - **Modification ReleaseDate**: 2026-10-28
   - **Modification Comment**: updated Common_Consequences, Description, Time_of_Introduction
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2026-12-16
+  - **Modification Version**: 5.1
+  - **Modification ReleaseDate**: 2026-12-16
+  - **Modification Comment**: updated Observed_Examples
 - **Previous Entry Name**:
 
   Date: 2008-04-11

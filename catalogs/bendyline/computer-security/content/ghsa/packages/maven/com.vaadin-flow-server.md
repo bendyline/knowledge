@@ -9,8 +9,8 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "com.vaadin:flow-server"
-  advisories: 36
-  moderate: 24
+  advisories: 39
+  moderate: 27
   low: 10
   high: 2
   latest: "2026-03-10"
@@ -18,26 +18,29 @@ ghsaPackage:
 
 # com.vaadin\:flow-server
 
-Security advisories reviewed by GitHub for the Maven package com.vaadin\:flow-server: 36 advisories (2 high, 24 moderate, 10 low), most recently published 2026-03-10. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=com.vaadin%3Aflow-server>.
+Security advisories reviewed by GitHub for the Maven package com.vaadin\:flow-server: 39 advisories (2 high, 27 moderate, 10 low), most recently published 2026-03-10. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=com.vaadin%3Aflow-server>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 0, fixed 14.14.1 | 14.14.1 | 2026-03-10 |
-| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 23.0.0, fixed 23.6.7 | 23.6.7 | 2026-03-10 |
-| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 24.0.0, fixed 24.9.8 | 24.9.8 | 2026-03-10 |
-| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 25.0.0, fixed 25.0.2 | 25.0.2 | 2026-03-10 |
+| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 0, fixed 2.13.1 | 2.13.1 | 2026-03-10 |
+| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 3.0.0, fixed 23.6.8 | 23.6.8 | 2026-03-10 |
+| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 24.0.0, fixed 24.4.18 | 24.4.18 | 2026-03-10 |
+| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 24.5.0, fixed 24.7.15 | 24.7.15 | 2026-03-10 |
+| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 24.8.0, fixed 24.9.8 | 24.9.8 | 2026-03-10 |
+| [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 25.0.0, fixed 25.0.1 | 25.0.1 | 2026-03-10 |
 | [GHSA-5f9v-mv5g-jh5q](https://github.com/advisories/GHSA-5f9v-mv5g-jh5q) (CVE-2023-25499) | MODERATE | Vaadin vulnerable to possible information disclosure in non visible components. | introduced 1.0.0, fixed 1.0.20 | 1.0.20 | 2023-06-22 |
 | [GHSA-5f9v-mv5g-jh5q](https://github.com/advisories/GHSA-5f9v-mv5g-jh5q) (CVE-2023-25499) | MODERATE | Vaadin vulnerable to possible information disclosure in non visible components. | introduced 1.1.0, fixed 2.8.10 | 2.8.10 | 2023-06-22 |
 | [GHSA-5f9v-mv5g-jh5q](https://github.com/advisories/GHSA-5f9v-mv5g-jh5q) (CVE-2023-25499) | MODERATE | Vaadin vulnerable to possible information disclosure in non visible components. | introduced 3.0.0, fixed 9.1.1 | 9.1.1 | 2023-06-22 |
 | [GHSA-5f9v-mv5g-jh5q](https://github.com/advisories/GHSA-5f9v-mv5g-jh5q) (CVE-2023-25499) | MODERATE | Vaadin vulnerable to possible information disclosure in non visible components. | introduced 23.0.0, fixed 23.3.11 | 23.3.11 | 2023-06-22 |
 | [GHSA-5f9v-mv5g-jh5q](https://github.com/advisories/GHSA-5f9v-mv5g-jh5q) (CVE-2023-25499) | MODERATE | Vaadin vulnerable to possible information disclosure in non visible components. | introduced 24.0.0, fixed 24.0.8 | 24.0.8 | 2023-06-22 |
 | [GHSA-5f9v-mv5g-jh5q](https://github.com/advisories/GHSA-5f9v-mv5g-jh5q) (CVE-2023-25499) | MODERATE | Vaadin vulnerable to possible information disclosure in non visible components. | introduced 24.1.0.alpha1, fixed 24.1.0 | 24.1.0 | 2023-06-22 |
+| [GHSA-5f9v-mv5g-jh5q](https://github.com/advisories/GHSA-5f9v-mv5g-jh5q) (CVE-2023-25499) | MODERATE | Vaadin vulnerable to possible information disclosure in non visible components. | introduced 2.9.0, fixed 2.9.1 | 2.9.1 | 2023-06-22 |
 | [GHSA-ch48-9r3q-pv7x](https://github.com/advisories/GHSA-ch48-9r3q-pv7x) (CVE-2023-25500) | LOW | Vaadin vulnerable to possible information disclosure of class and method names in RPC response | introduced 1.0.0, fixed 1.0.21 | 1.0.21 | 2023-06-22 |
 | [GHSA-ch48-9r3q-pv7x](https://github.com/advisories/GHSA-ch48-9r3q-pv7x) (CVE-2023-25500) | LOW | Vaadin vulnerable to possible information disclosure of class and method names in RPC response | introduced 1.1.0, fixed 2.9.3 | 2.9.3 | 2023-06-22 |
 | [GHSA-ch48-9r3q-pv7x](https://github.com/advisories/GHSA-ch48-9r3q-pv7x) (CVE-2023-25500) | LOW | Vaadin vulnerable to possible information disclosure of class and method names in RPC response | introduced 3.0.0, fixed 9.1.2 | 9.1.2 | 2023-06-22 |
 | [GHSA-ch48-9r3q-pv7x](https://github.com/advisories/GHSA-ch48-9r3q-pv7x) (CVE-2023-25500) | LOW | Vaadin vulnerable to possible information disclosure of class and method names in RPC response | introduced 23.0.0, fixed 23.3.13 | 23.3.13 | 2023-06-22 |
 | [GHSA-ch48-9r3q-pv7x](https://github.com/advisories/GHSA-ch48-9r3q-pv7x) (CVE-2023-25500) | LOW | Vaadin vulnerable to possible information disclosure of class and method names in RPC response | introduced 24.0.0, fixed 24.0.9 | 24.0.9 | 2023-06-22 |
-| [GHSA-ch48-9r3q-pv7x](https://github.com/advisories/GHSA-ch48-9r3q-pv7x) (CVE-2023-25500) | LOW | Vaadin vulnerable to possible information disclosure of class and method names in RPC response | introduced 24.1.alpha1, fixed 24.1.0 | 24.1.0 | 2023-06-22 |
+| [GHSA-ch48-9r3q-pv7x](https://github.com/advisories/GHSA-ch48-9r3q-pv7x) (CVE-2023-25500) | LOW | Vaadin vulnerable to possible information disclosure of class and method names in RPC response | introduced 24.1.0.alpha1, fixed 24.1.0 | 24.1.0 | 2023-06-22 |
 | [GHSA-fr26-qjc8-mvjx](https://github.com/advisories/GHSA-fr26-qjc8-mvjx) | MODERATE | Possible route enumeration in production mode via RouteNotFoundError view in Vaadin 10, 11-14, and 15-19 | introduced 1.0.0, fixed 1.0.15 | 1.0.15 | 2021-10-13 |
 | [GHSA-fr26-qjc8-mvjx](https://github.com/advisories/GHSA-fr26-qjc8-mvjx) | MODERATE | Possible route enumeration in production mode via RouteNotFoundError view in Vaadin 10, 11-14, and 15-19 | introduced 1.1.0, fixed 2.6.2 | 2.6.2 | 2021-10-13 |
 | [GHSA-fr26-qjc8-mvjx](https://github.com/advisories/GHSA-fr26-qjc8-mvjx) | MODERATE | Possible route enumeration in production mode via RouteNotFoundError view in Vaadin 10, 11-14, and 15-19 | introduced 3.0.0, fixed 6.0.10 | 6.0.10 | 2021-10-13 |

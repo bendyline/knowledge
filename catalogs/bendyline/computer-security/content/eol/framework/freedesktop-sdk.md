@@ -24,7 +24,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
 | 26.08 | 2026-09-01 | 2028-09-01 | 26.08.6 | 2026-12-02 | <https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-26.08.6> |
-| 25.08 | 2025-09-01 | 2027-09-01 | 25.08.20 | 2026-11-16 | <https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-25.08.20> |
+| 25.08 | 2025-09-01 | 2027-09-01 | 25.08.21 | 2026-12-15 | <https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-25.08.21> |
 | 24.08 | 2024-09-08 | 2026-09-08 | 24.08.37 | 2026-10-03 | <https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-24.08.37> |
 | 23.08 | 2023-09-06 | 2025-09-06 | 23.08.34 | 2025-09-29 | <https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/releases/freedesktop-sdk-23.08.34> |
 | 22.08 | 2022-09-01 | 2024-09-01 | 22.08.28 | 2025-09-08 | <https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/merge_requests/28230> |

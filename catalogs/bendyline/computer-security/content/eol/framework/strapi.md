@@ -23,7 +23,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5 | 2024-09-18 | Yes | No | No | 5.66.0 | 2026-12-09 | <https://github.com/strapi/strapi/releases/tag/v5.66.0> |
+| 5 | 2024-09-18 | Yes | No | No | 5.67.0 | 2026-12-16 | <https://github.com/strapi/strapi/releases/tag/v5.67.0> |
 | 4 | 2021-11-30 |  | 2025-10-01 | 2026-06-09 | 4.26.2 | 2026-06-09 | <https://github.com/strapi/strapi/releases/tag/v4.26.2> |
 | 3 | 2020-05-26 |  | 2022-02-16 | 2022-02-16 | 3.6.11 | 2022-11-22 | <https://github.com/strapi/strapi/releases/tag/v3.6.11> |
 

@@ -21,7 +21,7 @@ The product uses external input to construct a pathname that should be within a 
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Incomplete |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Technical Nuance
 

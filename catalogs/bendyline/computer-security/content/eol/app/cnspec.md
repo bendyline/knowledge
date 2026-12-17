@@ -26,7 +26,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 14 | 2026-09-23 | No | No | 14.20.1 | 2026-12-10 | <https://github.com/mondoohq/cnspec/releases/tag/v14.20.1> |
+| 14 | 2026-09-23 | No | No | 14.22.0 | 2026-12-15 | <https://github.com/mondoohq/cnspec/releases/tag/v14.22.0> |
 | 13 | 2026-03-10 | 2026-09-23 | No | 13.39.0 | 2026-09-15 | <https://github.com/mondoohq/cnspec/releases/tag/v13.39.0> |
 | 12 | 2025-09-05 | 2026-03-10 | 2026-09-23 | 12.23.1 | 2026-02-17 | <https://github.com/mondoohq/cnspec/releases/tag/v12.23.1> |
 | 11 | 2024-04-17 | 2025-09-05 | 2026-03-10 | 11.69.1 | 2025-08-26 | <https://github.com/mondoohq/cnspec/releases/tag/v11.69.1> |

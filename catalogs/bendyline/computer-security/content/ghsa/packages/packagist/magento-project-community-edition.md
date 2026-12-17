@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "magento/project-community-edition"
-  advisories: 161
+  advisories: 162
+  critical: 25
   high: 48
   moderate: 77
-  critical: 24
   low: 12
-  latest: "2025-10-14"
+  latest: "2026-07-14"
 ---
 
 # magento/project-community-edition
 
-Security advisories reviewed by GitHub for the Packagist package magento/project-community-edition: 161 advisories (24 critical, 48 high, 77 moderate, 12 low), most recently published 2025-10-14. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=magento%2Fproject-community-edition>.
+Security advisories reviewed by GitHub for the Packagist package magento/project-community-edition: 162 advisories (25 critical, 48 high, 77 moderate, 12 low), most recently published 2026-07-14. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=magento%2Fproject-community-edition>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-p3ch-8535-fp8j](https://github.com/advisories/GHSA-p3ch-8535-fp8j) (CVE-2026-48356) (known exploited: [CVE-2026-48356](../../../kev/2026/CVE-2026-48356.md)) | CRITICAL | Magento Open Source allows unrestricted file upload via REST API cart item custom options | introduced 0, last_affected 2.0.2 |  | 2026-07-14 |
 | [GHSA-2768-5wmv-cfff](https://github.com/advisories/GHSA-2768-5wmv-cfff) (CVE-2025-54264) | HIGH | Magento vulnerable to stored Cross-Site Scripting (XSS) | introduced 0, last_affected 2.0.2 |  | 2025-10-14 |
 | [GHSA-69x9-xp2j-w8g8](https://github.com/advisories/GHSA-69x9-xp2j-w8g8) (CVE-2025-54263) | HIGH | Magento provides incorrect authorization through a security feature bypass | introduced 0, last_affected 2.0.2 |  | 2025-10-14 |
 | [GHSA-pcrx-r49h-x2w5](https://github.com/advisories/GHSA-pcrx-r49h-x2w5) (CVE-2025-54266) | MODERATE | Magento vulnerable to stored Cross-Site Scripting (XSS) | introduced 0, last_affected 2.0.2 |  | 2025-10-14 |

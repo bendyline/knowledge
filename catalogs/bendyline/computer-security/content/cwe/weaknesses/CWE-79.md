@@ -29,7 +29,7 @@ The product does not neutralize or incorrectly neutralizes user-controllable inp
 | Structure | Simple |
 | Status | Stable |
 | Diagram | [Diagram](https://cwe.mitre.org/data/images/CWE-79-Diagram.png) |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Technical Nuance
 
@@ -1216,6 +1216,14 @@ Because the code only checks for the lower-case "script" string, it can be easil
   - **Modification Version**: 5.0
   - **Modification ReleaseDate**: 2026-10-28
   - **Modification Comment**: updated Alternate_Terms, Applicable_Platforms, Demonstrative_Examples, Description, Dimensions, Name, Other_Notes, References, Relationships, Taxonomy_Mappings, Technical_Nuance
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2026-12-16
+  - **Modification Version**: 5.1
+  - **Modification ReleaseDate**: 2026-12-16
+  - **Modification Comment**: updated Relationships
 - **Contribution**:
 
   Type: Content

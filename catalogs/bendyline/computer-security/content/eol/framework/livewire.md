@@ -25,8 +25,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | supportedPhpVersions | supportedLaravelVersions | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | 2026-01-14 | No | 4.4.12 | 2026-12-07 | 8.1 - 8.6 | 10 - 13 | <https://github.com/livewire/livewire/releases/tag/v4.4.12> |
-| 3 | 2023-08-20 | No | 3.8.14 | 2026-12-07 | 8.1 - 8.6 | 10 - 13 | <https://github.com/livewire/livewire/releases/tag/v3.8.14> |
+| 4 | 2026-01-14 | No | 4.4.13 | 2026-12-14 | 8.1 - 8.6 | 10 - 13 | <https://github.com/livewire/livewire/releases/tag/v4.4.13> |
+| 3 | 2023-08-20 | No | 3.8.15 | 2026-12-14 | 8.1 - 8.6 | 10 - 13 | <https://github.com/livewire/livewire/releases/tag/v3.8.15> |
 | 2 | 2020-09-08 | 2023-08-20 | 2.12.8 | 2024-07-13 | 7.2.5 - 8.2 | 7 - 10 | <https://github.com/livewire/livewire/releases/tag/v2.12.8> |
 | 1 | 2020-02-14 | 2020-09-08 | 1.3.9 | 2021-08-12 | 7.2 - 8.0 | 5.6 - 8 | <https://github.com/livewire/livewire/releases/tag/v1.3.9> |
 

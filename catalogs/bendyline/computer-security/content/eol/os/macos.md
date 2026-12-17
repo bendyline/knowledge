@@ -24,9 +24,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Codename | Released | Service Status | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 27 |  | Golden Gate | 2026-09-14 | No | 27.2.1 | 2026-11-09 | <https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes> |
-| 26 |  | Tahoe | 2025-09-15 | No | 26.7.3 | 2026-11-09 | <https://developer.apple.com/documentation/macos-release-notes/macos-26-release-notes> |
-| 15 |  | Sequoia | 2024-09-16 | No | 15.8.3 | 2026-11-09 | <https://developer.apple.com/documentation/macos-release-notes/macos-15-release-notes> |
+| 27 |  | Golden Gate | 2026-09-14 | No | 27.3 | 2026-12-14 | <https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes> |
+| 26 |  | Tahoe | 2025-09-15 | No | 26.7.4 | 2026-12-14 | <https://developer.apple.com/documentation/macos-release-notes/macos-26-release-notes> |
+| 15 |  | Sequoia | 2024-09-16 | No | 15.8.4 | 2026-12-14 | <https://developer.apple.com/documentation/macos-release-notes/macos-15-release-notes> |
 | 14 |  | Sonoma | 2023-09-26 | 2026-09-14 | 14.8.9 | 2026-08-06 | <https://developer.apple.com/documentation/macos-release-notes/macos-14-release-notes> |
 | 13 |  | Ventura | 2022-10-24 | 2025-09-15 | 13.7.8 | 2025-08-20 | <https://developer.apple.com/documentation/macos-release-notes/macos-13-release-notes> |
 | 12 |  | Monterey | 2021-10-25 | 2024-09-16 | 12.7.6 | 2024-07-29 | <https://developer.apple.com/documentation/macos-release-notes/macos-12_0_1-release-notes> |

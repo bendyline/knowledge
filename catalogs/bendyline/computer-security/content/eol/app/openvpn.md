@@ -41,7 +41,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | Full Stable Support | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2.7 | 2026-02-11 | No | No | 2.7.10 | 2026-12-02 | <https://github.com/OpenVPN/openvpn/blob/release/2.7/ChangeLog> |
-| 2.6 | 2023-01-25 | 2026-08-31 | 2028-08-31 | 2.6.23 | 2026-09-23 | <https://github.com/OpenVPN/openvpn/blob/release/2.6/ChangeLog> |
+| 2.6 | 2023-01-25 | 2026-08-31 | 2028-08-31 | 2.6.24 | 2026-12-15 | <https://github.com/OpenVPN/openvpn/blob/release/2.6/ChangeLog> |
 | 2.5 | 2020-10-27 | 2024-07-18 | 2025-07-31 | 2.5.11 | 2024-07-18 | <https://github.com/OpenVPN/openvpn/blob/release/2.5/ChangeLog> |
 | 2.4 | 2016-12-16 | 2022-03-17 | 2023-03-31 | 2.4.12 | 2022-03-17 | <https://github.com/OpenVPN/openvpn/blob/release/2.4/ChangeLog> |
 | 2.3 | 2013-01-02 | 2017-09-25 | 2021-06-30 | 2.3.18 | 2017-09-25 | <https://github.com/OpenVPN/openvpn/blob/release/2.3/ChangeLog> |

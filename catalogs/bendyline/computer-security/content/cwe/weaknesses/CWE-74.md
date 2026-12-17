@@ -23,7 +23,7 @@ The product constructs all or part of a command, data structure, or record using
 | Structure | Simple |
 | Status | Incomplete |
 | Diagram | [Diagram](https://cwe.mitre.org/data/images/CWE-74-Diagram.png) |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Dimensions
 

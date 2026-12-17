@@ -39,8 +39,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 9.21 | 9.21 (Development) | 2024-08-13 |  | No | 9.21.28 | 2026-11-06 | <https://bind9.readthedocs.io/en/v9.21.28/notes.html> |
-| 9.20 | 9.20 (Stable) | 2024-07-08 | Yes | 2028-07-08 | 9.20.31 | 2026-11-06 | <https://bind9.readthedocs.io/en/v9.20.31/notes.html> |
+| 9.21 | 9.21 (Development) | 2024-08-13 |  | No | 9.21.29 | 2026-12-02 | <https://bind9.readthedocs.io/en/v9.21.29/notes.html> |
+| 9.20 | 9.20 (Stable) | 2024-07-08 | Yes | 2028-07-08 | 9.20.32 | 2026-12-02 | <https://bind9.readthedocs.io/en/v9.20.32/notes.html> |
 | 9.18 | 9.18 (ESV) | 2022-01-24 | Yes | 2026-06-30 | 9.18.50 | 2026-06-08 | <https://bind9.readthedocs.io/en/v9.18.50/notes.html> |
 | 9.16 |  | 2020-02-12 | Yes | 2024-03-31 | 9.16.50 | 2024-04-03 | <https://bind9.readthedocs.io/en/v9.16.50/notes.html> |
 

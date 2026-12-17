@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package @tinacms/auth: 1 advi
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-g74q-6g2f-874x](../../2026/09/GHSA-g74q-6g2f-874x.md) (CVE-2026-63506) | HIGH | Tina: \[Broken Access Control\] letting any TinaCloud user authorize against any self-hosted site | introduced 0, fixed 1.1.4 | 1.1.4 | 2026-09-17 |
+| [GHSA-g74q-6g2f-874x](https://github.com/advisories/GHSA-g74q-6g2f-874x) (CVE-2026-63506) | HIGH | Tina: \[Broken Access Control\] letting any TinaCloud user authorize against any self-hosted site | introduced 0, fixed 1.1.4 | 1.1.4 | 2026-09-17 |

@@ -24,7 +24,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1.13 | 2026-09-29 | No | 1.13.0 | 2026-09-29 | <https://github.com/longhorn/longhorn/releases/tag/v1.13.0> |
+| 1.13 | 2026-09-29 | No | 1.13.1 | 2026-12-14 | <https://github.com/longhorn/longhorn/releases/tag/v1.13.1> |
 | 1.12 | 2026-06-02 | No | 1.12.2 | 2026-11-09 | <https://github.com/longhorn/longhorn/releases/tag/v1.12.2> |
 | 1.11 | 2026-01-29 | 2026-08-14 | 1.11.3 | 2026-07-01 | <https://github.com/longhorn/longhorn/releases/tag/v1.11.3> |
 | 1.10 | 2025-09-25 | 2026-03-13 | 1.10.5 | 2026-11-27 | <https://github.com/longhorn/longhorn/releases/tag/v1.10.5> |

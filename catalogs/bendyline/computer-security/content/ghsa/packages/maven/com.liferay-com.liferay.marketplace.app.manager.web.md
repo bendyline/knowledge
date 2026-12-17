@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Maven package com.liferay\:com.li
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-p2f8-vq4r-gqg3](https://github.com/advisories/GHSA-p2f8-vq4r-gqg3) (CVE-2025-4388) | MODERATE | Liferay Portal Reflected XSS in marketplace-app-manager-web | introduced 0, fixed 5.0.50 | 5.0.50 | 2025-05-06 |
+| [GHSA-p2f8-vq4r-gqg3](https://github.com/advisories/GHSA-p2f8-vq4r-gqg3) (CVE-2025-4388) (known exploited: [CVE-2025-4388](../../../kev/2026/CVE-2025-4388.md)) | MODERATE | Liferay Portal Reflected XSS in marketplace-app-manager-web | introduced 0, fixed 5.0.50 | 5.0.50 | 2025-05-06 |

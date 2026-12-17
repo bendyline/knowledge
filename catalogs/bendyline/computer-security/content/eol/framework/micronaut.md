@@ -29,7 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active Development | Active Maintenance | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 5 | 2026-05-13 | No | No | 5.3.1 | 2026-12-11 | <https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.1> |
+| 5 | 2026-05-13 | No | No | 5.3.2 | 2026-12-15 | <https://github.com/micronaut-projects/micronaut-core/releases/tag/v5.3.2> |
 | 4 | 2023-07-11 | 2026-05-13 | No | 4.10.38 | 2026-12-09 | <https://github.com/micronaut-projects/micronaut-core/releases/tag/v4.10.38> |
 | 3 | 2021-08-18 | 2023-07-11 | No | 3.11.0 | 2026-12-11 | <https://github.com/micronaut-projects/micronaut-core/releases/tag/v3.11.0> |
 | 2 | 2020-06-26 | 2021-08-18 | 2023-03-01 | 2.5.13 | 2021-09-03 | <https://github.com/micronaut-projects/micronaut-core/releases/tag/v2.5.13> |

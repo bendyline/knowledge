@@ -16,7 +16,7 @@ This folder has one document for each of the cluster's 1,132 entries.
 | Type | threat-actor |
 | Category | actor |
 | Source | MISP Project |
-| Version | 361 |
+| Version | 362 |
 | UUID | 7cdff317-a673-4474-84ec-4f1754947823 |
 
 ## Authors

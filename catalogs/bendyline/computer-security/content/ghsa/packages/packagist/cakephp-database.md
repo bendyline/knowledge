@@ -20,11 +20,11 @@ Security advisories reviewed by GitHub for the Packagist package cakephp/databas
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-vjqc-q4mp-2rvf](../../2026/09/GHSA-vjqc-q4mp-2rvf.md) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 3.0.0, fixed 4.5.12 | 4.5.12 | 2026-09-17 |
-| [GHSA-vjqc-q4mp-2rvf](../../2026/09/GHSA-vjqc-q4mp-2rvf.md) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 4.6.0, fixed 4.6.5 | 4.6.5 | 2026-09-17 |
-| [GHSA-vjqc-q4mp-2rvf](../../2026/09/GHSA-vjqc-q4mp-2rvf.md) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 5.0.0, fixed 5.1.9 | 5.1.9 | 2026-09-17 |
-| [GHSA-vjqc-q4mp-2rvf](../../2026/09/GHSA-vjqc-q4mp-2rvf.md) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 5.2.0, fixed 5.2.14 | 5.2.14 | 2026-09-17 |
-| [GHSA-vjqc-q4mp-2rvf](../../2026/09/GHSA-vjqc-q4mp-2rvf.md) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 5.3.0, fixed 5.3.7 | 5.3.7 | 2026-09-17 |
+| [GHSA-vjqc-q4mp-2rvf](https://github.com/advisories/GHSA-vjqc-q4mp-2rvf) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 3.0.0, fixed 4.5.12 | 4.5.12 | 2026-09-17 |
+| [GHSA-vjqc-q4mp-2rvf](https://github.com/advisories/GHSA-vjqc-q4mp-2rvf) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 4.6.0, fixed 4.6.5 | 4.6.5 | 2026-09-17 |
+| [GHSA-vjqc-q4mp-2rvf](https://github.com/advisories/GHSA-vjqc-q4mp-2rvf) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 5.0.0, fixed 5.1.9 | 5.1.9 | 2026-09-17 |
+| [GHSA-vjqc-q4mp-2rvf](https://github.com/advisories/GHSA-vjqc-q4mp-2rvf) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 5.2.0, fixed 5.2.14 | 5.2.14 | 2026-09-17 |
+| [GHSA-vjqc-q4mp-2rvf](https://github.com/advisories/GHSA-vjqc-q4mp-2rvf) (CVE-2026-79752) | CRITICAL | CakePHP: Multiple methods in FunctionsBuilder vulnerable to SQL injection | introduced 5.3.0, fixed 5.3.7 | 5.3.7 | 2026-09-17 |
 | [GHSA-fxf7-vhh8-7vpq](https://github.com/advisories/GHSA-fxf7-vhh8-7vpq) (CVE-2026-77635) | CRITICAL | CakePHP: FunctionsBuilder:\:jsonValue() vulerable to SQL injection with PostgresDriver | introduced 5.3.0, fixed 5.3.7 | 5.3.7 | 2026-09-08 |
 | [GHSA-fxf7-vhh8-7vpq](https://github.com/advisories/GHSA-fxf7-vhh8-7vpq) (CVE-2026-77635) | CRITICAL | CakePHP: FunctionsBuilder:\:jsonValue() vulerable to SQL injection with PostgresDriver | introduced 5.2.0, fixed 5.2.15 | 5.2.15 | 2026-09-08 |
 | [GHSA-fxf7-vhh8-7vpq](https://github.com/advisories/GHSA-fxf7-vhh8-7vpq) (CVE-2026-77635) | CRITICAL | CakePHP: FunctionsBuilder:\:jsonValue() vulerable to SQL injection with PostgresDriver | introduced 5.1.0, fixed 5.1.10 | 5.1.10 | 2026-09-08 |

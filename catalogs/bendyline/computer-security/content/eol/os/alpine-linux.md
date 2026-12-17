@@ -44,7 +44,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 3.25 | 2026-12-03 | 2028-11-01 | 3.25.0 | 2026-12-03 | <https://alpinelinux.org/posts/alpine-3.25.0-released/> |
+| 3.25 | 2026-12-03 | 2028-11-01 | 3.25.1 | 2026-12-15 | <https://alpinelinux.org/posts/alpine-3.25.0-released/> |
 | 3.24 | 2026-06-09 | 2028-06-01 | 3.24.4 | 2026-11-05 | <https://alpinelinux.org/posts/Alpine-3.24.0-released.html> |
 | 3.23 | 2025-12-04 | 2027-11-01 | 3.23.8 | 2026-11-05 | <https://alpinelinux.org/posts/Alpine-3.23.0-released.html> |
 | 3.22 | 2025-05-30 | 2027-05-01 | 3.22.8 | 2026-11-05 | <https://alpinelinux.org/posts/Alpine-3.22.0-released.html> |

@@ -26,7 +26,7 @@ The PHP application receives input from an upstream component, but it does not r
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Draft |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Dimensions
 
@@ -714,6 +714,14 @@ Note that the above PHP example can be mitigated by setting allow_url_fopen to f
   - **Modification Version**: 5.0
   - **Modification ReleaseDate**: 2026-10-28
   - **Modification Comment**: updated Alternate_Terms, Common_Consequences, Description, Dimensions, Name, Potential_Mitigations
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2026-12-16
+  - **Modification Version**: 5.1
+  - **Modification ReleaseDate**: 2026-12-16
+  - **Modification Comment**: updated Relationships
 - **Previous Entry Name**:
 
   Date: 2008-04-11

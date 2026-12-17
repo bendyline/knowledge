@@ -21,7 +21,7 @@ The product constructs pathnames from user input, but it does not handle or inco
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Incomplete |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

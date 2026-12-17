@@ -8,19 +8,25 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "vite"
-  advisories: 120
+  advisories: 125
+  critical: 5
   moderate: 84
   low: 13
   high: 23
-  latest: "2026-12-01"
+  latest: "2026-12-16"
 ---
 
 # vite
 
-Security advisories reviewed by GitHub for the npm package vite: 120 advisories (23 high, 84 moderate, 13 low), most recently published 2026-12-01. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=vite>.
+Security advisories reviewed by GitHub for the npm package vite: 125 advisories (5 critical, 23 high, 84 moderate, 13 low), most recently published 2026-12-16. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=vite>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-p4f5-76q4-ffq7](../../2026/12/GHSA-p4f5-76q4-ffq7.md) (CVE-2026-140097) (known exploited: [CVE-2026-140097](../../../kev/2026/CVE-2026-140097.md)) | CRITICAL | Vite: Network-exposed development server permits remote code execution | introduced 8.3.0, fixed 8.3.7 | 8.3.7 | 2026-12-16 |
+| [GHSA-p4f5-76q4-ffq7](../../2026/12/GHSA-p4f5-76q4-ffq7.md) (CVE-2026-140097) (known exploited: [CVE-2026-140097](../../../kev/2026/CVE-2026-140097.md)) | CRITICAL | Vite: Network-exposed development server permits remote code execution | introduced 8.2.0, fixed 8.2.5 | 8.2.5 | 2026-12-16 |
+| [GHSA-p4f5-76q4-ffq7](../../2026/12/GHSA-p4f5-76q4-ffq7.md) (CVE-2026-140097) (known exploited: [CVE-2026-140097](../../../kev/2026/CVE-2026-140097.md)) | CRITICAL | Vite: Network-exposed development server permits remote code execution | introduced 8.0.0, fixed 8.1.7 | 8.1.7 | 2026-12-16 |
+| [GHSA-p4f5-76q4-ffq7](../../2026/12/GHSA-p4f5-76q4-ffq7.md) (CVE-2026-140097) (known exploited: [CVE-2026-140097](../../../kev/2026/CVE-2026-140097.md)) | CRITICAL | Vite: Network-exposed development server permits remote code execution | introduced 7.0.0, fixed 7.3.8 | 7.3.8 | 2026-12-16 |
+| [GHSA-p4f5-76q4-ffq7](../../2026/12/GHSA-p4f5-76q4-ffq7.md) (CVE-2026-140097) (known exploited: [CVE-2026-140097](../../../kev/2026/CVE-2026-140097.md)) | CRITICAL | Vite: Network-exposed development server permits remote code execution | introduced 4.0.0, fixed 6.4.6 | 6.4.6 | 2026-12-16 |
 | [GHSA-qppr-rxr4-jjq2](https://github.com/advisories/GHSA-qppr-rxr4-jjq2) (CVE-2026-140098) | MODERATE | Vite \[beta only\]: files otuside \`server.fs.allow\` and not included in \`server.fs.deny\` can be served by two requests using \`?worker\` | introduced 8.4.0-beta.1, fixed 8.4.0-beta.2; versions 8.4.0-beta.1 | 8.4.0-beta.2 | 2026-12-01 |
 | [GHSA-8g5g-mxqh-grgj](https://github.com/advisories/GHSA-8g5g-mxqh-grgj) (CVE-2026-118662) | MODERATE | Vite: \`server.fs.deny\` bypassed with queries | introduced 6.4.4, fixed 6.4.5; versions 6.4.4 | 6.4.5 | 2026-10-29 |
 | [GHSA-9jrq-w75r-8gcw](https://github.com/advisories/GHSA-9jrq-w75r-8gcw) (CVE-2026-112945) | LOW | Vite: Cross origin script execution through Vite custom middleware | introduced 8.3.0, fixed 8.3.3 | 8.3.3 | 2026-10-21 |

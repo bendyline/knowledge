@@ -29,7 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | Maintenance | Extended support ends | Latest version | Latest release date | minAngularVersion | maxAngularVersion | supportedReactVersions | supportedVueVersions | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 9 | 2026-08-19 | No | No | No | 9.1.0 | 2026-12-09 | v18 | v22.x | v18+ | v3.5+ | <https://github.com/ionic-team/ionic-framework/releases/tag/v9.1.0> |
+| 9 | 2026-08-19 | No | No | No | 9.1.1 | 2026-12-16 | v18 | v22.x | v18+ | v3.5+ | <https://github.com/ionic-team/ionic-framework/releases/tag/v9.1.1> |
 | 8 | 2024-04-17 | 2026-08-19 | 2027-02-19 | 2027-08-19 | 8.8.21 | 2026-11-20 | v16 | v20.x | v17+ | v3.0.6+ | <https://github.com/ionic-team/ionic-framework/releases/tag/v8.8.21> |
 | 7 | 2023-03-29 | 2024-04-17 | 2024-10-17 | 2025-04-17 | 7.8.6 | 2024-04-24 | v14 | v17.x | v17+ | v3.0.6+ | <https://github.com/ionic-team/ionic-framework/releases/tag/v7.8.6> |
 | 6 | 2021-12-08 | 2023-03-29 | 2023-09-29 | 2024-03-29 | 6.7.5 | 2023-06-08 | v12 | v15.x | v17+ | v3.0.6+ | <https://github.com/ionic-team/ionic-framework/releases/tag/v6.7.5> |

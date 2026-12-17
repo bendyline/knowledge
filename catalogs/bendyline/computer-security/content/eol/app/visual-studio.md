@@ -35,9 +35,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Codename | Released | LTS | Active Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 18.13 | 2026 | 2026-12-08 |  | No | 18.13.0 | 2026-12-08 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.13.0> |
+| 18.13 | 2026 | 2026-12-08 |  | No | 18.13.2 | 2026-12-16 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.13.2> |
 | 18.12 | 2026 | 2026-11-10 |  | 2026-12-08 | 18.12.2 | 2026-12-08 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.12.2> |
-| 18.11 | 2026 | 2026-10-13 | Yes | 2028-11-14 | 18.11.5 | 2026-12-09 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes-v18.11> |
+| 18.11 | 2026 | 2026-10-13 | Yes | 2028-11-14 | 18.11.6 | 2026-12-14 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes-v18.11> |
 | 18.10 | 2026 | 2026-09-08 |  | 2026-10-13 | 18.10.4 | 2026-10-13 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.10.4> |
 | 18.9 | 2026 | 2026-08-11 |  | 2026-09-08 | 18.9.3 | 2026-09-08 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.9.3> |
 | 18.8 | 2026 | 2026-07-14 |  | 2026-08-11 | 18.8.3 | 2026-08-11 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.8.3> |
@@ -49,7 +49,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 18.2 | 2026 | 2026-01-13 |  | 2026-02-10 | 18.2.2 | 2026-02-10 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.2.2> |
 | 18.1 | 2026 | 2025-12-09 |  | 2026-01-13 | 18.1.1 | 2025-12-16 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.1.1> |
 | 18.0 | 2026 | 2025-11-11 |  | 2025-12-09 | 18.0.2 | 2025-11-24 | <https://learn.microsoft.com/visualstudio/releases/2026/release-notes#18.0.2> |
-| 17.14 | 2022 | 2025-05-13 | Yes | 2032-01-13 | 17.14.46 | 2026-12-08 | <https://learn.microsoft.com/visualstudio/releases/2022/release-notes-v17.14#17.14.46> |
+| 17.14 | 2022 | 2025-05-13 | Yes | 2032-01-13 | 17.14.47 | 2026-12-14 | <https://learn.microsoft.com/visualstudio/releases/2022/release-notes-v17.14#17.14.47> |
 | 17.13 | 2022 | 2025-02-11 |  | 2025-05-13 | 17.13.7 | 2025-05-13 | <https://learn.microsoft.com/visualstudio/releases/2022/release-notes-v17.13#17.13.7> |
 | 17.12 | 2022 | 2024-11-12 | Yes | 2026-07-14 | 17.12.22 | 2026-07-14 | <https://learn.microsoft.com/visualstudio/releases/2022/release-notes-v17.12#17.12.22> |
 | 17.11 | 2022 | 2024-08-13 |  | 2024-11-12 | 17.11.6 | 2024-11-12 | <https://learn.microsoft.com/visualstudio/releases/2022/release-notes-v17.11#17.11.6> |
@@ -64,7 +64,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 17.2 | 2022 | 2022-05-10 | Yes | 2024-01-09 | 17.2.23 | 2024-01-09 | <https://learn.microsoft.com/visualstudio/releases/2022/release-notes-v17.2#17.2.23> |
 | 17.1 | 2022 | 2022-02-15 |  | 2022-05-10 | 17.1.7 | 2022-05-10 | <https://learn.microsoft.com/visualstudio/releases/2022/release-notes-v17.1#17.1.7> |
 | 17.0 | 2022 | 2021-11-08 | Yes | 2023-07-11 | 17.0.23 | 2023-07-11 | <https://learn.microsoft.com/visualstudio/releases/2022/release-notes-v17.0#17.0.23> |
-| 16.11 | 2019 | 2021-08-10 |  | 2029-04-10 | 16.11.64 | 2026-12-08 | <https://learn.microsoft.com/visualstudio/releases/2019/release-notes-v16.11#16.11.64> |
+| 16.11 | 2019 | 2021-08-10 |  | 2029-04-10 | 16.11.65 | 2026-12-14 | <https://learn.microsoft.com/visualstudio/releases/2019/release-notes-v16.11#16.11.65> |
 | 16.10 | 2019 | 2021-05-25 |  | 2021-08-10 | 16.10.4 | 2021-07-20 | <https://learn.microsoft.com/visualstudio/releases/2019/release-notes-v16.10#16.10.4> |
 | 16.9 | 2019 | 2021-03-02 |  | 2022-10-11 | 16.9.26 | 2022-10-11 | <https://learn.microsoft.com/visualstudio/releases/2019/release-notes-v16.9#16.9.26> |
 | 16.8 | 2019 | 2020-11-10 |  | 2021-03-09 | 16.8.7 | 2021-03-09 | <https://learn.microsoft.com/visualstudio/releases/2019/release-notes-v16.8#16.8.7> |
@@ -76,7 +76,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 16.2 | 2019 | 2019-07-24 |  | 2019-09-23 | 16.2.5 | 2019-09-10 | <https://learn.microsoft.com/visualstudio/releases/2019/release-notes-v16.2#16.2.5> |
 | 16.1 | 2019 | 2019-05-21 |  | 2019-07-24 | 16.1.6 | 2019-07-09 | <https://learn.microsoft.com/visualstudio/releases/2019/release-notes-v16.1#16.1.6> |
 | 16.0 | 2019 | 2019-04-02 |  | 2021-01-12 | 16.0.22 | 2021-01-12 | <https://learn.microsoft.com/visualstudio/releases/2019/release-notes-v16.0#16.0.22> |
-| 15.9 | 2017 | 2018-11-13 |  | 2027-04-13 | 15.9.86 | 2026-12-08 | <https://learn.microsoft.com/visualstudio/releases/2017/vs2017-relnotes#15.9.58> |
+| 15.9 | 2017 | 2018-11-13 |  | 2027-04-13 | 15.9.87 | 2026-12-14 | <https://learn.microsoft.com/visualstudio/releases/2017/vs2017-relnotes#15.9.58> |
 | 15.8 | 2017 | 2018-08-14 |  | 2018-11-13 | 15.8.9 | 2018-11-02 | <https://learn.microsoft.com/visualstudio/releasenotes/vs2017-relnotes-v15.8#-visual-studio-2017-version-1589> |
 | 15.7 | 2017 | 2018-05-07 |  | 2018-08-14 | 15.7.6 | 2018-08-02 | <https://learn.microsoft.com/visualstudio/releasenotes/vs2017-relnotes-v15.7#-visual-studio-2017-version-1576> |
 | 15.6 | 2017 | 2018-03-05 |  | 2018-05-07 | 15.6.7 | 2018-04-26 | <https://learn.microsoft.com/visualstudio/releasenotes/vs2017-relnotes-v15.6#--visual-studio-2017-version-1567-servicing-update-> |

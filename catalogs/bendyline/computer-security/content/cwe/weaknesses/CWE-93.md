@@ -23,7 +23,7 @@ The product uses CRLF (carriage return line feeds) as a special element, e.g. to
 | Structure | Simple |
 | Status | Draft |
 | Diagram | [Diagram](https://cwe.mitre.org/data/images/CWE-93-Diagram.png) |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

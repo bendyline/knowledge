@@ -19,6 +19,11 @@ The SideCopy APT is a Pakistani threat actor that has been operating since at le
 | UUID | f6d02ac3-3447-4892-b844-1ef31839e04f |
 | Galaxy cluster | threat-actor |
 
+## Related
+
+- similar: 03be849d-b5a2-4766-9dda-48976bae5710 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- part-of: [Operation C-Major](operation-c-major.md) (acbb5cad-ffe7-4b0e-a57a-2dbc916e8905) — `estimative-language:likelihood-probability="likely"`
+
 ## References
 
 - <https://www.seqrite.com/blog/operation-sidecopy/>
@@ -27,3 +32,6 @@ The SideCopy APT is a Pakistani threat actor that has been operating since at le
 - <https://blog.talosintelligence.com/2021/07/sidecopy.html>
 - <https://about.fb.com/news/2021/11/taking-action-against-hackers-in-pakistan-and-syria/>
 - <https://sebdraven.medium.com/copy-cat-of-apt-sidewinder-1893059ca68d>
+- <https://attack.mitre.org/groups/G1008/>
+- <https://www.seqrite.com/blog/double-action-triple-infection-and-a-new-rat-sidecopys-persistent-targeting-of-indian-defence/>
+- <https://www.seqrite.com/blog/sidecopys-multi-platform-onslaught-leveraging-winrar-zero-day-and-linux-variant-of-ares-rat/>

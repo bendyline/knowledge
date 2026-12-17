@@ -25,9 +25,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 3.7 | 2026-07-08 | No | 3.7.4 | 2026-11-18 | <https://github.com/etcd-io/etcd/releases/tag/v3.7.4> |
-| 3.6 | 2025-05-15 | No | 3.6.17 | 2026-11-18 | <https://github.com/etcd-io/etcd/releases/tag/v3.6.17> |
-| 3.5 | 2021-06-15 | 2027-07-08 | 3.5.36 | 2026-11-18 | <https://github.com/etcd-io/etcd/releases/tag/v3.5.36> |
+| 3.7 | 2026-07-08 | No | 3.7.5 | 2026-12-15 | <https://github.com/etcd-io/etcd/releases/tag/v3.7.5> |
+| 3.6 | 2025-05-15 | No | 3.6.18 | 2026-12-15 | <https://github.com/etcd-io/etcd/releases/tag/v3.6.18> |
+| 3.5 | 2021-06-15 | 2027-07-08 | 3.5.37 | 2026-12-15 | <https://github.com/etcd-io/etcd/releases/tag/v3.5.37> |
 | 3.4 | 2019-08-30 | 2026-06-01 | 3.4.45 | 2026-06-01 | <https://github.com/etcd-io/etcd/releases/tag/v3.4.45> |
 | 3.3 | 2018-02-01 | 2021-10-15 | 3.3.27 | 2021-10-15 | <https://github.com/etcd-io/etcd/releases/tag/v3.3.27> |
 | 3.2 | 2017-06-09 | 2021-03-28 | 3.2.32 | 2021-03-28 | <https://github.com/etcd-io/etcd/releases/tag/v3.2.32> |

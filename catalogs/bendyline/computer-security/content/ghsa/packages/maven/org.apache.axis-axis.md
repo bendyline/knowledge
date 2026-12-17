@@ -9,19 +9,20 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.apache.axis:axis"
-  advisories: 7
+  advisories: 8
+  critical: 2
   high: 2
-  critical: 1
   moderate: 4
-  latest: "2024-01-06"
+  latest: "2026-11-06"
 ---
 
 # org.apache.axis\:axis
 
-Security advisories reviewed by GitHub for the Maven package org.apache.axis\:axis: 7 advisories (1 critical, 2 high, 4 moderate), most recently published 2024-01-06. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.axis%3Aaxis>.
+Security advisories reviewed by GitHub for the Maven package org.apache.axis\:axis: 8 advisories (2 critical, 2 high, 4 moderate), most recently published 2026-11-06. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.axis%3Aaxis>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-988f-c54m-f8jj](../../2026/11/GHSA-988f-c54m-f8jj.md) (CVE-2026-90436) (known exploited: [CVE-2026-90436](../../../kev/2026/CVE-2026-90436.md)) | CRITICAL | Apache Axis 1.x: Unauthenticated SOAP faults can trigger remote code execution | introduced 1.0, last_affected 1.4 |  | 2026-11-06 |
 | [GHSA-hr2c-p8rh-238h](https://github.com/advisories/GHSA-hr2c-p8rh-238h) (CVE-2023-51441) | HIGH | Apache Axis Improper Input Validation vulnerability | introduced 0, last_affected 1.3 |  | 2024-01-06 |
 | [GHSA-rmqp-9w4c-gc7w](https://github.com/advisories/GHSA-rmqp-9w4c-gc7w) (CVE-2023-40743) | CRITICAL | Apache Axis 1.x (EOL) may allow RCE when untrusted input is passed to getService | introduced 0, last_affected 1.4 |  | 2023-09-05 |
 | [GHSA-2c4w-2px5-9x3x](https://github.com/advisories/GHSA-2c4w-2px5-9x3x) (CVE-2007-2353) | MODERATE | Apache Axis allows Exposure of Sensitive Information to an Unauthorized Actor | introduced 0, fixed 1.2 | 1.2 | 2022-05-01 |

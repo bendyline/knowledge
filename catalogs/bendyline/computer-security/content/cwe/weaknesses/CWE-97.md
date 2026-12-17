@@ -21,7 +21,7 @@ The product generates a web page, but does not neutralize or incorrectly neutral
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Draft |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

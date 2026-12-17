@@ -22,7 +22,7 @@ The product uses external input to construct a pathname that should be within a 
 | Structure | Simple |
 | Status | Incomplete |
 | Diagram | [Diagram](https://cwe.mitre.org/data/images/CWE-35-Diagram.png) |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceType": "github",
   "sourceConfigDigest": "57967a77bbcb2179974c5002b5e2f91f4cd0d20742e9686ef93a50059f5a1adc",
-  "contentDigest": "43b9430e1a1fdb2cbcf82f1887fec5bc575f11e90e0c7d5bb31b3898890cdfd6",
+  "contentDigest": "0df1dcdbb036818f143303d5dc5667c66530f0a0e92daae3908612ddd055dbac",
   "legalDigest": "c3e997878a0cc04169e680704f5808900f2272d20e504e1ea721b725c4f3af51",
   "revision": "4260367da6fe93d74e80662f882dd4e9f52b8924",
   "files": [
@@ -6098,7 +6098,7 @@
     },
     {
       "path": "articles/confidential-computing/partner-pages/acompany.md",
-      "sha256": "cd2bbb192d2cda47cd8529bd4a6c0cd415c807db9f8b05d7b580421be956d3df",
+      "sha256": "e442aaba28fb9406166dd063e6d5941c0934ded2a013efefff214ed1380acefc",
       "sourceSha256": "04e30e352c8f5419dc71416f735fc68b26b678928634341f0c7cb52bb1788672",
       "sourceUrl": "https://github.com/MicrosoftDocs/azure-docs/blob/4260367da6fe93d74e80662f882dd4e9f52b8924/articles/confidential-computing/partner-pages/acompany.md",
       "sourceRevision": "4260367da6fe93d74e80662f882dd4e9f52b8924",
@@ -25268,7 +25268,7 @@
     },
     {
       "path": "includes/api-management-key-vault-certificate-access.md",
-      "sha256": "1aa91bcd22ac3d0e7767b39faaed38a8174036320d4d82bde9ee5e2999816d61",
+      "sha256": "79ca2e9bf054683dd7d261fce51ef45b7e2ca2d72d69923577dce051e2ac440b",
       "sourceSha256": "6e6fb46e801b3b55388256d8508a7b5ef8be9e44308e8fee435d9655ddb311a6",
       "sourceUrl": "https://github.com/MicrosoftDocs/azure-docs/blob/4260367da6fe93d74e80662f882dd4e9f52b8924/includes/api-management-key-vault-certificate-access.md",
       "sourceRevision": "4260367da6fe93d74e80662f882dd4e9f52b8924",
@@ -25288,7 +25288,7 @@
     },
     {
       "path": "includes/api-management-key-vault-secret-access.md",
-      "sha256": "d3beeea9253ee8343f011f4054ec40804083d7dd6170e773e71090f670783f79",
+      "sha256": "d6642248536b2a13073db5db3a1c3dd77098b2d86cf7192422b59551e21bac4d",
       "sourceSha256": "2f7e6be6de751b2fc45a5b306feef0687928a3f275aeaff2076a42a50bff458a",
       "sourceUrl": "https://github.com/MicrosoftDocs/azure-docs/blob/4260367da6fe93d74e80662f882dd4e9f52b8924/includes/api-management-key-vault-secret-access.md",
       "sourceRevision": "4260367da6fe93d74e80662f882dd4e9f52b8924",

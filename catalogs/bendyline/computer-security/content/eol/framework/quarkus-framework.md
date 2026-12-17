@@ -41,15 +41,15 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Support | \<abbr title="Red Hat build of Quarkus"\>RHBQ\</abbr\> | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4.0 | 2026-11-26 |  | 2027-01-01 |  | 4.0.2 | 2026-12-09 | <https://quarkus.io/blog/quarkus-4-0-released/> |
-| 3.40 | 2026-09-30 | Yes | 2027-09-30 |  | 3.40.2 | 2026-12-02 | <https://quarkus.io/blog/quarkus-3-40-released/> |
+| 4.0 | 2026-11-26 |  | 2027-01-01 |  | 4.0.2.1 | 2026-12-16 | <https://quarkus.io/blog/quarkus-4-0-released/> |
+| 3.40 | 2026-09-30 | Yes | 2027-09-30 |  | 3.40.2.1 | 2026-12-15 | <https://quarkus.io/blog/quarkus-3-40-released/> |
 | 3.39 | 2026-08-27 |  | 2026-09-30 |  | 3.39.5 | 2026-09-23 | <https://quarkus.io/blog/quarkus-3-39-released/> |
 | 3.38 | 2026-07-29 |  | 2026-08-27 |  | 3.38.3 | 2026-08-19 | <https://quarkus.io/blog/quarkus-3-38-3-released/> |
 | 3.37 | 2026-06-24 |  | 2026-07-29 |  | 3.37.4 | 2026-07-23 | <https://quarkus.io/blog/quarkus-3-37-1-released/> |
 | 3.36 | 2026-05-27 |  | 2026-06-24 |  | 3.36.3 | 2026-06-18 | <https://quarkus.io/blog/quarkus-3-36-1-released/> |
 | 3.35 | 2026-05-01 |  | 2026-05-27 |  | 3.35.4 | 2026-05-20 | <https://quarkus.io/blog/quarkus-3-35-released/> |
 | 3.34 | 2026-03-25 |  | 2026-05-01 |  | 3.34.7 | 2026-05-04 | <https://quarkus.io/blog/quarkus-3-34-released/> |
-| 3.33 | 2026-03-25 | Yes | 2027-03-25 | No | 3.33.5 | 2026-12-02 | <https://quarkus.io/blog/quarkus-3-33-released/> |
+| 3.33 | 2026-03-25 | Yes | 2027-03-25 | No | 3.33.5.1 | 2026-12-15 | <https://quarkus.io/blog/quarkus-3-33-released/> |
 | 3.32 | 2026-02-26 |  | 2026-03-25 |  | 3.32.4 | 2026-03-18 | <https://quarkus.io/blog/quarkus-3-32-2-released/> |
 | 3.31 | 2026-01-28 |  | 2026-02-26 |  | 3.31.4 | 2026-02-18 | <https://quarkus.io/blog/quarkus-3-31-released/> |
 | 3.30 | 2025-11-26 |  | 2026-01-28 |  | 3.30.8 | 2026-01-23 | <https://github.com/quarkusio/quarkus/releases/tag/3.30.8> |

@@ -27,7 +27,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Service Status | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 27 | 2026-09-14 | No | 27.2.1 | 2026-11-13 | <https://developer.apple.com/documentation/tvos-release-notes/tvos-27-release-notes> |
+| 27 | 2026-09-14 | No | 27.3 | 2026-12-14 | <https://developer.apple.com/documentation/tvos-release-notes/tvos-27-release-notes> |
 | 26 | 2025-09-15 | 2026-09-14 | 26.6.1 | 2026-10-26 | <https://developer.apple.com/documentation/tvos-release-notes/tvos-26-release-notes> |
 | 18 | 2024-09-16 | 2025-09-15 | 18.6 | 2025-07-29 | <https://developer.apple.com/documentation/tvos-release-notes/tvos-18-release-notes> |
 | 17 | 2023-09-18 | 2024-09-16 | 17.6.1 | 2024-08-19 | <https://developer.apple.com/documentation/tvos-release-notes/tvos-17-release-notes> |

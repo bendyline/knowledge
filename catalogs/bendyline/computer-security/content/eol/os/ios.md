@@ -34,8 +34,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 27 | 2026-09-14 | No | No | 27.2.1 | 2026-11-09 | <https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes> |
-| 26 | 2025-09-15 | 2026-09-14 | No | 26.7.3 | 2026-11-09 | <https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-26-release-notes> |
+| 27 | 2026-09-14 | No | No | 27.3 | 2026-12-14 | <https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes> |
+| 26 | 2025-09-15 | 2026-09-14 | No | 26.7.4 | 2026-12-14 | <https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-26-release-notes> |
 | 18 | 2024-09-16 | 2025-09-15 | No | 18.7.12 | 2026-11-09 | <https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-18-release-notes> |
 | 17 | 2023-09-18 | 2024-09-16 | 2025-05-13 | 17.7.7 | 2025-05-13 | <https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-17-release-notes> |
 | 16 | 2022-09-12 | 2023-09-18 | No | 16.7.16 | 2026-05-11 | <https://developer.apple.com/documentation/ios-ipados-release-notes/ios-16-release-notes> |

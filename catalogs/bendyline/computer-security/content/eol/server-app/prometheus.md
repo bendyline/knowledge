@@ -41,6 +41,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
+| 3.17 | 2026-12-11 |  | 2027-01-22 | 3.17.0 | 2026-12-11 | <https://github.com/prometheus/prometheus/releases/tag/v3.17.0> |
 | 3.16 | 2026-11-04 |  | 2026-12-16 | 3.16.0 | 2026-11-05 | <https://github.com/prometheus/prometheus/releases/tag/v3.16.0> |
 | 3.15 | 2026-09-24 |  | 2026-11-06 | 3.15.1 | 2026-10-21 | <https://github.com/prometheus/prometheus/releases/tag/v3.15.1> |
 | 3.14 | 2026-08-17 |  | 2026-09-30 | 3.14.0 | 2026-08-17 | <https://github.com/prometheus/prometheus/releases/tag/v3.14.0> |
