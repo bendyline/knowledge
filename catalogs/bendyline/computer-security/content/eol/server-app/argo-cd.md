@@ -29,9 +29,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 3.6 | 2026-11-03 | No | 3.6.6 | 2026-12-10 | <https://github.com/argoproj/argo-cd/releases/tag/v3.6.6> |
-| 3.5 | 2026-08-04 | No | 3.5.12 | 2026-12-09 | <https://github.com/argoproj/argo-cd/releases/tag/v3.5.12> |
-| 3.4 | 2026-05-05 | No | 3.4.18 | 2026-12-09 | <https://github.com/argoproj/argo-cd/releases/tag/v3.4.18> |
+| 3.6 | 2026-11-03 | No | 3.6.7 | 2026-12-15 | <https://github.com/argoproj/argo-cd/releases/tag/v3.6.7> |
+| 3.5 | 2026-08-04 | No | 3.5.13 | 2026-12-15 | <https://github.com/argoproj/argo-cd/releases/tag/v3.5.13> |
+| 3.4 | 2026-05-05 | No | 3.4.19 | 2026-12-15 | <https://github.com/argoproj/argo-cd/releases/tag/v3.4.19> |
 | 3.3 | 2026-02-02 | 2026-11-03 | 3.3.19 | 2026-11-02 | <https://github.com/argoproj/argo-cd/releases/tag/v3.3.19> |
 | 3.2 | 2025-11-04 | 2026-08-04 | 3.2.12 | 2026-05-13 | <https://github.com/argoproj/argo-cd/releases/tag/v3.2.12> |
 | 3.1 | 2025-08-13 | 2026-05-05 | 3.1.16 | 2026-05-05 | <https://github.com/argoproj/argo-cd/releases/tag/v3.1.16> |

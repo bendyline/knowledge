@@ -8,19 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "network-ai"
-  advisories: 9
-  moderate: 4
-  high: 3
+  advisories: 11
+  high: 4
+  moderate: 5
   critical: 2
-  latest: "2026-06-19"
+  latest: "2026-12-15"
 ---
 
 # network-ai
 
-Security advisories reviewed by GitHub for the npm package network-ai: 9 advisories (2 critical, 3 high, 4 moderate), most recently published 2026-06-19. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=network-ai>.
+Security advisories reviewed by GitHub for the npm package network-ai: 11 advisories (2 critical, 4 high, 5 moderate), most recently published 2026-12-15. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=network-ai>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-3jf7-33vc-hgf4](../../2026/12/GHSA-3jf7-33vc-hgf4.md) | HIGH | network-ai: APSAdapter fail-open signature verification enables privilege escalation | introduced 0, fixed 5.13.4 | 5.13.4 | 2026-12-15 |
+| [GHSA-m4jg-6w3q-gm86](https://github.com/advisories/GHSA-m4jg-6w3q-gm86) | MODERATE | Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication | introduced 5.12.2, fixed 5.13.4 | 5.13.4 | 2026-12-15 |
 | [GHSA-48x2-6pr9-2jjf](https://github.com/advisories/GHSA-48x2-6pr9-2jjf) | MODERATE | Network-AI: EnvironmentManager.restore() backup ID path traversal copies arbitrary directories into environment data | introduced 0, fixed 5.12.2 | 5.12.2 | 2026-06-19 |
 | [GHSA-6x2m-p4xp-wg22](https://github.com/advisories/GHSA-6x2m-p4xp-wg22) | MODERATE | Network-AI: EnvironmentManager.backup() follows symlinked directories and copies files outside the environment root into backups | introduced 0, fixed 5.12.2 | 5.12.2 | 2026-06-19 |
 | [GHSA-mxjx-28vx-xjjj](https://github.com/advisories/GHSA-mxjx-28vx-xjjj) | MODERATE | Network-AI: ApprovalInbox HTTP server has no authentication — anyone can approve pending agent actions | introduced 5.0.0, fixed 5.12.2 | 5.12.2 | 2026-06-19 |

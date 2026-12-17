@@ -43,7 +43,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | End of Fix | End of support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
 | 13 | 2025-09-03 | 2028-11-30 | 2028-11-30 | 13.2.0.193 | 2026-12-01 | <https://www.veeam.com/kb4738> |
-| 12 | 2023-01-30 | 2025-11-30 | 2027-02-28 | 12.3.2.4934 | 2026-09-29 | <https://www.veeam.com/kb4420> |
+| 12 | 2023-01-30 | 2025-11-30 | 2027-02-28 | 12.3.2.5029 | 2026-12-15 | <https://www.veeam.com/kb4420> |
 | 11 | 2021-02-11 | 2023-02-28 | 2024-02-29 | 11.0.1.1261-P20240304 | 2024-03-07 | <https://www.veeam.com/kb4126> |
 | 10 | 2020-02-04 | 2021-02-28 | 2023-02-28 | 10.0.1.4854-P20220304 | 2022-03-12 | <https://www.veeam.com/kb3161> |
 | 9.5 | 2016-11-16 | 2020-02-01 | 2022-01-01 | 9.5.4.2866 | 2019-07-15 | <https://www.veeam.com/kb2970> |

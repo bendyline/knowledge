@@ -22,4 +22,4 @@ Security advisories reviewed by GitHub for the Go package github.com/prest/prest
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-v9v2-98xq-627c](../../2026/11/GHSA-v9v2-98xq-627c.md) (CVE-2026-104129) | HIGH | pREST \_groupby function-expression SQL injection (incomplete fix of CVE-2025-58450) | introduced 0, fixed 2.4.0 | 2.4.0 | 2026-11-20 |
-| [GHSA-p46v-f2x8-qp98](https://github.com/advisories/GHSA-p46v-f2x8-qp98) (CVE-2025-58450) | CRITICAL | pREST has a Systemic SQL Injection Vulnerability | introduced 0 |  | 2025-09-08 |
+| [GHSA-p46v-f2x8-qp98](https://github.com/advisories/GHSA-p46v-f2x8-qp98) (CVE-2025-58450) | CRITICAL | pREST has a Systemic SQL Injection Vulnerability | introduced 0, fixed 2.0.0-rc3 | 2.0.0-rc3 | 2025-09-08 |

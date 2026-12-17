@@ -23,7 +23,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog | staleReleaseThresholdDays |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3.3 | 2020-01-06 | No | No | 3.3.19 | 2026-09-24 | <https://www.phpbb.com/community/viewtopic.php?t=2661607> | 500 |
+| 3.3 | 2020-01-06 | No | No | 3.3.20 | 2026-12-12 | <https://www.phpbb.com/community/viewtopic.php?t=2661607> | 500 |
 | 3.2 | 2017-01-07 | 2019-05-01 | 2019-11-01 | 3.2.11 | 2020-11-04 |  |  |
 | 3.1 | 2014-10-28 | 2017-06-01 | 2018-11-01 | 3.1.12 | 2018-01-07 |  |  |
 | 3.0 | 2007-12-12 | 2015-05-01 | 2015-11-01 | 3.0.14 | 2015-05-03 |  |  |

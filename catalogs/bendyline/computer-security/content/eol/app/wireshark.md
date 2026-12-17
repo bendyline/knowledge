@@ -27,8 +27,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5.0 | 2026-12-02 |  | No | No | 5.0.0 | 2026-12-02 | <https://www.wireshark.org/docs/relnotes/wireshark-5.0.0.html> |
-| 4.6 | 2025-10-08 |  | 2026-12-02 | No | 4.6.10 | 2026-11-18 | <https://www.wireshark.org/docs/relnotes/wireshark-4.6.10.html> |
+| 5.0 | 2026-12-02 |  | No | No | 5.0.1 | 2026-12-16 | <https://www.wireshark.org/docs/relnotes/wireshark-5.0.1.html> |
+| 4.6 | 2025-10-08 |  | 2026-12-02 | No | 4.6.11 | 2026-12-16 | <https://www.wireshark.org/docs/relnotes/wireshark-4.6.11.html> |
 | 4.4 | 2024-08-28 |  | 2025-10-08 | 2026-12-02 | 4.4.20 | 2026-11-18 | <https://www.wireshark.org/docs/relnotes/wireshark-4.4.20.html> |
 | 4.2 | 2023-11-15 |  | 2024-08-28 | 2025-10-08 | 4.2.14 | 2025-10-08 | <https://www.wireshark.org/docs/relnotes/wireshark-4.2.14.html> |
 | 4.0 | 2022-10-04 |  | 2023-11-15 | 2024-08-28 | 4.0.17 | 2024-08-28 | <https://www.wireshark.org/docs/relnotes/wireshark-4.0.17.html> |

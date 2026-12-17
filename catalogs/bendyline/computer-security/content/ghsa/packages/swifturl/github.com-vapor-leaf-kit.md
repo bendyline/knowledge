@@ -21,5 +21,5 @@ Security advisories reviewed by GitHub for the SwiftURL package github.com/vapor
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-6jj5-j4j8-8473](https://github.com/advisories/GHSA-6jj5-j4j8-8473) (CVE-2026-28499) | MODERATE | LeafKit's HTML escaping may be skipped for Collection values, enabling XSS | introduced 0, fixed 1.14.2 | 1.14.2 | 2026-03-16 |
-| [GHSA-4hfh-fch3-5q7p](https://github.com/advisories/GHSA-4hfh-fch3-5q7p) (CVE-2026-27120) | MODERATE | Leaf-kit html escaping does not work on characters that are part of extended grapheme cluster | introduced 0, fixed 1.4.1 | 1.4.1 | 2026-02-19 |
+| [GHSA-4hfh-fch3-5q7p](https://github.com/advisories/GHSA-4hfh-fch3-5q7p) (CVE-2026-27120) | MODERATE | Leaf-kit html escaping does not work on characters that are part of extended grapheme cluster | introduced 1.13.0, fixed 1.14.1 | 1.14.1 | 2026-02-19 |
 | [GHSA-rv3x-xq3r-8j9h](https://github.com/advisories/GHSA-rv3x-xq3r-8j9h) (CVE-2021-37634) | MODERATE | LeafKit allows XSS with untrusted user input | introduced 0, fixed 1.3.0 | 1.3.0 | 2023-06-09 |

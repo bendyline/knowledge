@@ -22,7 +22,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Support | Extended support ends | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5 | 2018-04-25 |  | No |  | 49.1.0 | 2026-11-04 | <https://github.com/ckeditor/ckeditor5/releases/tag/v49.1.0> |
+| 5 | 2018-04-25 |  | No |  | 49.3.0 | 2026-12-15 | <https://github.com/ckeditor/ckeditor5/releases/tag/v49.3.0> |
 | 4 | 2012-11-23 | Yes | 2023-06-30 | 2029-12-01 | 4.25.2 | 2026-07-10 | <https://github.com/ckeditor/ckeditor4/releases/tag/4.25.2-lts> |
 
 ## Product details

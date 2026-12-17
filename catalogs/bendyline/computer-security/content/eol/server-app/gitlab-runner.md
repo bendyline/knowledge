@@ -29,8 +29,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | Maintenance Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 19.6 | 2026-11-19 | 2026-12-17 | 2027-02-18 | 19.6.2 | 2026-12-02 | <https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.6.2> |
-| 19.5 | 2026-10-15 | 2026-11-19 | 2027-01-21 | 19.5.5 | 2026-12-02 | <https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.5.5> |
+| 19.7 | 2026-12-17 | 2027-01-21 | 2027-03-18 | 19.7.0 | 2026-12-16 | <https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.7.0> |
+| 19.6 | 2026-11-19 | 2026-12-17 | 2027-02-18 | 19.6.3 | 2026-12-16 | <https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.6.3> |
+| 19.5 | 2026-10-15 | 2026-11-19 | 2027-01-21 | 19.5.6 | 2026-12-16 | <https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.5.6> |
 | 19.4 | 2026-09-17 | 2026-10-15 | 2026-12-17 | 19.4.6 | 2026-12-02 | <https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.4.6> |
 | 19.3 | 2026-08-20 | 2026-09-17 | 2026-11-19 | 19.3.7 | 2026-12-02 | <https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.3.7> |
 | 19.2 | 2026-07-16 | 2026-08-20 | 2026-10-15 | 19.2.7 | 2026-12-02 | <https://gitlab.com/gitlab-org/gitlab-runner/-/releases/v19.2.7> |

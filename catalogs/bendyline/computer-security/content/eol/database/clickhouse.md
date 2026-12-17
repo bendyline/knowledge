@@ -27,10 +27,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 26.11 | 2026-11-24 |  | No | 26.11.18.10 | 2026-12-12 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
-| 26.10 | 2026-10-24 |  | No | 26.10.29.14 | 2026-12-12 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
-| 26.9 | 2026-09-21 |  | No | 26.9.54.4 | 2026-12-12 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
-| 26.8 | 2026-08-27 | Yes | 2027-08-27 | 26.8.63.7 | 2026-12-12 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
+| 26.11 | 2026-11-24 |  | No | 26.11.22.26 | 2026-12-16 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
+| 26.10 | 2026-10-24 |  | No | 26.10.33.35 | 2026-12-16 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
+| 26.9 | 2026-09-21 |  | No | 26.9.58.18 | 2026-12-16 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
+| 26.8 | 2026-08-27 | Yes | 2027-08-27 | 26.8.67.13 | 2026-12-16 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
 | 26.7 | 2026-07-22 |  | 2026-10-24 | 26.7.37.6 | 2026-10-22 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
 | 26.6 | 2026-06-25 |  | 2026-09-21 | 26.6.8.7 | 2026-09-16 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |
 | 26.5 | 2026-05-21 |  | 2026-08-27 | 26.5.7.64 | 2026-08-19 | <https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md> |

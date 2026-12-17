@@ -27,7 +27,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Commercial Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | 2026-02-23 |  | No | No |  | 4.4.0 | 2026-12-08 | <https://github.com/vuetifyjs/vuetify/releases/tag/v4.4.0> |
+| 4 | 2026-02-23 |  | No | No |  | 4.4.1 | 2026-12-15 | <https://github.com/vuetifyjs/vuetify/releases/tag/v4.4.1> |
 | 3 | 2022-11-01 |  | 2026-07-27 | 2027-07-27 |  | 3.13.8 | 2026-11-17 | <https://github.com/vuetifyjs/vuetify/releases/tag/v3.13.8> |
 | 2 | 2019-07-23 |  | 2023-07-05 | 2025-01-23 | No | 2.7.2 | 2024-02-14 | <https://github.com/vuetifyjs/vuetify/releases/tag/v2.7.2> |
 | 1 | 2019-02-05 | 2019-07-31 | 2019-07-31 | 2020-07-31 |  | 1.5.24 | 2020-03-03 | <https://github.com/vuetifyjs/vuetify/releases/tag/v1.5.24> |

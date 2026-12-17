@@ -11,7 +11,7 @@ eol:
 
 # Oracle GraalVM end-of-life and support dates
 
-> [Oracle GraalVM](https://www.graalvm.org/community/) is a commercial and closed-source Java VM and JDK based on [Oracle JDK](/oracle-jdk).
+> [Oracle GraalVM](https://docs.oracle.com/en/graalvm/) is a commercial and closed-source Java VM and JDK based on [Oracle JDK](/oracle-jdk).
 > It supports additional programming languages and execution modes, like ahead-of-time compilation of Java applications
 > for fast startup and low memory footprint.
 
@@ -34,7 +34,7 @@ There are three support levels:
 
 Since June 2023, Oracle has also provided GraalVM under the [GraalVM Free Terms and Conditions (GFTC) including License for Early Adopter Versions](https://www.oracle.com/downloads/licenses/graal-free-license.html).
 The GFTC is intended to permit use by any user including commercial and production use.
-For more information about Oracle GraalVM licensing, [see the Oracle Java SE Licensing FAQ](https://www.oracle.com/java/technologies/javase/jdk-faqs.html#GraalVM-licensing).
+For more information about Oracle GraalVM licensing, [see the Oracle Java SE Licensing FAQ](https://www.oracle.com/java/technologies/javase/jdk-faqs.html).
 
 Oracle GraalVM must not be confused with [GraalVM Community Edition](/graalvm-ce), which is released under a different license.
 
@@ -60,7 +60,7 @@ Changelog link template: `https://docs.oracle.com/en/graalvm/jdk/__RELEASE_CYCLE
 - **category**: lang
 - **tags**: java-distribution oracle
 - **permalink**: /oracle-graalvm
-- **releasePolicyLink**: <https://docs.oracle.com/en/graalvm/support-roadmap.html>
+- **releasePolicyLink**: <https://docs.oracle.com/en/graalvm/release-calendar.html>
 - **eolColumn**: Premier Support
 - **eoesColumn**: Extended Support
 

@@ -25,7 +25,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 2.36 | 2026-11-19 | No | 2.36.0 | 2026-11-19 | <https://nix.dev/manual/nix/latest/release-notes/rl-2.36> |
+| 2.36 | 2026-11-19 | No | 2.36.1 | 2026-12-13 | <https://nix.dev/manual/nix/latest/release-notes/rl-2.36> |
 | 2.35 | 2026-07-13 | 2026-11-19 | 2.35.6 | 2026-11-10 | <https://nix.dev/manual/nix/latest/release-notes/rl-2.35> |
 | 2.34 | 2026-02-27 | 2026-07-13 | 2.34.9 | 2026-10-13 | <https://nix.dev/manual/nix/latest/release-notes/rl-2.34> |
 | 2.33 | 2025-12-10 | 2026-02-27 | 2.33.6 | 2026-05-04 | <https://nix.dev/manual/nix/latest/release-notes/rl-2.33> |

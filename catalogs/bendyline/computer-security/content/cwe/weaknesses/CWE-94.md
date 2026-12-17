@@ -23,7 +23,7 @@ The product constructs all or part of a code segment using externally-influenced
 | Structure | Simple |
 | Status | Draft |
 | Diagram | [Diagram](https://cwe.mitre.org/data/images/CWE-94-Diagram.png) |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 
@@ -812,6 +812,14 @@ The code could be modified to validate that the NR file only contains a numeric 
   - **Modification Version**: 5.0
   - **Modification ReleaseDate**: 2026-10-28
   - **Modification Comment**: updated Applicable_Platforms, Name
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2026-12-16
+  - **Modification Version**: 5.1
+  - **Modification ReleaseDate**: 2026-12-16
+  - **Modification Comment**: updated Relationships
 - **Contribution**:
 
   Type: Content

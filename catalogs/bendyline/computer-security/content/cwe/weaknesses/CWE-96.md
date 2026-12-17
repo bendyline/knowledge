@@ -22,7 +22,7 @@ The product receives input from an upstream component, but it does not neutraliz
 | Abstraction | Base |
 | Structure | Simple |
 | Status | Draft |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

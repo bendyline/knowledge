@@ -21,7 +21,7 @@ The product accepts path input in the form of leading space (' filedir') without
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Incomplete |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

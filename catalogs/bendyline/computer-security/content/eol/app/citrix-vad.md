@@ -37,7 +37,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | LTS | Active support ends | End of life | Extended support ends | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2607 |  | 2026-08-18 | Yes | 2029-08-17 | 2029-08-17 |  | 2607 | 2026-08-18 | <https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/2607-ltsr/whats-new/whats-new-node> |
+| 2607 |  | 2026-08-18 | Yes | 2029-08-17 | 2029-08-17 |  | 2607 CU1 | 2026-12-16 | <https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/2607-ltsr/whats-new/whats-new-node> |
 | 2603 |  | 2026-04-30 |  | 2026-10-30 | 2027-10-30 |  | 2603 | 2026-04-30 | <https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/whats-new.html> |
 | 2511 |  | 2025-12-29 |  | 2026-06-29 | 2027-06-29 |  | 2511 Update 3 | 2026-04-20 | <https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/2511/whats-new> |
 | 2507 |  | 2025-08-19 | Yes | 2028-08-18 | 2028-08-18 | 2033-08-18 | 2507 CU2 | 2026-08-18 | <https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/2507-ltsr/whats-new/cumulative-update-2> |

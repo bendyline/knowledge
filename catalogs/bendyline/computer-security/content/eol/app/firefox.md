@@ -59,7 +59,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 162 | 2026-12-08 |  | 2027-01-12 | 162.0 | 2026-12-08 | <https://www.firefox.com/firefox/162.0/releasenotes/> |
+| 162 | 2026-12-08 |  | 2027-01-12 | 162.0.1 | 2026-12-15 | <https://www.firefox.com/firefox/162.0.1/releasenotes/> |
 | 161 | 2026-11-24 |  | 2026-12-08 | 161.0.1 | 2026-12-02 | <https://www.firefox.com/firefox/161.0.1/releasenotes/> |
 | 160 | 2026-11-10 |  | 2026-11-24 | 160.0.1 | 2026-11-17 | <https://www.firefox.com/firefox/160.0.1/releasenotes/> |
 | 159 | 2026-10-27 |  | 2026-11-10 | 159.0.1 | 2026-11-03 | <https://www.firefox.com/firefox/159.0.1/releasenotes/> |

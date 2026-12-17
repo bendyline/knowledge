@@ -22,7 +22,7 @@ The product receives input or data, but it does not validate or incorrectly vali
 | Structure | Simple |
 | Status | Stable |
 | Diagram | [Diagram](https://cwe.mitre.org/data/images/CWE-20-Diagram.png) |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Technical Nuance
 
@@ -72,6 +72,7 @@ Implied or derived properties of data must often be calculated or inferred by th
 ## Related Weaknesses
 
 - ChildOf [CWE-707](CWE-707.md) (View ID 1000, Ordinal Primary)
+- CanPrecede [CWE-1478](CWE-1478.md) (View ID 1000, Ordinal Primary)
 - PeerOf [CWE-345](CWE-345.md) (View ID 1000, Ordinal Primary)
 - CanPrecede [CWE-22](CWE-22.md) (View ID 1000)
 - CanPrecede [CWE-41](CWE-41.md) (View ID 1000)
@@ -1140,6 +1141,14 @@ The application assumes the URL will always be included in the intent. When the 
   - **Modification Version**: 5.0
   - **Modification ReleaseDate**: 2026-10-28
   - **Modification Comment**: updated Applicable_Platforms, Description, Dimensions, Mapping_Notes, Observed_Examples, References, Relationships, Taxonomy_Mappings, Technical_Nuance
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2026-12-16
+  - **Modification Version**: 5.1
+  - **Modification ReleaseDate**: 2026-12-16
+  - **Modification Comment**: updated Relationships
 - **Contribution**:
 
   Type: Content

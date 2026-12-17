@@ -24,7 +24,7 @@ The product constructs all or part of a command using externally-influenced inpu
 | Structure | Simple |
 | Status | Draft |
 | Diagram | [Diagram](https://cwe.mitre.org/data/images/CWE-77-Diagram.png) |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Extended Description
 
@@ -776,6 +776,14 @@ The problem here is that the program does not do any validation on the backuptyp
   - **Modification Version**: 5.0
   - **Modification ReleaseDate**: 2026-10-28
   - **Modification Comment**: updated Demonstrative_Examples, Dimensions, Name, Observed_Examples, References
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2026-12-16
+  - **Modification Version**: 5.1
+  - **Modification ReleaseDate**: 2026-12-16
+  - **Modification Comment**: updated Relationships
 - **Contribution**:
 
   Type: Feedback

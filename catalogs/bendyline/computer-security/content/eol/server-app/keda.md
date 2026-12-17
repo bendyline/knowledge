@@ -26,7 +26,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | supportedKubernetesVersions | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2.21 | 2026-09-23 | No | 2.21.1 | 2026-11-16 | 1.34 - 1.36 | <https://github.com/kedacore/keda/releases/tag/v2.21.1> |
+| 2.21 | 2026-09-23 | No | 2.21.2 | 2026-12-16 | 1.34 - 1.36 | <https://github.com/kedacore/keda/releases/tag/v2.21.2> |
 | 2.20 | 2026-06-01 | No | 2.20.2 | 2026-07-31 | 1.33 - 1.35 | <https://github.com/kedacore/keda/releases/tag/v2.20.2> |
 | 2.19 | 2026-02-02 | 2026-09-23 | 2.19.0 | 2026-02-02 | 1.32 - 1.34 | <https://github.com/kedacore/keda/releases/tag/v2.19.0> |
 | 2.18 | 2025-10-08 | 2026-06-01 | 2.18.3 | 2025-12-22 | 1.31 - 1.33 | <https://github.com/kedacore/keda/releases/tag/v2.18.3> |

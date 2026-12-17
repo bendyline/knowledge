@@ -21,7 +21,7 @@ One or more system settings or configuration elements can be externally controll
 | Abstraction | Base |
 | Structure | Simple |
 | Status | Incomplete |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

@@ -20,7 +20,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0.89 | 2026-12-09 | No | No | 0.89.0 | 2026-12-09 | <https://github.com/react/react-native/releases/tag/v0.89.0> |
+| 0.89 | 2026-12-09 | No | No | 0.89.1 | 2026-12-15 | <https://github.com/react/react-native/releases/tag/v0.89.1> |
 | 0.88 | 2026-10-12 | No | No | 0.88.2 | 2026-12-07 | <https://github.com/react/react-native/releases/tag/v0.88.2> |
 | 0.87 | 2026-08-11 | 2026-12-09 | No | 0.87.1 | 2026-08-26 | <https://github.com/react/react-native/releases/tag/v0.87.1> |
 | 0.86 | 2026-06-09 | 2026-10-12 | 2026-12-09 | 0.86.3 | 2026-08-24 | <https://github.com/react/react-native/releases/tag/v0.86.3> |

@@ -23,7 +23,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 4.10 | 2026-08-02 | No | 4.10.5 | 2026-11-26 | <https://github.com/weechat/weechat/releases/tag/v4.10.5> |
+| 4.10 | 2026-08-02 | No | 4.10.6 | 2026-12-13 | <https://github.com/weechat/weechat/releases/tag/v4.10.6> |
 | 4.9 | 2026-03-29 | 2026-08-02 | 4.9.5 | 2026-07-26 | <https://github.com/weechat/weechat/releases/tag/v4.9.5> |
 | 4.8 | 2025-11-30 | 2026-03-29 | 4.8.2 | 2026-03-06 | <https://github.com/weechat/weechat/releases/tag/v4.8.2> |
 | 4.7 | 2025-07-19 | 2025-11-30 | 4.7.2 | 2025-11-23 | <https://github.com/weechat/weechat/releases/tag/v4.7.2> |

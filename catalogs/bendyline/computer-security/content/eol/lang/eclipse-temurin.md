@@ -38,7 +38,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 27 | 2026-09-22 |  | 2027-03-23 | 27.0.1.1+4 | 2026-11-18 | <https://github.com/adoptium/temurin27-binaries/releases/tag/jdk-27.0.1.1+4> |
+| 27 | 2026-09-22 |  | 2027-03-09 | 27.0.1.1+4 | 2026-11-18 | <https://github.com/adoptium/temurin27-binaries/releases/tag/jdk-27.0.1.1+4> |
 | 26 | 2026-03-23 |  | 2026-09-22 | 26.0.2.1+1 | 2026-08-25 | <https://github.com/adoptium/temurin26-binaries/releases/tag/jdk-26.0.2.1+1> |
 | 25 | 2025-09-22 | Yes | 2033-09-30 | 25.0.5.1+2 | 2026-11-18 | <https://github.com/adoptium/temurin25-binaries/releases/tag/jdk-25.0.5.1+2> |
 | 24 | 2025-03-20 |  | 2025-09-22 | 24.0.2+12 | 2025-07-17 | <https://github.com/adoptium/temurin24-binaries/releases/tag/jdk-24.0.2+12> |

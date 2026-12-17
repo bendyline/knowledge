@@ -13,13 +13,13 @@
         "path": "LICENSE",
         "sha256": "8dfcf2d0cba33bede386eb470daf2ac08caf6540fc2516baab10dd546f90938a"
       },
-      "catalogVersion": "2026.12.11",
-      "dateReleased": "2026-12-11T20:18:40.5654Z",
-      "entries": 1826,
+      "catalogVersion": "2026.12.16",
+      "dateReleased": "2026-12-16T20:17:57.528Z",
+      "entries": 1850,
       "file": {
         "path": "known_exploited_vulnerabilities.json",
-        "sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
-        "bytes": 1937523
+        "sha256": "e0db6314adf0ad784753d9afb371cf848a98ecd849be06aa226b7de25ec86ffa",
+        "bytes": 1980560
       }
     },
     {
@@ -34,9 +34,9 @@
         "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
       },
       "select": "kev",
-      "selected": 1826,
-      "records": 1826,
-      "equivalentValues": 15431
+      "selected": 1850,
+      "records": 1848,
+      "equivalentValues": 15595
     },
     {
       "path": "ghsa",
@@ -54,9 +54,9 @@
         "CRITICAL",
         "HIGH"
       ],
-      "advisories": 1437,
-      "reviewed": 38603,
-      "packages": 14090
+      "advisories": 1341,
+      "reviewed": 38632,
+      "packages": 14095
     },
     {
       "path": "malicious",
@@ -70,7 +70,7 @@
         "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
       },
       "days": 30,
-      "records": 2562
+      "records": 1929
     },
     {
       "path": "codeql",
@@ -108,16 +108,16 @@
         "path": "LICENSE",
         "sha256": "caba224661de6120cd24121f08b2df622a01328762d220b3cdc715655973448c"
       },
-      "version": "5.0",
-      "date": "2026-10-28",
+      "version": "5.1",
+      "date": "2026-12-16",
       "entries": {
-        "Weakness": 984,
-        "View": 62
+        "Weakness": 985,
+        "View": 63
       },
       "archive": {
         "url": "https://cwe.mitre.org/data/xml/cwec_latest.xml.zip",
-        "entry": "cwec_v5.0.xml",
-        "sha256": "bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc"
+        "entry": "cwec_v5.1.xml",
+        "sha256": "e04ddb2205652ad60d85116333e20b88f136229b9207b34b6b43dcff15257a56"
       }
     },
     {
@@ -202,7 +202,7 @@
           "values": 1132,
           "file": {
             "path": "clusters/threat-actor.json",
-            "sha256": "c85a52c299fbdcec3d583850c6a04d8f7b3b4f753822b19af3d89e0b70c6afeb"
+            "sha256": "3416b5689cabd271023990a5e02d3e0e71e3b296bb357ad352a654fee9aa928a"
           }
         }
       }

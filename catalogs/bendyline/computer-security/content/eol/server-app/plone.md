@@ -31,9 +31,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Maintenance Support | Security Support | Latest version | Latest release date | pythonVersions | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 6.2 | 2026-05-19 | No | 2028-06-30 | 6.2.3 | 2026-11-10 | 3.10-3.14 | <https://plone.org/download/releases/6.2.3> |
-| 6.1 | 2025-02-07 | 2026-06-25 | 2027-12-31 | 6.1.6 | 2026-11-10 | 3.10-3.13 | <https://plone.org/download/releases/6.1.6> |
-| 6.0 | 2022-12-12 | 2025-03-27 | 2027-12-31 | 6.0.16 | 2026-11-10 | 3.9-3.13 | <https://plone.org/download/releases/6.0.16> |
+| 6.2 | 2026-05-19 | No | 2028-06-30 | 6.2.4 | 2026-12-15 | 3.10-3.14 | <https://plone.org/download/releases/6.2.4> |
+| 6.1 | 2025-02-07 | 2026-06-25 | 2027-12-31 | 6.1.7 | 2026-12-15 | 3.10-3.13 | <https://plone.org/download/releases/6.1.7> |
+| 6.0 | 2022-12-12 | 2025-03-27 | 2027-12-31 | 6.0.17 | 2026-12-15 | 3.9-3.13 | <https://plone.org/download/releases/6.0.17> |
 | 5.2 | 2019-07-10 | 2023-10-31 | 2024-10-31 | 5.2.15 | 2024-08-01 | 2.7, 3.8 | <https://plone.org/download/releases/5.2.15> |
 | 5.1 | 2018-02-05 | 2020-10-02 | 2022-12-12 | 5.1.7 | 2020-10-02 | 2.7 | <https://plone.org/download/releases/5.1.7> |
 | 5.0 | 2015-09-27 | 2019-02-07 | 2022-12-12 | 5.0.10 | 2019-02-07 | 2.7 | <https://plone.org/download/releases/5.0.10> |

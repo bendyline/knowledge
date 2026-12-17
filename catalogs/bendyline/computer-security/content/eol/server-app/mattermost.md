@@ -48,6 +48,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
+| 12.2 | 2026-12-16 |  | 2027-03-15 | 12.2.0 | 2026-12-16 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 12.1 | 2026-11-16 |  | 2027-02-15 | 12.1.1 | 2026-12-01 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 12.0 | 2026-10-16 |  | 2027-01-15 | 12.0.3 | 2026-12-01 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 11.11 | 2026-09-16 |  | 2026-12-15 | 11.11.5 | 2026-11-27 | <https://docs.mattermost.com/upgrade/version-archive> |

@@ -29,7 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | LTS | Support | Latest version | Latest release date | outOfOrder | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2 | Regular | 2016-04-20 |  | No | 2.594 | 2026-12-08 | Yes | <https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.594> |
+| 2 | Regular | 2016-04-20 |  | No | 2.595 | 2026-12-15 | Yes | <https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.595> |
 | 2.580 |  | 2026-09-02 | 2026-09-30 | No | 2.580.3 | 2026-11-25 |  | <https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.580.3> |
 | 2.568 |  | 2026-06-10 | 2026-07-09 | 2026-09-30 | 2.568.3 | 2026-08-31 |  | <https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.568.3> |
 | 2.555 |  | 2026-03-18 | 2026-04-15 | 2026-06-10 | 2.555.3 | 2026-06-08 |  | <https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.555.3> |

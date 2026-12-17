@@ -41,7 +41,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 45 | 2026-11-26 | No | 45.30.9 | 2026-12-12 | <https://github.com/renovatebot/renovate/releases/tag/45.30.9> |
+| 45 | 2026-11-26 | No | 45.39.1 | 2026-12-16 | <https://github.com/renovatebot/renovate/releases/tag/45.39.1> |
 | 44 | 2026-07-29 | 2026-11-26 | 44.264.1 | 2026-11-26 | <https://github.com/renovatebot/renovate/releases/tag/44.264.1> |
 | 43 | 2026-01-29 | 2026-07-29 | 43.288.0 | 2026-07-29 | <https://github.com/renovatebot/renovate/releases/tag/43.288.0> |
 | 42 | 2025-08-14 | 2026-01-29 | 42.99.0 | 2026-02-12 | <https://github.com/renovatebot/renovate/releases/tag/42.99.0> |

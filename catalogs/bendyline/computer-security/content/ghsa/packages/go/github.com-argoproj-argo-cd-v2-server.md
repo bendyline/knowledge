@@ -20,6 +20,6 @@ Security advisories reviewed by GitHub for the Go package github.com/argoproj/ar
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-87p9-x75h-p4j2](https://github.com/advisories/GHSA-87p9-x75h-p4j2) (CVE-2024-37152) | MODERATE | Unauthenticated Access to sensitive settings in Argo CD | introduced 2.9.3, fixed 2.9.17 | 2.9.17 | 2024-06-06 |
-| [GHSA-87p9-x75h-p4j2](https://github.com/advisories/GHSA-87p9-x75h-p4j2) (CVE-2024-37152) | MODERATE | Unauthenticated Access to sensitive settings in Argo CD | introduced 2.10.0, fixed 2.10.12 | 2.10.12 | 2024-06-06 |
-| [GHSA-87p9-x75h-p4j2](https://github.com/advisories/GHSA-87p9-x75h-p4j2) (CVE-2024-37152) | MODERATE | Unauthenticated Access to sensitive settings in Argo CD | introduced 2.11.0, fixed 2.11.3 | 2.11.3 | 2024-06-06 |
+| [GHSA-87p9-x75h-p4j2](https://github.com/advisories/GHSA-87p9-x75h-p4j2) (CVE-2024-37152) (known exploited: [CVE-2024-37152](../../../kev/2026/CVE-2024-37152.md)) | MODERATE | Unauthenticated Access to sensitive settings in Argo CD | introduced 2.9.3, fixed 2.9.17 | 2.9.17 | 2024-06-06 |
+| [GHSA-87p9-x75h-p4j2](https://github.com/advisories/GHSA-87p9-x75h-p4j2) (CVE-2024-37152) (known exploited: [CVE-2024-37152](../../../kev/2026/CVE-2024-37152.md)) | MODERATE | Unauthenticated Access to sensitive settings in Argo CD | introduced 2.10.0, fixed 2.10.12 | 2.10.12 | 2024-06-06 |
+| [GHSA-87p9-x75h-p4j2](https://github.com/advisories/GHSA-87p9-x75h-p4j2) (CVE-2024-37152) (known exploited: [CVE-2024-37152](../../../kev/2026/CVE-2024-37152.md)) | MODERATE | Unauthenticated Access to sensitive settings in Argo CD | introduced 2.11.0, fixed 2.11.3 | 2.11.3 | 2024-06-06 |

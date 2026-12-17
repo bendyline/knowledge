@@ -21,7 +21,7 @@ If elevated access rights are assigned to EJB methods, then an attacker can take
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Draft |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Extended Description
 

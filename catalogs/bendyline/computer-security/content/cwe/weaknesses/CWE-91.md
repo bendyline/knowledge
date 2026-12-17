@@ -22,7 +22,7 @@ The product does not properly neutralize special elements that are used in XML, 
 | Abstraction | Base |
 | Structure | Simple |
 | Status | Draft |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Extended Description
 

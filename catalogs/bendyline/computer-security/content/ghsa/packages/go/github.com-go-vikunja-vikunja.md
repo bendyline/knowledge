@@ -20,5 +20,5 @@ Security advisories reviewed by GitHub for the Go package github.com/go-vikunja/
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-m4vj-wr5q-cmvr](../../2026/09/GHSA-m4vj-wr5q-cmvr.md) (withdrawn) | HIGH | Duplicate Advisory: Vikunja: Every /api/v2 pre-auth endpoint is unthrottled on a stock install while its /api/v1 twin is rate limited | introduced 0, last_affected 2.5.0 |  | 2026-09-15 |
-| [GHSA-p4h8-xg7f-xqrc](../../2026/09/GHSA-p4h8-xg7f-xqrc.md) (withdrawn) | HIGH | Duplicate Advisory: Vikunja: Denial of service via decompression bomb in the data import | introduced 0, last_affected 2.5.0 |  | 2026-09-15 |
+| [GHSA-m4vj-wr5q-cmvr](https://github.com/advisories/GHSA-m4vj-wr5q-cmvr) (withdrawn) | HIGH | Duplicate Advisory: Vikunja: Every /api/v2 pre-auth endpoint is unthrottled on a stock install while its /api/v1 twin is rate limited | introduced 0, last_affected 2.5.0 |  | 2026-09-15 |
+| [GHSA-p4h8-xg7f-xqrc](https://github.com/advisories/GHSA-p4h8-xg7f-xqrc) (withdrawn) | HIGH | Duplicate Advisory: Vikunja: Denial of service via decompression bomb in the data import | introduced 0, last_affected 2.5.0 |  | 2026-09-15 |

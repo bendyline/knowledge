@@ -22,7 +22,7 @@ The product constructs a string for a command to be executed by a separate compo
 | Abstraction | Base |
 | Structure | Simple |
 | Status | Draft |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Dimensions
 
@@ -279,7 +279,7 @@ The program calls PHP's mail() function to compose and send mail. The fifth argu
 - [CVE-2007-0882](https://www.cve.org/CVERecord?id=CVE-2007-0882): Argument injection vulnerability in the telnet daemon (in.telnetd) in Solaris 10 and 11 (SunOS 5.10 and 5.11) misinterprets certain client "-f" sequences as valid requests for the login program to skip authentication, which allows remote attackers to log into certain accounts, as demonstrated by the bin account.
 - [CVE-2001-1246](https://www.cve.org/CVERecord?id=CVE-2001-1246): Language interpreter's mail function accepts another argument that is concatenated to a string used in a dangerous popen() call. Since there is no neutralization of this argument, both OS Command Injection (CWE-78) and Argument Injection (CWE-88) are possible.
 - [CVE-2019-13475](https://www.cve.org/CVERecord?id=CVE-2019-13475): Argument injection allows execution of arbitrary commands by injecting a "-exec" option, which is executed by the command.
-- [CVE-2016-10033](../../vulnrichment/2016/CVE-2016-10033.md): Argument injection in mail-processing function allows writing unexpected files and executing programs using tecnically-valid email addresses that insert "-o" and "-X" switches.
+- [CVE-2016-10033](../../vulnrichment/2016/CVE-2016-10033.md): Argument injection in mail-processing function allows writing unexpected files and executing programs using technically-valid email addresses that insert "-o" and "-X" switches.
 
 ## Functional Areas
 
@@ -658,6 +658,14 @@ The program calls PHP's mail() function to compose and send mail. The fifth argu
   - **Modification Version**: 5.0
   - **Modification ReleaseDate**: 2026-10-28
   - **Modification Comment**: updated Alternate_Terms, Common_Consequences, Description, Dimensions, Modes_of_Introduction, Name, Observed_Examples, References
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2026-12-16
+  - **Modification Version**: 5.1
+  - **Modification ReleaseDate**: 2026-12-16
+  - **Modification Comment**: updated Observed_Examples
 - **Contribution**:
 
   Type: Feedback

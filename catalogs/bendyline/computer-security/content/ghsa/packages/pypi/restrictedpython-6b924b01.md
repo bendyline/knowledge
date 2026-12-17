@@ -19,7 +19,7 @@ Security advisories reviewed by GitHub for the PyPI package RestrictedPython: 8 
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-hp3v-5vw7-fx9w](../../2026/09/GHSA-hp3v-5vw7-fx9w.md) (CVE-2026-76825) | HIGH | RestrictedPython vulnerable to sandbox escape via string.Formatter field resolution | introduced 0, fixed 8.4 | 8.4 | 2026-09-17 |
+| [GHSA-hp3v-5vw7-fx9w](https://github.com/advisories/GHSA-hp3v-5vw7-fx9w) (CVE-2026-76825) | HIGH | RestrictedPython vulnerable to sandbox escape via string.Formatter field resolution | introduced 0, fixed 8.4 | 8.4 | 2026-09-17 |
 | [GHSA-ffg3-p8fm-mjx2](https://github.com/advisories/GHSA-ffg3-p8fm-mjx2) (CVE-2026-55830) | HIGH | RestrictedPython guard hooks can be shadowed via positional-only arguments | introduced 0, fixed 8.3 | 8.3 | 2026-08-28 |
 | [GHSA-gmj9-h825-chq2](https://github.com/advisories/GHSA-gmj9-h825-chq2) (CVE-2025-22153) | HIGH | try/except\* clauses could allow bypass RestrictedPython via type confusion bug in the CPython interpreter | introduced 6.0, fixed 8.0 | 8.0 | 2025-01-23 |
 | [GHSA-5rfv-66g4-jr8h](https://github.com/advisories/GHSA-5rfv-66g4-jr8h) (CVE-2024-47532) | HIGH | RestrictedPython information leakage via \`AttributeError.obj\` and the \`string\` module | introduced 0, fixed 7.3 | 7.3 | 2024-09-30 |

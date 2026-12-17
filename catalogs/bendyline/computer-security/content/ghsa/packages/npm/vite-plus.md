@@ -8,20 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "vite-plus"
-  advisories: 13
+  advisories: 14
+  critical: 2
   high: 4
   moderate: 7
   low: 1
-  critical: 1
-  latest: "2026-12-01"
+  latest: "2026-12-16"
 ---
 
 # vite-plus
 
-Security advisories reviewed by GitHub for the npm package vite-plus: 13 advisories (1 critical, 4 high, 7 moderate, 1 low), most recently published 2026-12-01. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=vite-plus>.
+Security advisories reviewed by GitHub for the npm package vite-plus: 14 advisories (2 critical, 4 high, 7 moderate, 1 low), most recently published 2026-12-16. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=vite-plus>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-p4f5-76q4-ffq7](../../2026/12/GHSA-p4f5-76q4-ffq7.md) (CVE-2026-140097) (known exploited: [CVE-2026-140097](../../../kev/2026/CVE-2026-140097.md)) | CRITICAL | Vite: Network-exposed development server permits remote code execution | introduced 0, fixed 1.5.1 | 1.5.1 | 2026-12-16 |
 | [GHSA-p79r-mf8q-r78h](../../2026/12/GHSA-p79r-mf8q-r78h.md) (CVE-2026-137190) | HIGH | Vite+: Shell Command Injection via an Unvalidated Registry Version String | introduced 0.3.3, fixed 1.5.1 | 1.5.1 | 2026-12-01 |
 | [GHSA-5qr3-w62x-jmwx](../../2026/12/GHSA-5qr3-w62x-jmwx.md) (CVE-2026-137191) | HIGH | Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry | introduced 0, fixed 1.5.1 | 1.5.1 | 2026-12-01 |
 | [GHSA-p458-7748-mcp3](https://github.com/advisories/GHSA-p458-7748-mcp3) (CVE-2026-112948) | MODERATE | Vitest: Servers misapply \`server.fs.deny\`, serving \`.env\`, private keys, \`.git\`, and the API token file | introduced 1.0.0-rc.0, fixed 1.3.0 | 1.3.0 | 2026-10-21 |

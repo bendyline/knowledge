@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the crates.io package libp2p-quic: 1 
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-5hq8-qhww-jm7q](../../2026/09/GHSA-5hq8-qhww-jm7q.md) (CVE-2026-61544) | HIGH | libp2p-quic: Remote panic via certificate expiry race during QUIC handshake | introduced 0, fixed 0.13.1 | 0.13.1 | 2026-09-15 |
+| [GHSA-5hq8-qhww-jm7q](https://github.com/advisories/GHSA-5hq8-qhww-jm7q) (CVE-2026-61544) | HIGH | libp2p-quic: Remote panic via certificate expiry race during QUIC handshake | introduced 0, fixed 0.13.1 | 0.13.1 | 2026-09-15 |

@@ -46,6 +46,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | End of life | Changelog |
 | --- | --- | --- | --- | --- |
+| 15.2 | releng/15.2 | 2026-12-15 | 2027-09-30 | <https://www.freebsd.org/releases/15.2R/relnotes/> |
 | 14.5 | releng/14.5 | 2026-09-08 | 2027-06-30 | <https://www.freebsd.org/releases/14.5R/relnotes/> |
 | 15.1 | releng/15.1 | 2026-06-16 | 2027-03-31 | <https://www.freebsd.org/releases/15.1R/relnotes/> |
 | 14.4 | releng/14.4 | 2026-03-10 | 2026-12-31 | <https://www.freebsd.org/releases/14.4R/relnotes/> |

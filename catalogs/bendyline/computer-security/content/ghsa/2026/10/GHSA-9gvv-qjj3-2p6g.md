@@ -9,12 +9,14 @@ ghsa:
   id: "GHSA-9gvv-qjj3-2p6g"
   severity: "CRITICAL"
   published: "2026-10-07T16:17:02Z"
-  modified: "2026-10-07T16:17:02Z"
+  modified: "2026-12-14T21:14:23Z"
   ecosystems:
     - "npm"
   packages:
     - "flowise"
     - "flowise-components"
+  cwes:
+    - "CWE-78"
 ---
 
 # GHSA-9gvv-qjj3-2p6g: Flowise NodeVM sandbox escape via puppeteer allowlist - authenticated RCE and arbitrary file read via Chromium
@@ -25,8 +27,9 @@ ghsa:
 | Aliases | CVE-2026-73483 |
 | GitHub severity | CRITICAL |
 | CVSS_V4 | `CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H` |
+| Weaknesses | [CWE-78](https://cwe.mitre.org/data/definitions/78.html) |
 | Published | 2026-10-07T16:17:02Z |
-| Modified | 2026-10-07T16:17:02Z |
+| Modified | 2026-12-14T21:14:23Z |
 | Reviewed by GitHub | 2026-10-07T16:17:02Z |
 | Published by NVD | null |
 | GitHub reviewed | true |
@@ -51,9 +54,3 @@ Flowise (packages flowise and flowise-components) in versions <= 3.1.2 contain a
 - ADVISORY: <https://nvd.nist.gov/vuln/detail/CVE-2026-73483>
 - PACKAGE: <https://github.com/FlowiseAI/Flowise>
 - WEB: <https://www.vulncheck.com/advisories/flowise-before-sandbox-escape-via-puppeteer>
-
-## Additional data
-
-### Database specific
-
-- cwe_ids: (none)

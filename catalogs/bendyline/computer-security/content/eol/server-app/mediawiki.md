@@ -29,11 +29,11 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End-of-Life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.47 | 2026-11-30 | Yes | 2029-11-30 | 1.47.0 | 2026-11-30 | <https://www.mediawiki.org/wiki/Release_notes/1.47> |
-| 1.46 | 2026-06-30 |  | 2027-07-31 | 1.46.4 | 2026-11-30 | <https://www.mediawiki.org/wiki/Release_notes/1.46> |
-| 1.45 | 2025-12-04 |  | 2026-12-31 | 1.45.8 | 2026-11-30 | <https://www.mediawiki.org/wiki/Release_notes/1.45> |
+| 1.47 | 2026-11-30 | Yes | 2029-11-30 | 1.47.1 | 2026-12-15 | <https://www.mediawiki.org/wiki/Release_notes/1.47> |
+| 1.46 | 2026-06-30 |  | 2027-07-31 | 1.46.5 | 2026-12-15 | <https://www.mediawiki.org/wiki/Release_notes/1.46> |
+| 1.45 | 2025-12-04 |  | 2026-12-31 | 1.45.9 | 2026-12-15 | <https://www.mediawiki.org/wiki/Release_notes/1.45> |
 | 1.44 | 2025-07-02 |  | 2026-07-31 | 1.44.6 | 2026-06-29 | <https://www.mediawiki.org/wiki/Release_notes/1.44> |
-| 1.43 | 2024-12-21 | Yes | 2027-12-31 | 1.43.13 | 2026-11-30 | <https://www.mediawiki.org/wiki/Release_notes/1.43> |
+| 1.43 | 2024-12-21 | Yes | 2027-12-31 | 1.43.14 | 2026-12-15 | <https://www.mediawiki.org/wiki/Release_notes/1.43> |
 | 1.42 | 2024-06-27 |  | 2025-06-30 | 1.42.7 | 2025-06-30 | <https://www.mediawiki.org/wiki/Release_notes/1.42> |
 | 1.41 | 2023-12-21 |  | 2024-12-31 | 1.41.5 | 2024-12-20 | <https://www.mediawiki.org/wiki/Release_notes/1.41> |
 | 1.40 | 2023-06-30 |  | 2024-06-28 | 1.40.4 | 2024-06-27 | <https://www.mediawiki.org/wiki/Release_notes/1.40> |

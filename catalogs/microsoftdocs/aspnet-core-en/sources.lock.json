@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceType": "github",
   "sourceConfigDigest": "1d13db50441d5aa12c1b3886841d04dfcf3442de2a9c46c1530efc7811895fd2",
-  "contentDigest": "1c3473e3ad2a3acf496c8a146fb514fe810072674760107a203ed8e8be13da8a",
+  "contentDigest": "eda4283799602b59098e85faedf87d8b3ff4ae0e28cce864129cf2dc0159b05b",
   "legalDigest": "7cf0627b00a9c0ce900b75f904afbdd003846907ffd672b2ba7a6c46e9374726",
   "revision": "970aa3fd243493b204e11c0f29472fd3f0399fee",
   "files": [
@@ -118598,7 +118598,7 @@
     },
     {
       "path": "aspnetcore/fundamentals/configuration/options.md",
-      "sha256": "04ef03ad4cc3d2bf93a610843327f26ef65a4c2d67a3626279d66eb2b03707c0",
+      "sha256": "b38e2e501b5c95a2951a9a7efedf7d82a97ef57349d1f02b8a17e5f39938a604",
       "sourceSha256": "8c781c8a6101614ee52f18eb9942e4b0ef77575b3fbd0da50a2f8f08a8f3101d",
       "sourceUrl": "https://github.com/dotnet/AspNetCore.Docs/blob/970aa3fd243493b204e11c0f29472fd3f0399fee/aspnetcore/fundamentals/configuration/options.md",
       "sourceRevision": "970aa3fd243493b204e11c0f29472fd3f0399fee",

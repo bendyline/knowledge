@@ -8,16 +8,16 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "vue-i18n"
-  advisories: 31
+  advisories: 30
   moderate: 11
-  high: 18
+  high: 17
   low: 2
   latest: "2026-12-04"
 ---
 
 # vue-i18n
 
-Security advisories reviewed by GitHub for the npm package vue-i18n: 31 advisories (18 high, 11 moderate, 2 low), most recently published 2026-12-04. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=vue-i18n>.
+Security advisories reviewed by GitHub for the npm package vue-i18n: 30 advisories (17 high, 11 moderate, 2 low), most recently published 2026-12-04. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=vue-i18n>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
@@ -33,8 +33,7 @@ Security advisories reviewed by GitHub for the npm package vue-i18n: 31 advisori
 | [GHSA-7356-3q55-jvxm](../../2026/12/GHSA-7356-3q55-jvxm.md) (CVE-2026-144407) | HIGH | Vue I18n: sanitizeTranslatedHtml allows DOM XSS via javascript: URLs after an unquoted attribute value that contains a quote | versions 10.0.8 |  | 2026-12-04 |
 | [GHSA-7356-3q55-jvxm](../../2026/12/GHSA-7356-3q55-jvxm.md) (CVE-2026-144407) | HIGH | Vue I18n: sanitizeTranslatedHtml allows DOM XSS via javascript: URLs after an unquoted attribute value that contains a quote | introduced 11.1.10, fixed 11.4.19 | 11.4.19 | 2026-12-04 |
 | [GHSA-7356-3q55-jvxm](../../2026/12/GHSA-7356-3q55-jvxm.md) (CVE-2026-144407) | HIGH | Vue I18n: sanitizeTranslatedHtml allows DOM XSS via javascript: URLs after an unquoted attribute value that contains a quote | introduced 12.0.0-alpha.4, fixed 12.0.0-alpha.10 | 12.0.0-alpha.10 | 2026-12-04 |
-| [GHSA-mp7h-j8pr-w35w](../../2026/12/GHSA-mp7h-j8pr-w35w.md) (CVE-2026-144409) | HIGH | Vue I18n: Prototype Pollution via the \`locale\` argument of \`mergeLocaleMessage\`, \`mergeDateTimeFormat\` and \`mergeNumberFormat\` | introduced 7.0.0 |  | 2026-12-04 |
-| [GHSA-mp7h-j8pr-w35w](../../2026/12/GHSA-mp7h-j8pr-w35w.md) (CVE-2026-144409) | HIGH | Vue I18n: Prototype Pollution via the \`locale\` argument of \`mergeLocaleMessage\`, \`mergeDateTimeFormat\` and \`mergeNumberFormat\` | introduced 9.0.0, fixed 11.4.14 | 11.4.14 | 2026-12-04 |
+| [GHSA-mp7h-j8pr-w35w](../../2026/12/GHSA-mp7h-j8pr-w35w.md) (CVE-2026-144409) | HIGH | Vue I18n: Prototype Pollution via the \`locale\` argument of \`mergeLocaleMessage\`, \`mergeDateTimeFormat\` and \`mergeNumberFormat\` | introduced 7.0.0, fixed 11.4.14 | 11.4.14 | 2026-12-04 |
 | [GHSA-mp7h-j8pr-w35w](../../2026/12/GHSA-mp7h-j8pr-w35w.md) (CVE-2026-144409) | HIGH | Vue I18n: Prototype Pollution via the \`locale\` argument of \`mergeLocaleMessage\`, \`mergeDateTimeFormat\` and \`mergeNumberFormat\` | introduced 12.0.0-alpha.1, fixed 12.0.0-alpha.5 | 12.0.0-alpha.5 | 2026-12-04 |
 | [GHSA-8rc2-428q-7ww3](https://github.com/advisories/GHSA-8rc2-428q-7ww3) (CVE-2026-118256) | LOW | Vue I18n: \`escapeParameter\` does not escape named values when the same call also passes a list | introduced 9.0.0-beta.5, fixed 11.4.14 | 11.4.14 | 2026-10-28 |
 | [GHSA-8rc2-428q-7ww3](https://github.com/advisories/GHSA-8rc2-428q-7ww3) (CVE-2026-118256) | LOW | Vue I18n: \`escapeParameter\` does not escape named values when the same call also passes a list | introduced 12.0.0-alpha.1, fixed 12.0.0-alpha.5 | 12.0.0-alpha.5 | 2026-10-28 |

@@ -20,7 +20,7 @@ Security advisories reviewed by GitHub for the NuGet package Steeltoe.Discovery.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-hr73-3gpv-hh6q](../../2026/09/GHSA-hr73-3gpv-hh6q.md) (CVE-2026-81515) | HIGH | Steeltoe.Discovery.Eureka: malformed enum/bool/timestamp field aborts entire registry fetch (DoS) | introduced 4.0.0, fixed 4.3.0 | 4.3.0 | 2026-09-17 |
+| [GHSA-hr73-3gpv-hh6q](https://github.com/advisories/GHSA-hr73-3gpv-hh6q) (CVE-2026-81515) | HIGH | Steeltoe.Discovery.Eureka: malformed enum/bool/timestamp field aborts entire registry fetch (DoS) | introduced 4.0.0, fixed 4.3.0 | 4.3.0 | 2026-09-17 |
 | [GHSA-j8ph-6fxj-g533](https://github.com/advisories/GHSA-j8ph-6fxj-g533) (CVE-2026-50196) | HIGH | Steeltoe.Discovery.Eureka: Unrecognized DataCenterInfo.Name poisons entire registry fetch | introduced 4.0.0, fixed 4.2.0 | 4.2.0 | 2026-07-02 |
 | [GHSA-j8ph-6fxj-g533](https://github.com/advisories/GHSA-j8ph-6fxj-g533) (CVE-2026-50196) | HIGH | Steeltoe.Discovery.Eureka: Unrecognized DataCenterInfo.Name poisons entire registry fetch | introduced 0, fixed 3.4.0 | 3.4.0 | 2026-07-02 |
 | [GHSA-vmcp-66r5-3pcp](https://github.com/advisories/GHSA-vmcp-66r5-3pcp) (CVE-2024-40636) | LOW | Steeltoe Leaks Basic Auth Credentials to Logs After Fetch Registry Error | introduced 0, fixed 3.2.8 | 3.2.8 | 2024-07-17 |

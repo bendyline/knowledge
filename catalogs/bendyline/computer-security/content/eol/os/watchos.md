@@ -26,7 +26,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 27 | 2026-09-14 | No | 27.2.1 | 2026-11-09 | <https://developer.apple.com/documentation/watchos-release-notes/watchos-27-release-notes> |
+| 27 | 2026-09-14 | No | 27.3 | 2026-12-14 | <https://developer.apple.com/documentation/watchos-release-notes/watchos-27-release-notes> |
 | 26 | 2025-09-15 | 2026-09-14 | 26.6.1 | 2026-11-09 | <https://developer.apple.com/documentation/watchos-release-notes/watchos-26-release-notes> |
 | 11 | 2024-09-16 | 2025-09-15 | 11.6.2 | 2026-02-05 | <https://developer.apple.com/documentation/watchos-release-notes/watchos-11-release-notes> |
 | 10 | 2023-09-18 | 2024-09-16 | 10.6.2 | 2026-02-02 | <https://developer.apple.com/documentation/watchos-release-notes/watchos-10-release-notes> |

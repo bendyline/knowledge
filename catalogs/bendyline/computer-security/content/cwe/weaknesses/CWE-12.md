@@ -21,7 +21,7 @@ An ASP .NET application must enable custom error pages in order to prevent attac
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Draft |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

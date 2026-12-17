@@ -30,13 +30,13 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Extended Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2.40 | 2026-12-01 | Yes | No | No | 2027-12-01 | 2.40.1 | 2026-12-08 | <https://github.com/coder/coder/releases/tag/v2.40.1> |
-| 2.39 | 2026-11-03 |  | No | No |  | 2.39.6 | 2026-12-08 | <https://github.com/coder/coder/releases/tag/v2.39.6> |
-| 2.38 | 2026-10-06 |  | 2026-12-01 | No |  | 2.38.12 | 2026-12-08 | <https://github.com/coder/coder/releases/tag/v2.38.12> |
+| 2.40 | 2026-12-01 | Yes | No | No | 2027-12-01 | 2.40.2 | 2026-12-15 | <https://github.com/coder/coder/releases/tag/v2.40.2> |
+| 2.39 | 2026-11-03 |  | No | No |  | 2.39.7 | 2026-12-15 | <https://github.com/coder/coder/releases/tag/v2.39.7> |
+| 2.38 | 2026-10-06 |  | 2026-12-01 | No |  | 2.38.13 | 2026-12-15 | <https://github.com/coder/coder/releases/tag/v2.38.13> |
 | 2.37 | 2026-09-01 |  | 2026-11-03 | 2026-12-01 |  | 2.37.15 | 2026-11-25 | <https://github.com/coder/coder/releases/tag/v2.37.15> |
 | 2.36 | 2026-08-04 |  | 2026-10-06 | 2026-11-03 |  | 2.36.12 | 2026-10-30 | <https://github.com/coder/coder/releases/tag/v2.36.12> |
 | 2.35 | 2026-07-07 |  | 2026-09-01 | 2026-10-06 |  | 2.35.12 | 2026-10-27 | <https://github.com/coder/coder/releases/tag/v2.35.12> |
-| 2.34 | 2026-06-02 | Yes | 2026-08-04 | 2026-09-01 | 2027-06-02 | 2.34.23 | 2026-12-08 | <https://github.com/coder/coder/releases/tag/v2.34.23> |
+| 2.34 | 2026-06-02 | Yes | 2026-08-04 | 2026-09-01 | 2027-06-02 | 2.34.24 | 2026-12-15 | <https://github.com/coder/coder/releases/tag/v2.34.24> |
 | 2.33 | 2026-05-06 |  | 2026-07-07 | 2026-08-04 |  | 2.33.11 | 2026-06-30 | <https://github.com/coder/coder/releases/tag/v2.33.11> |
 | 2.32 | 2026-04-14 |  | 2026-06-02 | 2026-07-07 |  | 2.32.10 | 2026-06-30 | <https://github.com/coder/coder/releases/tag/v2.32.10> |
 | 2.31 | 2026-03-03 |  | 2026-05-06 | 2026-06-02 |  | 2.31.14 | 2026-05-19 | <https://github.com/coder/coder/releases/tag/v2.31.14> |

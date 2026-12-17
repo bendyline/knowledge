@@ -23,7 +23,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3.0 | 2026-06-11 | No | No | 3.0.2 | 2026-10-16 | <https://geoserver.org/release/3.0.2/> |
+| 3.0 | 2026-06-11 | No | No | 3.0.3 | 2026-12-15 | <https://geoserver.org/release/3.0.3/> |
 | 2.28 | 2025-10-14 | 2026-06-11 | No | 2.28.6 | 2026-10-16 | <https://geoserver.org/release/2.28.6/> |
 | 2.27 | 2025-04-03 | 2025-10-14 | 2026-06-11 | 2.27.7 | 2026-10-18 | <https://geoserver.org/release/2.27.7/> |
 | 2.26 | 2024-09-18 | 2025-04-03 | 2025-10-14 | 2.26.4 | 2025-09-02 | <https://geoserver.org/release/2.26.4/> |

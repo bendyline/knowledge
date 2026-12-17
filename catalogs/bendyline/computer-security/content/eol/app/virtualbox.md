@@ -24,7 +24,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Maintenance support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 7.2 | 2025-08-14 | No | 7.2.22 | 2026-10-20 | <https://www.virtualbox.org/wiki/Changelog-7.2> |
+| 7.2 | 2025-08-14 | No | 7.2.24 | 2026-12-15 | <https://www.virtualbox.org/wiki/Changelog-7.2> |
 | 7.1 | 2024-09-09 | 2026-03-31 | 7.1.18 | 2026-09-15 | <https://www.virtualbox.org/wiki/Changelog-7.1> |
 | 7.0 | 2022-10-10 | 2025-03-31 | 7.0.26 | 2025-04-15 | <https://www.virtualbox.org/wiki/Changelog-7.0> |
 | 6.1 | 2019-12-10 | 2024-01-31 | 6.1.50 | 2024-01-16 | <https://www.virtualbox.org/wiki/Changelog-6.1> |

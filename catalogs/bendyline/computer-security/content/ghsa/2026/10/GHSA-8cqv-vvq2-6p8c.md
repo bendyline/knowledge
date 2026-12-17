@@ -8,7 +8,7 @@ ghsa:
   id: "GHSA-8cqv-vvq2-6p8c"
   severity: "HIGH"
   published: "2026-10-22T21:32:36Z"
-  modified: "2026-10-23T20:46:28Z"
+  modified: "2026-12-16T14:54:54Z"
   withdrawn: "2026-10-23T20:46:28Z"
   ecosystems:
     - "PyPI"
@@ -16,6 +16,7 @@ ghsa:
     - "mistune"
   cwes:
     - "CWE-22"
+    - "CWE-79"
 ---
 
 # GHSA-8cqv-vvq2-6p8c: Duplicate Advisory: Mistune: Path Traversal and XSS in Include directive
@@ -28,9 +29,9 @@ ghsa:
 | GitHub severity | HIGH |
 | CVSS_V3 | `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N` |
 | CVSS_V4 | `CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X` |
-| Weaknesses | [CWE-22](https://cwe.mitre.org/data/definitions/22.html) |
+| Weaknesses | [CWE-22](https://cwe.mitre.org/data/definitions/22.html), [CWE-79](https://cwe.mitre.org/data/definitions/79.html) |
 | Published | 2026-10-22T21:32:36Z |
-| Modified | 2026-10-23T20:46:28Z |
+| Modified | 2026-12-16T14:54:54Z |
 | Withdrawn | 2026-10-23T20:46:28Z |
 | Reviewed by GitHub | 2026-10-23T20:46:28Z |
 | Published by NVD | 2026-10-22T19:17:41Z |
@@ -58,6 +59,8 @@ Mistune before 3.3.0 contains a path traversal vulnerability in the Include dire
 
 - WEB: <https://github.com/lepture/mistune/security/advisories/GHSA-h7ww-273w-6cm8>
 - ADVISORY: <https://nvd.nist.gov/vuln/detail/CVE-2026-115355>
+- WEB: <https://github.com/lepture/mistune/commit/1bef343ade163fc3bb95572b15be720084cdb993>
+- WEB: <https://github.com/lepture/mistune/releases/tag/v3.3.0>
 - WEB: <https://www.vulncheck.com/advisories/mistune-before-3.3.0-path-traversal-and-xss-via-include-directive>
 
 ## Additional data

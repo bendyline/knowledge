@@ -16,6 +16,7 @@ ghsa:
     - "mistune"
   cwes:
     - "CWE-22"
+    - "CWE-79"
 ---
 
 # GHSA-h7ww-273w-6cm8: Mistune: Path Traversal and XSS in Include directive
@@ -25,7 +26,7 @@ ghsa:
 | Advisory | GHSA-h7ww-273w-6cm8 |
 | Aliases | CVE-2026-115355 |
 | GitHub severity | HIGH |
-| Weaknesses | [CWE-22](https://cwe.mitre.org/data/definitions/22.html) |
+| Weaknesses | [CWE-22](https://cwe.mitre.org/data/definitions/22.html), [CWE-79](https://cwe.mitre.org/data/definitions/79.html) |
 | Published | 2026-10-23T20:46:47Z |
 | Modified | 2026-10-23T20:46:48Z |
 | Reviewed by GitHub | 2026-10-23T20:46:47Z |

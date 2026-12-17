@@ -24,7 +24,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Community Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 0.41 | 2026-11-04 | No | 0.41.0 | 2026-11-04 | <https://github.com/nvm-sh/nvm/releases/tag/v0.41.0> |
+| 0.42 | 2026-12-12 | No | 0.42.0 | 2026-12-11 | <https://github.com/nvm-sh/nvm/releases/tag/v0.42.0> |
+| 0.41 | 2026-11-04 | 2026-12-12 | 0.41.0 | 2026-11-04 | <https://github.com/nvm-sh/nvm/releases/tag/v0.41.0> |
 | 0.40 | 2024-07-30 | 2026-11-04 | 0.40.8 | 2026-09-21 | <https://github.com/nvm-sh/nvm/releases/tag/v0.40.8> |
 | 0.39 | 2021-10-07 | 2024-07-30 | 0.39.7 | 2023-12-05 | <https://github.com/nvm-sh/nvm/releases/tag/v0.39.7> |
 | 0.38 | 2021-03-29 | 2021-10-07 | 0.38.0 | 2021-03-29 | <https://github.com/nvm-sh/nvm/releases/tag/v0.38.0> |

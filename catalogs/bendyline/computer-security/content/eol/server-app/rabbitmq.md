@@ -26,8 +26,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Community Support | Extended Commercial Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 4.4 | 2026-10-20 | 2027-07-31 | 2028-10-31 | 4.4.1 | 2026-11-16 | <https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.4.1> |
-| 4.3 | 2026-04-23 | 2027-01-31 | 2028-04-30 | 4.3.8 | 2026-11-16 | <https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.3.8> |
+| 4.4 | 2026-10-20 | 2027-07-31 | 2028-10-31 | 4.4.2 | 2026-12-07 | <https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.4.2> |
+| 4.3 | 2026-04-23 | 2027-01-31 | 2028-04-30 | 4.3.9 | 2026-12-07 | <https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.3.9> |
 | 4.2 | 2025-10-27 | 2026-07-31 | 2030-06-30 | 4.2.9 | 2026-07-19 | <https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.2.9> |
 | 4.1 | 2025-04-15 | 2026-01-30 | 2027-04-30 | 4.1.8 | 2026-01-21 | <https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.1.8> |
 | 4.0 | 2024-09-18 | 2025-04-30 | 2026-09-29 | 4.0.9 | 2025-04-14 | <https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.0.9> |

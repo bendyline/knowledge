@@ -41,9 +41,11 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Commercial Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11.4 | 2026-07-01 |  | 2027-01-01 | 2027-04-21 |  | 11.4.14 | 2026-11-25 | <https://www.drupal.org/project/drupal/releases/11.4.14> |
-| 11.3 | 2025-12-17 |  | 2026-06-16 | 2026-12-09 |  | 11.3.23 | 2026-11-25 | <https://www.drupal.org/project/drupal/releases/11.3.23> |
-| 10.6 | 2025-12-17 |  | 2026-06-16 | 2026-12-09 |  | 10.6.23 | 2026-11-25 | <https://www.drupal.org/project/drupal/releases/10.6.23> |
+| 12.0 | 2026-12-11 |  | 2027-06-11 | 2027-08-18 |  | 12.0.1 | 2026-12-16 | <https://www.drupal.org/project/drupal/releases/12.0.1> |
+| 11.5 | 2026-12-10 |  | 2027-06-10 | 2027-08-18 |  | 11.5.1 | 2026-12-16 | <https://www.drupal.org/project/drupal/releases/11.5.1> |
+| 11.4 | 2026-07-01 |  | 2027-01-01 | 2027-04-21 |  | 11.4.15 | 2026-12-16 | <https://www.drupal.org/project/drupal/releases/11.4.15> |
+| 11.3 | 2025-12-17 |  | 2026-06-16 | 2026-12-11 |  | 11.3.23 | 2026-11-25 | <https://www.drupal.org/project/drupal/releases/11.3.23> |
+| 10.6 | 2025-12-17 |  | 2026-06-16 | 2026-12-11 |  | 10.6.24 | 2026-12-16 | <https://www.drupal.org/project/drupal/releases/10.6.24> |
 | 11.2 | 2025-06-18 |  | 2025-12-17 | 2026-07-01 |  | 11.2.14 | 2026-06-17 | <https://www.drupal.org/project/drupal/releases/11.2.14> |
 | 10.5 | 2025-06-18 |  | 2025-12-17 | 2026-07-01 |  | 10.5.12 | 2026-06-17 | <https://www.drupal.org/project/drupal/releases/10.5.12> |
 | 10.4 | 2024-12-17 |  | 2025-06-18 | 2025-12-17 |  | 10.4.10 | 2026-05-20 | <https://www.drupal.org/project/drupal/releases/10.4.10> |

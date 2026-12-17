@@ -23,8 +23,8 @@ Security advisories reviewed by GitHub for the Go package github.com/coredns/cor
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-74w3-63xv-x9mv](https://github.com/advisories/GHSA-74w3-63xv-x9mv) (CVE-2026-62994) | LOW | CoreDNS \`k8s_external\` headless AXFR can emit an empty transfer batch that panics the \`transfer\` plugin | introduced 1.9.4, fixed 1.14.5 | 1.14.5 | 2026-10-16 |
-| [GHSA-9gm5-9rfh-m6vx](../../2026/09/GHSA-9gm5-9rfh-m6vx.md) (CVE-2026-86003) | HIGH | CoreDNS DoH/DoQ/gRPC bypass UPDATE rejection enforced on UDP/TCP | introduced 0, fixed 1.14.7 | 1.14.7 | 2026-09-17 |
-| [GHSA-mrg3-qvqr-jw29](../../2026/09/GHSA-mrg3-qvqr-jw29.md) (CVE-2026-82399) | HIGH | CoreDNS: Unauthenticated memory exhaustion in custom transports | introduced 0, fixed 1.14.7 | 1.14.7 | 2026-09-17 |
+| [GHSA-9gm5-9rfh-m6vx](https://github.com/advisories/GHSA-9gm5-9rfh-m6vx) (CVE-2026-86003) | HIGH | CoreDNS DoH/DoQ/gRPC bypass UPDATE rejection enforced on UDP/TCP | introduced 0, fixed 1.14.7 | 1.14.7 | 2026-09-17 |
+| [GHSA-mrg3-qvqr-jw29](https://github.com/advisories/GHSA-mrg3-qvqr-jw29) (CVE-2026-82399) | HIGH | CoreDNS: Unauthenticated memory exhaustion in custom transports | introduced 0, fixed 1.14.7 | 1.14.7 | 2026-09-17 |
 | [GHSA-vp29-5652-4fw9](https://github.com/advisories/GHSA-vp29-5652-4fw9) (CVE-2026-35579) | HIGH | CoreDNS has TSIG authentication bypass on gRPC and QUIC transports | introduced 0, fixed 1.14.3 | 1.14.3 | 2026-04-28 |
 | [GHSA-qhmp-q7xh-99rh](https://github.com/advisories/GHSA-qhmp-q7xh-99rh) (CVE-2026-33190) | HIGH | CoreDNS has TSIG authentication bypass on DoT, DoH, DoH3, DoQ, and gRPC | introduced 0, fixed 1.14.3 | 1.14.3 | 2026-04-28 |
 | [GHSA-h8mm-c463-wjq3](https://github.com/advisories/GHSA-h8mm-c463-wjq3) (CVE-2026-33489) | HIGH | CoreDNS' transfer stanza selection uses lexicographic compare (subzone ACL bypass) | introduced 0, fixed 1.14.3 | 1.14.3 | 2026-04-28 |

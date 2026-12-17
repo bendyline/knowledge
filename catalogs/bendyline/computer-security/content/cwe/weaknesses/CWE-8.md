@@ -21,7 +21,7 @@ The J2EE application exposes a remote interface for an entity bean, but it also 
 | Abstraction | Variant |
 | Structure | Simple |
 | Status | Incomplete |
-| Catalog | CWE 5.0 (2026-10-28) |
+| Catalog | CWE 5.1 (2026-12-16) |
 
 ## Related Weaknesses
 

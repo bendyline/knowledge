@@ -24,7 +24,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 3.12 | 2024-03-21 | No | 3.12.14 | 2026-11-19 | <https://docs.arango.ai/arangodb/stable/release-notes/version-3.12/> |
+| 3.12 | 2024-03-21 | No | 3.12.15 | 2026-12-14 | <https://docs.arango.ai/arangodb/stable/release-notes/version-3.12/> |
 | 3.11 | 2023-05-23 | 2025-05-30 | 3.11.14.7 | 2026-12-04 | <https://docs.arango.ai/arangodb/stable/release-notes/version-3.11/> |
 | 3.10 | 2022-09-29 | 2024-04-15 | 3.10.14 | 2024-04-01 | <https://docs.arango.ai/arangodb/stable/release-notes/version-3.10/> |
 | 3.9 | 2022-02-07 | 2023-09-15 | 3.9.12 | 2023-08-23 | <https://docs.arango.ai/arangodb/stable/release-notes/version-3.9/> |

@@ -36,7 +36,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Latest version | Latest release date | Changelog | supportedPhpVersions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 13 | 2026-03-17 |  | 2027-09-30 | 2028-03-17 | 13.46.0 | 2026-12-08 | <https://laravel.com/framework/docs/13.x/releases> | 8.3 - 8.6 |
+| 13 | 2026-03-17 |  | 2027-09-30 | 2028-03-17 | 13.48.0 | 2026-12-16 | <https://laravel.com/framework/docs/13.x/releases> | 8.3 - 8.6 |
 | 12 | 2025-02-24 |  | 2026-08-13 | 2027-02-24 | 12.77.0 | 2026-12-10 | <https://laravel.com/framework/docs/12.x/releases> | 8.2 - 8.5 |
 | 11 | 2024-03-12 |  | 2025-09-03 | 2026-03-12 | 11.57.2 | 2026-11-24 | <https://laravel.com/framework/docs/11.x/releases> | 8.2 - 8.4 |
 | 10 | 2023-02-14 |  | 2024-08-06 | 2025-02-04 | 10.50.5 | 2026-11-24 | <https://laravel.com/framework/docs/10.x/releases> | 8.1 - 8.3 |

@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Maven package io.kestra\:kestra-c
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-r56g-q4p6-m3p6](../../2026/09/GHSA-r56g-q4p6-m3p6.md) (CVE-2026-73247) | HIGH | Kestra: SSRF via Pebble http() function allows unauthenticated access to internal services & cloud metadata | introduced 0, fixed 2.0.0 | 2.0.0 | 2026-09-17 |
+| [GHSA-r56g-q4p6-m3p6](https://github.com/advisories/GHSA-r56g-q4p6-m3p6) (CVE-2026-73247) | HIGH | Kestra: SSRF via Pebble http() function allows unauthenticated access to internal services & cloud metadata | introduced 0, fixed 2.0.0 | 2.0.0 | 2026-09-17 |

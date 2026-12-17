@@ -22,9 +22,9 @@ Security advisories reviewed by GitHub for the npm package @vendure/core: 9 advi
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-6j36-r6pr-59x4](../../2026/09/GHSA-6j36-r6pr-59x4.md) (CVE-2026-63472) | CRITICAL | Vendure affected by external-authentication account takeover: external login linked to a pre-existing account by email without verification | introduced 0, fixed 3.7.0 | 3.7.0 | 2026-09-17 |
+| [GHSA-6j36-r6pr-59x4](https://github.com/advisories/GHSA-6j36-r6pr-59x4) (CVE-2026-63472) | CRITICAL | Vendure affected by external-authentication account takeover: external login linked to a pre-existing account by email without verification | introduced 0, fixed 3.7.0 | 3.7.0 | 2026-09-17 |
 | [GHSA-xf65-r35x-wmmv](https://github.com/advisories/GHSA-xf65-r35x-wmmv) (CVE-2026-63461) | MODERATE | Vendure: Shop API list queries can return non-public entities when filterOperator is OR | introduced 1.0.0, fixed 3.6.5 | 3.6.5 | 2026-09-17 |
-| [GHSA-jgm3-qmp2-c4p7](../../2026/09/GHSA-jgm3-qmp2-c4p7.md) (CVE-2026-63460) | HIGH | Vendure: Unauthenticated ReDoS via \`regex\` filter on SQLite backends | introduced 0, fixed 3.6.5 | 3.6.5 | 2026-09-17 |
+| [GHSA-jgm3-qmp2-c4p7](https://github.com/advisories/GHSA-jgm3-qmp2-c4p7) (CVE-2026-63460) | HIGH | Vendure: Unauthenticated ReDoS via \`regex\` filter on SQLite backends | introduced 0, fixed 3.6.5 | 3.6.5 | 2026-09-17 |
 | [GHSA-9pp3-53p2-ww9v](https://github.com/advisories/GHSA-9pp3-53p2-ww9v) (CVE-2026-40887) | CRITICAL | @vendure/core has a SQL Injection vulnerability | introduced 3.0.0, fixed 3.5.7 | 3.5.7 | 2026-04-14 |
 | [GHSA-9pp3-53p2-ww9v](https://github.com/advisories/GHSA-9pp3-53p2-ww9v) (CVE-2026-40887) | CRITICAL | @vendure/core has a SQL Injection vulnerability | introduced 3.6.0, fixed 3.6.2 | 3.6.2 | 2026-04-14 |
 | [GHSA-9pp3-53p2-ww9v](https://github.com/advisories/GHSA-9pp3-53p2-ww9v) (CVE-2026-40887) | CRITICAL | @vendure/core has a SQL Injection vulnerability | introduced 1.7.4, fixed 2.3.4 | 2.3.4 | 2026-04-14 |

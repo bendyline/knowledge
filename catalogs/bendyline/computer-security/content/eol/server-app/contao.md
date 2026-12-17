@@ -23,12 +23,12 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 6.0 | 2026-08-26 |  | 2027-02-14 | 2027-02-14 | 6.0.8 | 2026-12-11 | <https://github.com/contao/contao/blob/6.0.8/CHANGELOG.md> |
-| 5.7 | 2026-02-18 | Yes | 2029-02-14 | 2030-02-14 | 5.7.18 | 2026-12-11 | <https://github.com/contao/contao/blob/5.7.18/CHANGELOG.md> |
+| 6.0 | 2026-08-26 |  | 2027-02-14 | 2027-02-14 | 6.0.9 | 2026-12-15 | <https://github.com/contao/contao/blob/6.0.9/CHANGELOG.md> |
+| 5.7 | 2026-02-18 | Yes | 2029-02-14 | 2030-02-14 | 5.7.19 | 2026-12-15 | <https://github.com/contao/contao/blob/5.7.19/CHANGELOG.md> |
 | 5.6 | 2025-08-18 |  | 2026-02-14 | 2026-02-14 | 5.6.11 | 2026-02-18 | <https://github.com/contao/contao/blob/5.6.11/CHANGELOG.md> |
 | 5.5 | 2025-02-18 |  | 2025-08-14 | 2025-08-14 | 5.5.16 | 2025-08-18 | <https://github.com/contao/contao/blob/5.5.16/CHANGELOG.md> |
 | 5.4 | 2024-08-15 |  | 2025-02-14 | 2025-02-14 | 5.4.14 | 2025-02-17 | <https://github.com/contao/contao/blob/5.4.14/CHANGELOG.md> |
-| 5.3 | 2024-02-16 | Yes | 2027-02-14 | 2028-02-14 | 5.3.55 | 2026-12-11 | <https://github.com/contao/contao/blob/5.3.55/CHANGELOG.md> |
+| 5.3 | 2024-02-16 | Yes | 2027-02-14 | 2028-02-14 | 5.3.56 | 2026-12-15 | <https://github.com/contao/contao/blob/5.3.56/CHANGELOG.md> |
 | 5.2 | 2023-08-15 |  | 2024-02-14 | 2024-02-14 | 5.2.10 | 2024-02-16 | <https://github.com/contao/contao/blob/5.2.10/CHANGELOG.md> |
 | 5.1 | 2023-02-16 |  | 2023-08-14 | 2023-08-14 | 5.1.11 | 2023-08-01 | <https://github.com/contao/contao/blob/5.1.11/CHANGELOG.md> |
 | 5.0 | 2022-08-18 |  | 2023-02-14 | 2023-02-14 | 5.0.10 | 2023-02-16 | <https://github.com/contao/contao/blob/5.0.10/CHANGELOG.md> |

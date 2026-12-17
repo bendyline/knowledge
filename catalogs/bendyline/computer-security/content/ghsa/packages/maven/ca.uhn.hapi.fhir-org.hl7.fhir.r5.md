@@ -21,8 +21,8 @@ Security advisories reviewed by GitHub for the Maven package ca.uhn.hapi.fhir\:o
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-gq9c-wmrm-5hvr](../../2026/09/GHSA-gq9c-wmrm-5hvr.md) (CVE-2026-81876) | HIGH | HAPI FHIR: SHCParser DEFLATE infinite loop causes denial of service | introduced 0, fixed 6.9.12 | 6.9.12 | 2026-09-17 |
-| [GHSA-3w98-rrpr-fprr](../../2026/09/GHSA-3w98-rrpr-fprr.md) (CVE-2026-81875) | HIGH | HAPI FHIR: SHCParser unbounded DEFLATE decompression causes denial of service | introduced 0, fixed 6.9.12 | 6.9.12 | 2026-09-17 |
+| [GHSA-gq9c-wmrm-5hvr](https://github.com/advisories/GHSA-gq9c-wmrm-5hvr) (CVE-2026-81876) | HIGH | HAPI FHIR: SHCParser DEFLATE infinite loop causes denial of service | introduced 0, fixed 6.9.12 | 6.9.12 | 2026-09-17 |
+| [GHSA-3w98-rrpr-fprr](https://github.com/advisories/GHSA-3w98-rrpr-fprr) (CVE-2026-81875) | HIGH | HAPI FHIR: SHCParser unbounded DEFLATE decompression causes denial of service | introduced 0, fixed 6.9.12 | 6.9.12 | 2026-09-17 |
 | [GHSA-7cmj-v6x8-frvv](https://github.com/advisories/GHSA-7cmj-v6x8-frvv) (CVE-2026-49485) | HIGH | org.hl7.fhir.core: ReDoS via FHIRPath matches()/replaceMatches() in FHIR Validator HTTP Endpoint | introduced 6.9.5, fixed 6.9.9 | 6.9.9 | 2026-07-09 |
 | [GHSA-7cmj-v6x8-frvv](https://github.com/advisories/GHSA-7cmj-v6x8-frvv) (CVE-2026-49485) | HIGH | org.hl7.fhir.core: ReDoS via FHIRPath matches()/replaceMatches() in FHIR Validator HTTP Endpoint | introduced 0, fixed 6.9.4.2 | 6.9.4.2 | 2026-07-09 |
 | [GHSA-3653-68v6-rq57](https://github.com/advisories/GHSA-3653-68v6-rq57) (CVE-2026-45367) | HIGH | HAPI FHIR: ReDoS via FHIRPath matches()/replaceMatches() in FHIR Validator HTTP Endpoint | introduced 0, fixed 6.9.7 | 6.9.7 | 2026-05-18 |

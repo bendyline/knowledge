@@ -53,13 +53,13 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26.4 | 2026-10-26 |  | 2027-10-26 | 2028-04-26 | 26.4.0 | 2026-10-26 | <https://docs.cockroachlabs.com/docs/releases/v26.4> |
 | 26.3 | 2026-08-19 |  | 2027-02-19 | 2027-02-19 | 26.3.0 | 2026-08-24 | <https://docs.cockroachlabs.com/docs/releases/v26.3> |
-| 26.2 | 2026-04-27 | 2026-09-23 | 2027-09-23 | 2028-09-23 | 26.2.13 | 2026-12-02 | <https://docs.cockroachlabs.com/docs/releases/v26.2> |
+| 26.2 | 2026-04-27 | 2026-09-23 | 2027-09-23 | 2028-09-23 | 26.2.15 | 2026-12-10 | <https://docs.cockroachlabs.com/docs/releases/v26.2> |
 | 26.1 | 2026-02-02 |  | 2026-08-02 | 2026-08-02 | 26.1.8 | 2026-07-17 | <https://docs.cockroachlabs.com/docs/releases/v26.1> |
-| 25.4 | 2025-11-03 | 2026-05-03 | 2027-05-03 | 2028-05-03 | 25.4.22 | 2026-12-02 | <https://docs.cockroachlabs.com/docs/releases/v25.4> |
+| 25.4 | 2025-11-03 | 2026-05-03 | 2027-05-03 | 2028-05-03 | 25.4.24 | 2026-12-15 | <https://docs.cockroachlabs.com/docs/releases/v25.4> |
 | 25.3 | 2025-08-04 |  | 2026-02-04 | 2026-02-04 | 25.3.7 | 2026-01-07 | <https://docs.cockroachlabs.com/docs/releases/v25.3> |
-| 25.2 | 2025-05-09 | 2025-12-17 | 2026-12-17 | 2027-12-17 | 25.2.30 | 2026-12-01 | <https://docs.cockroachlabs.com/docs/releases/v25.2> |
+| 25.2 | 2025-05-09 | 2025-12-17 | 2026-12-17 | 2027-12-17 | 25.2.32 | 2026-12-15 | <https://docs.cockroachlabs.com/docs/releases/v25.2> |
 | 25.1 | 2025-02-18 |  | 2025-08-18 | 2025-08-18 | 25.1.10 | 2025-07-31 | <https://docs.cockroachlabs.com/docs/releases/v25.1> |
-| 24.3 | 2024-11-18 | 2025-05-05 | 2026-05-05 | 2027-05-05 | 24.3.38 | 2026-12-02 | <https://docs.cockroachlabs.com/docs/releases/v24.3> |
+| 24.3 | 2024-11-18 | 2025-05-05 | 2026-05-05 | 2027-05-05 | 24.3.39 | 2026-12-11 | <https://docs.cockroachlabs.com/docs/releases/v24.3> |
 | 24.2 | 2024-08-12 |  | 2025-02-12 | 2025-02-12 | 24.2.10 | 2025-01-31 | <https://docs.cockroachlabs.com/docs/releases/v24.2> |
 | 24.1 | 2024-05-20 | 2024-10-21 | 2025-10-21 | 2026-10-21 | 24.1.35 | 2026-12-01 | <https://docs.cockroachlabs.com/docs/releases/v24.1> |
 | 23.2 | 2024-02-05 | 2024-07-08 | 2025-07-08 | 2026-07-08 | 23.2.31 | 2026-06-24 | <https://docs.cockroachlabs.com/docs/releases/v23.2> |

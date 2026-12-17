@@ -24,7 +24,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 5 | 2024-10-19 | No | No | 5.60.2 | 2026-12-04 | <https://github.com/sveltejs/svelte/releases/tag/svelte%405.60.2> |
+| 5 | 2024-10-19 | No | No | 5.61.1 | 2026-12-15 | <https://github.com/sveltejs/svelte/releases/tag/svelte%405.61.1> |
 | 4 | 2023-06-22 | 2024-10-19 | 2024-10-19 | 4.2.20 | 2025-05-20 | <https://github.com/sveltejs/svelte/releases/tag/svelte%404.2.20> |
 | 3 | 2019-04-21 | 2023-06-22 | 2023-06-22 | 3.59.2 | 2023-06-20 | <https://github.com/sveltejs/svelte/releases/tag/v3.59.2> |
 | 2 | 2018-04-19 | 2019-04-21 | 2019-04-21 | 2.16.1 | 2019-02-08 | <https://github.com/sveltejs/svelte/releases/tag/v2.16.1> |
