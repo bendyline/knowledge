@@ -1,0 +1,3 @@
+name: "CodeQL security query help"
+description: "How common vulnerability patterns look in each language and how to fix them, from GitHub CodeQL, tagged with CWE IDs."
+order: 5

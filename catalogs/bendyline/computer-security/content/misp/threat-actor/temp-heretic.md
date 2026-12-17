@@ -1,0 +1,25 @@
+---
+id: "misp-8dfac62e-395e-4e47-b6b6-8ab817ac25c1"
+title: "TEMP_Heretic"
+aliases:
+  - "TEMP_Heretic"
+misp:
+  cluster: "threat-actor"
+  uuid: "8dfac62e-395e-4e47-b6b6-8ab817ac25c1"
+  country: "CN"
+---
+
+# TEMP_Heretic
+
+TEMP_Heretic is a threat actor that has been observed engaging in targeted spear-phishing campaigns. They exploit vulnerabilities in email platforms, such as Zimbra, to exfiltrate emails from government, military, and media organizations. They use multiple outlook.com email addresses and manually craft content for each email before sending it.
+
+| Field | Value |
+| --- | --- |
+| Country | CN |
+| UUID | 8dfac62e-395e-4e47-b6b6-8ab817ac25c1 |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://www.welivesecurity.com/en/eset-research/mass-spreading-campaign-targeting-zimbra-users/>
+- <https://www.volexity.com/blog/2022/02/03/operation-emailthief-active-exploitation-of-zero-day-xss-vulnerability-in-zimbra/>

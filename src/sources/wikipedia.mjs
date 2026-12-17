@@ -55,6 +55,15 @@ export function articleHtml(html, { currentEvents = false, origin } = {}) {
   return { html: stringifyHtmlNodes(output), links: [...links].sort() };
 }
 
+// True when a daily current-events page exists and its news section has text.
+async function dailyPageHasNews(client, title) {
+  const { aliases, pages } = await client.resolveTitles([title]);
+  const page = pages.get(aliases.get(title));
+  if (!page) return false;
+  const { html } = articleHtml(await client.render({ ...page, revision: page.revisions[0] }), { currentEvents: true, origin: client.origin });
+  return html.replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/&(?:nbsp|#160);/g, ' ').trim() !== '';
+}
+
 export async function wikipediaSnapshot(catalog, { query, now = new Date(), progress = (text) => console.error(text) } = {}) {
   const { manifest: m, root } = catalog;
   const source = m.source;
@@ -63,14 +72,22 @@ export async function wikipediaSnapshot(catalog, { query, now = new Date(), prog
   const { origin } = client;
   const legal = automaticLicensing(m) ? wikipediaLegal(m, (await client.ask({ action: 'query', meta: 'siteinfo', siprop: 'rightsinfo' })).query.rightsinfo) : [];
   await client.prepare();
-  const days = currentEventsSeeds(source.currentEvents, now);
-  const seeds = [...days, ...(source.seeds ?? []).map((title) => ({ title }))];
-  const pages = new Map(); const aliases = new Map(); const discovered = new Map(); const skipped = new Set();
-  const stage = resolve(root, '.work/wikipedia/staging', m.id);
   let total = 0; let lastProgress = 0;
   const report = (message, force = false) => {
     if (force || Date.now() - lastProgress > 15000) { progress(`[Wikipedia] ${message}`); lastProgress = Date.now(); }
   };
+  let days = currentEventsSeeds(source.currentEvents, now);
+  // A rolling window ends today, and the nightly sync often runs before editors
+  // have added today's first item. End such a window yesterday instead, keeping
+  // its length; an empty page on any other day still fails the snapshot.
+  if (days.length && (source.currentEvents.endDate ?? 'today') === 'today' && !await dailyPageHasNews(client, days.at(-1).title)) {
+    const yesterday = new Date(Date.parse(`${days.at(-1).date}T00:00:00Z`) - 86400000).toISOString().slice(0, 10);
+    report(`${days.at(-1).title} has no news yet; the window ends ${yesterday}`, true);
+    days = currentEventsSeeds({ ...source.currentEvents, endDate: yesterday });
+  }
+  const seeds = [...days, ...(source.seeds ?? []).map((title) => ({ title }))];
+  const pages = new Map(); const aliases = new Map(); const discovered = new Map(); const skipped = new Set();
+  const stage = resolve(root, '.work/wikipedia/staging', m.id);
   const add = (page, depth, date, parents = []) => {
     if (!pages.has(page.pageid)) {
       if (pages.size >= source.maxPages) throw new Error(`Wikipedia traversal exceeds maxPages=${source.maxPages}. No partial snapshot will be applied.`);

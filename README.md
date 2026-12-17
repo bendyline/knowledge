@@ -193,6 +193,27 @@ npm run build -- --catalog bendyline/how-to-books --version 2026.10.1
 See [the Gutenberg catalog](docs/gutenberg.md) for selection, rights evidence,
 conversion, and the guide format.
 
+## Computer security
+
+`bendyline/computer-security` assembles current security knowledge from open
+public data for people and agents defending codebases. Its `security` source
+combines eleven feeds, each in its own folder with its own license and
+provenance: CISA KEV and Vulnrichment; every GitHub-reviewed advisory indexed by
+package; recently reported malicious packages; CodeQL query help in ten
+languages; the OWASP Cheat Sheets, OWASP Top 10 for LLM Applications, and
+OpenSSF guides; MITRE CWE; MISP threat actors; and endoflife.date lifecycles.
+Package pages are titled by package name, so a keyword lookup for a library
+lands on its security history. JSON and YAML records are rendered without
+dropping values, and XML is rendered element by element. The catalog is stored
+in Git and refreshed by the nightly sync. See [the computer security
+catalog](docs/computer-security.md) for how agents find things, rendering, and
+adding feeds.
+
+```sh
+GH_TOKEN=... npm run sync -- --catalog bendyline/computer-security --apply
+npm run build -- --catalog bendyline/computer-security --version 2026.12.5
+```
+
 ## Azure AI Search example
 
 The [Microsoft technology preservation catalogs](docs/microsoft-technology.md)

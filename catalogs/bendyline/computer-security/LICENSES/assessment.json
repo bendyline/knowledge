@@ -1,0 +1,239 @@
+{
+  "policy": "standard-open-v1",
+  "approved": true,
+  "evidence": [
+    {
+      "license": "kev",
+      "feed": "kev",
+      "source": {
+        "repository": "cisagov/kev-data",
+        "path": "LICENSE",
+        "sha256": "8dfcf2d0cba33bede386eb470daf2ac08caf6540fc2516baab10dd546f90938a"
+      },
+      "declaration": {
+        "statement": "The KEV database is distributed under the Creative Commons 0 1.0 License. You may use this data in any legal manner but note that information provided at any 3rd party links included in the KEV database are bound by the policies and licenses of those 3rd party websites. Use of the information does not authorize you to use the CISA Logo or DHS Seal, nor should such use be interpreted as an endorsement by CISA or DHS.",
+        "statementSha256": "96e6dd62e6afd99dba6ff4cfbe5f1ee65b1aa1f7d88c90957637f01997f3abd0",
+        "legalCode": "recognized in the upstream file",
+        "assessment": "CISA prefaces the unmodified CC0 1.0 legal code with a statement that adds no restriction on the data itself. Third-party pages linked from the data keep their own terms and are linked, not copied. The logo, seal, and endorsement sentence matches CC0 section 4(a), which waives no trademark rights; the catalog uses neither mark and states that CISA and DHS do not endorse it."
+      },
+      "spdx": "CC0-1.0",
+      "sha256": "6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03",
+      "reference": "https://raw.githubusercontent.com/spdx/license-list-data/31ba1a50e5397e00a304dbadc76531740e89ee48/json/details/CC0-1.0.json",
+      "obligations": []
+    },
+    {
+      "license": "vulnrichment",
+      "feed": "vulnrichment",
+      "source": {
+        "repository": "cisagov/vulnrichment",
+        "path": "LICENSE",
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "declaration": {
+        "statementSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "legalCode": "recognized in the upstream file",
+        "assessment": "The upstream file is the unmodified CC0-1.0 license text."
+      },
+      "spdx": "CC0-1.0",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "reference": "https://raw.githubusercontent.com/spdx/license-list-data/31ba1a50e5397e00a304dbadc76531740e89ee48/json/details/CC0-1.0.json",
+      "obligations": []
+    },
+    {
+      "license": "ghsa",
+      "feed": "ghsa",
+      "source": {
+        "repository": "github/advisory-database",
+        "path": "LICENSE.md",
+        "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+      },
+      "declaration": {
+        "statementSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "legalCode": "recognized in the upstream file",
+        "assessment": "The upstream file is the unmodified CC-BY-4.0 license text."
+      },
+      "spdx": "CC-BY-4.0",
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+      "reference": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+      "obligations": [
+        "retain-license-and-notices",
+        "attribute-source",
+        "mark-modifications"
+      ]
+    },
+    {
+      "license": "malicious",
+      "feed": "malicious",
+      "source": {
+        "repository": "ossf/malicious-packages",
+        "path": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "declaration": {
+        "statementSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "legalCode": "recognized in the upstream file",
+        "assessment": "The upstream file is the unmodified Apache-2.0 license text."
+      },
+      "spdx": "Apache-2.0",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "reference": "https://raw.githubusercontent.com/spdx/license-list-data/31ba1a50e5397e00a304dbadc76531740e89ee48/json/details/Apache-2.0.json",
+      "obligations": [
+        "retain-license-and-notices",
+        "attribute-source",
+        "mark-modifications"
+      ]
+    },
+    {
+      "license": "codeql",
+      "feed": "codeql",
+      "source": {
+        "repository": "github/codeql",
+        "path": "LICENSE",
+        "sha256": "66056d06b874e3eb6a22f5fff297e1676a23dc43e8c8b81279c1ef33a6a270df"
+      },
+      "declaration": {
+        "statementSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "legalCode": "recognized in the upstream file",
+        "assessment": "The upstream file is the unmodified MIT license text."
+      },
+      "spdx": "MIT",
+      "sha256": "66056d06b874e3eb6a22f5fff297e1676a23dc43e8c8b81279c1ef33a6a270df",
+      "reference": "https://raw.githubusercontent.com/spdx/license-list-data/31ba1a50e5397e00a304dbadc76531740e89ee48/json/details/MIT.json",
+      "obligations": [
+        "retain-license-and-notices",
+        "attribute-source",
+        "mark-modifications"
+      ]
+    },
+    {
+      "license": "cwe",
+      "feed": "cwe",
+      "source": {
+        "repository": "CWE-CAPEC/CWE-Content-Development-Repository",
+        "path": "LICENSE",
+        "sha256": "caba224661de6120cd24121f08b2df622a01328762d220b3cdc715655973448c"
+      },
+      "declaration": {
+        "statementSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "legalCode": "recognized in the upstream file",
+        "assessment": "The upstream file is the unmodified LicenseRef-MITRE-CWE-Terms-of-Use license text."
+      },
+      "spdx": "LicenseRef-MITRE-CWE-Terms-of-Use",
+      "sha256": "caba224661de6120cd24121f08b2df622a01328762d220b3cdc715655973448c",
+      "reference": "https://raw.githubusercontent.com/CWE-CAPEC/CWE-Content-Development-Repository/12e57bf0e551d1d31868d425f893c15c8ec116fc/LICENSE",
+      "obligations": [
+        "retain-license-and-notices",
+        "attribute-source",
+        "mark-modifications"
+      ]
+    },
+    {
+      "license": "owasp-cheat-sheets",
+      "feed": "owasp-cheat-sheets",
+      "source": {
+        "repository": "OWASP/CheatSheetSeries",
+        "path": "LICENSE.md",
+        "sha256": "2b47ecdd5078e948395bc5980226933854228ff688f10d1dd059208be4956084"
+      },
+      "declaration": {
+        "statementSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "legalCode": "recognized in the upstream file",
+        "assessment": "The upstream file is the unmodified CC-BY-SA-4.0 license text."
+      },
+      "spdx": "CC-BY-SA-4.0",
+      "sha256": "2b47ecdd5078e948395bc5980226933854228ff688f10d1dd059208be4956084",
+      "reference": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/4d7a5dbd3868a5b3155194461b2a421e5ce69d1f/LICENSE.md",
+      "obligations": [
+        "retain-license-and-notices",
+        "attribute-source",
+        "mark-modifications",
+        "same-license-for-adaptations"
+      ]
+    },
+    {
+      "license": "owasp-llm-top-10",
+      "feed": "owasp-llm-top-10",
+      "source": {
+        "repository": "OWASP/www-project-top-10-for-large-language-model-applications",
+        "path": "LICENSE.md",
+        "sha256": "f9d5222c36c096ec0222ba65bbdde11891d47e20a3721e7f152d70c184fc3ba0"
+      },
+      "declaration": {
+        "statementSha256": "f9d5222c36c096ec0222ba65bbdde11891d47e20a3721e7f152d70c184fc3ba0",
+        "legalCode": "declared by name; standard text supplied",
+        "assessment": "The upstream LICENSE.md states that the work is licensed under CC BY-SA 4.0 and summarizes its terms with a link to the legal code; it adds no restrictions. The complete file is pinned by hash and kept; the standard CC BY-SA 4.0 text is supplied from the policy references."
+      },
+      "spdx": "CC-BY-SA-4.0",
+      "sha256": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+      "reference": "https://raw.githubusercontent.com/spdx/license-list-data/31ba1a50e5397e00a304dbadc76531740e89ee48/json/details/CC-BY-SA-4.0.json",
+      "obligations": [
+        "retain-license-and-notices",
+        "attribute-source",
+        "mark-modifications",
+        "same-license-for-adaptations"
+      ]
+    },
+    {
+      "license": "openssf-guides",
+      "feed": "openssf-guides",
+      "source": {
+        "repository": "ossf/wg-best-practices-os-developers",
+        "path": "LICENSES/CC-BY-4.0.txt",
+        "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "declaration": {
+        "statementSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "legalCode": "recognized in the upstream file",
+        "assessment": "The upstream file is the unmodified CC-BY-4.0 license text."
+      },
+      "spdx": "CC-BY-4.0",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+      "obligations": [
+        "retain-license-and-notices",
+        "attribute-source",
+        "mark-modifications"
+      ]
+    },
+    {
+      "license": "misp",
+      "feed": "misp",
+      "source": {
+        "repository": "MISP/misp-galaxy",
+        "path": "LICENSE.md",
+        "sha256": "0be58f55c1ba6b79f86e82401aa00f7394ddd75f846342149013edcf9a3f69fa"
+      },
+      "declaration": {
+        "statementSha256": "0be58f55c1ba6b79f86e82401aa00f7394ddd75f846342149013edcf9a3f69fa",
+        "legalCode": "declared by name; standard text supplied",
+        "assessment": "MISP dual-licenses the galaxy JSON files under CC0 1.0 Universal (named and linked) or the BSD 2-Clause license (full text). The catalog uses the CC0 option. The complete upstream file is pinned by hash and kept; the standard CC0 text is supplied from the policy references."
+      },
+      "spdx": "CC0-1.0",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "reference": "https://raw.githubusercontent.com/spdx/license-list-data/31ba1a50e5397e00a304dbadc76531740e89ee48/json/details/CC0-1.0.json",
+      "obligations": []
+    },
+    {
+      "license": "eol",
+      "feed": "eol",
+      "source": {
+        "repository": "endoflife-date/endoflife.date",
+        "path": "LICENSE",
+        "sha256": "c5872e49d74084853ebdf61b82f4ee820570f0545c1ff296c5c838eacac923d0"
+      },
+      "declaration": {
+        "statementSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "legalCode": "recognized in the upstream file",
+        "assessment": "The upstream file is the unmodified MIT license text."
+      },
+      "spdx": "MIT",
+      "sha256": "c5872e49d74084853ebdf61b82f4ee820570f0545c1ff296c5c838eacac923d0",
+      "reference": "https://raw.githubusercontent.com/spdx/license-list-data/31ba1a50e5397e00a304dbadc76531740e89ee48/json/details/MIT.json",
+      "obligations": [
+        "retain-license-and-notices",
+        "attribute-source",
+        "mark-modifications"
+      ]
+    }
+  ]
+}

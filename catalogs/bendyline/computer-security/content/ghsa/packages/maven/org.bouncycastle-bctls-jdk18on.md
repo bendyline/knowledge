@@ -1,0 +1,26 @@
+---
+id: "ghsa-package-maven-org.bouncycastle-bctls-jdk18on"
+title: "org.bouncycastle:bctls-jdk18on"
+aliases:
+  - "Maven/org.bouncycastle:bctls-jdk18on"
+  - "org.bouncycastle:bctls-jdk18on (Maven)"
+  - "pkg:maven/org.bouncycastle/bctls-jdk18on"
+  - "bctls-jdk18on"
+ghsaPackage:
+  ecosystem: "Maven"
+  name: "org.bouncycastle:bctls-jdk18on"
+  advisories: 4
+  moderate: 4
+  latest: "2025-08-12"
+---
+
+# org.bouncycastle\:bctls-jdk18on
+
+Security advisories reviewed by GitHub for the Maven package org.bouncycastle\:bctls-jdk18on: 4 advisories (4 moderate), most recently published 2025-08-12. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.bouncycastle%3Abctls-jdk18on>.
+
+| Advisory | Severity | Summary | Affected versions | Fixed in | Published |
+| --- | --- | --- | --- | --- | --- |
+| [GHSA-67mf-3cr5-8w23](https://github.com/advisories/GHSA-67mf-3cr5-8w23) (CVE-2025-8885) | MODERATE | Bouncy Castle for Java on All (API modules) allows Excessive Allocation | introduced 1.0, fixed 1.78 | 1.78 | 2025-08-12 |
+| [GHSA-8xfc-gm6g-vgpv](https://github.com/advisories/GHSA-8xfc-gm6g-vgpv) (CVE-2024-29857) | MODERATE | Bouncy Castle certificate parsing issues cause high CPU usage during parameter evaluation. | introduced 0, fixed 1.78 | 1.78 | 2024-05-14 |
+| [GHSA-m44j-cfrm-g8qc](https://github.com/advisories/GHSA-m44j-cfrm-g8qc) (CVE-2024-30172) | MODERATE | Bouncy Castle crafted signature and public key can be used to trigger an infinite loop | introduced 1.73, fixed 1.78 | 1.78 | 2024-05-14 |
+| [GHSA-v435-xc8x-wvr9](https://github.com/advisories/GHSA-v435-xc8x-wvr9) (CVE-2024-30171) | MODERATE | Bouncy Castle affected by timing side-channel for RSA key exchange ("The Marvin Attack") | introduced 0, fixed 1.78 | 1.78 | 2024-05-14 |

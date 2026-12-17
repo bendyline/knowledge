@@ -1,0 +1,29 @@
+---
+id: "misp-d7f0d2a8-9329-11e9-851e-dbfc1c517e4e"
+title: "Hacking Team"
+aliases:
+  - "Hacking Team"
+misp:
+  cluster: "threat-actor"
+  uuid: "d7f0d2a8-9329-11e9-851e-dbfc1c517e4e"
+---
+
+# Hacking Team
+
+The many 0-days that had been collected by Hacking Team and which became publicly available during the breach of their organization in 2015, have been used by several APT groups since.\
+Since being founded in 2003, the Italian spyware vendor Hacking Team gained notoriety for selling surveillance tools to governments and their agencies across the world.\
+The capabilities of its flagship product, the Remote Control System (RCS), include extracting files from a targeted device, intercepting emails and instant messaging, as well as remotely activating a device’s webcam and microphone. The company has been criticized for selling these capabilities to authoritarian governments – an allegation it has consistently denied.\
+When the tables turned in July 2015, with Hacking Team itself suffering a damaging hack, the reported use of RCS by oppressive regimes was confirmed. With 400GB of internal data – including the once-secret list of customers, internal communications, and spyware source code – leaked online, Hacking Team was forced to request its customers to suspend all use of RCS, and was left facing an uncertain future.\
+Following the hack, the security community has been keeping a close eye on the company’s efforts to get back on its feet. The first reports suggesting Hacking Team’s resumed operations came six months later – a new sample of Hacking Team’s Mac spyware was apparently in the wild. A year after the breach, an investment by a company named Tablem Limited brought changes to Hacking Team’s shareholder structure, with Tablem Limited taking 20% of Hacking Team’s shareholding. Tablem Limited is officially based in Cyprus; however, recent news suggests it has ties to Saudi Arabia.
+
+| Field | Value |
+| --- | --- |
+| Name attributed by | Hacking Team:3a43aca5-6366-4168-b182-a8afec4550b5 |
+| UUID | d7f0d2a8-9329-11e9-851e-dbfc1c517e4e |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://www.welivesecurity.com/2018/03/09/new-traces-hacking-team-wild/>
+- <https://en.wikipedia.org/wiki/Hacking_Team>
+- <https://www.vice.com/en_us/article/gvye3m/spy-tech-company-hacking-team-gets-hacked>

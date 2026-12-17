@@ -1,0 +1,47 @@
+---
+id: "misp-c01aadc6-1087-4e8e-8d5c-a27eba409fe3"
+title: "FIN11"
+aliases:
+  - "FIN11"
+  - "TEMP.Warlock"
+  - "UNC902"
+  - "RAZOR COMET"
+misp:
+  cluster: "threat-actor"
+  uuid: "c01aadc6-1087-4e8e-8d5c-a27eba409fe3"
+---
+
+# FIN11
+
+FIN11 is a well-established financial crime group that has recently focused its operations on ransomware and extortion. The group has been active since 2017 and has been tracked under UNC902 and later on as TEMP.Warlok. In some ways, FIN11 is reminiscent of APT1; they are notable not for their sophistication, but for their sheer volume of activity.(FireEye) Mandiant has also responded to numerous FIN11 intrusions, but we’ve only observed the group successfully monetize access in few instances. This could suggest that the actors cast a wide net during their phishing operations, then choose which victims to further exploit based on characteristics such as sector, geolocation or perceived security posture. Recently, FIN11 has deployed CLOP ransomware and threatened to publish exfiltrated data to pressure victims into paying ransom demands. The group’s shifting monetization methods—from point-of-sale (POS) malware in 2018, to ransomware in 2019, and hybrid extortion in 2020—is part of a larger trend in which criminal actors have increasingly focused on post-compromise ransomware deployment and data theft extortion. Notably, FIN11 includes a subset of the activity security researchers call TA505, Graceful Spider, Gold Evergreen, but we do not attribute TA505’s early operations to FIN11 and caution against using the names interchangeably. Attribution of both historic TA505 activity and more recent FIN11 activity is complicated by the actors’ use of criminal service providers. Like most financially motivated actors, FIN11 doesn’t operate in a vacuum. We believe that the group has used services that provide anonymous domain registration, bulletproof hosting, code signing certificates, and private or semi-private malware. Outsourcing work to these criminal service providers likely enables FIN11 to increase the scale and sophistication of their operations.
+
+| Field | Value |
+| --- | --- |
+| origin\:FIN11 | Mandiant |
+| origin\:TEMP.Warlock | FireEye |
+| origin\:UNC902 | Mandiant |
+| UUID | c01aadc6-1087-4e8e-8d5c-a27eba409fe3 |
+| Galaxy cluster | threat-actor |
+
+## Also known as
+
+- TEMP.Warlock
+- UNC902
+- RAZOR COMET
+
+## Name attributed by
+
+- `FIN11:da5cdcd1-7b15-4371-b7eb-ca32916d2052`
+- `UNC902:da5cdcd1-7b15-4371-b7eb-ca32916d2052`
+- RAZOR COMET:598308b3-5475-48c6-9a2c-676fe1d2c6fb
+
+## Related
+
+- similar: b27dcdee-14b1-5842-86b3-32eacec94584 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+
+## References
+
+- <https://www.fireeye.com/blog/threat-research/2019/10/shikata-ga-nai-encoder-still-going-strong.html>
+- <https://www.fireeye.com/blog/threat-research/2020/10/fin11-email-campaigns-precursor-for-ransomware-data-theft.html>
+- <https://www.brighttalk.com/webcast/7451/447347>
+- <https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/>

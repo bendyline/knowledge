@@ -1,0 +1,28 @@
+---
+id: "misp-1bfd16ae-fd98-4a96-9397-d1651548bda2"
+title: "Pickaxe"
+aliases:
+  - "Pickaxe"
+  - "Prying Libra"
+misp:
+  cluster: "threat-actor"
+  uuid: "1bfd16ae-fd98-4a96-9397-d1651548bda2"
+---
+
+# Pickaxe
+
+Prying Libra, also known as Pickaxe, is a threat actor active since at least August 2017, and continues to remain active to this day. The adversary's goal is to install and maintain a popular cryptocurrency miner on the victim's machine. The miner in question is an open-source tool named XMRig that generates the Monero cryptocurrency. Malware is delivered via downloads through the popular Adfly advertisement platform. Users are often mislead into clicking on a malicious advertisement that results in the payload being delivered to the victim. Once installed, the malware leverages VBS scripts and redirection services, such as bitly, to ultimately download and execute XMRig. Over 15 million confirmed victims have been discovered to be infected in recent campaigns, with actual numbers likely to be between 30-45 million victims. The victims are found across the globe, with high concentrations in Thailand, Vietnam, Egypt, Indonesia, and Turkey.
+
+| Field | Value |
+| --- | --- |
+| Name attributed by | Prying Libra\:e9491d3b-2174-47d6-8a15-ecec552d16ae |
+| UUID | 1bfd16ae-fd98-4a96-9397-d1651548bda2 |
+| Galaxy cluster | threat-actor |
+
+## Also known as
+
+- Prying Libra
+
+## References
+
+- <https://unit42.paloaltonetworks.com/atoms/pryinglibra/>

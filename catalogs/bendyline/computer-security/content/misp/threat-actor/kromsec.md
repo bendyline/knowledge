@@ -1,0 +1,23 @@
+---
+id: "misp-f4b81cb7-0492-414f-8bf4-cc806cbff1a9"
+title: "KromSec"
+aliases:
+  - "KromSec"
+misp:
+  cluster: "threat-actor"
+  uuid: "f4b81cb7-0492-414f-8bf4-cc806cbff1a9"
+---
+
+# KromSec
+
+KromSec is a hacktivist group that claims to be composed of hackers, activists, writers, and journalists. The group has been involved in a number of high-profile cyberattacks, including a cyber offensive against Iran in September 2022 and the sale of the database of the Iran Ministry of Industries and Mines on a hacker forum in November 2023. KromSec's attacks have been met with mixed reactions, but the group has quickly made a name for itself as a significant threat to governments and organizations around the world.
+
+| Field | Value |
+| --- | --- |
+| UUID | f4b81cb7-0492-414f-8bf4-cc806cbff1a9 |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://thecyberexpress.com/kromsec-sells-iran-ministry-database-dark-web/>
+- <https://cybershafarat.com/2022/11/17/kromsec-outs-anonopsse-as-iranian-regime-makes-statement/>

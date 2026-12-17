@@ -1,0 +1,22 @@
+---
+id: "ghsa-package-npm-bsv-wallet-toolbox"
+title: "@bsv/wallet-toolbox"
+aliases:
+  - "npm/@bsv/wallet-toolbox"
+  - "@bsv/wallet-toolbox (npm)"
+  - "pkg:npm/@bsv/wallet-toolbox"
+ghsaPackage:
+  ecosystem: "npm"
+  name: "@bsv/wallet-toolbox"
+  advisories: 1
+  high: 1
+  latest: "2026-09-24"
+---
+
+# @bsv/wallet-toolbox
+
+Security advisories reviewed by GitHub for the npm package @bsv/wallet-toolbox: 1 advisory (1 high), most recently published 2026-09-24. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=%40bsv%2Fwallet-toolbox>.
+
+| Advisory | Severity | Summary | Affected versions | Fixed in | Published |
+| --- | --- | --- | --- | --- | --- |
+| [GHSA-36f9-7rg5-cpf8](../../2026/09/GHSA-36f9-7rg5-cpf8.md) (CVE-2026-56744) | HIGH | \`@bsv/wallet-toolbox\` / \`-client\` / \`-mobile\` don't verify storage-supplied recipient output scripts against caller-requested outputs in createAction | introduced 1.1.47, fixed 2.4.0 | 2.4.0 | 2026-09-24 |

@@ -1,8 +1,8 @@
 # Source and transformation policy
 
 Public GitHub repositories, explicitly configured Wikipedia editions, pinned
-Caselaw Access Project volume ZIPs, and Project Gutenberg bookshelves read from a
-mirror are supported. No login sessions, private repository files, cookies, or
+Caselaw Access Project volume ZIPs, Project Gutenberg bookshelves read from a
+mirror, and structured security feeds from named public repositories are supported. No login sessions, private repository files, cookies, or
 secrets are copied into catalogs. Ingested files are data; their scripts, workflow
 files, and build plugins are never executed.
 
@@ -83,3 +83,16 @@ cache. Rights come from each edition's `dc.rights` statement. PG's license,
 trademark text, and references to Project Gutenberg are removed before
 acceptance, and a section that still mentions them fails. See
 [the Gutenberg catalog](gutenberg.md).
+
+Security feeds read files from one commit of a fixed public repository per feed
+(the CWE catalog is downloaded from cwe.mitre.org after checking its robots.txt,
+with its terms read from MITRE's GitHub repository; malicious-package records
+come from the commit-pinned repository archive, whose npm folder is too large
+to list),
+list them with the Git trees API, and check every download against its Git blob
+hash; unchanged blobs are reused from a content-addressed cache. Records are
+rendered by versioned templates. Literal text is escaped and parsed back to prove
+no Markdown, HTML, or Squisq syntax was introduced, and every value of every JSON
+or YAML record must be written (or declared equivalent to written text) or the
+sync fails. KEV's fixed schema is validated strictly instead. See
+[the computer security catalog](computer-security.md).

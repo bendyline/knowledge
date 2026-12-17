@@ -41,6 +41,18 @@ stores source hashes, reference URLs, and required attribution, modification
 notices, and share-alike obligations. Adaptations retain the source license.
 No human sign-off is required for these recognized cases.
 
+Exact renderings of these licenses that differ only in formatting (for example
+Markdown versions of the Creative Commons legal code) are accepted only when
+recorded in `policy/license-references.json` with a `review` note explaining
+the differences. Free licenses whose only conditions are notices and
+attribution can be added the same way under a `LicenseRef-` identifier: the
+exact terms text is pinned with its review, a changed text stops
+synchronization, and the catalog ships the terms and the required notices with
+every copy. The CWE Terms of Use are accepted on this basis
+(`LicenseRef-MITRE-CWE-Terms-of-Use`): MITRE grants a royalty-free license to
+use CWE for any research, development, or commercial purpose, provided copies
+reproduce MITRE's copyright designation and the license.
+
 NC and ND Creative Commons variants are not unrestricted free licenses and are
 not automatically approved for this editable, publicly redistributable collection.
 Other licenses can be added with their matching rules and obligation handling.
@@ -83,6 +95,17 @@ States, and the catalog NOTICE says so. PG's license and trademark text and
 every reference to Project Gutenberg are removed from book text, as PG's
 license requires for unrestricted use. Original guides in the same catalog
 carry their own recognized license (CC BY-SA 4.0) under a separate path rule.
+
+Security feeds each map to one license record and one content folder. A feed's
+upstream license file must contain a recognized standard license. Any statement
+before the legal code, such as CISA's KEV note on third-party links and its
+logo and endorsement, is pinned by SHA-256 with a recorded assessment in
+`src/security-policy.mjs`. A file that declares a standard license by name
+without its text, such as MISP galaxy's CC0-or-BSD dual license, is pinned whole
+and the standard text is supplied, as for CAP's terms page. A changed statement
+or license text stops the sync.
+The upstream file, standard text, feed checksums (`LICENSES/security-sources.json`),
+and assessment are regenerated during validation and must match the sync lock.
 
 If a release needs withdrawal, stop syncing that source, yank its version through
 a reviewed Gilde PR, and follow the host's removal process where required.

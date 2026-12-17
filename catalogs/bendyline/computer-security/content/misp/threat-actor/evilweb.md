@@ -1,0 +1,24 @@
+---
+id: "misp-c8ade1b0-befd-490e-8888-656dffee4d1c"
+title: "EvilWeb"
+aliases:
+  - "EvilWeb"
+misp:
+  cluster: "threat-actor"
+  uuid: "c8ade1b0-befd-490e-8888-656dffee4d1c"
+  country: "RU"
+---
+
+# EvilWeb
+
+EvilWeb is a pro-Russian hacktivist group created in March 2024 that targets American and European entities using a hack-and-leak method alongside DDoS attacks. The group claims to have obtained data from various high-profile American organizations. EvilWeb announced its participation in the #FreeDurov operation on August 25, 2024, and began executing DDoS and hacking attacks. As of September 3, 2024, their Telegram channel has 1,146 members.
+
+| Field | Value |
+| --- | --- |
+| Country | RU |
+| UUID | c8ade1b0-befd-490e-8888-656dffee4d1c |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://blog.checkpoint.com/security/hacktivists-call-for-release-of-telegram-founder-with-freedurov-ddos-campaign/>

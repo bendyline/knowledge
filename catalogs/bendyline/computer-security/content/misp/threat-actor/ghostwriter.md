@@ -1,0 +1,74 @@
+---
+id: "misp-749aaa11-f0fd-416b-bf6c-112f9b5930a5"
+title: "Ghostwriter"
+aliases:
+  - "Ghostwriter"
+  - "UNC1151"
+  - "TA445"
+  - "PUSHCHA"
+  - "Storm-0257"
+  - "DEV-0257"
+  - "UAC-0057"
+misp:
+  cluster: "threat-actor"
+  uuid: "749aaa11-f0fd-416b-bf6c-112f9b5930a5"
+  country: "BY"
+---
+
+# Ghostwriter
+
+Ghostwriter is referred as an 'activity set', with various incidents tied together by overlapping behavioral characteristics and personas, rather than as an actor or group in itself.
+
+| Field | Value |
+| --- | --- |
+| Attribution confidence | 50 |
+| Suspected state sponsor (CFR) | Belarus |
+| Target categories (CFR) | Government |
+| Country | BY |
+| origin\:DEV-0257 | Microsoft |
+| origin\:Storm-0257 | Microsoft |
+| origin\:UNC1151 | Mandiant |
+| UUID | 749aaa11-f0fd-416b-bf6c-112f9b5930a5 |
+| Galaxy cluster | threat-actor |
+
+## Also known as
+
+- UNC1151
+- TA445
+- PUSHCHA
+- Storm-0257
+- DEV-0257
+- UAC-0057
+
+## Suspected victims (CFR)
+
+- Germany
+- Latvia
+- Lithuania
+- Poland
+- Ukraine
+
+## Name attributed by
+
+- `Ghostwriter:da5cdcd1-7b15-4371-b7eb-ca32916d2052`
+- `UNC1151:da5cdcd1-7b15-4371-b7eb-ca32916d2052`
+- `TA445:cae79680-67a6-4411-903c-f824dbcc813f`
+- `Storm-0257:d0c33595-b684-45ef-91c3-e2f5ce1a8191`
+- `DEV-0257:d0c33595-b684-45ef-91c3-e2f5ce1a8191`
+
+## Related
+
+- similar: 60ac9e2c-b3b2-5c6b-913e-935952e14c28 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+
+## References
+
+- <https://www.fireeye.com/blog/threat-research/2020/07/ghostwriter-influence-campaign.html>
+- <https://twitter.com/hatr/status/1377220336597483520>
+- <https://www.mandiant.com/resources/unc1151-linked-to-belarus-government>
+- <https://www.bleepingcomputer.com/news/security/meta-ukrainian-officials-military-targeted-by-ghostwriter-hackers>
+- <https://blog.google/threat-analysis-group/continued-cyber-activity-in-eastern-europe-observed-by-tag>
+- <https://blog.google/threat-analysis-group/fog-of-war-how-the-ukraine-conflict-transformed-the-cyber-threat-landscape/>
+- <https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html>
+- <https://socprime.com/blog/uac-0057-attack-detection-a-surge-in-adversary-activity-distributing-picassoloader-and-cobalt-strike-beacon/>
+- <https://socprime.com/blog/picassoloader-and-cobalt-strike-beacon-detection-uac-0057-aka-ghostwriter-hacking-group-attacks-the-ukrainian-leading-military-educational-institution/>
+- <https://cert.gov.ua/article/5098518>

@@ -1,0 +1,3 @@
+name: "Common Weakness Enumeration (CWE)"
+description: "MITRE's catalog of software and hardware weakness types, with mitigations, examples, and observed CVEs."
+order: 6

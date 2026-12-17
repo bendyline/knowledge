@@ -1,0 +1,3 @@
+name: "Advisories by package"
+description: "One page per package with every GitHub-reviewed advisory that affects it."
+order: 0

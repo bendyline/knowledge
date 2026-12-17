@@ -1,0 +1,24 @@
+---
+id: "misp-f676fcd1-cde9-4d0a-8958-221f2abb56e9"
+title: "ViceLeaker"
+aliases:
+  - "ViceLeaker"
+misp:
+  cluster: "threat-actor"
+  uuid: "f676fcd1-cde9-4d0a-8958-221f2abb56e9"
+---
+
+# ViceLeaker
+
+In May 2018, we discovered a campaign targeting dozens of mobile Android devices belonging to Israeli citizens. Kaspersky spyware sensors caught the signal of an attack from the device of one of the victims; and a hash of the APK involved (Android application) was tagged in our sample feed for inspection. Once we looked into the file, we quickly found out that the inner-workings of the APK included a malicious payload, embedded in the original code of the application. This was an original spyware program, designed to exfiltrate almost all accessible information.\
+During the course of our research, we noticed that we were not the only ones to have found the operation. Researchers from Bitdefender also released an analysis of one of the samples in a blogpost. Although something had already been published, we decided to do something different with the data we acquired. The following month, we released a private report on our Threat Intelligence Portal to alert our clients about this newly discovered operation and began writing YARA rules in order to catch more samples. We decided to call the operation “ViceLeaker”, because of strings and variables in its code.
+
+| Field | Value |
+| --- | --- |
+| Name attributed by | ViceLeaker:0d4886f9-97e1-4cb2-8822-580fd09540e5 |
+| UUID | f676fcd1-cde9-4d0a-8958-221f2abb56e9 |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://securelist.com/fanning-the-flames-viceleaker-operation/90877/>

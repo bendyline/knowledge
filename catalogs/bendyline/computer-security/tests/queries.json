@@ -1,0 +1,15 @@
+[
+  { "query": "CVE-2021-44228", "expectedDocumentIds": ["kev-cve-2021-44228", "vulnrichment-cve-2021-44228"] },
+  { "query": "Apache Log4j2 Remote Code Execution", "expectedDocumentIds": ["kev-cve-2021-44228"] },
+  { "query": "Known Exploited Vulnerabilities catalog overview", "expectedDocumentIds": ["kev-overview"] },
+  { "query": "ProxyLogon", "expectedDocumentIds": ["kev-cve-2021-26855"] },
+  { "query": "GHSA-24pw-rf5p-mgp7", "expectedDocumentIds": ["ghsa-24pw-rf5p-mgp7"] },
+  { "query": "lodash", "expectedDocumentIds": ["ghsa-package-npm-lodash"] },
+  { "query": "org.apache.logging.log4j:log4j-core", "expectedDocumentIds": ["ghsa-package-maven-org.apache.logging.log4j-log4j-core"] },
+  { "query": "@japofc/baileys", "expectedDocumentIds": ["mal-2026-17359"] },
+  { "query": "CWE-79", "expectedDocumentIds": ["cwe-79"] },
+  { "query": "js/sql-injection", "expectedDocumentIds": ["codeql-js-sql-injection"] },
+  { "query": "LLM01:2025 Prompt Injection", "expectedDocumentIds": ["owasp-llm-top-10/LLM01_PromptInjection"] },
+  { "query": "Fancy Bear", "expectedDocumentIds": ["misp-5b4ee3ea-eee3-4c8e-8323-85ae32658754"] },
+  { "query": "Node.js end-of-life", "expectedDocumentIds": ["eol-nodejs"] }
+]

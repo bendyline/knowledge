@@ -1,0 +1,22 @@
+---
+id: "misp-e38d32a2-c708-11e8-8785-472c4cfccd85"
+title: "FASTCash"
+aliases:
+  - "FASTCash"
+misp:
+  cluster: "threat-actor"
+  uuid: "e38d32a2-c708-11e8-8785-472c4cfccd85"
+---
+
+# FASTCash
+
+Treasury has identified a sophisticated cyber-enabled ATM cash out campaign we are calling FASTCash. FASTCash has been active since late 2016 targeting banks in Africa and Asia to remotely compromise payment switch application servers within banks to facilitate fraudulent transactions, primarily involving ATMs, to steal cash equivalent to tens of millions of dollars. FBI has attributed malware used in this campaign to the North Korean government. We expect FASTCash to continue targeting retail payment systems vulnerable to remote exploitation.
+
+| Field | Value |
+| --- | --- |
+| UUID | e38d32a2-c708-11e8-8785-472c4cfccd85 |
+| Galaxy cluster | threat-actor |
+
+## Additional data
+
+- **meta**: (empty)

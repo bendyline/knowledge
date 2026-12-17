@@ -489,6 +489,442 @@
             "userAgent"
           ],
           "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "const": "security"
+            },
+            "feeds": {
+              "minItems": 1,
+              "maxItems": 32,
+              "type": "array",
+              "items": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "cisa-kev"
+                      },
+                      "repository": {
+                        "type": "string",
+                        "const": "cisagov/kev-data"
+                      },
+                      "ref": {
+                        "default": "develop",
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "path": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "license": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "repository",
+                      "ref",
+                      "path",
+                      "license"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "cisa-vulnrichment"
+                      },
+                      "repository": {
+                        "type": "string",
+                        "const": "cisagov/vulnrichment"
+                      },
+                      "ref": {
+                        "default": "develop",
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "path": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "license": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "select": {
+                        "type": "string",
+                        "const": "kev"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "repository",
+                      "ref",
+                      "path",
+                      "license",
+                      "select"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "github-advisories"
+                      },
+                      "repository": {
+                        "type": "string",
+                        "const": "github/advisory-database"
+                      },
+                      "ref": {
+                        "default": "main",
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "path": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "license": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "days": {
+                        "default": 90,
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 730
+                      },
+                      "severities": {
+                        "default": [],
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "enum": [
+                            "CRITICAL",
+                            "HIGH",
+                            "MODERATE",
+                            "LOW"
+                          ]
+                        }
+                      },
+                      "packagePages": {
+                        "default": false,
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "repository",
+                      "ref",
+                      "path",
+                      "license",
+                      "days",
+                      "severities",
+                      "packagePages"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "codeql-query-help"
+                      },
+                      "repository": {
+                        "type": "string",
+                        "const": "github/codeql"
+                      },
+                      "ref": {
+                        "default": "main",
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "path": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "license": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "repository",
+                      "ref",
+                      "path",
+                      "license"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "github-markdown"
+                      },
+                      "repository": {
+                        "type": "string",
+                        "enum": [
+                          "OWASP/CheatSheetSeries",
+                          "ossf/wg-best-practices-os-developers",
+                          "OWASP/www-project-top-10-for-large-language-model-applications"
+                        ]
+                      },
+                      "ref": {
+                        "default": "main",
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "path": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "license": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "root": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "const": "."
+                          },
+                          {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        ]
+                      },
+                      "include": {
+                        "minItems": 1,
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "exclude": {
+                        "default": [],
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "description": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "order": {
+                        "default": 10,
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 1000
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "repository",
+                      "ref",
+                      "path",
+                      "license",
+                      "root",
+                      "include",
+                      "exclude",
+                      "name",
+                      "description",
+                      "order"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "ossf-malicious-packages"
+                      },
+                      "repository": {
+                        "type": "string",
+                        "const": "ossf/malicious-packages"
+                      },
+                      "ref": {
+                        "default": "main",
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "path": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "license": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "days": {
+                        "default": 30,
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 365
+                      },
+                      "maxArchiveBytes": {
+                        "default": 1000000000,
+                        "type": "integer",
+                        "exclusiveMinimum": 0,
+                        "maximum": 2000000000
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "repository",
+                      "ref",
+                      "path",
+                      "license",
+                      "days",
+                      "maxArchiveBytes"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "mitre-cwe"
+                      },
+                      "repository": {
+                        "type": "string",
+                        "const": "CWE-CAPEC/CWE-Content-Development-Repository"
+                      },
+                      "ref": {
+                        "default": "main",
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "path": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "license": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "repository",
+                      "ref",
+                      "path",
+                      "license"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "misp-galaxy"
+                      },
+                      "repository": {
+                        "type": "string",
+                        "const": "MISP/misp-galaxy"
+                      },
+                      "ref": {
+                        "default": "main",
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "path": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "license": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "clusters": {
+                        "minItems": 1,
+                        "maxItems": 20,
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "pattern": "^[a-z0-9][a-z0-9-]*$"
+                        }
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "repository",
+                      "ref",
+                      "path",
+                      "license",
+                      "clusters"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "endoflife-date"
+                      },
+                      "repository": {
+                        "type": "string",
+                        "const": "endoflife-date/endoflife.date"
+                      },
+                      "ref": {
+                        "default": "master",
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "path": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      },
+                      "license": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9][a-z0-9-]{0,62}[a-z0-9]$|^[a-z0-9]$"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "repository",
+                      "ref",
+                      "path",
+                      "license"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              }
+            }
+          },
+          "required": [
+            "type",
+            "feeds"
+          ],
+          "additionalProperties": false
         }
       ]
     },

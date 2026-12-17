@@ -1,0 +1,292 @@
+---
+id: "cwe-7"
+title: "CWE-7: J2EE Misconfiguration: Missing Custom Error Page"
+aliases:
+  - "CWE-7"
+cwe:
+  id: 7
+  kind: "weakness"
+  abstraction: "Variant"
+  status: "Incomplete"
+---
+
+# CWE-7: J2EE Misconfiguration: Missing Custom Error Page
+
+The product has a J2EE component that does not have a custom error page.
+
+| Field | Value |
+| --- | --- |
+| CWE | CWE-7 |
+| Kind | Weakness |
+| Abstraction | Variant |
+| Structure | Simple |
+| Status | Incomplete |
+| Catalog | CWE 5.0 (2026-10-28) |
+
+## Related Weaknesses
+
+- ChildOf [CWE-756](CWE-756.md) (View ID 1000, Ordinal Primary)
+
+## Weakness Ordinalities
+
+- **Weakness Ordinality**: - **Ordinality**: Primary
+
+## Applicable Platforms
+
+- **Language**: Name: Java; Prevalence: Undetermined
+- **Technology**: Class: Web Based; Prevalence: Undetermined
+- **Technology**: Name: Web Server; Prevalence: Undetermined
+
+## Modes of Introduction
+
+### Introduction 1
+
+**Phase**: Implementation
+
+**Phase**: System Configuration
+
+**Phase**: Operation
+
+**Note**: Without a custom error page, J2EE may serve a default error page that includes potentially sensitive information.
+
+## Common Consequences
+
+### Consequence 1
+
+**Scope**: Confidentiality
+
+**Impact**: Read Application Data
+
+**Note**: When an attacker explores a web site looking for vulnerabilities, the amount of information that the site provides is crucial to the eventual success or failure of any attempted attacks. A stack trace might show the attacker a malformed SQL query string, the type of database being used, and the version of the application container. This information enables the attacker to target known vulnerabilities in these components.
+
+## Detection Methods
+
+### Detection Method 1 (DM-14)
+
+Detection Method ID: DM-14
+
+**Method**: Automated Static Analysis
+
+Automated static analysis, commonly referred to as Static Application Security Testing (SAST), can find some instances of this weakness by analyzing source code (or binary/compiled code) without having to execute it. Typically, this is done by building a model of data flow and control flow, then searching for potentially-vulnerable patterns that connect "sources" (origins of input) with "sinks" (destinations where the data interacts with external components, a lower layer such as the OS, etc.)
+
+## Potential Mitigations
+
+### Mitigation 1
+
+**Phase**: Implementation
+
+Handle exceptions appropriately in source code. Catch java.lang.Throwable exceptions to prevent attackers from mining information from the application container's built-in error response.
+
+### Mitigation 2
+
+**Phase**: Implementation
+
+**Phase**: System Configuration
+
+Always define appropriate error pages, including for 4xx errors (e.g. 404) and 5xx (e.g. 500) errors. The application configuration should specify a default error page in order to guarantee that the application will never leak error messages to an attacker. Handling standard HTTP error codes is useful and user-friendly in addition to being a good security practice, and a good configuration will also define a last-chance error handler that catches any exception that could possibly be thrown by the application.
+
+### Mitigation 3
+
+**Phase**: Implementation
+
+Do not attempt to process an error or attempt to mask it.
+
+### Mitigation 4
+
+**Phase**: Implementation
+
+Verify return values are correct and do not supply sensitive information about the system.
+
+## Demonstrative Examples
+
+### Demonstrative Example 1 (DX-76)
+
+Demonstrative Example ID: DX-76
+
+In the snippet below, an unchecked runtime exception thrown from within the try block may cause the container to display its default error page (which may contain a full stack trace, among other things).
+
+*Bad code (Java):*
+
+```java
+Public void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+  try {
+    ...
+} catch (ApplicationSpecificException ase) {
+    logger.error("Caught: " + ase.toString());
+}
+}
+```
+
+## Taxonomy Mappings
+
+- **Taxonomy Mapping**:
+
+  Taxonomy Name: 7 Pernicious Kingdoms
+
+  - **Entry Name**: J2EE Misconfiguration: Missing Error Handling
+
+## References
+
+- Katrina Tsipenyuk, Brian Chess, Gary McGraw. Seven Pernicious Kingdoms: A Taxonomy of Software Security Errors. NIST Workshop on Software Security Assurance Tools Techniques and Metrics. NIST. 2005. --11. ---07 <https://cwe.mitre.org/documents/sources/SevenPerniciousKingdoms.pdf> [REF-6]
+- M. Howard, D. LeBlanc, J. Viega. 19 Deadly Sins of Software Security. McGraw-Hill/Osborne. 2005. --07. ---26 [REF-65]
+
+## Mapping Notes
+
+- **Usage**: Allowed
+- **Rationale**: This CWE entry is at the Variant level of abstraction, which is a preferred level of abstraction for mapping to the root causes of vulnerabilities.
+- **Comments**: Carefully read both the name and description to ensure that this mapping is an appropriate fit. Do not try to 'force' a mapping to a lower-level Base/Variant simply to comply with this preferred level of abstraction.
+- **Reasons**: - **Reason**: Type: Acceptable-Use
+
+## Content History
+
+- **Submission**:
+
+  - **Submission Name**: 7 Pernicious Kingdoms
+  - **Submission Date**: 2006-07-19
+  - **Submission Version**: Draft 3
+  - **Submission ReleaseDate**: 2006-07-19
+- **Modification**:
+
+  - **Modification Name**: Sean Eidemiller
+  - **Modification Organization**: Cigital
+  - **Modification Date**: 2008-07-01
+  - **Modification Version**: 1.0
+  - **Modification ReleaseDate**: 2008-09-09
+  - **Modification Comment**: added/updated demonstrative examples
+- **Modification**:
+
+  - **Modification Name**: Eric Dalci
+  - **Modification Organization**: Cigital
+  - **Modification Date**: 2008-07-01
+  - **Modification Version**: 1.0
+  - **Modification ReleaseDate**: 2008-09-09
+  - **Modification Comment**: updated Time_of_Introduction
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2008-09-08
+  - **Modification Version**: 1.0
+  - **Modification ReleaseDate**: 2008-09-09
+  - **Modification Comment**: updated Relationships, Other_Notes, Taxonomy_Mappings
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2008-10-14
+  - **Modification Version**: 1.0.1
+  - **Modification ReleaseDate**: 2008-10-14
+  - **Modification Comment**: updated Description
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2009-03-10
+  - **Modification Version**: 1.3
+  - **Modification ReleaseDate**: 2009-03-10
+  - **Modification Comment**: updated Name, Relationships
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2011-06-01
+  - **Modification Version**: 1.13
+  - **Modification ReleaseDate**: 2011-06-01
+  - **Modification Comment**: updated Common_Consequences
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2012-05-11
+  - **Modification Version**: 2.2
+  - **Modification ReleaseDate**: 2012-05-15
+  - **Modification Comment**: updated Demonstrative_Examples, Relationships
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2012-10-30
+  - **Modification Version**: 2.3
+  - **Modification ReleaseDate**: 2012-10-30
+  - **Modification Comment**: updated Potential_Mitigations
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2014-06-23
+  - **Modification Version**: 2.7
+  - **Modification ReleaseDate**: 2014-06-23
+  - **Modification Comment**: updated Common_Consequences, Description, Other_Notes, Potential_Mitigations
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2014-07-30
+  - **Modification Version**: 2.8
+  - **Modification ReleaseDate**: 2014-07-31
+  - **Modification Comment**: updated Relationships
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2017-11-08
+  - **Modification Version**: 3.0
+  - **Modification ReleaseDate**: 2017-11-08
+  - **Modification Comment**: updated References
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2020-02-24
+  - **Modification Version**: 4.0
+  - **Modification ReleaseDate**: 2020-02-24
+  - **Modification Comment**: updated References, Relationships
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2023-01-31
+  - **Modification Version**: 4.10
+  - **Modification ReleaseDate**: 2023-01-31
+  - **Modification Comment**: updated Description
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2023-04-27
+  - **Modification Version**: 4.11
+  - **Modification ReleaseDate**: 2023-04-27
+  - **Modification Comment**: updated Relationships, Time_of_Introduction
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2023-06-29
+  - **Modification Version**: 4.12
+  - **Modification ReleaseDate**: 2023-06-29
+  - **Modification Comment**: updated Mapping_Notes
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2025-12-11
+  - **Modification Version**: 4.19
+  - **Modification ReleaseDate**: 2025-12-11
+  - **Modification Comment**: updated Applicable_Platforms, Weakness_Ordinalities
+- **Modification**:
+
+  - **Modification Name**: CWE Content Team
+  - **Modification Organization**: MITRE
+  - **Modification Date**: 2026-10-28
+  - **Modification Version**: 5.0
+  - **Modification ReleaseDate**: 2026-10-28
+  - **Modification Comment**: updated Common_Consequences, Description, Detection_Factors, Modes_of_Introduction, Potential_Mitigations, References
+- **Previous Entry Name**:
+
+  Date: 2009-03-10
+
+  J2EE Misconfiguration: Missing Error Handling
+
+---
+
+© 2006–2026, The MITRE Corporation. CWE, CWSS, CWRAF, and the CWE logo are trademarks of The MITRE Corporation. Reproduced under the [CWE Terms of Use](https://cwe.mitre.org/about/termsofuse.html); entry text unchanged. Source: <https://cwe.mitre.org/data/definitions/7.html>

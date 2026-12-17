@@ -1,0 +1,26 @@
+---
+id: "misp-7bf6ae38-fcd3-4a99-99ba-292990a27f0a"
+title: "Curly COMrades"
+aliases:
+  - "Curly COMrades"
+misp:
+  cluster: "threat-actor"
+  uuid: "7bf6ae38-fcd3-4a99-99ba-292990a27f0a"
+  country: "RU"
+---
+
+# Curly COMrades
+
+Curly COMrades is a threat actor identified by Amazon Threat Intelligence and Bitdefender, believed to operate in support of Russian interests. They employ techniques such as Hyper-V abuse for EDR evasion and utilize proxy tools like Resocks, SSH, and Stunnel to gain access to internal networks. Their activities include repeated attempts to extract the NTDS database from domain controllers and establishing covert access through virtualization features on compromised Windows 10 machines.
+
+| Field | Value |
+| --- | --- |
+| Country | RU |
+| Name attributed by | Curly COMrades:1c141c9b-ec78-4f86-a8ea-b02944fa5492 |
+| UUID | 7bf6ae38-fcd3-4a99-99ba-292990a27f0a |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://www.bitdefender.com/en-us/blog/businessinsights/curly-comrades-evasion-persistence-hidden-hyper-v-virtual-machines>
+- <https://www.bitdefender.com/en-us/blog/businessinsights/curly-comrades-new-threat-actor-targeting-geopolitical-hotbeds>

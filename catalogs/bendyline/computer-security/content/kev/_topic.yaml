@@ -1,0 +1,3 @@
+name: "CISA Known Exploited Vulnerabilities"
+description: "Vulnerabilities with reliable evidence of active exploitation, from the CISA KEV catalog."
+order: 0

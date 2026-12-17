@@ -10,6 +10,7 @@ import { validateWikipediaSelection } from './wikipedia-selection.mjs';
 import { toolchainIdentity } from './toolchain.mjs';
 import { CASELAW_NORMALIZER } from './sources/caselaw-normalize.mjs';
 import { GUTENBERG_NORMALIZER } from './sources/gutenberg-normalize.mjs';
+import { SECURITY_NORMALIZER } from './security-policy.mjs';
 import { checkGuideDefinitions, validateGutenbergSelection } from './gutenberg-selection.mjs';
 import { workspaceDefinitionFiles } from './catalog-workspace.mjs';
 import docfxPreservation from '../vendor/squisq/source-preservation.json' with { type: 'json' };
@@ -127,7 +128,7 @@ export async function validateCatalog(catalog, { allowEmpty = false, definitionO
   }
   return { catalog: catalog.key, files: files.length, documents: files.filter((f) => /\.md$/i.test(f.path)).length, contentDigest: digest(files) };
 }
-export const sourceConfigDigest = (m) => digest({ source: m.source, normalization: m.normalization, licensing: m.licensing, normalizer: NORMALIZER_VERSION, ...(m.normalization.docfxReferences ? { docfxPreservation: m.normalization.docfxProfile === 'rendered-v2' ? docfxRenderedV2.sha256 : m.normalization.docfxProfile ? docfxRendered.sha256 : docfxPreservation.sha256, githubDocfxProfile: m.normalization.docfxProfile === 'rendered-v2' ? 4 : m.normalization.docfxProfile ? 3 : 2 } : {}), ...(m.source.type.startsWith('caselaw') ? { caselawNormalizer: CASELAW_NORMALIZER } : {}), ...(m.source.type === 'gutenberg' ? { gutenbergNormalizer: GUTENBERG_NORMALIZER } : {}) });
+export const sourceConfigDigest = (m) => digest({ source: m.source, normalization: m.normalization, licensing: m.licensing, normalizer: NORMALIZER_VERSION, ...(m.normalization.docfxReferences ? { docfxPreservation: m.normalization.docfxProfile === 'rendered-v2' ? docfxRenderedV2.sha256 : m.normalization.docfxProfile ? docfxRendered.sha256 : docfxPreservation.sha256, githubDocfxProfile: m.normalization.docfxProfile === 'rendered-v2' ? 4 : m.normalization.docfxProfile ? 3 : 2 } : {}), ...(m.source.type.startsWith('caselaw') ? { caselawNormalizer: CASELAW_NORMALIZER } : {}), ...(m.source.type === 'gutenberg' ? { gutenbergNormalizer: GUTENBERG_NORMALIZER } : {}), ...(m.source.type === 'security' ? { securityNormalizer: SECURITY_NORMALIZER } : {}) });
 export async function buildDigest(catalog, packaging) {
   const files = await inventory(catalog.dir);
   const relevant = files.filter((f) => f.path !== 'manifest.json');

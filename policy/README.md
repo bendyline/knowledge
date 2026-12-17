@@ -14,3 +14,8 @@ variations. It compares the complete remaining text, including Unicode letters;
 it does not accept licenses merely because they contain a familiar license name.
 This is a deliberately bounded matcher, not a full implementation of the SPDX
 matching specification. Unknown variants retain the manual-assessment path.
+
+Entries with a `review` field are exact, separately reviewed texts: formatting
+variants of the standard licenses above, and notice-and-attribution licenses
+recorded under a `LicenseRef-` identifier (currently the CWE Terms of Use).
+`update-license-references.mjs` keeps them when it refreshes the SPDX texts.

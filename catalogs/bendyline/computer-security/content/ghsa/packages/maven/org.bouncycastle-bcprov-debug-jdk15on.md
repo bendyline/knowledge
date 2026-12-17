@@ -1,0 +1,25 @@
+---
+id: "ghsa-package-maven-org.bouncycastle-bcprov-debug-jdk15on"
+title: "org.bouncycastle:bcprov-debug-jdk15on"
+aliases:
+  - "Maven/org.bouncycastle:bcprov-debug-jdk15on"
+  - "org.bouncycastle:bcprov-debug-jdk15on (Maven)"
+  - "pkg:maven/org.bouncycastle/bcprov-debug-jdk15on"
+  - "bcprov-debug-jdk15on"
+ghsaPackage:
+  ecosystem: "Maven"
+  name: "org.bouncycastle:bcprov-debug-jdk15on"
+  advisories: 2
+  critical: 1
+  moderate: 1
+  latest: "2026-04-17"
+---
+
+# org.bouncycastle\:bcprov-debug-jdk15on
+
+Security advisories reviewed by GitHub for the Maven package org.bouncycastle\:bcprov-debug-jdk15on: 2 advisories (1 critical, 1 moderate), most recently published 2026-04-17. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.bouncycastle%3Abcprov-debug-jdk15on>.
+
+| Advisory | Severity | Summary | Affected versions | Fixed in | Published |
+| --- | --- | --- | --- | --- | --- |
+| [GHSA-574f-3g2m-x479](https://github.com/advisories/GHSA-574f-3g2m-x479) (CVE-2025-14813) | CRITICAL | Bouncy Castle for Java GOST 28147 CTR mode reuses keystream after 255 blocks | introduced 0, last_affected 1.7.0 |  | 2026-04-17 |
+| [GHSA-hr8g-6v94-x4m9](https://github.com/advisories/GHSA-hr8g-6v94-x4m9) (CVE-2023-33201) | MODERATE | Bouncy Castle For Java LDAP injection vulnerability | introduced 1.49, last_affected 1.70 |  | 2023-07-05 |

@@ -50,12 +50,43 @@ const wikipedia = z.object({
   maxPages: z.number().int().min(1).max(50000).default(250),
   userAgent: z.string().min(20),
 }).strict();
+// A security catalog combines several structured feeds. Each feed renders into
+// its own top-level folder and is assigned exactly one license record.
+const feedBase = (type, repository, ref) => ({ type: z.literal(type), repository: z.literal(repository), ref: z.string().min(1).default(ref), path: id, license: id });
+const securityFeed = z.discriminatedUnion('type', [
+  z.object(feedBase('cisa-kev', 'cisagov/kev-data', 'develop')).strict(),
+  // Vulnrichment is selected by joining an earlier feed's CVE list.
+  z.object({ ...feedBase('cisa-vulnrichment', 'cisagov/vulnrichment', 'develop'), select: z.literal('kev') }).strict(),
+  // Reviewed advisories published within a rolling window of days.
+  // packagePages adds one page per package listing every reviewed advisory.
+  z.object({ ...feedBase('github-advisories', 'github/advisory-database', 'main'), days: z.number().int().min(1).max(730).default(90), severities: z.array(z.enum(['CRITICAL', 'HIGH', 'MODERATE', 'LOW'])).default([]), packagePages: z.boolean().default(false) }).strict(),
+  z.object(feedBase('codeql-query-help', 'github/codeql', 'main')).strict(),
+  // Markdown guidance from repositories whose terms the security policy records.
+  z.object({
+    type: z.literal('github-markdown'), repository: z.enum(['OWASP/CheatSheetSeries', 'ossf/wg-best-practices-os-developers', 'OWASP/www-project-top-10-for-large-language-model-applications']),
+    ref: z.string().min(1).default('main'), path: id, license: id, root: z.union([z.literal('.'), path]),
+    include: z.array(z.string().min(1)).min(1), exclude: z.array(z.string().min(1)).default([]),
+    name: z.string().min(1), description: z.string().min(1), order: z.number().int().min(0).max(1000).default(10),
+  }).strict(),
+  // Malicious packages published within a rolling window of days.
+  z.object({ ...feedBase('ossf-malicious-packages', 'ossf/malicious-packages', 'main'), days: z.number().int().min(1).max(365).default(30), maxArchiveBytes: z.number().int().positive().max(2000000000).default(1000000000) }).strict(),
+  z.object(feedBase('mitre-cwe', 'CWE-CAPEC/CWE-Content-Development-Repository', 'main')).strict(),
+  // Clusters derived from MITRE ATT&CK, Tidal, or Sigma rules carry those projects' own terms.
+  z.object({ ...feedBase('misp-galaxy', 'MISP/misp-galaxy', 'main'), clusters: z.array(z.string().regex(/^[a-z0-9][a-z0-9-]*$/).refine((c) => !/^(?:mitre-|tidal-|sigma-rules$)/.test(c), 'This cluster derives from a source with its own terms; assess it separately')).min(1).max(20) }).strict(),
+  z.object(feedBase('endoflife-date', 'endoflife-date/endoflife.date', 'master')).strict(),
+]);
+const security = z.object({ type: z.literal('security'), feeds: z.array(securityFeed).min(1).max(32) }).strict().superRefine((s, ctx) => {
+  if (new Set(s.feeds.map((f) => f.path)).size !== s.feeds.length) ctx.addIssue({ code: 'custom', message: 'Each security feed needs its own content folder' });
+  s.feeds.forEach((f, i) => {
+    if (f.type === 'cisa-vulnrichment' && !s.feeds.slice(0, i).some((e) => e.type === 'cisa-kev')) ctx.addIssue({ code: 'custom', message: 'Vulnrichment selects KEV CVEs; list a cisa-kev feed before it' });
+  });
+});
 export const CatalogSchema = z.object({
   $schema: z.string().optional(), schemaVersion: z.literal(1), id,
   name: z.string().min(1), description: z.string().min(1), language: z.string().min(2), enabled: z.boolean().default(true),
   contentStorage: z.enum(['git', 'workspace']).optional(),
   publisher: z.object({ id, name: z.string().min(1), url: z.string().url() }).strict(),
-  source: z.discriminatedUnion('type', [manual, github, wikipedia, caselaw, caselawCollection, gutenberg]),
+  source: z.discriminatedUnion('type', [manual, github, wikipedia, caselaw, caselawCollection, gutenberg, security]),
   licensing: z.object({
     status: z.enum(['pending', 'approved', 'automatic']), policy: z.literal('standard-open-v1').optional(), reviewedBy: z.string().min(1).optional(), reviewedAt: z.string().datetime().optional(),
     notice: path,
@@ -78,16 +109,17 @@ export const CatalogSchema = z.object({
   if (m.normalization.docfxReferences && (m.source.type !== 'github' || !m.normalization.docfx)) ctx.addIssue({ code: 'custom', message: 'DocFX preservation requires a GitHub source and docfx normalization' });
   if (m.normalization.docfxMetadataMaxBytes && !m.normalization.docfxReferences) ctx.addIssue({ code: 'custom', message: 'DocFX metadata preservation requires the preservation profile' });
   if (m.normalization.docfxProfile && !m.normalization.docfxReferences) ctx.addIssue({ code: 'custom', message: 'Rendered DocFX includes require the preservation profile' });
-  if (m.contentStorage === 'workspace' && !['github', 'wikipedia', 'caselaw', 'gutenberg'].includes(m.source.type)) ctx.addIssue({ code: 'custom', message: 'Workspace content requires a supported source adapter' });
+  if (m.contentStorage === 'workspace' && !['github', 'wikipedia', 'caselaw', 'gutenberg', 'security'].includes(m.source.type)) ctx.addIssue({ code: 'custom', message: 'Workspace content requires a supported source adapter' });
   if (m.build.packaging && (m.build.toc.format !== 'wikipedia-days' || m.source.type !== 'wikipedia' || m.source.depth !== 1 || m.source.seeds.length)) ctx.addIssue({ code: 'custom', message: 'Wikipedia news packages require a depth-one current-events corpus with a daily TOC and no extra seeds' });
   if (m.build.toc.format === 'wikipedia-days' && (m.source.type !== 'wikipedia' || !m.source.currentEvents || m.build.toc.path)) ctx.addIssue({ code: 'custom', message: 'wikipedia-days TOC requires a Wikipedia currentEvents source and derives its paths from the accepted selection' });
   const ids = m.licensing.licenses.map((l) => l.id);
   if (new Set(ids).size !== ids.length) ctx.addIssue({ code: 'custom', message: 'License IDs must be unique' });
-  for (const r of [...m.licensing.rules, ...(m.source.licenseFiles ?? [])]) {
+  for (const r of [...m.licensing.rules, ...(m.source.licenseFiles ?? []), ...(m.source.feeds ?? [])]) {
     if (!ids.includes(r.license)) ctx.addIssue({ code: 'custom', message: `Unknown license ${r.license}` });
   }
   if (m.licensing.status === 'approved' && (!m.licensing.reviewedBy || !m.licensing.reviewedAt)) ctx.addIssue({ code: 'custom', message: 'Approved licensing requires reviewedBy and reviewedAt' });
-  if (m.licensing.status === 'automatic' && (m.licensing.policy !== 'standard-open-v1' || !['github', 'wikipedia', 'caselaw', 'caselaw-collection', 'gutenberg'].includes(m.source.type))) ctx.addIssue({ code: 'custom', message: 'Automatic licensing requires the standard-open-v1 source-evidence policy' });
+  if (m.licensing.status === 'automatic' && (m.licensing.policy !== 'standard-open-v1' || !['github', 'wikipedia', 'caselaw', 'caselaw-collection', 'gutenberg', 'security'].includes(m.source.type))) ctx.addIssue({ code: 'custom', message: 'Automatic licensing requires the standard-open-v1 source-evidence policy' });
+  if (m.source.type === 'security' && (m.licensing.status !== 'automatic' || m.normalization.images !== 'omit')) ctx.addIssue({ code: 'custom', message: 'Security feeds require automatic source-evidence licensing and images=omit' });
   if (m.source.type === 'gutenberg' && (m.licensing.status !== 'automatic' || m.normalization.images !== 'omit')) ctx.addIssue({ code: 'custom', message: 'Gutenberg requires automatic public-domain evidence and images=omit' });
   if (m.source.type.startsWith('caselaw') && (m.licensing.status !== 'automatic' || m.normalization.images !== 'omit')) ctx.addIssue({ code: 'custom', message: 'CAP requires automatic CC0 evidence and images=omit' });
   if (m.source.type === 'wikipedia' && !m.source.seeds.length && !m.source.currentEvents) ctx.addIssue({ code: 'custom', message: 'Wikipedia requires seeds or a currentEvents window' });
@@ -104,6 +136,6 @@ export const ProvenanceSchema = z.object({
   caselaw: z.object({ caseId: z.number().int().positive(), archiveUrl: z.string().url(), archiveSha256: sha, jsonSha256: sha, htmlSha256: sha }).strict().optional(),
 }).strict();
 export const SourceLockSchema = z.object({
-  schemaVersion: z.literal(1), sourceType: z.enum(['github', 'wikipedia', 'caselaw', 'caselaw-collection', 'gutenberg']),
+  schemaVersion: z.literal(1), sourceType: z.enum(['github', 'wikipedia', 'caselaw', 'caselaw-collection', 'gutenberg', 'security']),
   sourceConfigDigest: sha, contentDigest: sha, legalDigest: sha.optional(), revision: z.string().min(1), files: z.array(ProvenanceSchema),
 }).strict();

@@ -1,0 +1,73 @@
+---
+id: "eol-log4j"
+title: "Apache Log4j end-of-life and support dates"
+aliases:
+  - "Apache Log4j"
+  - "log4j"
+  - "apache_log4j"
+  - "apache-log4j"
+eol:
+  product: "log4j"
+  category: "framework"
+---
+
+# Apache Log4j end-of-life and support dates
+
+> [Apache Log4j](https://logging.apache.org/log4j/2.x/) is a Java-based logging utility. It is part
+> of the Apache Logging Services, a project of the Apache Software Foundation.
+
+Log4j 1 reached End-Of-Life on [August 2015](https://news.apache.org/foundation/entry/apache_logging_services_project_announces).
+The [reload4j](https://reload4j.qos.ch/) project provides a drop-in replacement for Log4j 1.x with
+maintenance and security fixes.
+
+## Java Support
+
+The only supported Java version is Java 8 and above.
+
+- Log4j 2.13.0 and greater require Java 8 or above.
+- Log4j (2.4 - 2.12.2) require Java 7 or above.
+- Log4j 2.12.2 was released as an emergency release (to fix CVE-2021-45046 and CVE-2021-44228) and
+  is the last 2.x release to support Java 7. The Log4j team no longer supports Java 7, so this
+  release (while fixing the vulnerability) is no longer supported.
+- Log4j 2.3 was the last 2.x release to support Java 6.
+
+## Release cycles
+
+Dates are when each phase ends. "Yes" means the phase has ended without a published date; "No" means no end is announced.
+
+| Release cycle | Released | Supported | Latest version | Latest release date | Changelog | outOfOrder |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2 | 2014-07-12 | No | 2.26.1 | 2026-07-02 |  | Yes |
+| 2.12 | 2019-06-26 | 2021-12-14 | 2.12.4 | 2021-12-28 | <https://github.com/apache/logging-log4j2/blob/rel/2.12.4/RELEASE-NOTES.md> |  |
+| 2.3 | 2015-05-10 | 2015-09-20 | 2.3.2 | 2021-12-29 | <https://github.com/apache/logging-log4j2/blob/rel/2.3.2/RELEASE-NOTES.txt> |  |
+| 1 | 2001-01-08 | 2015-10-15 | 1.2.17 | 2012-05-06 | <https://logging.apache.org/log4j/1.x/changes-report.html#a1.2.17> |  |
+
+Changelog link template: `https://logging.apache.org/log4j/2.0/release-notes.html#release-notes-{{'__LATEST__'|replace:'.','-'}}`
+
+## Product details
+
+- **addedAt**: 2021-12-16
+- **category**: framework
+- **tags**: java-runtime
+- **iconSlug**: apache
+- **permalink**: /log4j
+- **releasePolicyLink**: <https://logging.apache.org/security.html>
+- **eolColumn**: Supported
+
+### Alternate urls
+
+- /apache_log4j
+- /apache-log4j
+
+### Identifiers
+
+- **repology**: log4j
+- **cpe**: `cpe:/a:apache:log4j`
+- **cpe**: `cpe:2.3:a:apache:log4j`
+- **purl**: `pkg:maven/org.apache.logging.log4j/log4j-core`
+- **purl**: `pkg:maven/log4j/log4j`
+
+### Auto
+
+- **methods**:
+  - github_releases: apache/logging-log4j2; **regex**: `^rel/(?P<major>\d+)\.(?P<minor>\d+)\.(?P<patch>\d+)$`

@@ -1,0 +1,23 @@
+---
+id: "misp-179deaab-12d2-4371-b499-51b925546a22"
+title: "Threatsec"
+aliases:
+  - "Threatsec"
+misp:
+  cluster: "threat-actor"
+  uuid: "179deaab-12d2-4371-b499-51b925546a22"
+---
+
+# Threatsec
+
+ThreatSec is a hacktivist group that has targeted various organizations, including internet service providers in Gaza. They claim to fight for the rights and freedom of the oppressed and do not prioritize monetary gain. The group is part of the "Five Families" consortium, which includes other hacktivist groups such as GhostSec and Stormous. ThreatSec has been involved in cyberattacks, data breaches, and ransomware activities.
+
+| Field | Value |
+| --- | --- |
+| UUID | 179deaab-12d2-4371-b499-51b925546a22 |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://www.resecurity.com/blog/article/ransomedvc-in-the-spotlight-what-we-know-about-the-ransomware-group-targeting-major-japanese-businesses>
+- <https://socradar.io/the-five-families-hacker-collaboration-redefining-the-game/>

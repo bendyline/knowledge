@@ -1,0 +1,26 @@
+---
+id: "misp-f0a50fa0-25ca-4346-a666-390923f2c5a1"
+title: "IRLeaks"
+aliases:
+  - "IRLeaks"
+misp:
+  cluster: "threat-actor"
+  uuid: "f0a50fa0-25ca-4346-a666-390923f2c5a1"
+---
+
+# IRLeaks
+
+IRLeaks is a threat actor known for significant cyberattacks targeting Iranian organizations, including a major breach of SnappFood, where they exfiltrated 3TB of sensitive data from 20 million user profiles. They have also compromised data from 23 leading Iranian insurance companies, offering over 160 million records for sale. Their operations involve extortion tactics, as seen in the ransom negotiations with Tosan, and they utilize malware such as StealC for data extraction. IRLeaks communicates primarily in Persian and has been active in selling stolen data on cybercriminal marketplaces.
+
+| Field | Value |
+| --- | --- |
+| UUID | f0a50fa0-25ca-4346-a666-390923f2c5a1 |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://www.hackread.com/iranian-food-delivery-snappfood-cyber-attack/>
+- <https://cisoseries.com/cyber-security-headlines-google-5b-suit-settled-orbit-chain-loses-80m-fda-cyber-agreement/>
+- <https://www.oodaloop.com/briefs/2024/01/04/pilfered-data-from-iranian-insurance-and-food-delivery-firms-leaked-online/>
+- <https://cybershafarat.com/2024/09/04/major-ir-leaks/>
+- <https://www.scmagazine.com/brief/significant-ransom-payment-by-major-iranian-it-firm-underway>

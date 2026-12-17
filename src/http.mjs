@@ -18,8 +18,8 @@ export async function request(url, options = {}) {
       continue;
     }
     if (!response.ok) {
-      await response.body?.cancel();
-      const error = new Error(`HTTP ${response.status}: ${new URL(url).origin}${new URL(url).pathname}`);
+      const reason = new URL(url).hostname === 'api.github.com' ? await githubErrorMessage(response) : (await response.body?.cancel(), '');
+      const error = new Error(`HTTP ${response.status}: ${new URL(url).origin}${new URL(url).pathname}${reason ? ` (${reason})` : ''}`);
       error.status = response.status;
       throw error;
     }
@@ -39,6 +39,19 @@ export async function request(url, options = {}) {
       await setTimeout(Math.min(30000, 1000 * 2 ** attempt));
     }
   }
+}
+// GitHub explains refusals in a short JSON body, for example that Actions may
+// not create pull requests. Read at most 4 KB of it and keep only the message.
+async function githubErrorMessage(response) {
+  const chunks = []; let total = 0;
+  try {
+    for await (const part of response.body ?? []) {
+      chunks.push(part); total += part.length;
+      if (total >= 4096) break;
+    }
+    const message = JSON.parse(Buffer.concat(chunks).toString('utf8')).message;
+    return typeof message === 'string' ? message.replace(/\s+/g, ' ').slice(0, 300) : '';
+  } catch { return ''; } finally { await response.body?.cancel().catch(() => {}); }
 }
 export async function getJson(url, options) { return JSON.parse((await request(url, options)).bytes.toString('utf8')); }
 export const githubHeaders = (token) => ({ Accept: 'application/vnd.github+json', 'User-Agent': 'bendyline-knowledge/0.1', ...(token ? { Authorization: `Bearer ${token}` } : {}) });

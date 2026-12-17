@@ -1,0 +1,29 @@
+---
+id: "misp-9c102b55-29ea-4d90-9b36-33ba42f65d79"
+title: "DefrayX"
+aliases:
+  - "DefrayX"
+  - "Hive0091"
+misp:
+  cluster: "threat-actor"
+  uuid: "9c102b55-29ea-4d90-9b36-33ba42f65d79"
+---
+
+# DefrayX
+
+DefrayX is a threat actor group known for their RansomExx ransomware operations. They primarily target Linux operating systems, but also release versions for Windows. The group has been active since 2018 and has targeted various sectors, including healthcare and manufacturing. They have also developed other malware strains such as PyXie RAT, Vatet loader, and Defray ransomware.
+
+| Field | Value |
+| --- | --- |
+| UUID | 9c102b55-29ea-4d90-9b36-33ba42f65d79 |
+| Galaxy cluster | threat-actor |
+
+## Also known as
+
+- Hive0091
+
+## References
+
+- <https://securityaffairs.co/wordpress/138933/malware/ransomexx-ransomware-rust-language.html>
+- <https://research.checkpoint.com/2022/28th-november-threat-intelligence-report/>
+- <https://securityintelligence.com/posts/ransomexx-upgrades-rust/>

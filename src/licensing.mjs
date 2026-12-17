@@ -3,6 +3,7 @@ import references from '../policy/license-references.json' with { type: 'json' }
 import { inside, sha256, digest } from './files.mjs';
 import { CASELAW_TERMS } from './caselaw-policy.mjs';
 import { PUBLIC_DOMAIN_STATEMENT } from './sources/gutenberg-normalize.mjs';
+import { feedPolicy, SECURITY_NORMALIZER } from './security-policy.mjs';
 
 export const LICENSE_POLICY = 'standard-open-v1';
 const normalized = (text) => text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
@@ -58,6 +59,52 @@ export function gutenbergLegal(manifest, selection) {
     { path: 'LICENSES/gutenberg-selection.json', bytes: Buffer.from(JSON.stringify(selection, null, 2) + '\n') },
     { path: 'LICENSES/assessment.json', bytes: Buffer.from(JSON.stringify({ policy: LICENSE_POLICY, approved: true, evidence }, null, 2) + '\n') },
   ];
+}
+// Assesses one feed's upstream terms file; throws when the terms changed or are
+// not recognized. Sync calls this before fetching any of the feed's content.
+export function feedTermsEvidence(manifest, feed, bytes) {
+  const { terms } = feedPolicy(feed);
+  const license = manifest.licensing.licenses.find((l) => l.id === feed.license);
+  const text = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+  // Without a recognizable legal code, the whole file is the pinned declaration.
+  const at = terms.legalCodeStart === undefined ? text.length : text.indexOf(terms.legalCodeStart);
+  const statement = at < 0 ? '' : text.slice(0, at);
+  if (at < 0 || sha256(statement) !== terms.statementSha256 || (terms.statement !== undefined && statement.trim() !== terms.statement)) throw new Error(`${feed.repository}/${terms.path}: source rights statement changed; reassess it before importing`);
+  if (license.spdx !== terms.spdx) throw new Error(`${feed.path}: ${feed.type} content requires ${terms.spdx} licensing`);
+  const legalCode = terms.legalCodeStart === undefined ? references.licenses.find((r) => r.id === terms.spdx)?.text : text.slice(at);
+  if (!legalCode) throw new Error(`${terms.spdx}: not covered by the automatic public-redistribution policy`);
+  return { license: license.id, feed: feed.path, source: { repository: feed.repository, path: terms.path, sha256: sha256(bytes) },
+    declaration: { ...(terms.statement ? { statement: terms.statement } : {}), statementSha256: terms.statementSha256, legalCode: terms.legalCodeStart === undefined ? 'declared by name; standard text supplied' : 'recognized in the upstream file', assessment: terms.assessment }, ...recognizeLicense(legalCode, license.spdx) };
+}
+
+// Security feeds publish a recognized standard license behind a short, pinned
+// source statement. Each feed folder carries exactly one license record.
+export function securityLegal(manifest, selection, upstream) {
+  const feeds = manifest.source.feeds;
+  if (selection.schemaVersion !== 1 || selection.normalizer !== SECURITY_NORMALIZER || selection.feeds?.length !== feeds.length) throw new Error('Security source evidence does not match the configured feeds; run sync');
+  const files = new Map(); const evidence = [];
+  const add = (path, bytes) => {
+    if (files.has(path) && !files.get(path).equals(bytes)) throw new Error(`Conflicting legal evidence for ${path}`);
+    files.set(path, bytes);
+  };
+  for (const [index, feed] of feeds.entries()) {
+    const known = feedPolicy(feed);
+    const record = selection.feeds[index];
+    if (record.path !== feed.path || record.type !== feed.type || record.repository !== feed.repository || record.ref !== feed.ref || record.license !== feed.license || record.renderer !== known.renderer) throw new Error(`${feed.path}: security source evidence does not match its configuration; run sync`);
+    const bytes = upstream.get(feed.path);
+    if (!bytes || sha256(bytes) !== record.licenseFile.sha256 || record.licenseFile.path !== known.terms.path) throw new Error(`${feed.path}: missing or changed upstream license evidence`);
+    evidence.push(feedTermsEvidence(manifest, feed, bytes));
+    add(`LICENSES/upstream/${feed.repository}/${known.terms.path}`, bytes);
+  }
+  for (const license of manifest.licensing.licenses) {
+    if (!feeds.some((f) => f.license === license.id)) throw new Error(`${license.id}: no security feed supplies evidence for this license`);
+    const reference = references.licenses.find((r) => r.id === license.spdx);
+    if (!reference) throw new Error(`${license.spdx}: not covered by the automatic public-redistribution policy`);
+    add(license.text, Buffer.from(reference.text));
+  }
+  add('LICENSES/security-sources.json', Buffer.from(JSON.stringify(selection, null, 2) + '\n'));
+  add('LICENSES/assessment.json', Buffer.from(JSON.stringify({ policy: LICENSE_POLICY, approved: true, evidence }, null, 2) + '\n'));
+  return [...files].map(([path, bytes]) => ({ path, bytes }));
 }
 export function automaticLicensing(manifest) { return manifest.licensing.policy === LICENSE_POLICY; }
 export function assessLicenseFiles(manifest, files) {
@@ -117,6 +164,19 @@ export async function validateAutomaticLicensing(catalog) {
     for (const file of expected) {
       if (sha256(await readFile(inside(catalog.dir, file.path))) !== sha256(file.bytes)) throw new Error(`Wikipedia license evidence differs: ${file.path}`);
     }
+    return;
+  }
+  if (m.source.type === 'security') {
+    const selection = JSON.parse(await readFile(inside(catalog.dir, 'LICENSES/security-sources.json'), 'utf8'));
+    const upstream = new Map();
+    for (const feed of m.source.feeds) upstream.set(feed.path, await readFile(inside(catalog.dir, `LICENSES/upstream/${feed.repository}/${feedPolicy(feed).terms.path}`)));
+    const expected = securityLegal(m, selection, upstream);
+    for (const file of expected) {
+      if (sha256(await readFile(inside(catalog.dir, file.path))) !== sha256(file.bytes)) throw new Error(`Security license evidence differs: ${file.path}`);
+    }
+    // The evidence is self-describing, so also tie it to the accepted sync.
+    const lock = JSON.parse(await readFile(inside(catalog.dir, 'sources.lock.json'), 'utf8'));
+    if (lock.legalDigest !== digest(expected.map((f) => ({ path: f.path, sha256: sha256(f.bytes) })))) throw new Error('Security license evidence differs from the synchronized snapshot; run sync');
     return;
   }
   if (m.source.type !== 'github') throw new Error('Automatic license assessment requires GitHub or Wikipedia evidence');

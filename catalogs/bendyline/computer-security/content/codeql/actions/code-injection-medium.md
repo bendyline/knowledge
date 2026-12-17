@@ -1,0 +1,116 @@
+---
+id: "codeql-actions-code-injection-medium"
+title: "Code injection (GitHub Actions)"
+aliases:
+  - "actions/code-injection/medium"
+  - "CWE-94"
+  - "CWE-95"
+  - "CWE-116"
+codeql:
+  id: "actions/code-injection/medium"
+  language: "actions"
+  kind: "path-problem"
+  severity: "warning"
+  securitySeverity: 5
+  precision: "medium"
+  cwes:
+    - "CWE-94"
+    - "CWE-95"
+    - "CWE-116"
+---
+
+# Code injection
+
+Interpreting unsanitized user input as code allows a malicious user to perform arbitrary code execution.
+
+| Field | Value |
+| --- | --- |
+| Query | `actions/code-injection/medium` |
+| Language | GitHub Actions |
+| Kind | path-problem |
+| Severity | warning |
+| Security severity (CVSS-style) | 5.0 |
+| Precision | medium |
+| Weaknesses | [CWE-94](https://cwe.mitre.org/data/definitions/94.html), [CWE-95](https://cwe.mitre.org/data/definitions/95.html), [CWE-116](https://cwe.mitre.org/data/definitions/116.html) |
+| Tags | `actions`, `security` |
+
+## Overview
+
+Using user-controlled input in GitHub Actions may lead to code injection in contexts like _run:_ or _script:_.
+
+Code injection in GitHub Actions may allow an attacker to exfiltrate any secrets used in the workflow and the temporary GitHub repository authorization token. The token may have write access to the repository, allowing an attacker to make changes to the repository.
+
+## Recommendation
+
+The best practice to avoid code injection vulnerabilities in GitHub workflows is to set the untrusted input value of the expression to an intermediate environment variable and then use the environment variable using the native syntax of the shell/script interpreter (that is, not _${{ env.VAR }}_).
+
+It is also recommended to limit the permissions of any tokens used by a workflow such as the GITHUB_TOKEN.
+
+## Example
+
+### Incorrect Usage
+
+The following example lets attackers inject an arbitrary shell command:
+
+```yaml
+on: issue_comment
+
+jobs:
+  echo-body:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo '${{ github.event.comment.body }}'
+```
+
+The following example uses an environment variable, but **still allows the injection** because of the use of expression syntax:
+
+```yaml
+on: issue_comment
+
+jobs:
+  echo-body:
+    runs-on: ubuntu-latest
+    steps:
+    -  env:
+        BODY: ${{ github.event.issue.body }}
+      run: |
+        echo '${{ env.BODY }}'
+```
+
+### Correct Usage
+
+The following example uses shell syntax to read the environment variable and will prevent the attack:
+
+```yaml
+jobs:
+  echo-body:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          echo "$BODY"
+```
+
+The following example uses `process.env` to read environment variables within JavaScript code.
+
+```yaml
+jobs:
+  echo-body:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: uses: actions/github-script@v4
+        env:
+          BODY: ${{ github.event.issue.body }}
+        with:
+          script: |
+            const { BODY } = process.env
+            ...
+```
+
+## References
+
+- GitHub Security Lab Research: [Keeping your GitHub Actions and workflows secure: Untrusted input](https://securitylab.github.com/research/github-actions-untrusted-input).
+- GitHub Docs: [Security hardening for GitHub Actions](https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions).
+- GitHub Docs: [Permissions for the GITHUB_TOKEN](https://docs.github.com/en/actions/security-guides/automatic-token-authentication#permissions-for-the-github_token).

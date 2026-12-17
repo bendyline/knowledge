@@ -1,0 +1,24 @@
+---
+id: "misp-8307bd0c-2195-44c3-8316-a607237c5b94"
+title: "UNK_RemoteRogue"
+aliases:
+  - "UNK_RemoteRogue"
+misp:
+  cluster: "threat-actor"
+  uuid: "8307bd0c-2195-44c3-8316-a607237c5b94"
+  country: "RU"
+---
+
+# UNK_RemoteRogue
+
+UNK_RemoteRogue is a suspected Russian threat actor that has been observed utilizing ClickFix in its infection chains, although this technique is not revolutionizing their operations but rather replacing existing installation methods. The group has a history of employing compromised intermediate mailservers, with specific infrastructure noted, such as the upstream concentrator at 80.66.66\[.\]197. Proofpoint recorded their use of ClickFix only once before they reverted to traditional campaigns that share similar characteristics, including targeting and infrastructure. UNK_RemoteRogue has been linked to phishing activities and has shown consistent patterns in its operational tactics.
+
+| Field | Value |
+| --- | --- |
+| Country | RU |
+| UUID | 8307bd0c-2195-44c3-8316-a607237c5b94 |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://www.proofpoint.com/us/blog/threat-insight/around-world-90-days-state-sponsored-actors-try-clickfix>

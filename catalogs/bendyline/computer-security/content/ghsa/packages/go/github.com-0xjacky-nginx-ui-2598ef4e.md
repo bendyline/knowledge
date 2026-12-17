@@ -1,0 +1,61 @@
+---
+id: "ghsa-package-go-github.com-0xjacky-nginx-ui-2598ef4e"
+title: "github.com/0xJacky/Nginx-UI"
+aliases:
+  - "Go/github.com/0xJacky/Nginx-UI"
+  - "github.com/0xJacky/Nginx-UI (Go)"
+  - "pkg:golang/github.com/0xJacky/Nginx-UI"
+  - "Nginx-UI"
+ghsaPackage:
+  ecosystem: "Go"
+  name: "github.com/0xJacky/Nginx-UI"
+  advisories: 37
+  high: 26
+  moderate: 6
+  critical: 5
+  latest: "2026-10-15"
+---
+
+# github.com/0xJacky/Nginx-UI
+
+Security advisories reviewed by GitHub for the Go package github.com/0xJacky/Nginx-UI: 37 advisories (5 critical, 26 high, 6 moderate), most recently published 2026-10-15. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2F0xJacky%2FNginx-UI>.
+
+| Advisory | Severity | Summary | Affected versions | Fixed in | Published |
+| --- | --- | --- | --- | --- | --- |
+| [GHSA-vc32-4gwf-77xp](../../2026/10/GHSA-vc32-4gwf-77xp.md) (CVE-2026-84360) | HIGH | Nginx UI: OTP secure-session step-up can be bypassed via MCP configuration tools | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-wq4w-vwvq-q3x9](https://github.com/advisories/GHSA-wq4w-vwvq-q3x9) (CVE-2026-84321) | MODERATE | Nginx UI: Standalone short tokens survive administrative revocation in cache and authenticate again after account re-enable | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-cf23-7qxj-xmhr](../../2026/10/GHSA-cf23-7qxj-xmhr.md) (CVE-2026-84316) | HIGH | Nginx UI: nginx config directive denylist (ValidateConfigFile) is bypassable via same-line ";" separation → authenticated directive injection (RCE on the official image) | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-44xr-mrhh-qm78](../../2026/10/GHSA-44xr-mrhh-qm78.md) (CVE-2026-84312) | HIGH | Nginx UI: Casdoor SSO callback uses a constant \`state\` parameter (login CSRF) | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-5v7c-xpfp-p65m](../../2026/10/GHSA-5v7c-xpfp-p65m.md) (CVE-2026-84315) | HIGH | Nginx UI OTP secure-session step-up is missing on sensitive mutation routes | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-2gc7-j998-5xx6](../../2026/10/GHSA-2gc7-j998-5xx6.md) (CVE-2026-84314) | HIGH | Nginx UI: Account Takeover via Missing \`RequireSecureSession\` on User Management Endpoint | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-gfrc-g87h-7h5w](../../2026/10/GHSA-gfrc-g87h-7h5w.md) (CVE-2026-84313) | HIGH | Nginx UI: TOTP / passkey enrolment requires no re-authentication, enabling persistent account takeover | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-9jww-cxg5-rj9m](../../2026/10/GHSA-9jww-cxg5-rj9m.md) (CVE-2026-84318) | HIGH | Nginx UI: MCP \`nginx_config_add\` Bypasses Directive Validation — Authenticated RCE | introduced 1.9.10-0.20250506154222-1330888280a2, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-76pm-mq2q-9gcr](../../2026/10/GHSA-76pm-mq2q-9gcr.md) (CVE-2026-84317) | HIGH | Nginx UI: MCP nginx_config_add skips config directive validation → authenticated nginx directive injection (RCE on the official image) | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-jrq7-xrjx-pcfw](https://github.com/advisories/GHSA-jrq7-xrjx-pcfw) (CVE-2026-84320) | MODERATE | Nginx UI: Auto backup name allows path traversal outside validated storage path | introduced 0, fixed 1.9.10-0.20260715121709-f92218e01054 | 1.9.10-0.20260715121709-f92218e01054 | 2026-10-15 |
+| [GHSA-5r62-gj48-897x](../../2026/10/GHSA-5r62-gj48-897x.md) (CVE-2026-84319) | HIGH | Nginx UI: MCP configuration tools bypass restricted directive validation and allow secondary authenticated users to execute NJS in Nginx worker context | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
+| [GHSA-j3hg-9rp3-5hw9](../../2026/10/GHSA-j3hg-9rp3-5hw9.md) (CVE-2026-107805) | HIGH | Nginx UI: Unauthenticated signed-request body staging can exhaust temporary storage | introduced 1.9.10-0.20260729084040-acb59fdd81db, fixed 1.9.10-0.20260901043436-8c9b9a1aff21 | 1.9.10-0.20260901043436-8c9b9a1aff21 | 2026-10-09 |
+| [GHSA-9h23-53f4-q947](https://github.com/advisories/GHSA-9h23-53f4-q947) (CVE-2026-107804) | MODERATE | Nginx UI: Bundled reverse proxy can bypass IP allowlists and enable shared login lockout | introduced 1.9.10-0.20251005005631-6de168c9454, fixed 1.9.10-0.20260904075558-e30e331303fc | 1.9.10-0.20260904075558-e30e331303fc | 2026-10-09 |
+| [GHSA-p393-cf76-4jmr](../../2026/10/GHSA-p393-cf76-4jmr.md) (CVE-2026-107806) | CRITICAL | Nginx UI: Authenticated Remote Code Execution via Backup Restore App Config Overwrite | introduced 1.9.10-0.20260421071512-7864e378f5cf, fixed 1.9.10-0.20260728074146-a467ed652591 | 1.9.10-0.20260728074146-a467ed652591 | 2026-10-09 |
+| [GHSA-662p-52hx-cmh2](../../2026/10/GHSA-662p-52hx-cmh2.md) (CVE-2026-107812) | HIGH | Nginx UI: Self-upgrade runs an unsigned binary verified only by a same-origin digest → RCE via a compromised mirror or MITM | introduced 1.9.10-0.20250517140552-daee3ac7ade1, fixed 1.9.10-0.20260728114330-580585516dd8 | 1.9.10-0.20260728114330-580585516dd8 | 2026-10-09 |
+| [GHSA-45gv-9wjv-xh7p](../../2026/10/GHSA-45gv-9wjv-xh7p.md) (CVE-2026-107808) | HIGH | Nginx UI: Authentication bypass: password login does not enforce a passkey-only second factor (2FA bypass) | introduced 1.9.10-0.20250517140552-daee3ac7ade1, fixed 1.9.10-0.20260728074558-95cd21b70814 | 1.9.10-0.20260728074558-95cd21b70814 | 2026-10-09 |
+| [GHSA-33rr-wq23-g6gg](../../2026/10/GHSA-33rr-wq23-g6gg.md) (CVE-2026-107809) | HIGH | Nginx-UI AuthRequired token cookie fallback enables CSRF against management APIs | introduced 1.9.10-0.20250517140552-daee3ac7ade1, fixed 1.9.10-0.20260728074433-a3999bd78a3b | 1.9.10-0.20260728074433-a3999bd78a3b | 2026-10-09 |
+| [GHSA-h246-wpgf-vmq5](../../2026/10/GHSA-h246-wpgf-vmq5.md) (CVE-2026-107813) | HIGH | Nginx UI: Incomplete fix of CVE-2026-84315 - the api/cluster router was not - wrapped in RequireSecureSession, so those sensitive mutations run without OTP step-up | introduced 1.9.10-0.20250517140552-daee3ac7ade1, fixed 1.9.10-0.20260728074433-a3999bd78a3b | 1.9.10-0.20260728074433-a3999bd78a3b | 2026-10-09 |
+| [GHSA-32gc-wf3m-78w9](../../2026/10/GHSA-32gc-wf3m-78w9.md) (CVE-2026-107811) | HIGH | 0xJacky/nginx-ui /api/nodes Leaks Cluster Node Tokens and Allows Cross-Node Impersonation as initUser | introduced 1.9.10-0.20250517140552-daee3ac7ade1, fixed 1.9.10-0.20260728091109-0ecbd106c37b | 1.9.10-0.20260728091109-0ecbd106c37b | 2026-10-09 |
+| [GHSA-pvgv-gcp7-v38g](../../2026/10/GHSA-pvgv-gcp7-v38g.md) (CVE-2026-107807) | HIGH | Nginx UI: Node Secret Credential Exposure via URL Query Parameter | introduced 1.9.10-0.20250517140552-daee3ac7ade1, fixed 1.9.10-0.20260728074433-a3999bd78a3b | 1.9.10-0.20260728074433-a3999bd78a3b | 2026-10-09 |
+| [GHSA-p8v3-89rh-jxc7](../../2026/10/GHSA-p8v3-89rh-jxc7.md) (CVE-2026-107810) | HIGH | Nginx UI: Backup restore follows crafted symlinks into the live Nginx configuration path before restore flags are applied | introduced 1.9.10-0.20250517140552-daee3ac7ade1, fixed 1.9.10-0.20260728074146-a467ed652591 | 1.9.10-0.20260728074146-a467ed652591 | 2026-10-09 |
+| [GHSA-h27v-ph7w-m9fp](https://github.com/advisories/GHSA-h27v-ph7w-m9fp) (CVE-2026-42221) | HIGH | Nginx-UI: Unauthenticated First-Run Installer Allows Remote Initial Admin Claim | introduced 2.0.0, fixed 2.3.8 | 2.3.8 | 2026-05-06 |
+| [GHSA-7jrr-xw9c-mj39](https://github.com/advisories/GHSA-7jrr-xw9c-mj39) (CVE-2026-42220) | MODERATE | Nginx-UI: Authenticated settings disclosure exposes node.secret and enables trusted-node authentication abuse, backup exfiltration, and restore-based nginx-ui state rollback | introduced 0, last_affected 1.9.9 |  | 2026-05-05 |
+| [GHSA-wr32-99hh-6f35](https://github.com/advisories/GHSA-wr32-99hh-6f35) (CVE-2026-44015) | HIGH | Nginx-UI has Server-Side Request Forgery (SSRF) via Cluster Proxy Middleware that Allows Access to Internal Services | introduced 0, last_affected 2.3.4 |  | 2026-04-29 |
+| [GHSA-78mf-482w-62qj](https://github.com/advisories/GHSA-78mf-482w-62qj) (CVE-2026-34403) | HIGH | Nginx-UI: Cross-Site WebSocket Hijacking (CSWSH) via missing origin validation on all WebSocket endpoints | introduced 0, fixed 1.9.10-0.20260316053337-1a9cd29a3082 | 1.9.10-0.20260316053337-1a9cd29a3082 | 2026-04-21 |
+| [GHSA-x234-x5vq-cc2v](https://github.com/advisories/GHSA-x234-x5vq-cc2v) (CVE-2026-33031) | HIGH | Nginx-UI: Disabled users retain full API access through previously issued bearer tokens | introduced 0, fixed 1.9.10-0.20260314152518-7b66578adb47 | 1.9.10-0.20260314152518-7b66578adb47 | 2026-04-21 |
+| [GHSA-h6c2-x2m2-mwhf](https://github.com/advisories/GHSA-h6c2-x2m2-mwhf) (CVE-2026-33032) | CRITICAL | nginx-ui's Unauthenticated MCP Endpoint Allows Remote Nginx Takeover | introduced 0, last_affected 1.99 |  | 2026-03-30 |
+| [GHSA-cp8r-8jvw-v3qg](https://github.com/advisories/GHSA-cp8r-8jvw-v3qg) (CVE-2026-33029) | MODERATE | nginx-ui Vulnerable to DoS via Negative Integer Input in Logrotate Interval | introduced 0, last_affected 1.99 |  | 2026-03-30 |
+| [GHSA-m468-xcm6-fxg4](https://github.com/advisories/GHSA-m468-xcm6-fxg4) (CVE-2026-33028) | HIGH | nginx-ui has Race Condition that Leads to Persistent Data Corruption and Service Collapse | introduced 0, last_affected 1.99 |  | 2026-03-30 |
+| [GHSA-m8p8-53vf-8357](https://github.com/advisories/GHSA-m8p8-53vf-8357) (CVE-2026-33027) | MODERATE | Nginx Configuration Directory Vulnerable to Recursive Deletion via Improper Path Validation | introduced 0, last_affected 1.99 |  | 2026-03-30 |
+| [GHSA-fhh2-gg7w-gwpq](https://github.com/advisories/GHSA-fhh2-gg7w-gwpq) (CVE-2026-33026) | CRITICAL | nginx-ui Backup Restore Allows Tampering with Encrypted Backups | introduced 0, fixed 1.9.10-0.20260315015203-f61bcec547c0 | 1.9.10-0.20260315015203-f61bcec547c0 | 2026-03-30 |
+| [GHSA-g9w5-qffc-6762](https://github.com/advisories/GHSA-g9w5-qffc-6762) (CVE-2026-27944) | CRITICAL | Nginx-UI Vulnerable to Unauthenticated Backup Download with Encryption Key Disclosure | introduced 0, fixed 2.3.3 | 2.3.3 | 2026-03-05 |
+| [GHSA-qcjq-7f7v-pvc8](https://github.com/advisories/GHSA-qcjq-7f7v-pvc8) (CVE-2024-23828) | HIGH | Nginx-UI vulnerable to authenticated RCE through injecting into the application config via CRLF | introduced 0, fixed 1.9.10-0.20240126104956-d70e37c8575e | 1.9.10-0.20240126104956-d70e37c8575e | 2024-01-29 |
+| [GHSA-xvq9-4vpv-227m](https://github.com/advisories/GHSA-xvq9-4vpv-227m) (CVE-2024-23827) | CRITICAL | Nginx-UI vulnerable to arbitrary file write through the Import Certificate feature | introduced 0, fixed 1.9.10-0.20240128060047-8581bdd3c6f4 | 1.9.10-0.20240128060047-8581bdd3c6f4 | 2024-01-29 |
+| [GHSA-8r25-68wm-jw35](https://github.com/advisories/GHSA-8r25-68wm-jw35) (CVE-2024-22198) | HIGH | Authenticated (user role) arbitrary command execution by modifying \`start_cmd\` setting (GHSL-2023-268) | introduced 0, fixed 1.9.10-0.20231219184941-827e76c46e63 | 1.9.10-0.20231219184941-827e76c46e63 | 2024-01-11 |
+| [GHSA-pxmr-q2x3-9x9m](https://github.com/advisories/GHSA-pxmr-q2x3-9x9m) (CVE-2024-22197) | HIGH | Authenticated (user role) remote command execution by modifying \`nginx\` settings (GHSL-2023-269) | introduced 0, fixed 1.9.10-0.20231219184941-827e76c46e63 | 1.9.10-0.20231219184941-827e76c46e63 | 2024-01-11 |
+| [GHSA-h374-mm57-879c](https://github.com/advisories/GHSA-h374-mm57-879c) (CVE-2024-22196) | HIGH | Authenticated (user role) SQL injection in \`OrderAndPaginate\` (GHSL-2023-270) | introduced 0, fixed 1.9.10-0.20231219195202-ec93ab05a3ec | 1.9.10-0.20231219195202-ec93ab05a3ec | 2024-01-11 |

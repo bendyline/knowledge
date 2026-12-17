@@ -1,0 +1,26 @@
+---
+id: "misp-e01b8f3a-9366-11e9-9c6f-17ba128aa4b6"
+title: "ZOMBIE SPIDER"
+aliases:
+  - "ZOMBIE SPIDER"
+misp:
+  cluster: "threat-actor"
+  uuid: "e01b8f3a-9366-11e9-9c6f-17ba128aa4b6"
+---
+
+# ZOMBIE SPIDER
+
+On April 7, 2017, Pytor Levashov — who predominantly used the alias Severa or Peter Severa and whom Falcon Intelligence tracks as ZOMBIE SPIDER — was arrested in an international law enforcement operation led by the FBI. ZOMBIE SPIDER’s specialty was large-scale spam distribution, a fundamental component of cybercrime operations. Levashov was the primary threat actor behind a botnet known as Kelihos and its predecessors, Waledac and Storm. In addition to Levashov’s arrest, there was a technical operation conducted by Falcon Intelligence to seize control of the Kelihos botnet.
+
+| Field | Value |
+| --- | --- |
+| Name attributed by | ZOMBIE SPIDER\:f9eb432f-2293-48b7-bca4-cc78beb50df0 |
+| UUID | e01b8f3a-9366-11e9-9c6f-17ba128aa4b6 |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://www.crowdstrike.com/blog/farewell-to-kelihos-and-zombie-spider/>
+- <https://www.crowdstrike.com/blog/inside-the-takedown-of-zombie-spider-and-the-kelihos-botnet/>
+- <https://www.justice.gov/opa/pr/justice-department-announces-actions-dismantle-kelihos-botnet-0>
+- <https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf>

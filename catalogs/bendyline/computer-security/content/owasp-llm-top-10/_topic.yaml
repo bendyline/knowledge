@@ -1,0 +1,3 @@
+name: "OWASP Top 10 for LLM Applications"
+description: "The 2025 OWASP Top 10 risks for applications built on large language models, from prompt injection to unbounded consumption."
+order: 8

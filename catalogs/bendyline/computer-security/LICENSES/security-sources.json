@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "normalizer": "security-feeds@3(cisa-kev=cisa-kev@1,cisa-vulnrichment=cisa-vulnrichment@1,github-advisories=github-advisories@2,misp-galaxy=misp-galaxy@1,endoflife-date=endoflife-date@2,codeql-query-help=codeql-query-help@1,github-markdown=github-markdown@2,ossf-malicious-packages=ossf-malicious-packages@1,mitre-cwe=mitre-cwe@1)",
+  "feeds": [
+    {
+      "path": "kev",
+      "type": "cisa-kev",
+      "repository": "cisagov/kev-data",
+      "ref": "develop",
+      "license": "kev",
+      "renderer": "cisa-kev@1",
+      "licenseFile": {
+        "path": "LICENSE",
+        "sha256": "8dfcf2d0cba33bede386eb470daf2ac08caf6540fc2516baab10dd546f90938a"
+      },
+      "catalogVersion": "2026.12.11",
+      "dateReleased": "2026-12-11T20:18:40.5654Z",
+      "entries": 1826,
+      "file": {
+        "path": "known_exploited_vulnerabilities.json",
+        "sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
+        "bytes": 1937523
+      }
+    },
+    {
+      "path": "vulnrichment",
+      "type": "cisa-vulnrichment",
+      "repository": "cisagov/vulnrichment",
+      "ref": "develop",
+      "license": "vulnrichment",
+      "renderer": "cisa-vulnrichment@1",
+      "licenseFile": {
+        "path": "LICENSE",
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "select": "kev",
+      "selected": 1826,
+      "records": 1826,
+      "equivalentValues": 15431
+    },
+    {
+      "path": "ghsa",
+      "type": "github-advisories",
+      "repository": "github/advisory-database",
+      "ref": "main",
+      "license": "ghsa",
+      "renderer": "github-advisories@2",
+      "licenseFile": {
+        "path": "LICENSE.md",
+        "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+      },
+      "days": 90,
+      "severities": [
+        "CRITICAL",
+        "HIGH"
+      ],
+      "advisories": 1437,
+      "reviewed": 38603,
+      "packages": 14090
+    },
+    {
+      "path": "malicious",
+      "type": "ossf-malicious-packages",
+      "repository": "ossf/malicious-packages",
+      "ref": "main",
+      "license": "malicious",
+      "renderer": "ossf-malicious-packages@1",
+      "licenseFile": {
+        "path": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "days": 30,
+      "records": 2562
+    },
+    {
+      "path": "codeql",
+      "type": "codeql-query-help",
+      "repository": "github/codeql",
+      "ref": "main",
+      "license": "codeql",
+      "renderer": "codeql-query-help@1",
+      "licenseFile": {
+        "path": "LICENSE",
+        "sha256": "66056d06b874e3eb6a22f5fff297e1676a23dc43e8c8b81279c1ef33a6a270df"
+      },
+      "queries": 557,
+      "languages": [
+        "actions",
+        "cpp",
+        "csharp",
+        "go",
+        "java",
+        "javascript",
+        "python",
+        "ruby",
+        "rust",
+        "swift"
+      ]
+    },
+    {
+      "path": "cwe",
+      "type": "mitre-cwe",
+      "repository": "CWE-CAPEC/CWE-Content-Development-Repository",
+      "ref": "main",
+      "license": "cwe",
+      "renderer": "mitre-cwe@1",
+      "licenseFile": {
+        "path": "LICENSE",
+        "sha256": "caba224661de6120cd24121f08b2df622a01328762d220b3cdc715655973448c"
+      },
+      "version": "5.0",
+      "date": "2026-10-28",
+      "entries": {
+        "Weakness": 984,
+        "View": 62
+      },
+      "archive": {
+        "url": "https://cwe.mitre.org/data/xml/cwec_latest.xml.zip",
+        "entry": "cwec_v5.0.xml",
+        "sha256": "bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc"
+      }
+    },
+    {
+      "path": "owasp-cheat-sheets",
+      "type": "github-markdown",
+      "repository": "OWASP/CheatSheetSeries",
+      "ref": "master",
+      "license": "owasp-cheat-sheets",
+      "renderer": "github-markdown@2",
+      "licenseFile": {
+        "path": "LICENSE.md",
+        "sha256": "2b47ecdd5078e948395bc5980226933854228ff688f10d1dd059208be4956084"
+      },
+      "documents": 144,
+      "root": "cheatsheets",
+      "include": [
+        "*.md"
+      ],
+      "exclude": []
+    },
+    {
+      "path": "owasp-llm-top-10",
+      "type": "github-markdown",
+      "repository": "OWASP/www-project-top-10-for-large-language-model-applications",
+      "ref": "main",
+      "license": "owasp-llm-top-10",
+      "renderer": "github-markdown@2",
+      "licenseFile": {
+        "path": "LICENSE.md",
+        "sha256": "f9d5222c36c096ec0222ba65bbdde11891d47e20a3721e7f152d70c184fc3ba0"
+      },
+      "documents": 11,
+      "root": "2_0_vulns",
+      "include": [
+        "LLM*.md"
+      ],
+      "exclude": []
+    },
+    {
+      "path": "openssf-guides",
+      "type": "github-markdown",
+      "repository": "ossf/wg-best-practices-os-developers",
+      "ref": "main",
+      "license": "openssf-guides",
+      "renderer": "github-markdown@2",
+      "licenseFile": {
+        "path": "LICENSES/CC-BY-4.0.txt",
+        "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "documents": 151,
+      "root": "docs",
+      "include": [
+        "Concise-Guide-for-*.md",
+        "Compiler-Hardening-Guides/**/*.md",
+        "Correctly-Using-Regular-Expressions*.md",
+        "CRA-Brief-Guide-for-OSS-Developers.md",
+        "Existing Guidelines for Developing and Distributing Secure Software.md",
+        "Finding-and-Fixing-Vulnerabilities-Using-AI/**/*.md",
+        "SCM-BestPractices/**/*.md",
+        "Secure-AI_ML-Driven-Software-Development.md",
+        "Secure-Coding-Guide-for-Python/**/*.md",
+        "SecureSoftwareGuidingPrinciples.md",
+        "Security-Focused-Guide-for-AI-Code-Assistant-Instructions.md",
+        "Simplifying-Software-Component-Updates.md",
+        "Vendored-Dependencies-Guide.md"
+      ],
+      "exclude": []
+    },
+    {
+      "path": "misp",
+      "type": "misp-galaxy",
+      "repository": "MISP/misp-galaxy",
+      "ref": "main",
+      "license": "misp",
+      "renderer": "misp-galaxy@1",
+      "licenseFile": {
+        "path": "LICENSE.md",
+        "sha256": "0be58f55c1ba6b79f86e82401aa00f7394ddd75f846342149013edcf9a3f69fa"
+      },
+      "clusters": {
+        "threat-actor": {
+          "values": 1132,
+          "file": {
+            "path": "clusters/threat-actor.json",
+            "sha256": "c85a52c299fbdcec3d583850c6a04d8f7b3b4f753822b19af3d89e0b70c6afeb"
+          }
+        }
+      }
+    },
+    {
+      "path": "eol",
+      "type": "endoflife-date",
+      "repository": "endoflife-date/endoflife.date",
+      "ref": "master",
+      "license": "eol",
+      "renderer": "endoflife-date@2",
+      "licenseFile": {
+        "path": "LICENSE",
+        "sha256": "c5872e49d74084853ebdf61b82f4ee820570f0545c1ff296c5c838eacac923d0"
+      },
+      "products": 490,
+      "categories": {
+        "app": 62,
+        "database": 27,
+        "device": 21,
+        "framework": 74,
+        "lang": 34,
+        "os": 68,
+        "server-app": 177,
+        "service": 25,
+        "standard": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+name: "GitHub security advisories"
+description: "GitHub-reviewed advisories for open source packages: full pages for those published in the last 90 days (critical, high severity), and a page per package listing every reviewed advisory."
+order: 2

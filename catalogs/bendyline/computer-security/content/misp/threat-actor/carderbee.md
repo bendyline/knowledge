@@ -1,0 +1,25 @@
+---
+id: "misp-ce793b99-0cf2-4148-831c-ea5f6a9e0a76"
+title: "Carderbee"
+aliases:
+  - "Carderbee"
+misp:
+  cluster: "threat-actor"
+  uuid: "ce793b99-0cf2-4148-831c-ea5f6a9e0a76"
+---
+
+# Carderbee
+
+Symantec recently reported on activity attributed to a threat actor group dubbed Carderbee. In the campaign, the threat actors target entities in Hong Kong and other regions of Asia via a supply chain attack leveraging the legitimate Cobra DocGuard software. The activity began as early as September 2022.
+
+| Field | Value |
+| --- | --- |
+| Name attributed by | `Carderbee:e583434b-7fb8-42c8-90ce-89aa8ed35f0c` |
+| UUID | ce793b99-0cf2-4148-831c-ea5f6a9e0a76 |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://blog.eclecticiq.com/chinese-state-sponsored-cyber-espionage-activity-targeting-semiconductor-industry-in-east-asia>
+- <https://blog.polyswarm.io/carderbee-targets-hong-kong-in-supply-chain-attack>
+- <https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/carderbee-software-supply-chain-certificate-abuse>

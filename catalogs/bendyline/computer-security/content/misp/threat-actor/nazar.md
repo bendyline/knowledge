@@ -1,0 +1,27 @@
+---
+id: "misp-169187c5-9fbe-42df-ae92-6e35846db021"
+title: "Nazar"
+aliases:
+  - "Nazar"
+  - "SIG37"
+misp:
+  cluster: "threat-actor"
+  uuid: "169187c5-9fbe-42df-ae92-6e35846db021"
+---
+
+# Nazar
+
+This actor was identified by Juan Andres Guerrero-Saade from the SIG37 cluster as published in the ShadowBrokers' 'Lost in Translation' leak. Earliest known sighting potentially dates back to as far as 2008 with a confirmed center of activity around 2010-2013. The actor name is derived from a PDB debug string fragment: 'khzer'. Victimology indicates targeting of Iran, assessed with low confidence based on VT file submission locations. Nazar employs a modular toolkit where a main dropper silently registers multiple DLLs as OLE controls in the Windows registry. Functionality includes keylogging, sound and screen grabbing, as well as traffic capture using the MicroOlap Packet Sniffer library.
+
+| Field | Value |
+| --- | --- |
+| UUID | 169187c5-9fbe-42df-ae92-6e35846db021 |
+| Galaxy cluster | threat-actor |
+
+## Also known as
+
+- SIG37
+
+## References
+
+- <https://www.epicturla.com/blog/the-lost-nazar>

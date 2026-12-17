@@ -1,0 +1,22 @@
+---
+id: "misp-12c9522e-41d7-442b-ae0e-134249732fbb"
+title: "ExCobalt"
+aliases:
+  - "ExCobalt"
+misp:
+  cluster: "threat-actor"
+  uuid: "12c9522e-41d7-442b-ae0e-134249732fbb"
+---
+
+# ExCobalt
+
+ExCobalt is an APT group that has been active since at least 2016 and is believed to be linked to the notorious Cobalt Gang. The group primarily targets Russian organizations across sectors—including metallurgy, telecommunications, mining, information technology, government, and software development by exploiting supply chain weaknesses and compromised contractors for initial access. ExCobalt’s toolkit features a custom Golang‑based backdoor, GoRed, which enables remote command execution, credential harvesting, and detailed system reconnaissance, while the group also employs established tools such as Spark RAT, Mimikatz, and multiple Linux privilege escalation exploits. Researchers note that ExCobalt continually evolves its tactics and even modifies standard utilities to bypass security controls and maintain persistent access, underscoring its commitment to sophisticated cyberespionage and data theft operations.
+
+| Field | Value |
+| --- | --- |
+| UUID | 12c9522e-41d7-442b-ae0e-134249732fbb |
+| Galaxy cluster | threat-actor |
+
+## References
+
+- <https://global.ptsecurity.com/analytics/pt-esc-threat-intelligence/excobalt-gored-the-hidden-tunnel-technique>

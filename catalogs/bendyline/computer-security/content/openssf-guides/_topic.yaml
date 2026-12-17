@@ -1,0 +1,3 @@
+name: "OpenSSF secure development guides"
+description: "OpenSSF Best Practices Working Group guides: evaluating dependencies, secure development, compiler hardening, source control settings, secure Python, and AI code assistants."
+order: 9

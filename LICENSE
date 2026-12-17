@@ -54,6 +54,56 @@ license sidecars. The source records linked below provide the current catalog
 definitions; the records bundled with an immutable release describe that release.
 
 <!-- BEGIN CATALOG LICENSES -->
+Computer security (bendyline/computer-security)
+Catalog ID: bendyline-computer-security
+Source: https://github.com/cisagov/kev-data (kev/); https://github.com/cisagov/vulnrichment (vulnrichment/); https://github.com/github/advisory-database (ghsa/); https://github.com/ossf/malicious-packages (malicious/); https://github.com/github/codeql (codeql/); https://cwe.mitre.org/data/xml/ (cwe/); https://github.com/OWASP/CheatSheetSeries (owasp-cheat-sheets/); https://github.com/OWASP/www-project-top-10-for-large-language-model-applications (owasp-llm-top-10/); https://github.com/ossf/wg-best-practices-os-developers (openssf-guides/); https://github.com/MISP/misp-galaxy (misp/); https://github.com/endoflife-date/endoflife.date (eol/)
+Catalog definition: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/manifest.json
+License: CC0 1.0 Universal (CC0-1.0; record: kev)
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/CC0-1.0.txt
+Attribution: Cybersecurity and Infrastructure Security Agency (CISA), Known Exploited Vulnerabilities Catalog (https://www.cisa.gov/known-exploited-vulnerabilities-catalog), via https://github.com/cisagov/kev-data. CC0 1.0; credit is voluntary. Rendered to Markdown by Bendyline. Not endorsed by CISA or DHS; linked third-party pages keep their own terms.
+License: CC0 1.0 Universal (CC0-1.0; record: vulnrichment)
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/CC0-1.0.txt
+Attribution: Cybersecurity and Infrastructure Security Agency (CISA), Vulnrichment (https://github.com/cisagov/vulnrichment), CVE records with CISA ADP enrichment. CC0 1.0; credit is voluntary. Rendered to Markdown by Bendyline. Not endorsed by CISA or DHS.
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0; record: ghsa)
+Terms: https://creativecommons.org/licenses/by/4.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/CC-BY-4.0.txt
+Attribution: GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.
+License: Apache License 2.0 (Apache-2.0; record: malicious)
+Terms: https://www.apache.org/licenses/LICENSE-2.0
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/Apache-2.0.txt
+Attribution: OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.
+License: MIT License (MIT; record: codeql)
+Terms: https://opensource.org/license/mit
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/MIT.txt
+Attribution: Copyright (c) 2006-2025 GitHub, Inc. CodeQL query help from https://github.com/github/codeql, MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.
+License: CWE Terms of Use (LicenseRef-MITRE-CWE-Terms-of-Use; record: cwe)
+Terms: https://cwe.mitre.org/about/termsofuse.html
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/CWE-Terms-of-Use.txt
+Attribution: © 2006–2026, The MITRE Corporation. CWE, CWSS, CWRAF, and the CWE logo are trademarks of The MITRE Corporation. Common Weakness Enumeration (https://cwe.mitre.org), used under the CWE Terms of Use reproduced in LICENSES/CWE-Terms-of-Use.txt. Reformatted to Markdown by Bendyline; entry text unchanged.
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0; record: owasp-cheat-sheets)
+Terms: https://creativecommons.org/licenses/by-sa/4.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/CC-BY-SA-4.0.txt
+Attribution: OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0; record: owasp-llm-top-10)
+Terms: https://creativecommons.org/licenses/by-sa/4.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/CC-BY-SA-4.0.txt
+Attribution: OWASP Top 10 for LLM Applications 2025 (https://genai.owasp.org, https://github.com/OWASP/www-project-top-10-for-large-language-model-applications), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0; record: openssf-guides)
+Terms: https://creativecommons.org/licenses/by/4.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/CC-BY-4.0.txt
+Attribution: OpenSSF Best Practices Working Group guides (https://github.com/ossf/wg-best-practices-os-developers), Open Source Security Foundation and contributors, documentation licensed CC BY 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten. Not endorsed by OpenSSF.
+License: CC0 1.0 Universal (CC0-1.0; record: misp)
+Terms: https://creativecommons.org/publicdomain/zero/1.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/CC0-1.0.txt
+Attribution: MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline.
+License: MIT License (MIT; record: eol)
+Terms: https://opensource.org/license/mit
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/LICENSES/MIT.txt
+Attribution: Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.
+Catalog notices and modification details: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/computer-security/NOTICE.md
+
 How-to books (bendyline/how-to-books)
 Catalog ID: bendyline-how-to-books
 Source: https://www.gutenberg.org/ (public-domain transcriptions; Project Gutenberg license and trademark text removed)

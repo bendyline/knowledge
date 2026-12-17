@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schemas/catalog.schema.json",
+  "schemaVersion": 1,
+  "id": "bendyline-computer-security",
+  "name": "Computer security",
+  "description": "Current computer security knowledge assembled from open public data for defending codebases and systems: CISA's Known Exploited Vulnerabilities and Vulnrichment records for them; every GitHub-reviewed advisory indexed by package, with full pages for recent critical and high ones; recently reported malicious packages; CodeQL's per-language vulnerability guidance; the OWASP Cheat Sheet Series, OpenSSF secure-development guides, and the OWASP Top 10 for LLM applications; MITRE's Common Weakness Enumeration; MISP threat actor profiles; and endoflife.date support lifecycles. Structured records are rendered to Markdown without dropping values. Each source keeps its own folder, license, and provenance.",
+  "language": "en",
+  "enabled": true,
+  "contentStorage": "git",
+  "publisher": { "id": "bendyline", "name": "Bendyline", "url": "https://github.com/bendyline/knowledge" },
+  "source": {
+    "type": "security",
+    "feeds": [
+      { "type": "cisa-kev", "repository": "cisagov/kev-data", "ref": "develop", "path": "kev", "license": "kev" },
+      { "type": "cisa-vulnrichment", "repository": "cisagov/vulnrichment", "ref": "develop", "path": "vulnrichment", "license": "vulnrichment", "select": "kev" },
+      { "type": "github-advisories", "repository": "github/advisory-database", "ref": "main", "path": "ghsa", "license": "ghsa", "days": 90, "severities": ["CRITICAL", "HIGH"], "packagePages": true },
+      { "type": "ossf-malicious-packages", "repository": "ossf/malicious-packages", "ref": "main", "path": "malicious", "license": "malicious", "days": 30, "maxArchiveBytes": 1000000000 },
+      { "type": "codeql-query-help", "repository": "github/codeql", "ref": "main", "path": "codeql", "license": "codeql" },
+      { "type": "mitre-cwe", "repository": "CWE-CAPEC/CWE-Content-Development-Repository", "ref": "main", "path": "cwe", "license": "cwe" },
+      {
+        "type": "github-markdown", "repository": "OWASP/CheatSheetSeries", "ref": "master", "path": "owasp-cheat-sheets", "license": "owasp-cheat-sheets",
+        "root": "cheatsheets", "include": ["*.md"], "exclude": [],
+        "name": "OWASP Cheat Sheet Series", "description": "Concise, technology-specific security guidance for developers from OWASP.", "order": 7
+      },
+      {
+        "type": "github-markdown", "repository": "OWASP/www-project-top-10-for-large-language-model-applications", "ref": "main", "path": "owasp-llm-top-10", "license": "owasp-llm-top-10",
+        "root": "2_0_vulns", "include": ["LLM*.md"], "exclude": [],
+        "name": "OWASP Top 10 for LLM Applications", "description": "The 2025 OWASP Top 10 risks for applications built on large language models, from prompt injection to unbounded consumption.", "order": 8
+      },
+      {
+        "type": "github-markdown", "repository": "ossf/wg-best-practices-os-developers", "ref": "main", "path": "openssf-guides", "license": "openssf-guides",
+        "root": "docs",
+        "include": ["Concise-Guide-for-*.md", "Compiler-Hardening-Guides/**/*.md", "Correctly-Using-Regular-Expressions*.md", "CRA-Brief-Guide-for-OSS-Developers.md", "Existing Guidelines for Developing and Distributing Secure Software.md", "Finding-and-Fixing-Vulnerabilities-Using-AI/**/*.md", "SCM-BestPractices/**/*.md", "Secure-AI_ML-Driven-Software-Development.md", "Secure-Coding-Guide-for-Python/**/*.md", "SecureSoftwareGuidingPrinciples.md", "Security-Focused-Guide-for-AI-Code-Assistant-Instructions.md", "Simplifying-Software-Component-Updates.md", "Vendored-Dependencies-Guide.md"],
+        "exclude": [],
+        "name": "OpenSSF secure development guides", "description": "OpenSSF Best Practices Working Group guides: evaluating dependencies, secure development, compiler hardening, source control settings, secure Python, and AI code assistants.", "order": 9
+      },
+      { "type": "misp-galaxy", "repository": "MISP/misp-galaxy", "ref": "main", "path": "misp", "license": "misp", "clusters": ["threat-actor"] },
+      { "type": "endoflife-date", "repository": "endoflife-date/endoflife.date", "ref": "master", "path": "eol", "license": "eol" }
+    ]
+  },
+  "licensing": {
+    "status": "automatic",
+    "policy": "standard-open-v1",
+    "notice": "NOTICE.md",
+    "licenses": [
+      { "id": "kev", "name": "CC0 1.0 Universal", "spdx": "CC0-1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/", "text": "LICENSES/CC0-1.0.txt", "attribution": "Cybersecurity and Infrastructure Security Agency (CISA), Known Exploited Vulnerabilities Catalog (https://www.cisa.gov/known-exploited-vulnerabilities-catalog), via https://github.com/cisagov/kev-data. CC0 1.0; credit is voluntary. Rendered to Markdown by Bendyline. Not endorsed by CISA or DHS; linked third-party pages keep their own terms." },
+      { "id": "vulnrichment", "name": "CC0 1.0 Universal", "spdx": "CC0-1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/", "text": "LICENSES/CC0-1.0.txt", "attribution": "Cybersecurity and Infrastructure Security Agency (CISA), Vulnrichment (https://github.com/cisagov/vulnrichment), CVE records with CISA ADP enrichment. CC0 1.0; credit is voluntary. Rendered to Markdown by Bendyline. Not endorsed by CISA or DHS." },
+      { "id": "ghsa", "name": "Creative Commons Attribution 4.0 International", "spdx": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/", "text": "LICENSES/CC-BY-4.0.txt", "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub." },
+      { "id": "malicious", "name": "Apache License 2.0", "spdx": "Apache-2.0", "url": "https://www.apache.org/licenses/LICENSE-2.0", "text": "LICENSES/Apache-2.0.txt", "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links." },
+      { "id": "codeql", "name": "MIT License", "spdx": "MIT", "url": "https://opensource.org/license/mit", "text": "LICENSES/MIT.txt", "attribution": "Copyright (c) 2006-2025 GitHub, Inc. CodeQL query help from https://github.com/github/codeql, MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline." },
+      { "id": "cwe", "name": "CWE Terms of Use", "spdx": "LicenseRef-MITRE-CWE-Terms-of-Use", "url": "https://cwe.mitre.org/about/termsofuse.html", "text": "LICENSES/CWE-Terms-of-Use.txt", "attribution": "© 2006–2026, The MITRE Corporation. CWE, CWSS, CWRAF, and the CWE logo are trademarks of The MITRE Corporation. Common Weakness Enumeration (https://cwe.mitre.org), used under the CWE Terms of Use reproduced in LICENSES/CWE-Terms-of-Use.txt. Reformatted to Markdown by Bendyline; entry text unchanged." },
+      { "id": "owasp-cheat-sheets", "name": "Creative Commons Attribution-ShareAlike 4.0 International", "spdx": "CC-BY-SA-4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/", "text": "LICENSES/CC-BY-SA-4.0.txt", "attribution": "OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP." },
+      { "id": "owasp-llm-top-10", "name": "Creative Commons Attribution-ShareAlike 4.0 International", "spdx": "CC-BY-SA-4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/", "text": "LICENSES/CC-BY-SA-4.0.txt", "attribution": "OWASP Top 10 for LLM Applications 2025 (https://genai.owasp.org, https://github.com/OWASP/www-project-top-10-for-large-language-model-applications), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP." },
+      { "id": "openssf-guides", "name": "Creative Commons Attribution 4.0 International", "spdx": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/", "text": "LICENSES/CC-BY-4.0.txt", "attribution": "OpenSSF Best Practices Working Group guides (https://github.com/ossf/wg-best-practices-os-developers), Open Source Security Foundation and contributors, documentation licensed CC BY 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten. Not endorsed by OpenSSF." },
+      { "id": "misp", "name": "CC0 1.0 Universal", "spdx": "CC0-1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/", "text": "LICENSES/CC0-1.0.txt", "attribution": "MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline." },
+      { "id": "eol", "name": "MIT License", "spdx": "MIT", "url": "https://opensource.org/license/mit", "text": "LICENSES/MIT.txt", "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline." }
+    ],
+    "rules": [
+      { "include": ["kev/**"], "license": "kev" },
+      { "include": ["vulnrichment/**"], "license": "vulnrichment" },
+      { "include": ["ghsa/**"], "license": "ghsa" },
+      { "include": ["malicious/**"], "license": "malicious" },
+      { "include": ["codeql/**"], "license": "codeql" },
+      { "include": ["cwe/**"], "license": "cwe" },
+      { "include": ["owasp-cheat-sheets/**"], "license": "owasp-cheat-sheets" },
+      { "include": ["owasp-llm-top-10/**"], "license": "owasp-llm-top-10" },
+      { "include": ["openssf-guides/**"], "license": "openssf-guides" },
+      { "include": ["misp/**"], "license": "misp" },
+      { "include": ["eol/**"], "license": "eol" }
+    ]
+  },
+  "normalization": { "images": "omit" },
+  "sync": { "maxFileBytes": 20000000, "maxTotalBytes": 1500000000, "maxDeleteFraction": 0.05 },
+  "build": { "embeddingProfile": "bge-small-en-v1.5@1", "toc": { "format": "folders" } },
+  "publish": {
+    "enabled": false,
+    "huggingFace": "Bendyline/knowledge",
+    "github": "bendyline/knowledge",
+    "gilde": { "repository": "bendyline/gilde", "category": "technology", "tags": ["security", "vulnerabilities", "cve", "cwe", "cisa-kev", "ssvc", "advisories", "malicious-packages", "codeql", "owasp", "openssf", "llm-security", "threat-actors", "end-of-life"] }
+  }
+}

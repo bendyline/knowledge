@@ -1,0 +1,18 @@
+[
+  { "query": "JNDI lookup in a Java logging library lets attackers run code remotely", "expectedDocumentIds": ["kev-cve-2021-44228"] },
+  { "query": "SQL injection in a managed file transfer product exploited to steal data", "expectedDocumentIds": ["kev-cve-2023-34362"] },
+  { "query": "NetScaler appliance configured as a VPN gateway leaks sensitive data through a buffer overflow", "expectedDocumentIds": ["kev-cve-2023-4966"] },
+  { "query": "GlobalProtect firewall command injection as root without authentication", "expectedDocumentIds": ["vulnrichment-cve-2024-3400"] },
+  { "query": "how many known exploited vulnerabilities have been used by ransomware", "expectedDocumentIds": ["kev-overview"] },
+  { "query": "which PAN-OS versions fix the GlobalProtect command injection and what was CISA SSVC exploitation status", "expectedDocumentIds": ["vulnrichment-cve-2024-3400"] },
+  { "query": "affected Apache Log4j2 versions and CVSS score for the JNDI lookup flaw", "expectedDocumentIds": ["vulnrichment-cve-2021-44228"] },
+  { "query": "Jupyter MCP server management routes accept requests without the bearer token", "expectedDocumentIds": ["ghsa-24pw-rf5p-mgp7"] },
+  { "query": "Russian military intelligence espionage group targeting NATO and governments", "expectedDocumentIds": ["misp-5b4ee3ea-eee3-4c8e-8323-85ae32658754"] },
+  { "query": "when does Node.js 22 stop receiving security support", "expectedDocumentIds": ["eol-nodejs"] },
+  { "query": "how should I check whether an open source library is safe to depend on", "expectedDocumentIds": ["openssf-guides/Concise-Guide-for-Evaluating-Open-Source-Software"] },
+  { "query": "preventing prototype pollution when merging untrusted objects in JavaScript", "expectedDocumentIds": ["owasp-cheat-sheets/Prototype_Pollution_Prevention_Cheat_Sheet"] },
+  { "query": "Java ObjectInputStream readObject on user-controlled input allows arbitrary code execution", "expectedDocumentIds": ["codeql-java-unsafe-deserialization"] },
+  { "query": "GitHub Actions workflow runs a shell command built from an issue comment body", "expectedDocumentIds": ["codeql-actions-code-injection-critical"] },
+  { "query": "indirect prompt injection from external websites or files the LLM processes", "expectedDocumentIds": ["owasp-llm-top-10/LLM01_PromptInjection"] },
+  { "query": "deserialization of untrusted data weakness mitigations", "expectedDocumentIds": ["cwe-502"] }
+]

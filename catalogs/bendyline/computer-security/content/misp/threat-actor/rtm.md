@@ -1,0 +1,30 @@
+---
+id: "misp-88100602-8e8b-11e9-bb7c-1bf20b58e305"
+title: "RTM"
+aliases:
+  - "RTM"
+  - "G0048"
+misp:
+  cluster: "threat-actor"
+  uuid: "88100602-8e8b-11e9-bb7c-1bf20b58e305"
+---
+
+# RTM
+
+There are several groups actively and profitably targeting businesses in Russia. A trend that we have seen unfold before our eyes lately is these cybercriminals’ use of simple backdoors to gain a foothold in their targets’ networks. Once they have this access, a lot of the work is done manually, slowly getting to understand the network layout and deploying custom tools the criminals can use to steal funds from these entities. Some of the groups that best exemplify these trends are Buhtrap, Cobalt and Corkow.\
+The group discussed in this white paper is part of this new trend. We call this new group RTM; it uses custom malware, written in Delphi, that we cover in detail in later sections. The first trace of this tool in our telemetry data dates back to late 2015. The group also makes use of several different modules that they deploy where appropriate to their targets. They are interested in users of remote banking systems (RBS), mainly in Russia and neighboring countries.
+
+| Field | Value |
+| --- | --- |
+| Name attributed by | `G0048:a1ad5090-2487-46d2-8237-6151a2dd5063` |
+| UUID | 88100602-8e8b-11e9-bb7c-1bf20b58e305 |
+| Galaxy cluster | threat-actor |
+
+## Also known as
+
+- G0048
+
+## References
+
+- <https://www.welivesecurity.com/wp-content/uploads/2017/02/Read-The-Manual.pdf>
+- <https://attack.mitre.org/groups/G0048/>

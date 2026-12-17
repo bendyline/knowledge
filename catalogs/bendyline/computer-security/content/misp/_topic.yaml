@@ -1,0 +1,3 @@
+name: "MISP galaxy"
+description: "Threat intelligence knowledge bases from the MISP project, such as threat actors."
+order: 3

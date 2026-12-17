@@ -1,0 +1,22 @@
+---
+id: "ghsa-package-nuget-microsoft.netcore.app.runtime.mono.ios-arm.msi.x64"
+title: "Microsoft.NETCore.App.Runtime.Mono.ios-arm.Msi.x64"
+aliases:
+  - "NuGet/Microsoft.NETCore.App.Runtime.Mono.ios-arm.Msi.x64"
+  - "Microsoft.NETCore.App.Runtime.Mono.ios-arm.Msi.x64 (NuGet)"
+  - "pkg:nuget/Microsoft.NETCore.App.Runtime.Mono.ios-arm.Msi.x64"
+ghsaPackage:
+  ecosystem: "NuGet"
+  name: "Microsoft.NETCore.App.Runtime.Mono.ios-arm.Msi.x64"
+  advisories: 1
+  moderate: 1
+  latest: "2022-10-18"
+---
+
+# Microsoft.NETCore.App.Runtime.Mono.ios-arm.Msi.x64
+
+Security advisories reviewed by GitHub for the NuGet package Microsoft.NETCore.App.Runtime.Mono.ios-arm.Msi.x64: 1 advisory (1 moderate), most recently published 2022-10-18. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=NuGet&q=Microsoft.NETCore.App.Runtime.Mono.ios-arm.Msi.x64>.
+
+| Advisory | Severity | Summary | Affected versions | Fixed in | Published |
+| --- | --- | --- | --- | --- | --- |
+| [GHSA-c6w8-7mp3-34j9](https://github.com/advisories/GHSA-c6w8-7mp3-34j9) (CVE-2022-24512) | MODERATE | .NET Remote Code Execution Vulnerability | introduced 6.0.0, fixed 6.0.3 | 6.0.3 | 2022-10-18 |

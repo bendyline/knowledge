@@ -1,0 +1,127 @@
+---
+id: "ghsa-2grc-qr7q-6m36"
+title: "GHSA-2grc-qr7q-6m36: Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary"
+aliases:
+  - "GHSA-2grc-qr7q-6m36"
+  - "CVE-2026-82401"
+order: 79738791
+ghsa:
+  id: "GHSA-2grc-qr7q-6m36"
+  severity: "CRITICAL"
+  published: "2026-12-08T19:30:28Z"
+  modified: "2026-12-08T19:30:30Z"
+  ecosystems:
+    - "Go"
+  packages:
+    - "gogs.io/gogs"
+  cwes:
+    - "CWE-88"
+---
+
+# GHSA-2grc-qr7q-6m36: Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary
+
+| Field | Value |
+| --- | --- |
+| Advisory | GHSA-2grc-qr7q-6m36 |
+| Aliases | CVE-2026-82401 |
+| GitHub severity | CRITICAL |
+| CVSS_V3 | `CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:H` |
+| Weaknesses | [CWE-88](https://cwe.mitre.org/data/definitions/88.html) |
+| Published | 2026-12-08T19:30:28Z |
+| Modified | 2026-12-08T19:30:30Z |
+| Reviewed by GitHub | 2026-12-08T19:30:28Z |
+| Published by NVD | 2026-12-07T21:17:51Z |
+| GitHub reviewed | true |
+| OSV schema | 1.4.0 |
+
+## Affected packages
+
+Ranges list OSV events: a version is affected from each "introduced" version up to (not including) the next "fixed" version, or through "last_affected".
+
+| Ecosystem | Package | Affected ranges | Last known affected |
+| --- | --- | --- | --- |
+| Go | gogs.io/gogs | introduced 0, fixed 0.14.4 | \<= 0.14.3 |
+
+## Details
+
+#### Summary
+
+The `DiffBinary()` function in gogs/git-module passes user-controlled branch names to `git diff --full-index --binary <base> <head>` without `--end-of-options`. An attacker who pushes a branch named `--output=/path/to/target` can trigger arbitrary file writes on the server by creating a pull request.
+
+#### Details
+
+##### Root Cause
+
+`git-module/repo_diff.go:163-173` constructs the diff command as:
+```go
+cmd := NewCommand("diff", "--full-index", "--binary", base, head)
+```
+
+When `head = "--output=/path/to/target"`, git interprets it as the `--output` option, writing diff content to an attacker-specified path.
+
+##### Data Flow
+
+1. Attacker pushes branch named `--output=/tmp/pwned` via: `git update-ref 'refs/heads/--output=/tmp/pwned' HEAD && git push origin 'refs/heads/--output=/tmp/pwned'`
+2. Attacker creates PR via compare URL: `/:owner/:repo/compare/main...--output=/tmp/pwned`
+3. `ParseCompareInfo` at `route/repo/pull.go:462,470` parses `headRef = "--output=/tmp/pwned"` from URL
+4. `RevParse("--output=/tmp/pwned")` at line 532 — succeeds (git rev-parse doesn't recognize `--output` as its own option, exits 0)
+5. `MergeBase` with `--end-of-options` at line 664 — resolves the branch ref to a commit hash, succeeds
+6. `headGitRepo.DiffBinary(meta.MergeBase, "--output=/tmp/pwned")` at line 716
+7. Executes: `git diff --full-index --binary <hash> --output=/tmp/pwned`
+8. Git writes the diff output to `/tmp/pwned`
+
+##### Why Gogs Doesn't Block This
+
+- **Branch name validation:** Gogs has NO branch name validation during push. The pre-receive hook checks only that the refname is non-empty.
+- **`git check-ref-format`:** Accepts `=` and `--` prefix in ref names. `--output=/tmp/pwned` is a valid git refname.
+- **`RevParse` is not a guard:** `git rev-parse` echoes unrecognized `--` flags back without error (exit 0), so it passes for malicious inputs.
+- **`MergeBase` has `--end-of-options`:** But this only protects the merge-base command itself — it correctly resolves the branch as a revision. The vulnerable `DiffBinary` call comes AFTER.
+
+##### Relationship to Existing Fixes
+
+GHSA-qf6p-p7ww-cwr9 added `--end-of-options` to `git rebase`, `git merge`, `git checkout`, and `git push` in `internal/database/pull.go`. The `git diff` command in `git-module/repo_diff.go:DiffBinary()` was NOT included in this fix. GHSA-cf29-q2mc-vf3j covers `git checkout` in git-module — this is a different function (`DiffBinary`) with a different primitive (file write vs flag injection).
+
+#### Impact
+
+- **Arbitrary file write** on server filesystem (any path writable by Gogs process user)
+- Content is partially attacker-controlled (git diff format — attacker controls file content in commits)
+- Requires authenticated user with write access to push branch + create PR
+- File content starts with `diff --git a/...` header, limiting direct RCE (not a valid script/key format)
+- Can overwrite/corrupt server files (DoS), or write to paths with loose format requirements
+
+#### Reproduction
+
+```bash
+# As repo owner/collaborator:
+git update-ref 'refs/heads/--output=/tmp/gogs_pwned' HEAD
+git push origin 'refs/heads/--output=/tmp/gogs_pwned:refs/heads/--output=/tmp/gogs_pwned'
+
+# Create PR (or just visit compare URL):
+curl -X POST "http://gogs:3000/user/repo/compare/main...--output=/tmp/gogs_pwned" \
+  -H "Cookie: <session>" \
+  -d "title=test"
+
+# Verify:
+ls -la /tmp/gogs_pwned  # File exists with diff content
+```
+
+#### Recommended Fix
+
+Add `--end-of-options` before positional arguments in `DiffBinary()`:
+```go
+cmd := NewCommand("diff", "--full-index", "--binary", "--end-of-options", base, head)
+```
+
+Also apply to `Pull()`, `Reset()`, and `RevParse()` in git-module for defense-in-depth.
+
+## References
+
+- WEB: <https://github.com/gogs/gogs/security/advisories/GHSA-2grc-qr7q-6m36>
+- ADVISORY: <https://nvd.nist.gov/vuln/detail/CVE-2026-82401>
+- WEB: <https://github.com/gogs/git-module/pull/141>
+- WEB: <https://github.com/gogs/gogs/pull/8390>
+- WEB: <https://github.com/gogs/git-module/commit/54293192fa06898fc3df24a901c599330eac6303>
+- WEB: <https://github.com/gogs/gogs/commit/1ce6e1b02010f7e9f423fb6f2302c068f2742226>
+- WEB: <https://github.com/gogs/gogs/commit/60ea0bdd2e979187302c67b957230378b8605dde>
+- PACKAGE: <https://github.com/gogs/gogs>
+- WEB: <https://github.com/gogs/gogs/releases/tag/v0.14.4>

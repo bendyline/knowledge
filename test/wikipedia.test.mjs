@@ -141,3 +141,21 @@ test('Wikipedia records revisions, fixes article links, and refuses partial trav
   c.manifest.source.maxPages = 1;
   await assert.rejects(wikipediaSnapshot(c, { query }), /No partial snapshot/);
 });
+
+test('a rolling news window ends yesterday while today has no news, but an empty past day still fails', async () => {
+  const c = await fixture();
+  c.manifest.source = { type: 'wikipedia', language: 'en', currentEvents: { days: 2, endDate: 'today' }, depth: 0, maxPages: 5, userAgent: 'Example/1.0 (https://example.com)' };
+  c.manifest.licensing.licenses[0].spdx = 'CC-BY-SA-4.0';
+  const titles = ['Portal:Current events/2026 October 1', 'Portal:Current events/2026 October 2', 'Portal:Current events/2026 October 3'];
+  const snapshot = (empty) => wikipediaSnapshot(c, {
+    now: new Date('2026-10-03T11:00:00Z'), progress: () => {},
+    query: async (p) => p.action === 'query'
+      ? { query: { pages: p.titles.split('|').map((title) => { const id = titles.indexOf(title) + 1; return { pageid: id, title, ns: 100, revisions: [{ revid: id * 10, timestamp: '2026-10-03T00:00:00Z' }] }; }) } }
+      : { parse: { revid: Number(p.oldid), text: `<div class="current-events-content">${empty.includes(Number(p.oldid) / 10) ? '\n' : '<p>A quiet day.</p>'}</div>` } },
+  });
+  const early = await snapshot([3]);
+  assert.deepEqual(early.files.map((f) => f.path), ['days/2026-10-01.md', 'days/2026-10-02.md']);
+  assert.deepEqual(JSON.parse(early.legal.find((f) => f.path.endsWith('selection.json')).bytes).window, { start: '2026-10-01', end: '2026-10-02', days: 2 });
+  assert.deepEqual((await snapshot([])).files.map((f) => f.path), ['days/2026-10-02.md', 'days/2026-10-03.md']);
+  await assert.rejects(snapshot([2]), /produced no text/);
+});

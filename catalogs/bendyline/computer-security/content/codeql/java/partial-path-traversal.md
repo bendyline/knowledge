@@ -1,0 +1,76 @@
+---
+id: "codeql-java-partial-path-traversal"
+title: "Partial path traversal vulnerability (Java and Kotlin)"
+aliases:
+  - "java/partial-path-traversal"
+  - "CWE-23"
+codeql:
+  id: "java/partial-path-traversal"
+  language: "java"
+  kind: "problem"
+  severity: "error"
+  securitySeverity: 9.3
+  precision: "medium"
+  cwes:
+    - "CWE-23"
+---
+
+# Partial path traversal vulnerability
+
+A prefix used to check that a canonicalised path falls within another must be slash-terminated.
+
+| Field | Value |
+| --- | --- |
+| Query | `java/partial-path-traversal` |
+| Language | Java and Kotlin |
+| Kind | problem |
+| Severity | error |
+| Security severity (CVSS-style) | 9.3 |
+| Precision | medium |
+| Weaknesses | [CWE-23](https://cwe.mitre.org/data/definitions/23.html) |
+| Tags | `security` |
+
+## Overview
+
+A common way to check that a user-supplied path `SUBDIR` falls inside a directory `DIR` is to use `getCanonicalPath()` to remove any path-traversal elements and then check that `DIR` is a prefix. However, if `DIR` is not slash-terminated, this can unexpectedly allow access to siblings of `DIR`.
+
+See also `java/partial-path-traversal-from-remote`, which is similar to this query but only flags instances with evidence of remote exploitability.
+
+## Recommendation
+
+If the user should only access items within a certain directory `DIR`, ensure that `DIR` is slash-terminated before checking that `DIR` is a prefix of the user-provided path, `SUBDIR`. Note, Java's `getCanonicalPath()` returns a **non**-slash-terminated path string, so a slash must be added to `DIR` if that method is used.
+
+## Example
+
+In this example, the `if` statement checks if `parent.getCanonicalPath()` is a prefix of `dir.getCanonicalPath()`. However, `parent.getCanonicalPath()` is not slash-terminated. This means that users that supply `dir` may be also allowed to access siblings of `parent` and not just children of `parent`, which is a security issue.
+
+```java
+public class PartialPathTraversalBad {
+    public void example(File dir, File parent) throws IOException {
+        // BAD: dir.getCanonicalPath() not slash-terminated
+        if (!dir.getCanonicalPath().startsWith(parent.getCanonicalPath())) {
+            throw new IOException("Path traversal attempt: " + dir.getCanonicalPath());
+        }
+    }
+}
+```
+
+In this example, the `if` statement checks if `parent.toPath()` is a prefix of `dir.normalize()`. Because `Path#startsWith` does the correct check that `dir` is a child of `parent`, users will not be able to access siblings of `parent`, as desired.
+
+```java
+import java.io.File;
+
+public class PartialPathTraversalGood {
+    public void example(File dir, File parent) throws IOException {
+        // GOOD: Check if dir.Path() is normalised
+        if (!dir.toPath().normalize().startsWith(parent.toPath())) {
+            throw new IOException("Path traversal attempt: " + dir.getCanonicalPath());
+        }
+    }
+}
+```
+
+## References
+
+- OWASP: [Partial Path Traversal](https://owasp.org/www-community/attacks/Path_Traversal).
+- CVE-2022-23457: [ESAPI Vulnerability Report](https://github.com/ESAPI/esapi-java-legacy/blob/develop/documentation/GHSL-2022-008_The_OWASP_Enterprise_Security_API.md).

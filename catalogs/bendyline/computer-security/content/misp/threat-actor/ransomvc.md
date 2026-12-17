@@ -1,0 +1,34 @@
+---
+id: "misp-f939b51d-32f9-41d9-8549-f00b2db104c7"
+title: "RansomVC"
+aliases:
+  - "RansomVC"
+  - "Ransomed.vc"
+misp:
+  cluster: "threat-actor"
+  uuid: "f939b51d-32f9-41d9-8549-f00b2db104c7"
+---
+
+# RansomVC
+
+Ransomed.VC burst onto the scene with a well-orchestrated PR campaign, encompassing a clearnet site and multiple communication channels including Telegram and Twitter/X profiles. Their operations are heavily inclined towards exploiting GDPR penalties as a method of extortion, threatening victims with potential legal repercussions in case of data leaks.
+
+| Field | Value |
+| --- | --- |
+| UUID | f939b51d-32f9-41d9-8549-f00b2db104c7 |
+| Galaxy cluster | threat-actor |
+
+## Also known as
+
+- Ransomed.vc
+
+## References
+
+- <https://therecord.media/colonial-pipeline-attributes-ransomware-claims-to-unrelated-third-party-breach>
+- <https://socradar.io/on-the-horizon-ransomed-vc-ransomware-group-spotted-in-the-wild/>
+- <https://www.sentinelone.com/blog/sep-2023-cybercrime-update-new-ransomware-threats-and-the-rising-menace-of-telegram/>
+- <https://socradar.io/unmasking-usdod-the-enigma-of-the-cyber-realm/>
+- <https://www.videogameschronicle.com/news/a-ransomware-group-claims-to-have-beached-all-sony-systems/>
+- <https://securityaffairs.com/151550/data-breach/ransomed-vc-sony-ntt-alleged-attacks.html>
+- <https://blog.talosintelligence.com/threat-source-newsletter-sept-28-2023/>
+- <https://www.resecurity.com/blog/article/ransomedvc-in-the-spotlight-what-we-know-about-the-ransomware-group-targeting-major-japanese-businesses>

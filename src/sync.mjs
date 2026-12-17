@@ -4,6 +4,7 @@ import { githubSnapshot } from './sources/github.mjs';
 import { wikipediaSnapshot } from './sources/wikipedia.mjs';
 import { caselawSnapshot } from './sources/caselaw.mjs';
 import { gutenbergSnapshot } from './sources/gutenberg.mjs';
+import { securitySnapshot } from './sources/security.mjs';
 import { sourceConfigDigest, validateCatalog, licenseFor } from './catalogs.mjs';
 import { digest, diffFiles, exists, hashFile, inside, inventory, readJson, removeWork, sha256, write, writeJson } from './files.mjs';
 import { normalizeDocument } from './normalize.mjs';
@@ -24,7 +25,16 @@ export async function applySnapshot(catalog, snapshot, { apply = false, allowDel
   if (unique.size !== after.length) throw new Error('Normalized output path collision');
   const diff = diffFiles(before, after);
   if (before.length && diff.removed.length / before.length > m.sync.maxDeleteFraction && !allowDeletions) throw new Error(`Deletion guard: ${diff.removed.length}/${before.length} files removed; review with a larger threshold or --allow-deletions`);
-  const provenance = snapshot.files.map((f) => f.provenance).sort((a, b) => a.path < b.path ? -1 : 1);
+  // Adapters whose provenance is commit-pinned per file may keep a file's
+  // earlier record while its output and source checksum are unchanged: that
+  // commit still produces the same file. Only changed files then name the new
+  // upstream commit, so a sync diff shows the files that actually changed.
+  const previous = new Map(snapshot.stableProvenance ? (oldLock?.files ?? []).map((p) => [p.path, p]) : []);
+  const unpinned = ({ sourceUrl, sourceRevision, ...rest }) => digest(rest);
+  const provenance = snapshot.files.map((f) => {
+    const old = previous.get(f.provenance.path);
+    return old && unpinned(old) === unpinned(f.provenance) ? old : f.provenance;
+  }).sort((a, b) => a.path < b.path ? -1 : 1);
   const lock = { schemaVersion: 1, sourceType: m.source.type, sourceConfigDigest: sourceConfigDigest(m), contentDigest: digest(after), legalDigest: digest(snapshot.legal.map((f) => ({ path: f.path, sha256: sha256(f.bytes) }))), revision: snapshot.revision, files: provenance };
   // An upstream commit outside the selected content does not churn provenance.
   const changed = !oldLock || oldLock.contentDigest !== lock.contentDigest || oldLock.sourceConfigDigest !== lock.sourceConfigDigest || oldLock.legalDigest !== lock.legalDigest;
@@ -57,7 +67,7 @@ export async function syncCatalog(catalog, options = {}) {
   if (m.licensing.status !== 'approved' && !automaticLicensing(m)) throw new Error('Configure automatic standard-open licensing or approve the source license before importing');
   if (m.source.type === 'manual') return { catalog: catalog.key, changed: false, status: 'manual' };
   await refreshWorkspaceDefinition(catalog);
-  const adapters = { github: githubSnapshot, wikipedia: wikipediaSnapshot, caselaw: caselawSnapshot, gutenberg: gutenbergSnapshot };
+  const adapters = { github: githubSnapshot, wikipedia: wikipediaSnapshot, caselaw: caselawSnapshot, gutenberg: gutenbergSnapshot, security: securitySnapshot };
   if (!adapters[m.source.type]) throw new Error('CAP collection parts are materialized by npm run caselaw -- build; sync the shared corpus with caselaw ingest');
   const snapshot = await adapters[m.source.type](catalog, options);
   return applySnapshot(catalog, snapshot, options);

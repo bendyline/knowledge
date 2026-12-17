@@ -23,6 +23,13 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - run: npm ci --ignore-scripts
+      # Source files are cached by Git blob hash and verified on reuse, so a
+      # nightly sync downloads only files that changed upstream.
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .work/source-cache/git-blob
+          key: knowledge-source-blobs-${{ github.run_id }}
+          restore-keys: knowledge-source-blobs-
       - run: node scripts/action.mjs sync
         env:
           GH_TOKEN: ${{ secrets.KNOWLEDGE_BOT_TOKEN || github.token }}

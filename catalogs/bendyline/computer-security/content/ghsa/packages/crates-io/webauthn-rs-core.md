@@ -1,0 +1,23 @@
+---
+id: "ghsa-package-crates-io-webauthn-rs-core"
+title: "webauthn-rs-core"
+aliases:
+  - "crates.io/webauthn-rs-core"
+  - "webauthn-rs-core (crates.io)"
+  - "pkg:cargo/webauthn-rs-core"
+ghsaPackage:
+  ecosystem: "crates.io"
+  name: "webauthn-rs-core"
+  advisories: 2
+  low: 2
+  latest: "2026-05-06"
+---
+
+# webauthn-rs-core
+
+Security advisories reviewed by GitHub for the crates.io package webauthn-rs-core: 2 advisories (2 low), most recently published 2026-05-06. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=crates.io&q=webauthn-rs-core>.
+
+| Advisory | Severity | Summary | Affected versions | Fixed in | Published |
+| --- | --- | --- | --- | --- | --- |
+| [GHSA-22w3-693w-x895](https://github.com/advisories/GHSA-22w3-693w-x895) | LOW | webauthn-rs-core/webauthn-authenticator-rs: Origin validation mismatch possible when subdomains are allowed | introduced 0, fixed 0.5.5 | 0.5.5 | 2026-05-06 |
+| [GHSA-22w3-693w-x895](https://github.com/advisories/GHSA-22w3-693w-x895) | LOW | webauthn-rs-core/webauthn-authenticator-rs: Origin validation mismatch possible when subdomains are allowed | introduced 0.6.0-dev, fixed 0.6.1-dev; versions 0.6.0-dev | 0.6.1-dev | 2026-05-06 |

@@ -1,0 +1,61 @@
+---
+id: "ghsa-6r69-c6wg-7g8m"
+title: "GHSA-6r69-c6wg-7g8m: yopass Prometheus metrics middleware allows remote memory exhaustion through unbounded method labels"
+aliases:
+  - "GHSA-6r69-c6wg-7g8m"
+  - "CVE-2026-107840"
+order: 79738990
+ghsa:
+  id: "GHSA-6r69-c6wg-7g8m"
+  severity: "HIGH"
+  published: "2026-10-09T20:42:58Z"
+  modified: "2026-10-09T20:42:58Z"
+  ecosystems:
+    - "Go"
+  packages:
+    - "github.com/jhaals/yopass"
+  cwes:
+    - "CWE-400"
+---
+
+# GHSA-6r69-c6wg-7g8m: yopass Prometheus metrics middleware allows remote memory exhaustion through unbounded method labels
+
+| Field | Value |
+| --- | --- |
+| Advisory | GHSA-6r69-c6wg-7g8m |
+| Aliases | CVE-2026-107840 |
+| GitHub severity | HIGH |
+| CVSS_V3 | `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H` |
+| Weaknesses | [CWE-400](https://cwe.mitre.org/data/definitions/400.html) |
+| Published | 2026-10-09T20:42:58Z |
+| Modified | 2026-10-09T20:42:58Z |
+| Reviewed by GitHub | 2026-10-09T20:42:58Z |
+| Published by NVD | 2026-10-09T18:17:05Z |
+| GitHub reviewed | true |
+| OSV schema | 1.4.0 |
+
+## Affected packages
+
+Ranges list OSV events: a version is affected from each "introduced" version up to (not including) the next "fixed" version, or through "last_affected".
+
+| Ecosystem | Package | Affected ranges | Last known affected |
+| --- | --- | --- | --- |
+| Go | github.com/jhaals/yopass | introduced 0, fixed 0.0.0-20260727191436-61e31ead04a4 |  |
+
+## Details
+
+The Prometheus metrics middleware in pkg/server/server.go used r.Method directly as a label value on request counter and duration histogram metrics. Since the mux catch-all route matches any HTTP method, an unauthenticated attacker can send requests with arbitrary method strings (e.g. curl -X "M1" http://host/), each creating new counter and histogram time series in the Prometheus registry. The registry's internal maps never evict entries.
+
+An attacker issuing requests with unique method values causes monotonic memory growth until the process is OOM-killed. Additionally, /metrics scrape latency degrades proportionally, eventually timing out and blinding monitoring.
+
+Remediation: Upgrade to 14.7.0 or later, which clamps the method label to a fixed allowlist (GET, POST, PUT, DELETE, OPTIONS, HEAD, CONNECT, TRACE) and maps everything else to other.
+
+## References
+
+- WEB: <https://github.com/jhaals/yopass/security/advisories/GHSA-6r69-c6wg-7g8m>
+- ADVISORY: <https://nvd.nist.gov/vuln/detail/CVE-2026-107840>
+- WEB: <https://github.com/jhaals/yopass/pull/3773>
+- WEB: <https://github.com/jhaals/yopass/commit/61e31ead04a4fc27ce80bed226af41c7c0426ccf>
+- WEB: <https://github.com/jhaals/yopass/commit/78d0c14f7085048130199662a2ec8a18ec8d6ebb>
+- PACKAGE: <https://github.com/jhaals/yopass>
+- WEB: <https://github.com/jhaals/yopass/releases/tag/14.7.0>
