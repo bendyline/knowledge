@@ -268,3 +268,12 @@ Refreshing a preservation catalog is an
 explicit update to `source.ref`, followed by sync, notice review, validation, and
 a new version. A retired or inaccessible upstream causes sync to fail while
 retaining accepted content; it never means the local corpus should be deleted.
+Because these catalogs are pinned, the nightly bulk sync reports a catalog
+whose repository returns 404 as `retained: upstream unavailable` instead of
+failing every night; an explicit `--catalog` sync still fails.
+
+`MicrosoftDocs/azure-ai-docs` and `MicrosoftDocs/microsoft-365-docs` stopped
+being public in December 2026. The Azure AI platform and Microsoft 365 catalogs
+were already pinned. The Azure AI Search catalog, which had tracked `main`, is
+pinned to `e8d0ac6f7ebd7fd000e287657ab9beda5bccc1fa`, the commit of its last
+sync, so its content is unchanged.

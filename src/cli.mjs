@@ -1,15 +1,31 @@
 #!/usr/bin/env node
 import { parseArgs } from 'node:util';
 import { resolve } from 'node:path';
-import { catalogs, validateCatalog } from './catalogs.mjs';
+import { catalogs, sourceConfigDigest, validateCatalog } from './catalogs.mjs';
 import { buildCatalog, releaseDir, sourceCommit } from './build.mjs';
 import { syncCatalog, importDocument, prepareCatalog } from './sync.mjs';
 import { publishRelease } from './publish.mjs';
 import { verifyRelease } from './verify.mjs';
 import { proposeGilde } from './gilde.mjs';
 import { proposeChanges, pushCatalogCommit, workingChanges } from './github-pr.mjs';
-import { json, writeJson } from './files.mjs';
+import { json, readJson, writeJson } from './files.mjs';
+import { githubApi } from './http.mjs';
 import { listPackages } from './news-packages.mjs';
+
+// A preservation catalog pinned to a commit it has already synced has nothing
+// to refresh. When its GitHub repository is gone (404), the nightly bulk sync
+// keeps the accepted copy instead of failing every night. Syncing the catalog
+// on its own still fails, so a retired upstream is never silent.
+async function retiredPinnedSource(catalog, { api = githubApi } = {}) {
+  const { manifest: m } = catalog;
+  if (m.source.type !== 'github' || !/^[0-9a-f]{40}$/i.test(m.source.ref ?? '')) return undefined;
+  let lock;
+  try { lock = await readJson(resolve(catalog.dir, 'sources.lock.json')); } catch { return undefined; }
+  if (lock.revision !== m.source.ref || lock.sourceConfigDigest !== sourceConfigDigest(m)) return undefined;
+  try { await api(`/repos/${m.source.repository}`); return undefined; } catch (error) {
+    return error.status === 404 ? { repository: m.source.repository, revision: lock.revision } : undefined;
+  }
+}
 
 const help = `Knowledge catalogs (Node.js 24+)\n\nCommands:\n  list                                      List catalog definitions\n  packages [--catalog org/name]             List build packages and corpus coverage\n  validate [--catalog org/name]              Check sources and licensing\n  sync [--catalog org/name] [--apply]         Preview or apply source changes\n  import --catalog org/name --file SOURCE --target page.md --source-url URL [--apply]\n  build --catalog org/name --version 2026.10.1 [--created-at ISO] [--sign-key PATH]\n  verify --catalog org/name --version VERSION [--semantic]\n  publish --catalog org/name --version VERSION [--apply]\n  gilde --catalog org/name --version VERSION [--apply]\n  sync-pr                                   Propose already-synced local changes\n\nBuild/verify/publish/gilde accept --package latest or YYYY-qN for packaged catalogs.\nOmitting --package selects latest when build.packaging is configured.\nAll commands also accept --root PATH. sync/import/publish/gilde default to a preview.\nBuild only consumes normalized Markdown, YAML, and assets already in content/.\n`;
 
@@ -49,8 +65,12 @@ try {
         try {
           results.push(await syncCatalog(catalog, { apply: values.apply, allowDeletions: values['allow-deletions'] }));
         } catch (error) {
-          results.push({ catalog: catalog.key, status: 'failed', changed: false, applied: false,
-            error: error instanceof Error ? error.message : String(error) });
+          const message = error instanceof Error ? error.message : String(error);
+          const retained = !values.catalog || values.catalog === 'all' ? await retiredPinnedSource(catalog) : undefined;
+          if (retained) {
+            console.error(`[Sync] ${catalog.key}: ${retained.repository} is no longer available; keeping the accepted copy pinned at ${retained.revision}`);
+            results.push({ catalog: catalog.key, status: 'retained: upstream unavailable', changed: false, applied: false, revision: retained.revision, error: message });
+          } else results.push({ catalog: catalog.key, status: 'failed', changed: false, applied: false, error: message });
         }
       }
     }

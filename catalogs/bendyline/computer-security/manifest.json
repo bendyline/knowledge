@@ -73,7 +73,7 @@
   "sync": { "maxFileBytes": 20000000, "maxTotalBytes": 1500000000, "maxDeleteFraction": 0.05 },
   "build": { "embeddingProfile": "bge-small-en-v1.5@1", "toc": { "format": "folders" } },
   "publish": {
-    "enabled": false,
+    "enabled": true,
     "huggingFace": "Bendyline/knowledge",
     "github": "bendyline/knowledge",
     "gilde": { "repository": "bendyline/gilde", "category": "technology", "tags": ["security", "vulnerabilities", "cve", "cwe", "cisa-kev", "ssvc", "advisories", "malicious-packages", "codeql", "owasp", "openssf", "llm-security", "threat-actors", "end-of-life"] }

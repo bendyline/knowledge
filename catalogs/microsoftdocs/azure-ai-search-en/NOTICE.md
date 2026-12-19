@@ -5,7 +5,10 @@ are licensed under Creative Commons Attribution 4.0 International; code examples
 are licensed under the MIT License. Full source licenses and the original
 Microsoft legal/trademark notices are retained in LICENSES/.
 
-Source: https://github.com/MicrosoftDocs/azure-ai-docs/tree/main/articles/search
+Source: https://github.com/MicrosoftDocs/azure-ai-docs/tree/e8d0ac6f7ebd7fd000e287657ab9beda5bccc1fa/articles/search
+
+The upstream repository is no longer public. This catalog is pinned to the
+commit of its last sync, and per-file provenance records the source revision.
 
 Bendyline adapts this material by expanding selected Markdown includes, converting
 DocFX YAML page bodies and presentation directives to Markdown, rewriting links,

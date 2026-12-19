@@ -76,7 +76,9 @@ versioned and reviewed.
 The Azure AI Search catalog is enabled and contains a real normalized MicrosoftDocs
 snapshot. It explicitly uses `contentStorage: git` to preserve readable Markdown,
 licenses, and provenance if the upstream repository becomes unavailable. Builds
-use the saved snapshot without fetching MicrosoftDocs; sync is a separate refresh.
+use the saved snapshot without fetching MicrosoftDocs. Its upstream repository,
+`MicrosoftDocs/azure-ai-docs`, is no longer public, so the catalog is pinned to
+the commit of its last sync and can no longer be refreshed.
 Its CC BY 4.0 documentation and MIT code licenses are automatically
 recognized under `standard-open-v1`; full license texts, Microsoft notices, and
 per-file provenance accompany the content. Its NOTICE lists explicit exclusions
@@ -223,7 +225,6 @@ catalogs. Their commit-pinned Markdown and source evidence are stored in
 Git so the accepted content survives retirement of the upstream repositories.
 
 ```sh
-npm run sync -- --catalog microsoftdocs/azure-ai-search-en --apply
 npm run build -- --catalog microsoftdocs/azure-ai-search-en --version 2026.10.1
 npm run verify -- --catalog microsoftdocs/azure-ai-search-en --version 2026.10.1 --semantic
 ```

@@ -15,7 +15,7 @@
   "source": {
     "type": "github",
     "repository": "MicrosoftDocs/azure-ai-docs",
-    "ref": "main",
+    "ref": "e8d0ac6f7ebd7fd000e287657ab9beda5bccc1fa",
     "paths": [
       "articles/search",
       "articles/foundry/includes/role-rename-note.md",

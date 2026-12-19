@@ -23,16 +23,24 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - run: npm ci --ignore-scripts
-      # Source files are cached by Git blob hash and verified on reuse, so a
-      # nightly sync downloads only files that changed upstream.
-      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      # Commit-pinned source files are cached and verified against their Git
+      # blob hashes on reuse, so a nightly sync downloads only files that changed
+      # upstream. The cache is saved even when a catalog fails: actions/cache
+      # saves only after a successful job, which left every run downloading
+      # every file and tripping raw.githubusercontent.com rate limits.
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          path: .work/source-cache/git-blob
-          key: knowledge-source-blobs-${{ github.run_id }}
-          restore-keys: knowledge-source-blobs-
+          path: .work/source-cache
+          key: knowledge-source-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: knowledge-source-cache-
       - run: node scripts/action.mjs sync
         env:
           GH_TOKEN: ${{ secrets.KNOWLEDGE_BOT_TOKEN || github.token }}
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: always()
+        with:
+          path: .work/source-cache
+          key: knowledge-source-cache-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         if: always()
         with:

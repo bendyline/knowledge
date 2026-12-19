@@ -6,8 +6,10 @@ snapshot's measured scope and validation results.
 `catalogs/wikipedia/on-this-day-en` is the news catalog. It uses the daily
 `Portal:Current events/YYYY Month D` pages, rather than historical anniversaries.
 Its manifest selects a rolling 365-day UTC window ending today and `depth: 1`.
-Today's page may still be incomplete. Set `source.currentEvents.endDate` to an
-ISO date to select a fixed window instead.
+Today's page may still be incomplete. If it does not exist yet or has no news
+items when the sync runs, the window ends yesterday instead, keeping its length;
+an empty page for any earlier day still fails the sync. Set
+`source.currentEvents.endDate` to an ISO date to select a fixed window instead.
 
 The shared downloaded corpus and the Gezk packages are separate. The corpus
 above is unchanged by packaging. `build.packaging` selects a **latest three-month

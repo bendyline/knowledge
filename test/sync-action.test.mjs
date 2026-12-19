@@ -12,7 +12,9 @@ const git = (cwd, ...args) => execFileSync('git', args, { cwd, encoding: 'utf8' 
 const revision = 'a'.repeat(40);
 const branch = 'codex/knowledge-sync';
 
-test('nightly sync reports a 404, preserves its snapshot, and proposes the next catalog', async (t) => {
+// Runs the nightly action over two catalogs: one whose repository is gone
+// (pinned at retiredRef) and a healthy one that the run proposes in a PR.
+async function nightly(t, retiredRef) {
   const c = await fixture();
   t.after(() => rm(c.root, { recursive: true, force: true }));
   const root = c.root;
@@ -20,7 +22,7 @@ test('nightly sync reports a 404, preserves its snapshot, and proposes the next 
   await cp(c.dir, healthyDir, { recursive: true });
   const common = githubManifest(c.manifest);
   const healthy = { ...common, id: 'bendyline-working' };
-  c.manifest = { ...common, source: { ...common.source, repository: 'example/retired' } };
+  c.manifest = { ...common, source: { ...common.source, repository: 'example/retired', ref: retiredRef } };
   for (const [dir, m] of [[c.dir, c.manifest], [healthyDir, healthy]]) {
     await writeFile(resolve(dir, 'manifest.json'), JSON.stringify(m));
     await rm(resolve(dir, 'content'), { recursive: true, force: true });
@@ -79,10 +81,15 @@ test('nightly sync reports a 404, preserves its snapshot, and proposes the next 
   delete env.GITHUB_TOKEN;
   const action = fileURLToPath(new URL('../scripts/action.mjs', import.meta.url));
   const run = spawnSync(process.execPath, [action, 'sync'], { cwd: root, env, encoding: 'utf8' });
+  const report = JSON.parse(await readFile(resolve(root, '.work/sync-report.json'), 'utf8'));
+  return { c, run, report, bare, path, original, sourceLock, oldProvenance, calls };
+}
+
+test('nightly sync reports a 404, preserves its snapshot, and proposes the next catalog', async (t) => {
+  const { c, run, report, bare, path, original, sourceLock, oldProvenance, calls } = await nightly(t, 'main');
   assert.equal(run.status, 1, run.stdout + run.stderr);
   assert.match(run.stderr, /One or more catalog refreshes failed/);
   assert.match(run.stdout, /https:\/\/example.test\/pr\/1/);
-  const report = JSON.parse(await readFile(resolve(root, '.work/sync-report.json'), 'utf8'));
   assert.deepEqual(report.map(x => [x.catalog, x.applied]), [['bendyline/handbook', false], ['bendyline/working', true]]);
   assert.match(report[0].error, /HTTP 404/);
   assert.equal(await readFile(resolve(c.dir, 'content', path), 'utf8'), original);
@@ -91,4 +98,13 @@ test('nightly sync reports a 404, preserves its snapshot, and proposes the next 
   assert.match(git(bare, 'show', `${branch}:catalogs/bendyline/working/content/${path}`), /Healthy source/);
   assert.equal(git(bare, 'show', `${branch}:catalogs/bendyline/handbook/content/${path}`), original.trim());
   assert.doesNotMatch(await readFile(calls, 'utf8'), /git\/blobs/);
+});
+
+test('nightly sync keeps a catalog pinned to an already-synced commit when its repository is gone', async (t) => {
+  const { c, run, report, path, original, sourceLock } = await nightly(t, revision);
+  assert.equal(run.status, 0, run.stdout + run.stderr);
+  assert.match(run.stderr, /example\/retired is no longer available; keeping the accepted copy pinned at a{40}/);
+  assert.deepEqual(report.map(x => [x.catalog, x.status ?? 'synced', x.applied]), [['bendyline/handbook', 'retained: upstream unavailable', false], ['bendyline/working', 'synced', true]]);
+  assert.equal(await readFile(resolve(c.dir, 'content', path), 'utf8'), original);
+  assert.equal(await readFile(resolve(c.dir, 'sources.lock.json'), 'utf8'), sourceLock);
 });

@@ -49,9 +49,15 @@ repository does not archive the raw rendered HTML or promise it can be refetched
 byte-for-byte from Wikipedia later.
 
 Nightly GitHub schedules are best effort. Use manual workflow dispatch to catch up
-after a missed or disabled schedule. GitHub trees are fetched on each sync;
+after a missed or disabled schedule. A catalog whose source repository is gone
+fails the nightly sync, unless the catalog is pinned to a full commit it has
+already synced with its current source configuration: there is nothing left to
+refresh, so the nightly reports it as `retained: upstream unavailable` and keeps
+the accepted copy. Syncing that catalog with `--catalog` still fails. GitHub trees are fetched on each sync;
 immutable raw downloads are cached under `.work/source-cache/` and checked against
-Git blob hashes. Four GitHub downloads may run concurrently. Content and legal-evidence
+Git blob hashes. The nightly workflow restores that folder from the Actions cache
+and saves it after every run, including failed ones, so unchanged commit-pinned
+files are not downloaded again. Four GitHub downloads may run concurrently. Content and legal-evidence
 hashes prevent no-op commits. Wikipedia batches title/revision lookups serially and
 downloads canonical, CDN-cached article pages with eight workers and at most eight
 requests per second, within Wikimedia's website limits. Each page's embedded
