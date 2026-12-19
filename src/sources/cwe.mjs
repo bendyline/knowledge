@@ -184,7 +184,7 @@ export async function cweFeed(feed, { repo, output, download, context, log, spen
   }
   output.add(`${feed.path}/overview.md`, renderOverview(catalog, counts), { url, sourceSha256: sha256(`${catalog.version}:${catalog.date}:${JSON.stringify(counts)}`), transformation: 'CWE catalog version, counts, and terms notice', revision });
   output.topic(`${feed.path}/_topic.yaml`, { name: 'Common Weakness Enumeration (CWE)', description: 'MITRE\'s catalog of software and hardware weakness types, with mitigations, examples, and observed CVEs.', order: 6 }, { url: SITE, transformation: 'Folder for CWE entries', revision });
-  for (const kind of Object.keys(counts)) output.topic(`${feed.path}/${KINDS[kind]}/_topic.yaml`, { name: `${kind === 'Category' ? 'Categories' : `${kind}s`}` }, { url: SITE, transformation: `Folder for CWE ${kind.toLowerCase()} entries`, revision });
+  for (const kind of Object.keys(counts)) output.topic(`${feed.path}/${KINDS[kind]}/_topic.yaml`, { name: KINDS[kind][0].toUpperCase() + KINDS[kind].slice(1) }, { url: SITE, transformation: `Folder for CWE ${kind.toLowerCase()} entries`, revision });
   log(`CWE ${catalog.version}: ${JSON.stringify(counts)}`);
   return { evidence: { version: catalog.version, date: catalog.date, entries: counts, archive: { url: LATEST, entry: entryName, sha256: sha256(zipBytes) } }, exports: { version: catalog.version } };
 }

@@ -128,6 +128,32 @@ Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/ben
 Attribution: Copyright (c) 2026 Bendyline
 Catalog notices and modification details: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/knowledge-handbook/NOTICE.md
 
+Security reference (bendyline/security-reference)
+Catalog ID: bendyline-security-reference
+Source: https://github.com/github/codeql (codeql/); https://cwe.mitre.org/data/xml/ (cwe/); https://github.com/OWASP/CheatSheetSeries (owasp-cheat-sheets/); https://github.com/OWASP/www-project-top-10-for-large-language-model-applications (owasp-llm-top-10/); https://github.com/ossf/wg-best-practices-os-developers (openssf-guides/)
+Catalog definition: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/security-reference/manifest.json
+License: MIT License (MIT; record: codeql)
+Terms: https://opensource.org/license/mit
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/security-reference/LICENSES/MIT.txt
+Attribution: Copyright (c) 2006-2025 GitHub, Inc. CodeQL query help from https://github.com/github/codeql, MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.
+License: CWE Terms of Use (LicenseRef-MITRE-CWE-Terms-of-Use; record: cwe)
+Terms: https://cwe.mitre.org/about/termsofuse.html
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/security-reference/LICENSES/CWE-Terms-of-Use.txt
+Attribution: © 2006–2026, The MITRE Corporation. CWE, CWSS, CWRAF, and the CWE logo are trademarks of The MITRE Corporation. Common Weakness Enumeration (https://cwe.mitre.org), used under the CWE Terms of Use reproduced in LICENSES/CWE-Terms-of-Use.txt. Reformatted to Markdown by Bendyline; entry text unchanged.
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0; record: owasp-cheat-sheets)
+Terms: https://creativecommons.org/licenses/by-sa/4.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/security-reference/LICENSES/CC-BY-SA-4.0.txt
+Attribution: OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0; record: owasp-llm-top-10)
+Terms: https://creativecommons.org/licenses/by-sa/4.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/security-reference/LICENSES/CC-BY-SA-4.0.txt
+Attribution: OWASP Top 10 for LLM Applications 2025 (https://genai.owasp.org, https://github.com/OWASP/www-project-top-10-for-large-language-model-applications), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0; record: openssf-guides)
+Terms: https://creativecommons.org/licenses/by/4.0/
+Full license text: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/security-reference/LICENSES/CC-BY-4.0.txt
+Attribution: OpenSSF Best Practices Working Group guides (https://github.com/ossf/wg-best-practices-os-developers), Open Source Security Foundation and contributors, documentation licensed CC BY 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten. Not endorsed by OpenSSF.
+Catalog notices and modification details: https://github.com/bendyline/knowledge/blob/main/catalogs/bendyline/security-reference/NOTICE.md
+
 U.S. Reports, volume 347 — CAP pilot (caselaw/us-347)
 Catalog ID: caselaw-us-347
 Source: https://static.case.law/

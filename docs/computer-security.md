@@ -146,6 +146,41 @@ Files are read from one pinned commit per repository, checked against Git
 blob hashes (archive entries excepted), and cached by blob hash under
 `.work/source-cache/git-blob/`.
 
+## Antivirus alerts
+
+Advisories quote working exploits. Antivirus software compares content, not
+file types, so it can take an advisory's JSON or Markdown for malware. On
+2026-12-18 Microsoft Defender reported 15 of about 43,000 cached files, some of
+them, such as GHSA-88xg-v53p-fpvf, as a PHP backdoor. They are text, and nothing
+here runs them. The cache is compressed for this reason, and a cached file that was
+removed is downloaded again. Do not exclude the folder from scanning.
+
+The published Markdown and the built archive had no such alerts, so the
+catalog keeps code samples as they are: agents need the exact text. An archive
+is no protection in itself, since a `.gezk` stores its passages as plain text.
+Signatures change, so scan a release on Windows before packing it into an app:
+
+```powershell
+& "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -Scan -ScanType 3 -DisableRemediation -File <folder>
+```
+
+## The smaller edition
+
+`bendyline/security-reference` holds only the feeds that change slowly: CWE, the
+OWASP cheat sheets and LLM Top 10, the OpenSSF guides and CodeQL's query help.
+It is for apps that carry a reference with them, such as Linie, and is about
+75 MB. The rest goes stale within days. Its text is generated from the same
+sources by the same code, so it uses workspace storage and adds nothing to Git:
+
+```sh
+GH_TOKEN=... npm run prepare-content -- --catalog bendyline/security-reference
+npm run build -- --catalog bendyline/security-reference --version 2026.12.2
+npm run verify -- --catalog bendyline/security-reference --version 2026.12.2 --semantic
+```
+
+Linie takes an update only if it is signed, so build a release for it with
+`--sign-key`. A change to a feed's manifest entry here belongs there too.
+
 ## Adding a feed
 
 1. Add the feed type, or a repository to an existing type, in

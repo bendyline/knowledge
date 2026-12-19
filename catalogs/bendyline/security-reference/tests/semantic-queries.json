@@ -1,0 +1,8 @@
+[
+  {"query": "how should I check whether an open source library is safe to depend on", "expectedDocumentIds": ["openssf-guides/Concise-Guide-for-Evaluating-Open-Source-Software"]},
+  {"query": "preventing prototype pollution when merging untrusted objects in JavaScript", "expectedDocumentIds": ["owasp-cheat-sheets/Prototype_Pollution_Prevention_Cheat_Sheet"]},
+  {"query": "Java ObjectInputStream readObject on user-controlled input allows arbitrary code execution", "expectedDocumentIds": ["codeql-java-unsafe-deserialization"]},
+  {"query": "GitHub Actions workflow runs a shell command built from an issue comment body", "expectedDocumentIds": ["codeql-actions-code-injection-critical"]},
+  {"query": "indirect prompt injection from external websites or files the LLM processes", "expectedDocumentIds": ["owasp-llm-top-10/LLM01_PromptInjection"]},
+  {"query": "deserialization of untrusted data weakness mitigations", "expectedDocumentIds": ["cwe-502"]}
+]

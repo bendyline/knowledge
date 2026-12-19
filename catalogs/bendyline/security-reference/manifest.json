@@ -1,0 +1,202 @@
+{
+  "$schema": "../../../schemas/catalog.schema.json",
+  "schemaVersion": 1,
+  "id": "bendyline-security-reference",
+  "name": "Security reference",
+  "description": "How software is attacked and how to defend it: MITRE's Common Weakness Enumeration, the OWASP Cheat Sheet Series, the OWASP Top 10 for LLM applications, OpenSSF secure-development guides, and CodeQL's per-language guidance. These sources change slowly, so this edition suits apps that carry it with them. The larger Computer security catalog adds advisories, exploited vulnerabilities, malicious packages, threat actors and support dates, which go stale within days.",
+  "language": "en",
+  "enabled": true,
+  "contentStorage": "workspace",
+  "publisher": {
+    "id": "bendyline",
+    "name": "Bendyline",
+    "url": "https://github.com/bendyline/knowledge"
+  },
+  "source": {
+    "type": "security",
+    "feeds": [
+      {
+        "type": "codeql-query-help",
+        "repository": "github/codeql",
+        "ref": "main",
+        "path": "codeql",
+        "license": "codeql"
+      },
+      {
+        "type": "mitre-cwe",
+        "repository": "CWE-CAPEC/CWE-Content-Development-Repository",
+        "ref": "main",
+        "path": "cwe",
+        "license": "cwe"
+      },
+      {
+        "type": "github-markdown",
+        "repository": "OWASP/CheatSheetSeries",
+        "ref": "master",
+        "path": "owasp-cheat-sheets",
+        "license": "owasp-cheat-sheets",
+        "root": "cheatsheets",
+        "include": [
+          "*.md"
+        ],
+        "exclude": [],
+        "name": "OWASP Cheat Sheet Series",
+        "description": "Concise, technology-specific security guidance for developers from OWASP.",
+        "order": 7
+      },
+      {
+        "type": "github-markdown",
+        "repository": "OWASP/www-project-top-10-for-large-language-model-applications",
+        "ref": "main",
+        "path": "owasp-llm-top-10",
+        "license": "owasp-llm-top-10",
+        "root": "2_0_vulns",
+        "include": [
+          "LLM*.md"
+        ],
+        "exclude": [],
+        "name": "OWASP Top 10 for LLM Applications",
+        "description": "The 2025 OWASP Top 10 risks for applications built on large language models, from prompt injection to unbounded consumption.",
+        "order": 8
+      },
+      {
+        "type": "github-markdown",
+        "repository": "ossf/wg-best-practices-os-developers",
+        "ref": "main",
+        "path": "openssf-guides",
+        "license": "openssf-guides",
+        "root": "docs",
+        "include": [
+          "Concise-Guide-for-*.md",
+          "Compiler-Hardening-Guides/**/*.md",
+          "Correctly-Using-Regular-Expressions*.md",
+          "CRA-Brief-Guide-for-OSS-Developers.md",
+          "Existing Guidelines for Developing and Distributing Secure Software.md",
+          "Finding-and-Fixing-Vulnerabilities-Using-AI/**/*.md",
+          "SCM-BestPractices/**/*.md",
+          "Secure-AI_ML-Driven-Software-Development.md",
+          "Secure-Coding-Guide-for-Python/**/*.md",
+          "SecureSoftwareGuidingPrinciples.md",
+          "Security-Focused-Guide-for-AI-Code-Assistant-Instructions.md",
+          "Simplifying-Software-Component-Updates.md",
+          "Vendored-Dependencies-Guide.md"
+        ],
+        "exclude": [],
+        "name": "OpenSSF secure development guides",
+        "description": "OpenSSF Best Practices Working Group guides: evaluating dependencies, secure development, compiler hardening, source control settings, secure Python, and AI code assistants.",
+        "order": 9
+      }
+    ]
+  },
+  "licensing": {
+    "status": "automatic",
+    "policy": "standard-open-v1",
+    "notice": "NOTICE.md",
+    "licenses": [
+      {
+        "id": "codeql",
+        "name": "MIT License",
+        "spdx": "MIT",
+        "url": "https://opensource.org/license/mit",
+        "text": "LICENSES/MIT.txt",
+        "attribution": "Copyright (c) 2006-2025 GitHub, Inc. CodeQL query help from https://github.com/github/codeql, MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline."
+      },
+      {
+        "id": "cwe",
+        "name": "CWE Terms of Use",
+        "spdx": "LicenseRef-MITRE-CWE-Terms-of-Use",
+        "url": "https://cwe.mitre.org/about/termsofuse.html",
+        "text": "LICENSES/CWE-Terms-of-Use.txt",
+        "attribution": "© 2006–2026, The MITRE Corporation. CWE, CWSS, CWRAF, and the CWE logo are trademarks of The MITRE Corporation. Common Weakness Enumeration (https://cwe.mitre.org), used under the CWE Terms of Use reproduced in LICENSES/CWE-Terms-of-Use.txt. Reformatted to Markdown by Bendyline; entry text unchanged."
+      },
+      {
+        "id": "owasp-cheat-sheets",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "spdx": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "text": "LICENSES/CC-BY-SA-4.0.txt",
+        "attribution": "OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP."
+      },
+      {
+        "id": "owasp-llm-top-10",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "spdx": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "text": "LICENSES/CC-BY-SA-4.0.txt",
+        "attribution": "OWASP Top 10 for LLM Applications 2025 (https://genai.owasp.org, https://github.com/OWASP/www-project-top-10-for-large-language-model-applications), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP."
+      },
+      {
+        "id": "openssf-guides",
+        "name": "Creative Commons Attribution 4.0 International",
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "text": "LICENSES/CC-BY-4.0.txt",
+        "attribution": "OpenSSF Best Practices Working Group guides (https://github.com/ossf/wg-best-practices-os-developers), Open Source Security Foundation and contributors, documentation licensed CC BY 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten. Not endorsed by OpenSSF."
+      }
+    ],
+    "rules": [
+      {
+        "include": [
+          "codeql/**"
+        ],
+        "license": "codeql"
+      },
+      {
+        "include": [
+          "cwe/**"
+        ],
+        "license": "cwe"
+      },
+      {
+        "include": [
+          "owasp-cheat-sheets/**"
+        ],
+        "license": "owasp-cheat-sheets"
+      },
+      {
+        "include": [
+          "owasp-llm-top-10/**"
+        ],
+        "license": "owasp-llm-top-10"
+      },
+      {
+        "include": [
+          "openssf-guides/**"
+        ],
+        "license": "openssf-guides"
+      }
+    ]
+  },
+  "normalization": {
+    "images": "omit"
+  },
+  "sync": {
+    "maxFileBytes": 20000000,
+    "maxTotalBytes": 1500000000,
+    "maxDeleteFraction": 0.05
+  },
+  "build": {
+    "embeddingProfile": "bge-small-en-v1.5@1",
+    "toc": {
+      "format": "folders"
+    }
+  },
+  "publish": {
+    "enabled": true,
+    "huggingFace": "Bendyline/knowledge",
+    "github": "bendyline/knowledge",
+    "gilde": {
+      "repository": "bendyline/gilde",
+      "category": "technology",
+      "tags": [
+        "security",
+        "cwe",
+        "codeql",
+        "owasp",
+        "openssf",
+        "llm-security",
+        "secure-coding"
+      ]
+    }
+  }
+}

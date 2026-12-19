@@ -1,0 +1,5 @@
+[
+  {"query": "CWE-79", "expectedDocumentIds": ["cwe-79"]},
+  {"query": "js/sql-injection", "expectedDocumentIds": ["codeql-js-sql-injection"]},
+  {"query": "LLM01:2025 Prompt Injection", "expectedDocumentIds": ["owasp-llm-top-10/LLM01_PromptInjection"]}
+]

@@ -1,14 +1,12 @@
-import { createHash } from 'node:crypto';
 import { createWriteStream } from 'node:fs';
-import { mkdir, readFile, readdir, rename, rm, stat } from 'node:fs/promises';
+import { mkdir, readdir, rename, rm, stat } from 'node:fs/promises';
 import { dirname, posix, resolve } from 'node:path';
 import { Readable, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { request } from '../http.mjs';
 import { exists, hashFile, portablePath, write } from '../files.mjs';
-import { mapConcurrent } from '../source-cache.mjs';
+import { gitBlobSha, mapConcurrent, readCached, writeCached } from '../source-cache.mjs';
 
-export const gitBlobSha = (bytes) => createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex');
 const encoded = (path) => path.split('/').map(encodeURIComponent).join('/');
 
 // Reads files of one public repository at a single pinned commit. Listings use
@@ -70,12 +68,12 @@ export async function pinnedRepository(catalog, repository, ref, { api, download
       if (item.size > m.sync.maxFileBytes) throw new Error(`${repository}/${item.path}: file exceeds byte budget`);
       const url = `https://raw.githubusercontent.com/${repository}/${revision}/${encoded(item.path)}`;
       const cache = resolve(catalog.root, '.work/source-cache/git-blob', item.sha);
-      let bytes = download === request && await exists(cache) ? await readFile(cache) : undefined;
-      if (bytes && gitBlobSha(bytes) !== item.sha) bytes = undefined;
+      const matches = (data) => gitBlobSha(data) === item.sha;
+      let bytes = download === request ? await readCached(cache, { maxBytes: m.sync.maxFileBytes, matches }) : undefined;
       if (!bytes) {
         bytes = (await download(url, { maxBytes: m.sync.maxFileBytes })).bytes;
-        if (gitBlobSha(bytes) !== item.sha) throw new Error(`Source blob checksum mismatch: ${url}`);
-        if (download === request) await write(cache, bytes);
+        if (!matches(bytes)) throw new Error(`Source blob checksum mismatch: ${url}`);
+        if (download === request) await writeCached(cache, bytes);
       }
       spend(bytes.length);
       return { path: item.path, bytes, url: `https://github.com/${repository}/blob/${revision}/${encoded(item.path)}` };
