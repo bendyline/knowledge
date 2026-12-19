@@ -7,12 +7,14 @@ import { exists, hashFile, inside, json, readJson, write } from './files.mjs';
 import { sourceCommit } from './build.mjs';
 import { verifyRemote } from './publish.mjs';
 import { proposeChanges, workingChanges } from './github-pr.mjs';
+import { gezelFloor } from './reader-floor.mjs';
 
 export function gildeDefinitions(release, receipt, previous = {}) {
   if (release.testOnly) throw new Error('Test archives cannot be advertised in Gilde');
   if (!receipt.github || !receipt.huggingface || receipt.sha256 !== release.sha256) throw new Error('Both publication targets must be verified before creating Gilde definitions');
   const m = release.manifest;
   const config = release.targets.gilde;
+  const minGezelVersion = gezelFloor(m.formatVersion, config.minGezelVersion);
   const identity = KnowledgeCatalogIdentitySchema.parse({
     ...previous, schemaVersion: 1, kind: 'knowledge-catalog', id: m.id,
     name: m.name, description: m.description ?? '', publisherId: m.publisher.id, language: m.language,
@@ -26,7 +28,7 @@ export function gildeDefinitions(release, receipt, previous = {}) {
     schemaVersion: 1, version: m.version, releasedAt: m.createdAt, formatVersion: m.formatVersion,
     huggingface: receipt.huggingface, sha256: release.sha256, archiveBytes: release.archiveBytes, uncompressedBytes: release.uncompressedBytes,
     documents: m.counts.documents, chunks: m.counts.chunks, embeddingProfile: { id: m.embedding.id, modelRepo: m.embedding.model.repo }, topics: m.topics,
-    ...(config.minGezelVersion ? { minGezelVersion: config.minGezelVersion } : {}),
+    ...(minGezelVersion ? { minGezelVersion } : {}),
   });
   const prefix = `data/knowledge-catalogs/${m.id.slice(0, 2)}/${m.id}`;
   return new Map([[`${prefix}/manifest.json`, identity], [`${prefix}/versions/${m.version}/manifest.json`, version]]);

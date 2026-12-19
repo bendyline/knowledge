@@ -88,12 +88,10 @@ three months or a dated quarter from that shared corpus. See
 [news packaging](wikipedia-news.md) for the available packages and coverage gaps.
 
 - The shared daily TOC needs **Gezk 0.7 / index schema 4**. The pinned npm
-  packages (`@bendyline/gezel-knowledge` 1.2.2 and `@bendyline/gezk` 1.0.2)
-  support 0.6/schema 3. Release the updated compiler, reader, format package,
-  and relevant Gezel schemas, then update the dependency lock here and any
-  Gilde validation dependencies. Set the catalog's `minGezelVersion` to the
-  first compatible reader release. The local sibling override is not a
-  reproducible hosted Actions setup.
+  packages (`@bendyline/gezel-knowledge` 1.2.3 and `@bendyline/gezk` 1.0.3)
+  write it, and Gilde gets the matching reader floor automatically (see
+  [Gezel reader floors](#gezel-reader-floors)). The local sibling override is
+  not a reproducible hosted Actions setup.
 - GitHub limits individual release assets to
   [under 2 GiB](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases#storage-and-bandwidth-quotas).
   The full-corpus archive remains too large. Build the smaller latest or
@@ -108,11 +106,12 @@ three months or a dated quarter from that shared corpus. See
 The `latest` package `2026.10.4` has been built and validated at
 **1,582,321,017 bytes** (1.58 GB), below the limit. The other complete quarters
 have package plans and compiler regression coverage but have not yet been built
-as production artifacts. Account setup, published draft-format dependencies,
-and rebuilding from a committed, publishing-enabled manifest are still required.
+as production artifacts. The 0.7 toolchain is now published and pinned, but the
+packages still need rebuilding with it from a committed, publishing-enabled
+manifest.
 
-Keep the Wikipedia catalog's publishing flag disabled until the toolchain is
-released and the intended packages are built, verified, and within the size limit.
+Keep the Wikipedia catalog's publishing flag disabled until the intended
+packages are built, verified, and within the size limit.
 After enabling publishing in a committed manifest, build a new immutable version
 from that commit and verify it. Do not edit an old release record to inject a
 source commit, change its targets, or reuse its version with different inputs.
@@ -197,6 +196,17 @@ validation to a privileged persistent runner.
 
 Optional local signing uses `build --sign-key PATH`. Keep private keys outside the
 repository. Signing-key provisioning and rotation are not automated in the starter.
+
+## Gezel reader floors
+
+Gilde advertises each catalog version to every Gezel install, so each version
+carries a `minGezelVersion` floor that matches its archive format. Installs that
+cannot open the format then skip that version instead of failing to open it. The
+floors are in `src/reader-floor.mjs`: format 0.7 needs Gezel 1.26279.87, and
+formats 0.5 and 0.6 need none. A catalog's `publish.gilde.minGezelVersion` can
+raise its floor but never lower it. Publishing refuses an archive format with no
+recorded floor before uploading anything. When a toolchain update writes a new
+format, add the first Gezel desktop release whose reader opens it.
 
 ## Complete Gilde discovery
 

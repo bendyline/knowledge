@@ -9,6 +9,7 @@ import { digest, exists, hashFile, inside, inventory, readJson, writeJson } from
 import { sourceCommit } from './build.mjs';
 import { datasetLicense } from './dataset-license.mjs';
 import { verifyRemote } from './remote-verification.mjs';
+import { gezelFloor } from './reader-floor.mjs';
 
 export { verifyRemote };
 
@@ -37,6 +38,9 @@ export function publishPlan(release) {
   if (release.testOnly) throw new Error('Test embeddings may never be published');
   if (!release.targets.enabled) throw new Error('Publishing is disabled in this catalog manifest');
   if (release.archiveBytes >= 2 * 1024 ** 3) throw new Error('Archive exceeds the GitHub release asset limit; split the catalog');
+  // Uploads are immutable, so refuse a format Gilde could not advertise safely
+  // before anything leaves this machine.
+  if (release.targets.gilde) gezelFloor(release.manifest.formatVersion, release.targets.gilde.minGezelVersion);
   return { catalog: release.catalogId, version: release.version, sha256: release.sha256, huggingFace: { repository: release.targets.huggingFace, path: `catalogs/${release.catalogId}/releases/${release.version}/${release.archive}` }, github: { repository: release.targets.github, tag: `${release.catalogId}-v${release.version}` } };
 }
 export async function verifyLocalRelease(directory, release) {

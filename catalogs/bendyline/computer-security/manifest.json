@@ -76,6 +76,6 @@
     "enabled": true,
     "huggingFace": "Bendyline/knowledge",
     "github": "bendyline/knowledge",
-    "gilde": { "repository": "bendyline/gilde", "category": "technology", "minGezelVersion": "1.26279.87", "tags": ["security", "vulnerabilities", "cve", "cwe", "cisa-kev", "ssvc", "advisories", "malicious-packages", "codeql", "owasp", "openssf", "llm-security", "threat-actors", "end-of-life"] }
+    "gilde": { "repository": "bendyline/gilde", "category": "technology", "tags": ["security", "vulnerabilities", "cve", "cwe", "cisa-kev", "ssvc", "advisories", "malicious-packages", "codeql", "owasp", "openssf", "llm-security", "threat-actors", "end-of-life"] }
   }
 }
