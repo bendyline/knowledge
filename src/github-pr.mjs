@@ -53,12 +53,28 @@ export async function proposeChanges({ repository, branch, title, body, changes,
   return { changed: true, url: pr.html_url };
 }
 
+// Pass the credential through the environment, for github.com only, and keep the
+// derived authorization header out of diagnostic traces. Git enables tracing
+// when GIT_CURL_VERBOSE has any value, even '0', so it must be unset.
+export function githubCredentialEnv(env, token) {
+  const { GIT_CURL_VERBOSE, ...rest } = env;
+  return {
+    ...rest,
+    GIT_CONFIG_COUNT: '2',
+    GIT_CONFIG_KEY_0: 'http.https://github.com/.extraheader',
+    GIT_CONFIG_VALUE_0: `Authorization: Basic ${Buffer.from(`x-access-token:${token}`).toString('base64')}`,
+    GIT_CONFIG_KEY_1: 'http.followRedirects',
+    GIT_CONFIG_VALUE_1: 'false',
+    GIT_TRACE_CURL: '0',
+  };
+}
+
 // Prepare one commit from only the validated paths without changing the caller's
 // branch or index. The caller supplies a credential only for github.com.
 export async function pushCatalogCommit({ root, remote, token, branch, baseSha, previous, title, changes }) {
   const temp = await mkdtemp(join(tmpdir(), 'knowledge-index-'));
   try {
-    const env = { ...process.env, GIT_INDEX_FILE: join(temp, 'index'), GIT_LITERAL_PATHSPECS: '1', GIT_TERMINAL_PROMPT: '0' };
+    let env = { ...process.env, GIT_INDEX_FILE: join(temp, 'index'), GIT_LITERAL_PATHSPECS: '1', GIT_TERMINAL_PROMPT: '0' };
     const git = (args, input) => execFileSync('git', args, { cwd: root, env, encoding: 'utf8', input }).trim();
     git(['read-tree', baseSha]);
     git(['add', '-A', '--pathspec-from-file=-', '--pathspec-file-nul'], changes.map(c => c.path).join('\0') + '\0');
@@ -69,14 +85,7 @@ export async function pushCatalogCommit({ root, remote, token, branch, baseSha, 
     const ref = `refs/heads/${branch}`;
     if (token) {
       if (!/^https:\/\/github\.com\/[a-z0-9_.-]+\/[a-z0-9_.-]+\.git$/i.test(remote)) throw new Error('Refusing to pass a GitHub credential to a non-GitHub URL');
-      env.GIT_CONFIG_COUNT = '2';
-      env.GIT_CONFIG_KEY_0 = 'http.https://github.com/.extraheader';
-      env.GIT_CONFIG_VALUE_0 = `Authorization: Basic ${Buffer.from(`x-access-token:${token}`).toString('base64')}`;
-      env.GIT_CONFIG_KEY_1 = 'http.followRedirects';
-      env.GIT_CONFIG_VALUE_1 = 'false';
-      // Do not include the derived authorization header in diagnostic traces.
-      env.GIT_TRACE_CURL = '0';
-      env.GIT_CURL_VERBOSE = '0';
+      env = githubCredentialEnv(env, token);
     }
     try {
       git(['push', '--porcelain', `--force-with-lease=${ref}:${previous ?? ''}`, '--', remote, `${commit}:${ref}`]);

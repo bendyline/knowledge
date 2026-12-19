@@ -3,7 +3,7 @@ import { mkdir, readdir, rename, rm, stat } from 'node:fs/promises';
 import { dirname, posix, resolve } from 'node:path';
 import { Readable, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
-import { request } from '../http.mjs';
+import { httpError, request } from '../http.mjs';
 import { exists, hashFile, portablePath, write } from '../files.mjs';
 import { gitBlobSha, mapConcurrent, readCached, writeCached } from '../source-cache.mjs';
 
@@ -92,7 +92,7 @@ export async function pinnedRepository(catalog, repository, ref, { api, download
         try {
           if (download === request) {
             const response = await fetch(url, { signal: AbortSignal.timeout(1800000) });
-            if (!response.ok) throw new Error(`GitHub archive download failed: HTTP ${response.status}`);
+            if (!response.ok) throw httpError(response, `GitHub archive download failed: HTTP ${response.status}`);
             let bytes = 0;
             await pipeline(Readable.fromWeb(response.body), new Transform({ transform(chunk, encoding, callback) {
               bytes += chunk.length;

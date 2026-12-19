@@ -9,7 +9,7 @@ import { verifyRelease } from './verify.mjs';
 import { proposeGilde } from './gilde.mjs';
 import { proposeChanges, pushCatalogCommit, workingChanges } from './github-pr.mjs';
 import { json, readJson, writeJson } from './files.mjs';
-import { githubApi } from './http.mjs';
+import { githubApi, isRateLimited } from './http.mjs';
 import { listPackages } from './news-packages.mjs';
 
 // A preservation catalog pinned to a commit it has already synced has nothing
@@ -66,8 +66,15 @@ try {
           results.push(await syncCatalog(catalog, { apply: values.apply, allowDeletions: values['allow-deletions'] }));
         } catch (error) {
           const message = error instanceof Error ? error.message : String(error);
-          const retained = !values.catalog || values.catalog === 'all' ? await retiredPinnedSource(catalog) : undefined;
-          if (retained) {
+          // A rate limit passes by itself, so in a bulk sync it only postpones
+          // this catalog. Syncing the catalog on its own still fails.
+          const bulk = !values.catalog || values.catalog === 'all';
+          const limited = bulk && isRateLimited(error);
+          const retained = bulk && !limited ? await retiredPinnedSource(catalog) : undefined;
+          if (limited) {
+            console.error(`[Sync] ${catalog.key}: rate limited by its source; keeping the current content until a later sync (${message})`);
+            results.push({ catalog: catalog.key, status: 'retained: rate limited', changed: false, applied: false, error: message });
+          } else if (retained) {
             console.error(`[Sync] ${catalog.key}: ${retained.repository} is no longer available; keeping the accepted copy pinned at ${retained.revision}`);
             results.push({ catalog: catalog.key, status: 'retained: upstream unavailable', changed: false, applied: false, revision: retained.revision, error: message });
           } else results.push({ catalog: catalog.key, status: 'failed', changed: false, applied: false, error: message });

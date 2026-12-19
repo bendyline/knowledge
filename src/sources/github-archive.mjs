@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { Transform, Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { exists, portablePath } from '../files.mjs';
+import { httpError } from '../http.mjs';
 
 // A commit-pinned source ZIP avoids tens of thousands of individual HTTP requests.
 // Nothing is extracted or executed; each selected file must match Git's blob SHA.
@@ -16,7 +17,7 @@ export async function githubArchive(root, repository, revision, selected, limits
   if (!await exists(path)) {
     console.error(`[GitHub] downloading ${repository}@${revision.slice(0, 12)} source archive`);
     const response = await fetch(`https://codeload.github.com/${repository}/zip/${revision}`, { signal: AbortSignal.timeout(900000) });
-    if (!response.ok) throw new Error(`GitHub archive download failed: HTTP ${response.status}`);
+    if (!response.ok) throw httpError(response, `GitHub archive download failed: HTTP ${response.status}`);
     const temporary = `${path}.${process.pid}.part`;
     let bytes = 0;
     try {

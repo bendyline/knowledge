@@ -1,5 +1,5 @@
 import { resolve } from 'node:path';
-import { getJson, request } from '../http.mjs';
+import { getJson, MAX_RETRY_AFTER_MS, request } from '../http.mjs';
 import { atomicJson, exists, readJson, sha256 } from '../files.mjs';
 import { parseHtmlToNodes, stringifyHtmlNodes } from '@bendyline/squisq/markdown';
 import { robotsPolicy } from '../robots.mjs';
@@ -73,7 +73,9 @@ export function mediaWikiClient(catalog, { query, cacheMaxAgeMs = 86400000, onMe
         if (cacheMetadata) await atomicJson(metadataPath, { data, sha256: sha256(JSON.stringify(data)), fetchedAt: new Date().toISOString() });
         return data;
       }
-      if (!['maxlag', 'ratelimited', 'readonly'].includes(data.error.code) || attempt === 6) throw new Error(`Wikipedia API: ${data.error.code}; ${data.error.info}`);
+      if (!['maxlag', 'ratelimited', 'readonly'].includes(data.error.code) || attempt === 6) {
+        throw Object.assign(new Error(`Wikipedia API: ${data.error.code}; ${data.error.info}`), { rateLimited: data.error.code === 'ratelimited' });
+      }
       await pause(Math.min(30000, 1000 * 2 ** attempt));
     }
   };
@@ -136,7 +138,7 @@ export function mediaWikiClient(catalog, { query, cacheMaxAgeMs = 86400000, onMe
         if (response.status === 429 || response.status === 503) {
           const header = response.headers.get('retry-after');
           const delay = header && /^\d+$/.test(header) ? Number(header) * 1000 : header ? Date.parse(header) - Date.now() : 5000;
-          websiteBackoffUntil = Math.max(websiteBackoffUntil, Date.now() + (Number.isFinite(delay) ? delay : 5000));
+          websiteBackoffUntil = Math.max(websiteBackoffUntil, Date.now() + (Number.isFinite(delay) ? Math.min(delay, MAX_RETRY_AFTER_MS) : 5000));
           nextWebsiteRequest = Math.max(nextWebsiteRequest, websiteBackoffUntil);
         }
         return response;

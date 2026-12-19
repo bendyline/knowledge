@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { proposeChanges, pushCatalogCommit, workingChanges } from '../src/github-pr.mjs';
+import { githubCredentialEnv, proposeChanges, pushCatalogCommit, workingChanges } from '../src/github-pr.mjs';
 
 const git = (cwd, ...args) => execFileSync('git', args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 const branch = 'codex/knowledge-sync';
@@ -65,4 +65,14 @@ test('proposal refuses a changed base or a human branch tip before writing', asy
   };
   await assert.rejects(proposeChanges({ ...args, api: api('new-base') }), /Upstream branch changed/);
   await assert.rejects(proposeChanges({ ...args, api: api('base') }), /human commit/);
+});
+
+test('a credentialed push does not trace its HTTP traffic', () => {
+  // Nothing listens on this port; a traced Git still logs the attempt.
+  const stderr = env => spawnSync('git', ['ls-remote', 'http://127.0.0.1:1/example.git'], { env: { ...env, NO_PROXY: '*', GIT_TERMINAL_PROMPT: '0' }, encoding: 'utf8' }).stderr;
+  const verbose = { ...process.env, GIT_TRACE_CURL: '0', GIT_CURL_VERBOSE: '0' };
+  assert.match(stderr(verbose), /== Info/);
+  const quiet = stderr(githubCredentialEnv(verbose, 'secret'));
+  assert.match(quiet, /fatal: unable to access/);
+  assert.doesNotMatch(quiet, /== Info/);
 });

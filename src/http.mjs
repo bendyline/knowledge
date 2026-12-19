@@ -1,5 +1,23 @@
 import { setTimeout } from 'node:timers/promises';
 
+// A host may ask for a wait of an hour or more. Give up on a longer wait than
+// this, so one limited host cannot use up the time of a whole nightly sync.
+export const MAX_RETRY_AFTER_MS = 120000;
+
+// GitHub reports some rate limits as 403 rather than 429.
+export function httpError(response, message, reason = '') {
+  const error = new Error(message);
+  error.status = response.status;
+  error.rateLimited = response.status === 429 || response.status === 403
+    && (response.headers.get('x-ratelimit-remaining') === '0' || response.headers.has('retry-after') || /rate limit/i.test(reason));
+  return error;
+}
+// Source adapters wrap errors to name the file or feed, so check each cause.
+export function isRateLimited(error) {
+  for (let e = error; e; e = e.cause) if (e.rateLimited) return true;
+  return false;
+}
+
 export async function request(url, options = {}) {
   const { maxBytes = 20000000, attempts = 4, fetchImpl = fetch, ...init } = options;
   for (let attempt = 0; attempt < attempts; attempt++) {
@@ -10,18 +28,16 @@ export async function request(url, options = {}) {
       await setTimeout(Math.min(30000, 1000 * 2 ** attempt));
       continue;
     }
-    if ((response.status === 429 || response.status >= 500) && attempt < attempts - 1) {
+    const header = response.headers.get('retry-after');
+    const retry = header === null ? NaN : /^\d+$/.test(header) ? Number(header) * 1000 : Date.parse(header) - Date.now();
+    if ((response.status === 429 || response.status >= 500) && attempt < attempts - 1 && !(retry > MAX_RETRY_AFTER_MS)) {
       await response.body?.cancel();
-      const header = response.headers.get('retry-after');
-      const retry = header === null ? NaN : /^\d+$/.test(header) ? Number(header) * 1000 : Date.parse(header) - Date.now();
       await setTimeout(Number.isFinite(retry) ? Math.max(0, retry) : Math.min(30000, 1000 * 2 ** attempt));
       continue;
     }
     if (!response.ok) {
       const reason = new URL(url).hostname === 'api.github.com' ? await githubErrorMessage(response) : (await response.body?.cancel(), '');
-      const error = new Error(`HTTP ${response.status}: ${new URL(url).origin}${new URL(url).pathname}${reason ? ` (${reason})` : ''}`);
-      error.status = response.status;
-      throw error;
+      throw httpError(response, `HTTP ${response.status}: ${new URL(url).origin}${new URL(url).pathname}${reason ? ` (${reason})` : ''}`, reason);
     }
     if (Number(response.headers.get('content-length')) > maxBytes) { await response.body?.cancel(); throw new Error(`Response exceeds ${maxBytes} bytes`); }
     try {

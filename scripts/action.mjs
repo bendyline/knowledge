@@ -1,7 +1,7 @@
 // The workflow files only select an operation and supply inputs. All workflow
 // logic lives in Node and is also available through src/cli.mjs locally.
 import { execFileSync, spawnSync } from 'node:child_process';
-import { appendFile } from 'node:fs/promises';
+import { appendFile, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { catalogs } from '../src/catalogs.mjs';
 import { releaseDir } from '../src/build.mjs';
@@ -15,6 +15,9 @@ if (operation === 'sync') {
   const sync = spawnSync(process.execPath, [cli, 'sync', '--apply', '--report', '.work/sync-report.json'], { stdio: 'inherit' });
   if (sync.error) throw sync.error;
   if (sync.status !== 0 && sync.status !== 2) throw new Error(`Catalog sync did not complete: ${sync.signal ?? sync.status}`);
+  // Rate limits do not fail the run, so show them on its summary page.
+  const limited = JSON.parse(await readFile('.work/sync-report.json', 'utf8')).filter(r => r.status === 'retained: rate limited');
+  if (limited.length) console.log(`::warning title=Catalogs not refreshed::Rate limited; current content kept until a later sync: ${limited.map(r => r.catalog).join(', ')}`);
   run('validate');
   run('sync-pr');
   if (sync.status === 2) {

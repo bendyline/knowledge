@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { request } from '../src/http.mjs';
+import { isRateLimited, request } from '../src/http.mjs';
 import { mapConcurrent } from '../src/source-cache.mjs';
 
 test('transient connection failures retry without losing the response', async () => {
@@ -43,4 +43,25 @@ test('a failed download stops the worker queue and waits for in-flight work', as
   }), /unavailable/);
   assert.deepEqual(calls, [0, 1]);
   assert.equal(settled, true);
+});
+
+test('a long retry-after gives up at once instead of holding up the sync', async () => {
+  for (const header of ['3600', new Date(Date.now() + 3600000).toUTCString()]) {
+    let calls = 0;
+    await assert.rejects(request('https://example.org/article', { fetchImpl: async () => { calls++; return new Response('limited', { status: 429, headers: { 'Retry-After': header } }); } }),
+      error => error.status === 429 && isRateLimited(error));
+    assert.equal(calls, 1);
+  }
+});
+
+test('rate limits are told apart from other refusals, also when wrapped', async () => {
+  const failure = (status, headers = {}, body = '') => request('https://api.github.com/repos/example/docs', { attempts: 1, fetchImpl: async () => new Response(body, { status, headers }) }).then(() => assert.fail('expected a rejection'), error => error);
+  const limited = await failure(429);
+  assert.equal(isRateLimited(limited), true);
+  assert.equal(isRateLimited(new Error('docs/a.md: failed', { cause: new Error('feed', { cause: limited }) })), true);
+  assert.equal(isRateLimited(await failure(403, { 'X-RateLimit-Remaining': '0' })), true);
+  assert.equal(isRateLimited(await failure(403, { 'Retry-After': '60' })), true);
+  assert.equal(isRateLimited(await failure(403, {}, JSON.stringify({ message: 'You have exceeded a secondary rate limit.' }))), true);
+  assert.equal(isRateLimited(await failure(403, { 'X-RateLimit-Remaining': '4000' }, JSON.stringify({ message: 'Resource not accessible by integration' }))), false);
+  for (const status of [401, 404, 500, 503]) assert.equal(isRateLimited(await failure(status)), false);
 });

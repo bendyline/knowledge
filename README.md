@@ -101,7 +101,9 @@ that disagree with `sources.lock.json` stop that catalog instead of being overwr
 Bulk sync reports each catalog separately and retains the last accepted snapshot
 for a failed source. The nightly job still validates and proposes successful
 changes for review, uploads its report, and marks the run failed if any catalog
-could not refresh. A completed sync command with one or more catalog failures
+could not refresh. A catalog whose source was only rate limited does not fail the
+run: the report lists it as `retained: rate limited`, the run shows a warning, and
+a later sync tries again. A completed sync command with one or more catalog failures
 exits with status 2; a fatal command error exits with status 1.
 Change the source or its normalization policy, or maintain a separate manual
 catalog, for deliberate local editorial changes.

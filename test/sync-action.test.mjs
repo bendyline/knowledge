@@ -12,9 +12,9 @@ const git = (cwd, ...args) => execFileSync('git', args, { cwd, encoding: 'utf8' 
 const revision = 'a'.repeat(40);
 const branch = 'codex/knowledge-sync';
 
-// Runs the nightly action over two catalogs: one whose repository is gone
+// Runs the nightly action over two catalogs: one whose repository is unavailable
 // (pinned at retiredRef) and a healthy one that the run proposes in a PR.
-async function nightly(t, retiredRef) {
+async function nightly(t, retiredRef, { status = 404, headers = {} } = {}) {
   const c = await fixture();
   t.after(() => rm(c.root, { recursive: true, force: true }));
   const root = c.root;
@@ -58,7 +58,7 @@ async function nightly(t, retiredRef) {
       const path = new URL(url).pathname;
       const method = options.method ?? 'GET';
       appendFileSync(${JSON.stringify(calls)}, method + ' ' + path + '\\n');
-      if (path === '/repos/example/retired') return new Response(null, { status: 404 });
+      if (path === '/repos/example/retired') return new Response(null, { status: ${status}, headers: ${JSON.stringify(headers)} });
       if (path === '/repos/example/docs') return Response.json({ private: false });
       if (path === '/repos/example/docs/commits/main') return Response.json({ sha: '${revision}', commit: { tree: { sha: 'root' } } });
       if (path === '/repos/example/docs/git/trees/root') return Response.json({ tree: [{ path: 'docs', type: 'tree', sha: 'docs' }] });
@@ -82,7 +82,9 @@ async function nightly(t, retiredRef) {
   const action = fileURLToPath(new URL('../scripts/action.mjs', import.meta.url));
   const run = spawnSync(process.execPath, [action, 'sync'], { cwd: root, env, encoding: 'utf8' });
   const report = JSON.parse(await readFile(resolve(root, '.work/sync-report.json'), 'utf8'));
-  return { c, run, report, bare, path, original, sourceLock, oldProvenance, calls };
+  const cli = fileURLToPath(new URL('../src/cli.mjs', import.meta.url));
+  const syncOne = (catalog) => spawnSync(process.execPath, [cli, 'sync', '--catalog', catalog], { cwd: root, env, encoding: 'utf8' });
+  return { c, run, report, bare, path, original, sourceLock, oldProvenance, calls, syncOne };
 }
 
 test('nightly sync reports a 404, preserves its snapshot, and proposes the next catalog', async (t) => {
@@ -107,4 +109,23 @@ test('nightly sync keeps a catalog pinned to an already-synced commit when its r
   assert.deepEqual(report.map(x => [x.catalog, x.status ?? 'synced', x.applied]), [['bendyline/handbook', 'retained: upstream unavailable', false], ['bendyline/working', 'synced', true]]);
   assert.equal(await readFile(resolve(c.dir, 'content', path), 'utf8'), original);
   assert.equal(await readFile(resolve(c.dir, 'sources.lock.json'), 'utf8'), sourceLock);
+});
+
+for (const [name, response] of [
+  ['429', { status: 429, headers: { 'Retry-After': '0' } }],
+  ['GitHub API 403', { status: 403, headers: { 'X-RateLimit-Remaining': '0' } }],
+]) test(`nightly sync passes when a source is rate limited (${name}), and keeps that catalog unchanged`, async (t) => {
+  const { c, run, report, bare, path, original, sourceLock, oldProvenance, syncOne } = await nightly(t, 'main', response);
+  assert.equal(run.status, 0, run.stdout + run.stderr);
+  assert.match(run.stderr, /bendyline\/handbook: rate limited by its source/);
+  assert.match(run.stdout, /^::warning title=Catalogs not refreshed::.*: bendyline\/handbook$/m);
+  assert.deepEqual(report.map(x => [x.catalog, x.status ?? 'synced', x.applied]), [['bendyline/handbook', 'retained: rate limited', false], ['bendyline/working', 'synced', true]]);
+  assert.equal(await readFile(resolve(c.dir, 'content', path), 'utf8'), original);
+  assert.equal(await readFile(resolve(c.dir, 'sources.lock.json'), 'utf8'), sourceLock);
+  assert.equal(await readFile(resolve(c.dir, 'provenance.jsonl'), 'utf8'), oldProvenance);
+  assert.match(git(bare, 'show', `${branch}:catalogs/bendyline/working/content/${path}`), /Healthy source/);
+  // Someone who syncs this catalog on its own needs to see the failure.
+  const alone = syncOne('bendyline/handbook');
+  assert.equal(alone.status, 2, alone.stdout + alone.stderr);
+  assert.equal(JSON.parse(alone.stdout)[0].status, 'failed');
 });

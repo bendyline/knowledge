@@ -53,7 +53,14 @@ after a missed or disabled schedule. A catalog whose source repository is gone
 fails the nightly sync, unless the catalog is pinned to a full commit it has
 already synced with its current source configuration: there is nothing left to
 refresh, so the nightly reports it as `retained: upstream unavailable` and keeps
-the accepted copy. Syncing that catalog with `--catalog` still fails. GitHub trees are fetched on each sync;
+the accepted copy. Syncing that catalog with `--catalog` still fails. Rate limits
+(HTTP 429, or a GitHub API 403 for a rate limit) work the same way: the nightly
+keeps the current content, reports `retained: rate limited`, and shows a warning on
+the run. Files downloaded before the limit stay cached for the next run. A request
+retries up to three times but gives up at once when `Retry-After` asks for more
+than two minutes, so one host cannot hold up the whole run. A catalog that is
+rate limited every night goes stale, so check the source when the warning repeats.
+GitHub trees are fetched on each sync;
 immutable raw downloads are cached under `.work/source-cache/` and checked against
 Git blob hashes. The nightly workflow restores that folder from the Actions cache
 and saves it after every run, including failed ones, so unchanged commit-pinned
