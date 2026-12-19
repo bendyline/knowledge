@@ -25,7 +25,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | End-of-life Date | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12.2 |  | 2026-07-30 | 2029-07-30 | 12.2.4-h5 | 2026-12-07 | <https://docs.paloaltonetworks.com/ngfw/release-notes/12-2/pan-os-12-2-4-known-and-addressed-issues/pan-os-12-2-4-h5-addressed-issues> |
+| 12.2 |  | 2026-07-30 | 2029-07-30 | 12.2.5 | 2026-12-16 | <https://docs.paloaltonetworks.com/ngfw/release-notes/12-2/pan-os-12-2-5-known-and-addressed-issues/pan-os-12-2-5-addressed-issues> |
 | 12.1 |  | 2025-08-28 | 2028-08-28 | 12.1.11-h1 | 2026-12-07 | <https://docs.paloaltonetworks.com/ngfw/release-notes/12-1/pan-os-12-1-11-known-and-addressed-issues/pan-os-12-1-11-h1-addressed-issues> |
 | 11.2 |  | 2024-05-02 | 2027-05-02 | 11.2.16-h5 | 2026-12-13 | <https://docs.paloaltonetworks.com/pan-os/11-2/pan-os-release-notes/pan-os-11-2-16-known-and-addressed-issues/pan-os-11-2-16-h5-addressed-issues> |
 | 11.1 |  | 2023-11-03 | 2027-05-03 | 11.1.16-h9 | 2026-12-10 | <https://docs.paloaltonetworks.com/pan-os/11-1/pan-os-release-notes/pan-os-11-1-16-known-and-addressed-issues/pan-os-11-1-16-h9-addressed-issues> |

@@ -41,8 +41,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 3.12 | 2026-10-02 | No | 3.12.3 | 2026-11-20 | <https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v3120> |
-| 3.11 | 2026-07-30 | No | 3.11.10 | 2026-11-20 | <https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v3110> |
+| 3.12 | 2026-10-02 | No | 3.12.4 | 2026-12-17 | <https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v3120> |
+| 3.11 | 2026-07-30 | No | 3.11.11 | 2026-12-17 | <https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v3110> |
 | 3.10 | 2026-06-17 | 2026-10-02 | 3.10.6 | 2026-09-04 | <https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v3100> |
 | 3.9 | 2026-04-02 | 2026-07-30 | 3.9.13 | 2026-09-04 | <https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v390> |
 | 3.8 | 2025-12-18 | 2026-06-17 | 3.8.3 | 2026-02-25 | <https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v380> |

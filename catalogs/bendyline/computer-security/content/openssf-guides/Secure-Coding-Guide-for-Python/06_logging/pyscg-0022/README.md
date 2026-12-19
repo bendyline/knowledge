@@ -16,7 +16,7 @@ The OWASP Top 10 [[OWASP A09:2021](https://owasp.org/Top10/A09_2021-Security_Log
 
 This example demonstrates how raw user input written to logs enables injection attacks:
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0022/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0022/noncompliant01.py):*
 
 ```python
 """ Non-compliant Code Example """
@@ -47,7 +47,7 @@ As per the OWASP Logging Cheat Sheet [[OWASP 2025]](https://cheatsheetseries.owa
 
 The `compliant01.py` solution uses a strict allow-list for usernames and returns early on any mismatch, so `CR/LF` or other disallowed characters never reach the logger; for rejected attempts it logs a safe one-line summary with `%r` (escaped newlines), preventing forged secondary log lines. In short: validate upfront and neutralize what you do record.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0022/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0022/compliant01.py):*
 
 ```python
 """ Compliant Code Example """

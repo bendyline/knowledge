@@ -37,7 +37,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Commercial Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3.5 | 2024-09-03 | No | No |  | 3.5.47 | 2026-12-03 | <https://github.com/vuejs/core/releases/tag/v3.5.47> |
+| 3.5 | 2024-09-03 | No | No |  | 3.5.48 | 2026-12-18 | <https://github.com/vuejs/core/releases/tag/v3.5.48> |
 | 3.4 | 2023-12-29 | 2024-09-03 | 2024-09-03 |  | 3.4.38 | 2024-08-15 | <https://github.com/vuejs/core/releases/tag/v3.4.38> |
 | 3.3 | 2023-05-11 | 2023-12-29 | 2023-12-29 |  | 3.3.13 | 2023-12-19 | <https://github.com/vuejs/core/releases/tag/v3.3.13> |
 | 2.7 | 2022-07-01 | 2023-12-31 | 2023-12-31 | No | 2.7.16 | 2023-12-24 | <https://github.com/vuejs/vue/releases/tag/v2.7.16> |

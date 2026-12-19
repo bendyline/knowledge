@@ -32,7 +32,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Codename | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 21 | Umbrella | 2026-10-28 | 2028-06-01 | 21.2.0 | 2026-10-26 | <https://github.com/ceph/ceph/releases/tag/v21.2.0> |
+| 21 | Umbrella | 2026-10-28 | 2028-06-01 | 21.2.1 | 2026-12-14 | <https://github.com/ceph/ceph/releases/tag/v21.2.1> |
 | 20 | Tentacle | 2025-11-18 | 2027-06-01 | 20.2.5 | 2026-10-27 | <https://github.com/ceph/ceph/releases/tag/v20.2.5> |
 | 19 | Squid | 2024-09-26 | 2026-12-02 | 19.2.7 | 2026-10-08 | <https://github.com/ceph/ceph/releases/tag/v19.2.7> |
 | 18 | Reef | 2023-08-07 | 2026-03-20 | 18.2.8 | 2026-03-11 | <https://github.com/ceph/ceph/releases/tag/v18.2.8> |

@@ -29,7 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1.60 | 2026-12-07 | No | 1.60.1 | 2026-12-10 | <https://github.com/meilisearch/meilisearch/releases/tag/v1.60.1> |
+| 1.60 | 2026-12-07 | No | 1.60.2 | 2026-12-17 | <https://github.com/meilisearch/meilisearch/releases/tag/v1.60.2> |
 | 1.59 | 2026-11-30 | 2026-12-07 | 1.59.0 | 2026-11-30 | <https://github.com/meilisearch/meilisearch/releases/tag/v1.59.0> |
 | 1.58 | 2026-11-23 | 2026-11-30 | 1.58.0 | 2026-11-23 | <https://github.com/meilisearch/meilisearch/releases/tag/v1.58.0> |
 | 1.57 | 2026-11-16 | 2026-11-23 | 1.57.0 | 2026-11-16 | <https://github.com/meilisearch/meilisearch/releases/tag/v1.57.0> |

@@ -10,7 +10,7 @@ You want to implement the `__eq__` method on a class if you believe you ever wan
 Be aware of Python's memory optimization for strings and numbers as demonstrated in `example01.py` code.
 Python tries to avoid allocating more memory for the same string. The process of reusing already existing strings is a Python optimization technique known as **String interning** [[sys — System-specific parameters and functions — Python 3.11.4 documentation](https://docs.python.org/3/library/sys.html#sys.intern)] According to the documentation, "CPython keeps an array of integer objects for all integers between `-5` and `256`. When you create an `int` in that range you actually just get back a reference to the existing object." [[Integer objects — Python 3.11.4 documentation](https://docs.python.org/3/c-api/long.html#c.PyLong_FromLong)]
 
-_[example01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0033/example01.py)_
+_[example01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0033/example01.py)_
 
 ```py
 """ Code Example """
@@ -65,7 +65,7 @@ The `noncompliant01.py` code demonstrates potentially unexpected outcomes when u
 * The `in` operator also depends on the behavior of the `__eq__` method
 * The `is` operator that checks the references point to the same object regardless of the stored value.
 
-_[noncompliant01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0033/noncompliant01.py)_
+_[noncompliant01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0033/noncompliant01.py)_
 
 ```py
 """ Non-compliant Code Example """
@@ -110,7 +110,7 @@ False
 
 In this compliant solution, the `__eq__` method is implemented and the comparisons that not use `is` now correctly compare the object values, rather than the object reference. The `is` operator does not call `__eq__`, hence the last print will still display `False`.
 
-_[compliant01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0033/compliant01.py)_
+_[compliant01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0033/compliant01.py)_
 
 ```py
 """ Compliant Code Example """

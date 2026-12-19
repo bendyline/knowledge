@@ -35,8 +35,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Commercial Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 22 | 2026-06-03 | 2027-06-30 | 2028-06-30 | No | 22.3.3 | 2026-12-09 | <https://github.com/angular/angular/releases/tag/v22.3.3> |
-| 21 | 2025-11-19 | 2026-06-03 | 2027-06-30 | No | 21.2.27 | 2026-12-02 | <https://github.com/angular/angular/releases/tag/v21.2.27> |
+| 22 | 2026-06-03 | 2027-06-30 | 2028-06-30 | No | 22.3.4 | 2026-12-16 | <https://github.com/angular/angular/releases/tag/v22.3.4> |
+| 21 | 2025-11-19 | 2026-06-03 | 2027-06-30 | No | 21.2.28 | 2026-12-17 | <https://github.com/angular/angular/releases/tag/v21.2.28> |
 | 20 | 2025-05-28 | 2025-11-19 | 2026-11-28 | No | 20.3.36 | 2026-12-02 | <https://github.com/angular/angular/releases/tag/v20.3.36> |
 | 19 | 2024-11-19 | 2025-05-28 | 2026-05-19 | No | 19.2.25 | 2026-06-02 | <https://github.com/angular/angular/releases/tag/v19.2.25> |
 | 18 | 2024-05-22 | 2024-11-19 | 2025-11-21 | No | 18.2.14 | 2025-09-10 | <https://github.com/angular/angular/releases/tag/18.2.14> |

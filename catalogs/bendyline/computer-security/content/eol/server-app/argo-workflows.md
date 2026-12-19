@@ -23,8 +23,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Supported | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 4.1 | 2026-08-11 | No | 4.1.7 | 2026-11-25 | <https://github.com/argoproj/argo-workflows/releases/tag/v4.1.7> |
-| 4.0 | 2026-02-04 | No | 4.0.16 | 2026-11-25 | <https://github.com/argoproj/argo-workflows/releases/tag/v4.0.16> |
+| 4.1 | 2026-08-11 | No | 4.1.8 | 2026-12-18 | <https://github.com/argoproj/argo-workflows/releases/tag/v4.1.8> |
+| 4.0 | 2026-02-04 | No | 4.0.17 | 2026-12-18 | <https://github.com/argoproj/argo-workflows/releases/tag/v4.0.17> |
 | 3.7 | 2025-07-23 | 2026-08-14 | 3.7.18 | 2026-08-14 | <https://github.com/argoproj/argo-workflows/releases/tag/v3.7.18> |
 | 3.6 | 2024-11-14 | 2026-02-04 | 3.6.19 | 2026-02-16 | <https://github.com/argoproj/argo-workflows/releases/tag/v3.6.19> |
 | 3.5 | 2023-10-13 | 2025-07-23 | 3.5.15 | 2025-06-13 | <https://github.com/argoproj/argo-workflows/releases/tag/v3.5.15> |

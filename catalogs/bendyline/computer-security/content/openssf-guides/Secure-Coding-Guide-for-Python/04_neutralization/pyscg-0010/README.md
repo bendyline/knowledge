@@ -37,7 +37,7 @@ The `executescript()` method is typically used to initialize, create or do any  
 
 The `noncompliant01.py` code allows parents to add their Child by mixing the name with required SQL in an f-string and running both in `executescript()`.
 
-[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0010/noncompliant01.py)
+[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0010/noncompliant01.py)
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -173,7 +173,7 @@ The `compliant01.py` code is also providing variable type hints in its methods s
 > * Production code must use logging that avoids exposing sensitive data.
 > * Input sanitation as described in separate rules would have to be added.
 
-[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0010/compliant01.py)
+[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0010/compliant01.py)
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

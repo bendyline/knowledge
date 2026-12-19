@@ -8,7 +8,7 @@ Avoid raising exceptions that aren't informative on specific errors.
 
 The `noncompliant01.py` code example consists of a function that divides two given numbers. In case the `divisor` is zero, the `divide()` function throws a generic `Exception`.
 
-_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0014/noncompliant01.py):_
+_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0014/noncompliant01.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -43,7 +43,7 @@ Despite including the reason for the exception in its message, the client, havin
 
 In this specific instance, Python has a built-in exception `ZeroDivisionError` that can be thrown instead of the generic `Exception`.
 
-_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0014/compliant01.py):_
+_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0014/compliant01.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

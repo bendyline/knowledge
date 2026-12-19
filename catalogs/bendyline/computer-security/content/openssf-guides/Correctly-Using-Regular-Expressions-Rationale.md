@@ -2,9 +2,9 @@
 
 by the OpenSSF Best Practices Working Group
 
-This is detailed rationale for the document [Correctly Using Regular Expressions for Secure Input Validation](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Correctly-Using-Regular-Expressions).
+This is detailed rationale for the document [Correctly Using Regular Expressions for Secure Input Validation](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Correctly-Using-Regular-Expressions).
 
-If you just want to know what to do, you can stop reading now, and instead consult [Correctly Using Regular Expressions for Secure Input Validation](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Correctly-Using-Regular-Expressions). However, if you want to know _why_ we make these recommendations, here is our detailed rationale, with commentary and supporting evidence. We’ve examined the specifications of various systems, and in some cases, written sample code to verify what implementations do.
+If you just want to know what to do, you can stop reading now, and instead consult [Correctly Using Regular Expressions for Secure Input Validation](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Correctly-Using-Regular-Expressions). However, if you want to know _why_ we make these recommendations, here is our detailed rationale, with commentary and supporting evidence. We’ve examined the specifications of various systems, and in some cases, written sample code to verify what implementations do.
 
 A key question for each platform (such as a programming language) is determining if a regular expression like /x$/ only matches inputs like “ax” or if it will also match other inputs such as “ax\n”. Similarly, we must check if /^d/ matches only “dog”, or if it will match other beginnings like “\ndog” or “x\ndog”. We also need to determine if there are symbols for beginning of string (typically “\A”) or end of string (typically “\z” though Python uses “\Z”).
 
@@ -46,7 +46,7 @@ The proposal “[Regular Expression Buffer Boundaries for ECMAScript](https://gi
 
 ### GNU Gnulib library
 
-The GNU [Gnulib library](https://www.gnu.org/software/gnulib/) implements POSIX BRE and POSIX ERE. This library is widely used to implement regular expressions in C, C++, and various command-line tools. The Gnulib documentation and the [regular-expressions.info GNU](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/regular-expressions.info) page notes that in the Gnulib implementation of POSIX BRE and POSIX ERE, “the anchor \` (backtick) matches at the very start of the subject string, while \' (single quote) matches at the very end.”
+The GNU [Gnulib library](https://www.gnu.org/software/gnulib/) implements POSIX BRE and POSIX ERE. This library is widely used to implement regular expressions in C, C++, and various command-line tools. The Gnulib documentation and the [regular-expressions.info GNU](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/regular-expressions.info) page notes that in the Gnulib implementation of POSIX BRE and POSIX ERE, “the anchor \` (backtick) matches at the very start of the subject string, while \' (single quote) matches at the very end.”
 
 Since input validation normally doesn’t use a multi-line mode, using the standard “^” and “$” also works. Since those are standard, there’s no obvious reason to point out these Gnulib extensions just for input validation.
 
@@ -532,7 +532,7 @@ We would like to thank the following contributors:
 * Nikita Koselev
 * Seth Larson
 
-For detailed rationale, along with other information such as contributor credits, see [Correctly Using Regular Expressions Rationale](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Correctly-Using-Regular-Expressions-Rationale).
+For detailed rationale, along with other information such as contributor credits, see [Correctly Using Regular Expressions Rationale](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Correctly-Using-Regular-Expressions-Rationale).
 
 ## Contributions and Corrections Welcome
 

@@ -8,13 +8,13 @@ order: 0
 
 The Cybersecurity and Infrastructure Security Agency (CISA) maintains the Known Exploited Vulnerabilities (KEV) catalog. It lists vulnerabilities that have a CVE ID, reliable evidence of active exploitation, and clear remediation guidance. U.S. federal civilian executive branch agencies must remediate listed vulnerabilities by their due dates, and CISA urges every organization to prioritize them.
 
-This snapshot is KEV catalog version 2026.12.16, released 2026-12-16T20:17:57.528Z. It lists 1,850 vulnerabilities, 366 of them with known use in ransomware campaigns. Each vulnerability has its own document, filed by the year CISA added it.
+This snapshot is KEV catalog version 2026.12.18, released 2026-12-18T19:46:51.5617Z. It lists 1,861 vulnerabilities, 366 of them with known use in ransomware campaigns. Each vulnerability has its own document, filed by the year CISA added it.
 
 ## Vulnerabilities added by year
 
 | Year added | Vulnerabilities | Known ransomware use |
 | --- | --- | --- |
-| 2026 | 366 | 30 |
+| 2026 | 377 | 30 |
 | 2025 | 245 | 32 |
 | 2024 | 186 | 44 |
 | 2023 | 187 | 44 |
@@ -23,6 +23,19 @@ This snapshot is KEV catalog version 2026.12.16, released 2026-12-16T20:17:57.52
 
 ## Latest additions
 
+- [CVE-2026-155117](2026/CVE-2026-155117.md): Mitel MiCollab Untrusted Search Path Vulnerability (added 2026-12-18)
+- [CVE-2026-155112](2026/CVE-2026-155112.md): Mitel MiCollab OS Command Injection Vulnerability (added 2026-12-18)
+- [CVE-2026-155111](2026/CVE-2026-155111.md): Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability (added 2026-12-18)
+- [CVE-2026-152079](2026/CVE-2026-152079.md): Acronis Backup OS Command Injection Vulnerability (added 2026-12-18)
+- [CVE-2026-152070](2026/CVE-2026-152070.md): Acronis Backup Improper Authorization Vulnerability (added 2026-12-18)
+- [CVE-2026-146888](2026/CVE-2026-146888.md): Mitel MiCollab OS Command Injection Vulnerability (added 2026-12-18)
+- [CVE-2026-146879](2026/CVE-2026-146879.md): Mitel MiCollab Use of Hard-coded Credentials Vulnerability (added 2026-12-18)
+- [CVE-2026-146868](2026/CVE-2026-146868.md): Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (added 2026-12-18)
+- [CVE-2026-146859](2026/CVE-2026-146859.md): Mitel MiCollab OS Command Injection Vulnerability (added 2026-12-18)
+- [CVE-2026-146857](2026/CVE-2026-146857.md): Mitel MiCollab SQL Injection Vulnerability (added 2026-12-18)
+- [CVE-2026-154269](2026/CVE-2026-154269.md): Drupal Core Missing Authorization Vulnerability (added 2026-12-17)
+- [CVE-2026-151754](2026/CVE-2026-151754.md): Barracuda Email Security Gateway OS Command Injection Vulnerability (added 2026-12-17)
+- [CVE-2026-133146](2026/CVE-2026-133146.md): Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (added 2026-12-17)
 - [CVE-2026-145705](2026/CVE-2026-145705.md): Microsoft Windows Out-of-bounds Read Vulnerability (added 2026-12-16)
 - [CVE-2026-142383](2026/CVE-2026-142383.md): Fortinet FortiWeb Path Traversal Vulnerability (added 2026-12-16)
 - [CVE-2026-131524](2026/CVE-2026-131524.md): Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability (added 2026-12-16)
@@ -35,19 +48,6 @@ This snapshot is KEV catalog version 2026.12.16, released 2026-12-16T20:17:57.52
 - [CVE-2025-46337](2026/CVE-2025-46337.md): ADOdb SQL Injection Vulnerability (added 2026-12-16)
 - [CVE-2025-29927](2026/CVE-2025-29927.md): Vercel Next.js Improper Authorization Vulnerability (added 2026-12-16)
 - [CVE-2025-4576](2026/CVE-2025-4576.md): Liferay Portal and DXP Cross-Site Scripting Vulnerability (added 2026-12-16)
-- [CVE-2025-4388](2026/CVE-2025-4388.md): Liferay Portal and DXP Cross-Site Scripting Vulnerability (added 2026-12-16)
-- [CVE-2025-4123](2026/CVE-2025-4123.md): Grafana Cross-Site Scripting and Open Redirect Vulnerability (added 2026-12-16)
-- [CVE-2024-38474](2026/CVE-2024-38474.md): Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability (added 2026-12-16)
-- [CVE-2024-37152](2026/CVE-2024-37152.md): Argo Project Argo CD Improper Authentication Vulnerability (added 2026-12-16)
-- [CVE-2024-25608](2026/CVE-2024-25608.md): Liferay Portal and DXP Open Redirect Vulnerability (added 2026-12-16)
-- [CVE-2024-3157](2026/CVE-2024-3157.md): Google Chromium Out-of-Bounds Write Vulnerability (added 2026-12-16)
-- [CVE-2023-45648](2026/CVE-2023-45648.md): Apache Tomcat Improper Input Validation Vulnerability (added 2026-12-16)
-- [CVE-2022-32793](2026/CVE-2022-32793.md): Apple Multiple Products Out-of-Bounds Write Vulnerability (added 2026-12-16)
-- [CVE-2022-26771](2026/CVE-2022-26771.md): Apple Multiple Products Out-of-Bounds Write Vulnerability (added 2026-12-16)
-- [CVE-2022-0342](2026/CVE-2022-0342.md): Zyxel Multiple Firewalls Improper Authentication Vulnerability (added 2026-12-16)
-- [CVE-2026-142119](2026/CVE-2026-142119.md): ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (added 2026-12-15)
-- [CVE-2026-123903](2026/CVE-2026-123903.md): Broadcom VMware vCenter Server Improper Authentication Vulnerability (added 2026-12-15)
-- [CVE-2026-140097](2026/CVE-2026-140097.md): Vite Improper Encoding or Escaping of Output Vulnerability (added 2026-12-11)
 
 ## Most frequently listed vendors and projects
 
@@ -66,8 +66,8 @@ This snapshot is KEV catalog version 2026.12.16, released 2026-12-16T20:17:57.52
 | Citrix | 27 |
 | D-Link | 26 |
 | VMware | 26 |
+| Mitel | 20 |
 | SonicWall | 20 |
-| Synacor | 19 |
 
 ## Source
 

@@ -27,7 +27,7 @@ When using regexes for secure validation of untrusted input, do the following so
 | --- | --- | --- | --- |
 | POSIX BRE, POSIX ERE, and ECMAScript (JavaScript) | “^” (not “\A”) | “$” (not “\z” nor “\Z”) | No |
 | Perl, .NET/C# | “^” or “\A” | “\z” (not “$”) | Yes |
-| Java | “^” or “\A” | “\z”; [“\$” works but some documents conflict](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Correctly-Using-Regular-Expressions-Rationale#java) | No |
+| Java | “^” or “\A” | “\z”; [“\$” works but some documents conflict](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Correctly-Using-Regular-Expressions-Rationale#java) | No |
 | PHP | “^” or “\A” | “\z”; “$” with “D” modifier | Yes |
 | PCRE | “^” or “\A” | “\z”; “$” with PCRE2_ DOLLAR_ENDONLY | Yes |
 | Golang, Rust crate regex, and RE2 | “^” or “\A” | “\z” or “$” | No |
@@ -44,7 +44,7 @@ In addition, ensure your regex is not vulnerable to a Regular Expression Denial 
 
 ## Detailed Rationale
 
-For detailed rationale, along with other information such as contributor credits, see [Correctly Using Regular Expressions for Secure Input Validation - Rationale](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Correctly-Using-Regular-Expressions-Rationale).
+For detailed rationale, along with other information such as contributor credits, see [Correctly Using Regular Expressions for Secure Input Validation - Rationale](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Correctly-Using-Regular-Expressions-Rationale).
 
 Our thanks to Seth Larson, whose article [Seth Larson’s Regex character “\$” doesn't mean “end-of-string”](https://sethmlarson.dev/regex-\$-matches-end-of-string-or-newline) raised awareness of some of the problems discussed here.
 

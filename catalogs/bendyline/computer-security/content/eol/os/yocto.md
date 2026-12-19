@@ -42,7 +42,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 5.3 | Whinlatter | 2025-12-15 |  | 2026-06-15 | 5.3.4 | 2026-05-12 | <https://docs.yoctoproject.org/migration-guides/migration-5.3.html> |
 | 5.2 | Walnascar | 2025-05-07 |  | 2025-12-07 | 5.2.4 | 2025-10-14 | <https://docs.yoctoproject.org/migration-guides/migration-5.2.html> |
 | 5.1 | Styhead | 2024-10-16 |  | 2025-05-16 | 5.1.4 | 2025-04-01 | <https://docs.yoctoproject.org/migration-guides/migration-5.1.html> |
-| 5.0 | Scarthgap | 2024-04-29 | Yes | 2028-04-30 | 5.0.21 | 2026-10-28 | <https://docs.yoctoproject.org/migration-guides/migration-5.0.html> |
+| 5.0 | Scarthgap | 2024-04-29 | Yes | 2028-04-30 | 5.0.22 | 2026-12-16 | <https://docs.yoctoproject.org/migration-guides/migration-5.0.html> |
 | 4.3 | Nanbield | 2023-11-09 |  | 2024-06-09 | 4.3.4 | 2024-04-09 | <https://docs.yoctoproject.org/migration-guides/migration-4.3.html> |
 | 4.2 | Mickledore | 2023-05-03 |  | 2023-11-05 | 4.2.4 | 2023-12-07 | <https://docs.yoctoproject.org/migration-guides/migration-4.2.html> |
 | 4.1 | Langdale | 2022-10-23 |  | 2023-05-27 | 4.1.4 | 2023-05-11 | <https://docs.yoctoproject.org/migration-guides/migration-4.1.html> |

@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Go package github.com/OpenListTea
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-h6cj-26g5-67fv](https://github.com/advisories/GHSA-h6cj-26g5-67fv) (CVE-2026-75602) | MODERATE | OpenList: Authenticated arbitrary file write via Content-Disposition path traversal in SimpleHttp offline-download tool | introduced 0, fixed 4.2.3 | 4.2.3 | 2026-09-03 |
+| [GHSA-h6cj-26g5-67fv](https://github.com/advisories/GHSA-h6cj-26g5-67fv) (CVE-2026-75602) | MODERATE | OpenList: Authenticated arbitrary file write via Content-Disposition path traversal in SimpleHttp offline-download tool | introduced 0, last_affected 1.0.6 |  | 2026-09-03 |

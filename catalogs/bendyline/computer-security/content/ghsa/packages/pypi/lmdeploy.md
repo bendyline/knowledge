@@ -21,9 +21,9 @@ Security advisories reviewed by GitHub for the PyPI package lmdeploy: 10 advisor
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-39wr-7q6h-cf68](../../2026/09/GHSA-39wr-7q6h-cf68.md) (CVE-2026-123818) | HIGH | LMDeploy has an SSRF bypass | introduced 0.12.3, fixed 0.15.0 | 0.15.0 | 2026-09-18 |
-| [GHSA-3hmm-rh5q-gwwr](../../2026/09/GHSA-3hmm-rh5q-gwwr.md) (CVE-2026-33625) | HIGH | LMDeploy vulnerable to arbitrary code execution via eval() of untrusted quant_dtype in model config loading | introduced 0.12.1, fixed 0.12.3 | 0.12.3 | 2026-09-18 |
-| [GHSA-2vh9-42vm-xmv2](../../2026/09/GHSA-2vh9-42vm-xmv2.md) (CVE-2025-66455) | CRITICAL | LMDeploy has Remote Code Execution by Pickle Deserialization via handle_zmq_recv in lmdeploy/lmdeploy/pytorch/disagg/conn/engine_conn.py | introduced 0.9.2, fixed 0.16.0 | 0.16.0 | 2026-09-18 |
+| [GHSA-39wr-7q6h-cf68](https://github.com/advisories/GHSA-39wr-7q6h-cf68) (CVE-2026-123818) | HIGH | LMDeploy has an SSRF bypass | introduced 0.12.3, fixed 0.15.0 | 0.15.0 | 2026-09-18 |
+| [GHSA-3hmm-rh5q-gwwr](https://github.com/advisories/GHSA-3hmm-rh5q-gwwr) (CVE-2026-33625) | HIGH | LMDeploy vulnerable to arbitrary code execution via eval() of untrusted quant_dtype in model config loading | introduced 0.12.1, fixed 0.12.3 | 0.12.3 | 2026-09-18 |
+| [GHSA-2vh9-42vm-xmv2](https://github.com/advisories/GHSA-2vh9-42vm-xmv2) (CVE-2025-66455) | CRITICAL | LMDeploy has Remote Code Execution by Pickle Deserialization via handle_zmq_recv in lmdeploy/lmdeploy/pytorch/disagg/conn/engine_conn.py | introduced 0.9.2, fixed 0.16.0 | 0.16.0 | 2026-09-18 |
 | [GHSA-5h8j-6crg-7rmw](https://github.com/advisories/GHSA-5h8j-6crg-7rmw) (CVE-2025-59953) | CRITICAL | LMdeploy has Remote Code Execution by Pickle Deserialization via zmq_rpc.call_and_response() in InterLM/lmdeploy | introduced 0.9.1, fixed 0.10.2 | 0.10.2 | 2026-09-16 |
 | [GHSA-9xq9-36w5-q796](https://github.com/advisories/GHSA-9xq9-36w5-q796) (CVE-2026-46517) | HIGH | lmdeploy: Hardcoded trust_remote_code=True is an implicit unsafe remote-code load path with no user opt-out | introduced 0, fixed 0.13.0 | 0.13.0 | 2026-05-21 |
 | [GHSA-m549-qq94-fvhg](https://github.com/advisories/GHSA-m549-qq94-fvhg) (CVE-2026-46432) | HIGH | LMDeploy: Arbitrary code execution via hardcoded trust_remote_code=True in lmdeploy model initialization | introduced 0, fixed 0.13.0 | 0.13.0 | 2026-05-21 |

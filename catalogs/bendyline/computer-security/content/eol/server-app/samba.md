@@ -25,9 +25,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | Security Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 4.25 | 2026-09-24 | 2027-09-30 | 2028-03-31 | 4.25.3 | 2026-12-10 | <https://www.samba.org/samba/history/samba-4.25.3.html> |
-| 4.24 | 2026-03-18 | 2027-03-31 | 2027-09-30 | 4.24.10 | 2026-12-10 | <https://www.samba.org/samba/history/samba-4.24.10.html> |
-| 4.23 | 2025-09-12 | 2026-09-30 | 2027-03-31 | 4.23.14 | 2026-12-10 | <https://www.samba.org/samba/history/samba-4.23.14.html> |
+| 4.25 | 2026-09-24 | 2027-09-30 | 2028-03-31 | 4.25.4 | 2026-12-16 | <https://www.samba.org/samba/history/samba-4.25.4.html> |
+| 4.24 | 2026-03-18 | 2027-03-31 | 2027-09-30 | 4.24.11 | 2026-12-16 | <https://www.samba.org/samba/history/samba-4.24.11.html> |
+| 4.23 | 2025-09-12 | 2026-09-30 | 2027-03-31 | 4.23.15 | 2026-12-16 | <https://www.samba.org/samba/history/samba-4.23.15.html> |
 | 4.22 | 2025-03-06 | 2026-03-31 | 2026-09-30 | 4.22.11 | 2026-07-22 | <https://www.samba.org/samba/history/samba-4.22.11.html> |
 | 4.21 | 2024-09-02 | 2025-09-12 | 2026-03-31 | 4.21.10 | 2025-11-11 | <https://www.samba.org/samba/history/samba-4.21.10.html> |
 | 4.20 | 2024-03-27 | 2025-03-06 | 2025-09-12 | 4.20.8 | 2025-03-25 | <https://www.samba.org/samba/history/samba-4.20.8.html> |

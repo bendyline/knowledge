@@ -13,13 +13,13 @@
         "path": "LICENSE",
         "sha256": "8dfcf2d0cba33bede386eb470daf2ac08caf6540fc2516baab10dd546f90938a"
       },
-      "catalogVersion": "2026.12.16",
-      "dateReleased": "2026-12-16T20:17:57.528Z",
-      "entries": 1850,
+      "catalogVersion": "2026.12.18",
+      "dateReleased": "2026-12-18T19:46:51.5617Z",
+      "entries": 1861,
       "file": {
         "path": "known_exploited_vulnerabilities.json",
-        "sha256": "e0db6314adf0ad784753d9afb371cf848a98ecd849be06aa226b7de25ec86ffa",
-        "bytes": 1980560
+        "sha256": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1",
+        "bytes": 2001245
       }
     },
     {
@@ -34,9 +34,9 @@
         "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
       },
       "select": "kev",
-      "selected": 1850,
-      "records": 1848,
-      "equivalentValues": 15595
+      "selected": 1861,
+      "records": 1856,
+      "equivalentValues": 15625
     },
     {
       "path": "ghsa",
@@ -54,9 +54,9 @@
         "CRITICAL",
         "HIGH"
       ],
-      "advisories": 1341,
-      "reviewed": 38632,
-      "packages": 14095
+      "advisories": 1322,
+      "reviewed": 38660,
+      "packages": 14110
     },
     {
       "path": "malicious",
@@ -70,7 +70,7 @@
         "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
       },
       "days": 30,
-      "records": 1929
+      "records": 1869
     },
     {
       "path": "codeql",

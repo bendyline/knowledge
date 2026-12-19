@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package source-map-js: 1 advi
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-68fv-2mgg-jv7q](../../2026/09/GHSA-68fv-2mgg-jv7q.md) (CVE-2026-93749) | HIGH | source-map-js allows event-loop denial of service through indexed source-map section offsets | introduced 1.0.0, fixed 1.2.2 | 1.2.2 | 2026-09-18 |
+| [GHSA-68fv-2mgg-jv7q](https://github.com/advisories/GHSA-68fv-2mgg-jv7q) (CVE-2026-93749) | HIGH | source-map-js allows event-loop denial of service through indexed source-map section offsets | introduced 1.0.0, fixed 1.2.2 | 1.2.2 | 2026-09-18 |

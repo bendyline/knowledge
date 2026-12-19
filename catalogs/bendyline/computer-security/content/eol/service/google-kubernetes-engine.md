@@ -65,12 +65,12 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | Maintenance Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.37 | 2026-10-22 | 2027-10-31 | 2027-12-22 | 1.37.3-gke.1303000 | 2026-12-10 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
-| 1.36 | 2026-06-09 | 2027-06-30 | 2027-08-09 | 1.36.6-gke.1558000 | 2026-12-10 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
-| 1.35 | 2026-02-11 | 2027-02-28 | 2027-04-11 | 1.35.11-gke.1143000 | 2026-12-10 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
-| 1.34 | 2025-11-26 | 2026-11-30 | 2027-01-25 | 1.34.13-gke.1334000 | 2026-12-10 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
-| 1.33 | 2025-06-04 | 2026-06-30 | 2026-08-12 | 1.33.13-gke.2735000 | 2026-12-10 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
-| 1.32 | 2025-02-11 | 2026-02-28 | 2026-04-27 | 1.32.13-gke.3447000 | 2026-12-10 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
+| 1.37 | 2026-10-22 | 2027-10-31 | 2027-12-22 | 1.37.4-gke.1117000 | 2026-12-16 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
+| 1.36 | 2026-06-09 | 2027-06-30 | 2027-08-09 | 1.36.8-gke.1088000 | 2026-12-16 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
+| 1.35 | 2026-02-11 | 2027-02-28 | 2027-04-11 | 1.35.12-gke.1052000 | 2026-12-16 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
+| 1.34 | 2025-11-26 | 2026-11-30 | 2027-01-25 | 1.34.13-gke.1419000 | 2026-12-16 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
+| 1.33 | 2025-06-04 | 2026-06-30 | 2026-08-12 | 1.33.13-gke.2792000 | 2026-12-16 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
+| 1.32 | 2025-02-11 | 2026-02-28 | 2026-04-27 | 1.32.13-gke.3519000 | 2026-12-16 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
 | 1.31 | 2024-10-22 | 2025-11-30 | 2026-01-16 | 1.31.14-gke.3042000 | 2026-10-26 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
 | 1.30 | 2024-07-31 | 2025-07-31 | 2025-09-30 | 1.30.14-gke.2866000 | 2026-07-30 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |
 | 1.29 | 2024-01-26 | 2025-02-28 | 2025-04-12 | 1.29.15-gke.2725000 | 2026-01-29 | <https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel> |

@@ -92,11 +92,11 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Codename | Released | LTS | Hardware & Maintenance | Maintenance & Security Support | Expanded Security Maintenance | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26.10 | Stonking Stingray | 2026-10-15 |  | 2027-07-15 | 2027-07-15 |  | 26.10 | 2026-10-15 |  |
-| 26.04 | Resolute Raccoon | 2026-04-23 | Yes | 2031-05-29 | 2031-05-29 | 2036-04-23 | 26.04.1 | 2026-08-27 |  |
+| 26.04 | Resolute Raccoon | 2026-04-23 | Yes | 2031-05-29 | 2031-05-29 | 2036-04-23 | 26.04.1 | 2026-08-31 |  |
 | 25.10 | Questing Quokka | 2025-10-09 |  | 2026-07-09 | 2026-07-09 |  | 25.10 | 2025-10-09 |  |
 | 25.04 | Plucky Puffin | 2025-04-17 |  | 2026-01-15 | 2026-01-15 |  | 25.04 | 2025-04-17 |  |
 | 24.10 | Oracular Oriole | 2024-10-10 |  | 2025-07-10 | 2025-07-10 |  | 24.10 | 2024-10-10 |  |
-| 24.04 | Noble Numbat | 2024-04-25 | Yes | 2029-05-31 | 2029-05-31 | 2034-04-25 | 24.04.5 | 2026-09-10 |  |
+| 24.04 | Noble Numbat | 2024-04-25 | Yes | 2029-05-31 | 2029-05-31 | 2034-04-25 | 24.04.5 | 2026-09-30 |  |
 | 23.10 | Mantic Minotaur | 2023-10-12 |  | 2024-07-12 | 2024-07-12 |  | 23.10 | 2023-10-12 |  |
 | 23.04 | Lunar Lobster | 2023-04-20 |  | 2024-01-20 | 2024-01-20 |  | 23.04 | 2023-04-20 |  |
 | 22.10 | Kinetic Kudu | 2022-10-20 |  | 2023-07-20 | 2023-07-20 |  | 22.10 | 2022-10-20 |  |

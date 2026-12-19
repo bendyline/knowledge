@@ -9,22 +9,23 @@ aliases:
 ghsaPackage:
   ecosystem: "Go"
   name: "github.com/ollama/ollama"
-  advisories: 16
+  advisories: 17
   high: 11
   low: 1
+  moderate: 4
   critical: 1
-  moderate: 3
   latest: "2026-05-04"
 ---
 
 # github.com/ollama/ollama
 
-Security advisories reviewed by GitHub for the Go package github.com/ollama/ollama: 16 advisories (1 critical, 11 high, 3 moderate, 1 low), most recently published 2026-05-04. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2Follama%2Follama>.
+Security advisories reviewed by GitHub for the Go package github.com/ollama/ollama: 17 advisories (1 critical, 11 high, 4 moderate, 1 low), most recently published 2026-05-04. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2Follama%2Follama>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-x8qc-fggm-mpqg](https://github.com/advisories/GHSA-x8qc-fggm-mpqg) (CVE-2026-7482) | HIGH | Ollama contains a heap out-of-bounds read vulnerability in the GGUF model loader | introduced 0, fixed 0.17.1 | 0.17.1 | 2026-05-04 |
 | [GHSA-x99g-8v8j-25j2](https://github.com/advisories/GHSA-x99g-8v8j-25j2) (CVE-2026-7020) | LOW | Ollama is Vulnerable to Path Traversal | introduced 0, last_affected 0.20.2 |  | 2026-04-26 |
+| [GHSA-r4wp-gg33-whwg](https://github.com/advisories/GHSA-r4wp-gg33-whwg) (CVE-2026-5530) | MODERATE | Ollama Model Pull API server-side request forgery | introduced 0.18.0, last_affected 0.18.1 |  | 2026-04-05 |
 | [GHSA-f6mr-38g8-39rg](https://github.com/advisories/GHSA-f6mr-38g8-39rg) (CVE-2025-63389) | CRITICAL | Ollama Platform has missing authentication enabling attackers to perform model management operations | introduced 0, last_affected 0.13.5 |  | 2025-12-18 |
 | [GHSA-93jv-pvg8-hf3v](https://github.com/advisories/GHSA-93jv-pvg8-hf3v) (CVE-2025-44779) | MODERATE | Ollama allows deletion of arbitrary files | introduced 0, fixed 0.1.34 | 0.1.34 | 2025-08-07 |
 | [GHSA-x9hg-5q6g-q3jr](https://github.com/advisories/GHSA-x9hg-5q6g-q3jr) (CVE-2025-51471) | MODERATE | Ollama vulnerable to Cross-Domain Token Exposure | introduced 0, last_affected 0.9.6 |  | 2025-07-22 |

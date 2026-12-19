@@ -9,18 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "com.vaadin:vaadin-server"
-  advisories: 11
+  advisories: 13
+  low: 2
   moderate: 10
   high: 1
-  latest: "2026-01-05"
+  latest: "2026-12-18"
 ---
 
 # com.vaadin\:vaadin-server
 
-Security advisories reviewed by GitHub for the Maven package com.vaadin\:vaadin-server: 11 advisories (1 high, 10 moderate), most recently published 2026-01-05. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=com.vaadin%3Avaadin-server>.
+Security advisories reviewed by GitHub for the Maven package com.vaadin\:vaadin-server: 13 advisories (1 high, 10 moderate, 2 low), most recently published 2026-12-18. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=com.vaadin%3Avaadin-server>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 7.1.0, fixed 7.7.55 | 7.7.55 | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 8.0.0, fixed 8.32.2 | 8.32.2 | 2026-12-18 |
 | [GHSA-7wwv-79xw-rvvg](https://github.com/advisories/GHSA-7wwv-79xw-rvvg) (CVE-2025-15022) | MODERATE | Vaadin vulnerable to Cross-site Scripting | introduced 7.0.0, fixed 7.7.50 | 7.7.50 | 2026-01-05 |
 | [GHSA-7wwv-79xw-rvvg](https://github.com/advisories/GHSA-7wwv-79xw-rvvg) (CVE-2025-15022) | MODERATE | Vaadin vulnerable to Cross-site Scripting | introduced 8.0.0, fixed 8.30.0 | 8.30.0 | 2026-01-05 |
 | [GHSA-9gfh-4fwj-w3rj](https://github.com/advisories/GHSA-9gfh-4fwj-w3rj) (CVE-2025-9467) | MODERATE | Vaadin Framework possible file bypass via upload validation on the server-side | introduced 7.0.0, fixed 7.7.48 | 7.7.48 | 2025-09-04 |

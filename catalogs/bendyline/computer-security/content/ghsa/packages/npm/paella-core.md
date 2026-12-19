@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package paella-core: 1 adviso
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-m6c8-jcw2-5r25](../../2026/09/GHSA-m6c8-jcw2-5r25.md) (CVE-2026-77615) | HIGH | Opencast: Stored XSS in Paella player via WebVTT/DFXP caption cue text | introduced 0, fixed 1.50.6 | 1.50.6 | 2026-09-18 |
+| [GHSA-m6c8-jcw2-5r25](https://github.com/advisories/GHSA-m6c8-jcw2-5r25) (CVE-2026-77615) | HIGH | Opencast: Stored XSS in Paella player via WebVTT/DFXP caption cue text | introduced 0, fixed 1.50.6 | 1.50.6 | 2026-09-18 |

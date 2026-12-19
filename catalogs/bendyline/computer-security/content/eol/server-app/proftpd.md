@@ -31,7 +31,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Stable Support | Maintenance Support | Latest version | Latest release date | staleReleaseThresholdDays | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1.3.9 | 2025-03-14 | No | No | 1.3.9f | 2026-11-18 | 500 | <https://github.com/proftpd/proftpd/releases/tag/v1.3.9f> |
+| 1.3.9 | 2025-03-14 | No | No | 1.3.9g | 2026-12-16 | 500 | <https://github.com/proftpd/proftpd/releases/tag/v1.3.9g> |
 | 1.3.8 | 2022-12-04 | 2025-03-14 | No | 1.3.8d | 2025-03-14 | 600 | <https://github.com/proftpd/proftpd/releases/tag/v1.3.8d> |
 | 1.3.7 | 2020-07-20 | 2022-12-04 | 2025-03-14 | 1.3.7f | 2022-12-04 |  | <https://github.com/proftpd/proftpd/releases/tag/v1.3.7f> |
 | 1.3.6 | 2017-04-09 | 2020-07-20 | 2022-12-04 | 1.3.6e | 2020-07-20 |  | <https://github.com/proftpd/proftpd/releases/tag/v1.3.6e> |

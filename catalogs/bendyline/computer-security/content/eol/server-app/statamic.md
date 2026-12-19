@@ -28,7 +28,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | supportedLaravelVersions | supportedPhpVersions | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 6 | 2026-01-28 | 2027-03-31 | 2027-12-31 | 6.44.3 | 2026-12-11 | 12-13 | 8.3-8.6 | <https://github.com/statamic/cms/blob/v6.44.3/CHANGELOG.md> |
+| 6 | 2026-01-28 | 2027-03-31 | 2027-12-31 | 6.45.0 | 2026-12-18 | 12-13 | 8.3-8.6 | <https://github.com/statamic/cms/blob/v6.45.0/CHANGELOG.md> |
 | 5 | 2024-05-09 | 2026-03-31 | 2026-12-31 | 5.74.8 | 2026-12-11 | 10-12 | 8.2-8.4 | <https://github.com/statamic/cms/blob/v5.74.8/CHANGELOG.md> |
 | 4 | 2023-05-09 | 2024-05-31 | 2024-09-30 | 4.58.3 | 2024-09-11 | 9-10 | 8.0-8.3 | <https://github.com/statamic/cms/blob/v4.58.3/CHANGELOG.md> |
 | 3.4 | 2023-01-27 | 2023-01-31 | 2024-07-31 | 3.4.17 | 2024-01-25 | 8-9 | 7.4-8.1 | <https://github.com/statamic/cms/blob/v3.4.17/CHANGELOG.md> |

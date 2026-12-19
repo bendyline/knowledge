@@ -51,9 +51,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Supported | Latest version | Latest release date | chromeVersion | nodeVersion | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 45 | 2026-10-20 | 2027-04-27 | 45.8.0 | 2026-12-16 | M156 | 24 | <https://releases.electronjs.org/release/v45.8.0> |
-| 44 | 2026-08-24 | 2027-03-02 | 44.13.1 | 2026-12-16 | M152 | 24 | <https://releases.electronjs.org/release/v44.13.1> |
-| 43 | 2026-06-29 | 2027-01-05 | 43.10.0 | 2026-12-16 | M150 | 24 | <https://releases.electronjs.org/release/v43.10.0> |
+| 45 | 2026-10-20 | 2027-04-27 | 45.8.2 | 2026-12-18 | M156 | 24 | <https://releases.electronjs.org/release/v45.8.2> |
+| 44 | 2026-08-24 | 2027-03-02 | 44.13.3 | 2026-12-18 | M152 | 24 | <https://releases.electronjs.org/release/v44.13.3> |
+| 43 | 2026-06-29 | 2027-01-05 | 43.10.1 | 2026-12-18 | M150 | 24 | <https://releases.electronjs.org/release/v43.10.1> |
 | 42 | 2026-05-05 | 2026-10-20 | 42.11.18 | 2026-10-21 | M148 | 24 | <https://releases.electronjs.org/release/v42.11.18> |
 | 41 | 2026-03-10 | 2026-08-24 | 41.10.7 | 2026-08-25 | M146 | 24 | <https://releases.electronjs.org/release/v41.10.7> |
 | 40 | 2026-01-15 | 2026-07-01 | 40.10.6 | 2026-07-01 | M144 | 24 | <https://releases.electronjs.org/release/v40.10.6> |

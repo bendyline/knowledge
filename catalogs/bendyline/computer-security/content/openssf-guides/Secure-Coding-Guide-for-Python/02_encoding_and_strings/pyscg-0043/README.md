@@ -21,7 +21,7 @@ In Python, the `locale` module will never perform case conversions or character 
 
 For example, Python does not handle the Turkish dotted-i as expected.
 
-[*example01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/example01.py)
+[*example01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/example01.py)
 
 ```py
 """ Code Example """
@@ -44,7 +44,7 @@ Other internationalization concerns, like date, time and currency formats need t
 The Gregorian calendar is used across the world, but there are different names for the months in different locations. `strftime()` returns the locale-dependent name of the month, and if this is mishandled it will result in bad comparisons.\
 In this example, `strftime("%B")` in the English (Ireland) locale returns "March", whereas `strftime("%B")` in the Ukrainian (Ukraine) locale returns "березень". These values will not compare successfully.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/noncompliant01.py):*
 
 ```python
 """ Non-compliant Code Example """
@@ -86,7 +86,7 @@ else:
 It is better to avoid locale-dependent comparisons if possible. Using `datetime` without using locale-dependent functions allows the comparison to succeed.
 When using `setlocale()`, ensure that it is not set in libraries or set more than once in multi-threaded programs. [[Python 3.9 locale](https://docs.python.org/3.9/library/locale.html)]
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/compliant01.py):*
 
 ```python
 """ Compliant Code Example """
@@ -120,7 +120,7 @@ else:
 
 Set the locale to the locale the program was developed or validated against, to ensure that locale-dependent programs are not affected by running on a system with a different locale.
 
-*[example02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/example02.py):*
+*[example02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/example02.py):*
 
 ```python
 """ Code Example """
@@ -140,7 +140,7 @@ In this case, after displaying the issue, the agreed upon locale is set and the 
 
 When using `setlocale()`, ensure that it is not set in libraries or set more than once in multi-threaded programs. [[Python 3.9 locale](https://docs.python.org/3.9/library/locale.html)]
 
-*[example03.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/example03.py):*
+*[example03.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/example03.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

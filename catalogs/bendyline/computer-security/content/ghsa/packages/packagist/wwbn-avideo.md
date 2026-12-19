@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "wwbn/avideo"
-  advisories: 152
+  advisories: 153
+  moderate: 75
   high: 59
   critical: 16
-  moderate: 74
   low: 3
-  latest: "2026-11-24"
+  latest: "2026-12-17"
 ---
 
 # wwbn/avideo
 
-Security advisories reviewed by GitHub for the Packagist package wwbn/avideo: 152 advisories (16 critical, 59 high, 74 moderate, 3 low), most recently published 2026-11-24. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=wwbn%2Favideo>.
+Security advisories reviewed by GitHub for the Packagist package wwbn/avideo: 153 advisories (16 critical, 59 high, 75 moderate, 3 low), most recently published 2026-12-17. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=wwbn%2Favideo>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-fr98-mjq9-7jmj](https://github.com/advisories/GHSA-fr98-mjq9-7jmj) | MODERATE | AVideo: SSRF in encoder URL fetch after incomplete fix | introduced 0, fixed 29.1.0 | 29.1.0 | 2026-12-17 |
 | [GHSA-g9x9-q7qj-6mv5](../../2026/11/GHSA-g9x9-q7qj-6mv5.md) (CVE-2026-63305) | HIGH | AVideo API FFmpeg process permits OS command injection via notifyCode/callback | introduced 0, fixed 29.1.0 | 29.1.0 | 2026-11-24 |
 | [GHSA-j44m-77cc-p3cc](../../2026/11/GHSA-j44m-77cc-p3cc.md) (CVE-2026-63304) | HIGH | AVideo API vulnerable to OS command injection through an unescaped FFmpeg process keyword | introduced 0, fixed 29.1.0 | 29.1.0 | 2026-11-23 |
 | [GHSA-jjpq-qx77-qjwj](https://github.com/advisories/GHSA-jjpq-qx77-qjwj) (withdrawn) | CRITICAL | Duplicate Advisory: AVideo API vulnerable to OS command injection through an unescaped FFmpeg process keyword | introduced 0, fixed 29.1.0 | 29.1.0 | 2026-07-16 |

@@ -23,7 +23,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Codename | Released | End of life | Latest version | Latest release date | Changelog | supportedPhpVersions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 6 | (empty string) | 2026-11-24 | 2029-11-24 | 6.0.2 | 2026-12-09 | <https://github.com/getkirby/kirby/releases/tag/6.0.2> | 8.3 - 8.6 |
+| 6 | (empty string) | 2026-11-24 | 2029-11-24 | 6.0.3 | 2026-12-17 | <https://github.com/getkirby/kirby/releases/tag/6.0.3> | 8.3 - 8.6 |
 | 5 | (empty string) | 2025-06-24 | 2028-06-24 | 5.6.4 | 2026-11-18 | <https://github.com/getkirby/kirby/releases/tag/5.6.4> | 8.2 - 8.4 |
 | 3.10 | (empty string) | 2023-12-19 | 2025-11-27 | 3.10.1.2 | 2025-05-05 | <https://github.com/getkirby/kirby/releases/tag/3.10.1.2> | 8.1 - 8.3 |
 | 4 | A new era | 2023-11-28 | 2026-11-28 | 4.9.8 | 2026-11-16 | <https://github.com/getkirby/kirby/releases/tag/4.9.8> | 8.1 - 8.4 |

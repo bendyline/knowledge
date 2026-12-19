@@ -23,8 +23,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1.13 | 2026-09-30 | 2027-08-01 | 1.13.11 | 2026-11-30 | <https://github.com/opentofu/opentofu/blob/v1.13.11/CHANGELOG.md> |
-| 1.12 | 2026-05-14 | 2027-02-01 | 1.12.13 | 2026-11-30 | <https://github.com/opentofu/opentofu/blob/v1.12.13/CHANGELOG.md> |
+| 1.13 | 2026-09-30 | 2027-08-01 | 1.13.12 | 2026-12-17 | <https://github.com/opentofu/opentofu/blob/v1.13.12/CHANGELOG.md> |
+| 1.12 | 2026-05-14 | 2027-02-01 | 1.12.14 | 2026-12-17 | <https://github.com/opentofu/opentofu/blob/v1.12.14/CHANGELOG.md> |
 | 1.11 | 2025-12-09 | 2026-08-19 | 1.11.14 | 2026-08-19 | <https://github.com/opentofu/opentofu/blob/v1.11.14/CHANGELOG.md> |
 | 1.10 | 2025-06-24 | 2026-09-30 | 1.10.10 | 2026-05-11 | <https://github.com/opentofu/opentofu/blob/v1.10.10/CHANGELOG.md> |
 | 1.9 | 2025-01-09 | 2026-05-14 | 1.9.4 | 2025-09-03 | <https://github.com/opentofu/opentofu/blob/v1.9.4/CHANGELOG.md> |

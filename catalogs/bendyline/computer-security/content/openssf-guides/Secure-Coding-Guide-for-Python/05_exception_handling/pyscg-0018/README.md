@@ -16,7 +16,7 @@ The `NaN` value should be stripped before performing operations as they can caus
 
 The following code example demonstrates various comparisons of `float('NaN')` all resulting in `False`:
 
-*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/example01.py):*
+*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/example01.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -38,7 +38,7 @@ print(foo == float("NaN") or
 
 The `noncompliant01.py` intent is to ensure that adding objects will not exceed a total weight of `100` units. Validation fails as the code to test for exceptional conditions, such as `NaN` or `infinity`, is missing.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/noncompliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -127,7 +127,7 @@ The `isfinite` function from the `math` library is useful for checking for `NaN`
 
 Other functions from the `math` library that could be of use are `isnan`, which checks if an inputted value is `"NaN"`, and `isinf` (which checks if a value is positive or negative infinity).
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/compliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -215,7 +215,7 @@ Weight must be a non-negative number.
 
 This noncompliant code example [[Python docs - value comparisons](https://docs.python.org/3/reference/expressions.html#value-comparisons)] attempts a direct comparison with `NaN` in `_value == float("NaN")`, which will always fail because `NaN` is never equal to anything, including itself.
 
-*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/noncompliant02.py):*
+*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/noncompliant02.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -246,7 +246,7 @@ print(balance_is_positive("NaN"))
 
 In `compliant02.py` we use the `math.isnan` to verify if the value passed is a valid `float` value.
 
-*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/compliant02.py):*
+*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/compliant02.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -283,7 +283,7 @@ In the `compliant03.py` code example, the method `Decimal.quantize` is used to g
 
 The decision by the `balance_is_positive` method is to `ROUND_DOWN` instead of the default `ROUND_HALF_EVEN`.
 
-*[compliant03.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/compliant03.py):*
+*[compliant03.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/compliant03.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

@@ -54,16 +54,16 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3.5 | 2026-12-02 |  | 2028-01-01 | 3.5.0 | 2026-12-02 | <https://www.haproxy.org/download/3.5/src/CHANGELOG> |
-| 3.4 | 2026-06-03 | Yes | 2031-04-01 | 3.4.9 | 2026-11-26 | <https://www.haproxy.org/download/3.4/src/CHANGELOG> |
-| 3.3 | 2025-11-26 |  | 2027-01-01 | 3.3.19 | 2026-11-26 | <https://www.haproxy.org/download/3.3/src/CHANGELOG> |
-| 3.2 | 2025-05-28 | Yes | 2030-04-01 | 3.2.28 | 2026-11-26 | <https://www.haproxy.org/download/3.2/src/CHANGELOG> |
+| 3.5 | 2026-12-02 |  | 2028-01-01 | 3.5.1 | 2026-12-17 | <https://www.haproxy.org/download/3.5/src/CHANGELOG> |
+| 3.4 | 2026-06-03 | Yes | 2031-04-01 | 3.4.10 | 2026-12-17 | <https://www.haproxy.org/download/3.4/src/CHANGELOG> |
+| 3.3 | 2025-11-26 |  | 2027-01-01 | 3.3.20 | 2026-12-17 | <https://www.haproxy.org/download/3.3/src/CHANGELOG> |
+| 3.2 | 2025-05-28 | Yes | 2030-04-01 | 3.2.29 | 2026-12-17 | <https://www.haproxy.org/download/3.2/src/CHANGELOG> |
 | 3.1 | 2024-11-26 |  | 2026-01-01 | 3.1.17 | 2026-03-19 | <https://www.haproxy.org/download/3.1/src/CHANGELOG> |
-| 3.0 | 2024-05-29 | Yes | 2029-04-01 | 3.0.32 | 2026-11-26 | <https://www.haproxy.org/download/3.0/src/CHANGELOG> |
+| 3.0 | 2024-05-29 | Yes | 2029-04-01 | 3.0.33 | 2026-12-17 | <https://www.haproxy.org/download/3.0/src/CHANGELOG> |
 | 2.9 | 2023-12-05 |  | 2025-03-21 | 2.9.15 | 2025-03-21 | <https://www.haproxy.org/download/2.9/src/CHANGELOG> |
-| 2.8 | 2023-05-31 | Yes | 2028-04-01 | 2.8.33 | 2026-11-26 | <https://www.haproxy.org/download/2.8/src/CHANGELOG> |
+| 2.8 | 2023-05-31 | Yes | 2028-04-01 | 2.8.34 | 2026-12-17 | <https://www.haproxy.org/download/2.8/src/CHANGELOG> |
 | 2.7 | 2022-12-01 |  | 2024-04-05 | 2.7.12 | 2024-04-05 | <https://www.haproxy.org/download/2.7/src/CHANGELOG> |
-| 2.6 | 2022-05-31 | Yes | 2027-04-01 | 2.6.37 | 2026-11-27 | <https://www.haproxy.org/download/2.6/src/CHANGELOG> |
+| 2.6 | 2022-05-31 | Yes | 2027-04-01 | 2.6.38 | 2026-12-17 | <https://www.haproxy.org/download/2.6/src/CHANGELOG> |
 | 2.5 | 2021-11-23 |  | 2023-05-02 | 2.5.14 | 2023-05-02 | <https://www.haproxy.org/download/2.5/src/CHANGELOG> |
 | 2.4 | 2021-05-14 | Yes | 2026-04-01 | 2.4.36 | 2026-07-03 | <https://www.haproxy.org/download/2.4/src/CHANGELOG> |
 | 2.3 | 2020-11-05 |  | 2022-07-27 | 2.3.21 | 2022-07-27 | <https://www.haproxy.org/download/2.3/src/CHANGELOG> |

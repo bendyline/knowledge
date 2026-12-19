@@ -24,7 +24,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.21 | 2026-07-08 |  | No | 1.21.3 | 2026-10-23 | <https://github.com/cert-manager/cert-manager/releases/tag/v1.21.3> |
+| 1.21 | 2026-07-08 |  | No | 1.21.4 | 2026-12-17 | <https://github.com/cert-manager/cert-manager/releases/tag/v1.21.4> |
 | 1.20 | 2026-03-10 |  | No | 1.20.5 | 2026-10-28 | <https://github.com/cert-manager/cert-manager/releases/tag/v1.20.5> |
 | 1.19 | 2025-10-07 |  | 2026-07-08 | 1.19.6 | 2026-06-25 | <https://github.com/cert-manager/cert-manager/releases/tag/v1.19.6> |
 | 1.18 | 2025-06-10 |  | 2026-03-10 | 1.18.6 | 2026-02-24 | <https://github.com/cert-manager/cert-manager/releases/tag/v1.18.6> |

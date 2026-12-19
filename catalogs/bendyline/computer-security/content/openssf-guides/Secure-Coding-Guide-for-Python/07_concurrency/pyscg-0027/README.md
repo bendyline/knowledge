@@ -4,7 +4,7 @@ In multithreaded programming, use synchronization mechanisms, such as locks, to 
 
 > [!NOTE]
 > Prerequisite to understand this page:
-> [Intro to multiprocessing and multithreading](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/Intro_to_multiprocessing_and_multithreading/readme.md)
+> [Intro to multiprocessing and multithreading](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/Intro_to_multiprocessing_and_multithreading/readme.md)
 
 ## Eval Breaking Operations
 
@@ -12,7 +12,7 @@ An update to Python 3.10 has introduced the change that prevents such issues fro
 
 The `example01.py` code example demonstrates the issue. Its output will differ depending on the version of Python. Before Python 3.10, both `direct_add` and `method_calling_add` were at risk of race conditions. After Python 3.10 changed how eval breaking operations are handled [[GH-18334 (2021)](https://github.com/python/cpython/pull/18334)], `direct_add` should not require additional locks while `method_calling_add` might give unpredictable results without them:
 
-_[example01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/example01.py)_
+_[example01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/example01.py)_
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -86,7 +86,7 @@ While both methods might cause race conditions on older versions of Python, only
 
 The `noncompliant01.py` code example modifies the value of `amount` by adding and subtracting numerous times. Each of the arithmetic operations is performed by an independent thread [[Python docs 2025 - launching parallel tasks](https://docs.python.org/3.9/library/concurrent.futures.html)]. The expected value once both threads finish their calculations should be `0`.
 
-_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/noncompliant01.py):_
+_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/noncompliant01.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -156,7 +156,7 @@ INFO:root:id=2084083567824 int=-2609100 size=28
 
 This compliant solution uses a lock to ensure atomicity and visibility. It ensure only one thread at a time has access to and can modify `self.value` [[Python docs 2025 - lock](https://docs.python.org/3.9/library/concurrent.futures.html)]:
 
-_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/compliant01.py):_
+_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/compliant01.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -256,7 +256,7 @@ The practice of chaining methods is often used in the `Builder` design pattern f
 
 Since the order of threads may differ between runs, you might need to run `noncomplilant02.py` multiple times to see the effect.
 
-_[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/noncompliant02.py):_
+_[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/noncompliant02.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -340,7 +340,7 @@ In `noncompliant02.py` , the client constructs an `Animal` object and runs two t
 
 This compliant solution uses a lock to ensure that the object cannot be written to while another thread is using it.
 
-_[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/compliant02.py):_
+_[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/compliant02.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

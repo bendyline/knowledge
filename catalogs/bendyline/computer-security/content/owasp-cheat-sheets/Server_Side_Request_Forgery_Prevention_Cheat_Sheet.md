@@ -4,7 +4,7 @@
 
 The objective of the cheat sheet is to provide advice regarding the protection against [Server Side Request Forgery](https://www.acunetix.com/blog/articles/server-side-request-forgery-vulnerability/) (SSRF) attack.
 
-This cheat sheet will focus on the defensive point of view and will not explain how to perform this attack. This [talk](https://github.com/OWASP/CheatSheetSeries/blob/b21ad045cb12db58263b577b65c0ea9beb7d6527/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_Orange_Tsai_Talk.pdf) from the security researcher [Orange Tsai](https://twitter.com/orange_8361) as well as this [document](https://github.com/OWASP/CheatSheetSeries/blob/b21ad045cb12db58263b577b65c0ea9beb7d6527/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf) provide techniques on how to perform this kind of attack.
+This cheat sheet will focus on the defensive point of view and will not explain how to perform this attack. This [talk](https://github.com/OWASP/CheatSheetSeries/blob/b719b7ef2f74624981d6d9108683b4c810a70217/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_Orange_Tsai_Talk.pdf) from the security researcher [Orange Tsai](https://twitter.com/orange_8361) as well as this [document](https://github.com/OWASP/CheatSheetSeries/blob/b719b7ef2f74624981d6d9108683b4c810a70217/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf) provide techniques on how to perform this kind of attack.
 
 ## Context
 
@@ -55,7 +55,7 @@ The first level of protection that comes to mind is [Input validation](Input_Val
 
 Based on that point, the following question comes to mind: *How to perform this input validation?*
 
-As [Orange Tsai](https://twitter.com/orange_8361) shows in his [talk](https://github.com/OWASP/CheatSheetSeries/blob/b21ad045cb12db58263b577b65c0ea9beb7d6527/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_Orange_Tsai_Talk.pdf), depending on the programming language used, parsers can be abused. One possible countermeasure is to apply the [allowlist approach](Input_Validation_Cheat_Sheet.md#allowlist-vs-denylist) when input validation is used because, most of the time, the format of the information expected from the user is globally known.
+As [Orange Tsai](https://twitter.com/orange_8361) shows in his [talk](https://github.com/OWASP/CheatSheetSeries/blob/b719b7ef2f74624981d6d9108683b4c810a70217/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_Orange_Tsai_Talk.pdf), depending on the programming language used, parsers can be abused. One possible countermeasure is to apply the [allowlist approach](Input_Validation_Cheat_Sheet.md#allowlist-vs-denylist) when input validation is used because, most of the time, the format of the information expected from the user is globally known.
 
 The request sent to the internal application will be based on the following information:
 
@@ -64,7 +64,7 @@ The request sent to the internal application will be based on the following info
 - Domain name.
 - URL.
 
-**Note:** Disable the support for the following of the [redirection](https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections) in your web client in order to prevent the bypass of the input validation described in the section `Exploitation tricks > Bypassing restrictions > Input validation > Unsafe redirect` of this [document](https://github.com/OWASP/CheatSheetSeries/blob/b21ad045cb12db58263b577b65c0ea9beb7d6527/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf).
+**Note:** Disable the support for the following of the [redirection](https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections) in your web client in order to prevent the bypass of the input validation described in the section `Exploitation tricks > Bypassing restrictions > Input validation > Unsafe redirect` of this [document](https://github.com/OWASP/CheatSheetSeries/blob/b719b7ef2f74624981d6d9108683b4c810a70217/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf).
 
 ###### String
 
@@ -115,7 +115,7 @@ After ensuring the validity of the incoming IP address, the second layer of vali
 In the attempt of validate domain names, it is apparent to do a DNS resolution to verify the existence of the domain. In general, it is not a bad idea, yet it opens up the application to attacks depending on the configuration used regarding the DNS servers used for the domain name resolution:
 
 - It can disclose information to external DNS resolvers.
-- It can be used by an attacker to bind a legit domain name to an internal IP address. See the section `Exploitation tricks > Bypassing restrictions > Input validation > DNS pinning` of this [document](https://github.com/OWASP/CheatSheetSeries/blob/b21ad045cb12db58263b577b65c0ea9beb7d6527/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf).
+- It can be used by an attacker to bind a legit domain name to an internal IP address. See the section `Exploitation tricks > Bypassing restrictions > Input validation > DNS pinning` of this [document](https://github.com/OWASP/CheatSheetSeries/blob/b719b7ef2f74624981d6d9108683b4c810a70217/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf).
 - An attacker can use it to deliver a malicious payload to the internal DNS resolvers and the API (SDK or third-party) used by the application to handle the DNS communication and then, potentially, trigger a vulnerability in one of these components.
 
 In the context of SSRF, there are two validations to perform:
@@ -175,7 +175,7 @@ Use an HTTP client mechanism that connects to the validated IP while preserving 
 
 ###### URL
 
-Do not accept complete URLs from the user because URL are difficult to validate and the parser can be abused depending on the technology used as showcased by the following [talk](https://github.com/OWASP/CheatSheetSeries/blob/b21ad045cb12db58263b577b65c0ea9beb7d6527/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_Orange_Tsai_Talk.pdf) of [Orange Tsai](https://twitter.com/orange_8361).
+Do not accept complete URLs from the user because URL are difficult to validate and the parser can be abused depending on the technology used as showcased by the following [talk](https://github.com/OWASP/CheatSheetSeries/blob/b719b7ef2f74624981d6d9108683b4c810a70217/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_Orange_Tsai_Talk.pdf) of [Orange Tsai](https://twitter.com/orange_8361).
 
 If network related information is really needed then only accept a valid IP address or domain name.
 
@@ -308,7 +308,7 @@ sequenceDiagram
     Note left of VulnerableApplication: Include response<br>from the<br>TargetedApplication
 ```
 
-Draw.io schema XML code for the "[case 1 for network layer protection about flows that we want to prevent](https://github.com/OWASP/CheatSheetSeries/blob/b21ad045cb12db58263b577b65c0ea9beb7d6527/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_Case1_NetworkLayer_PreventFlow.xml)" schema (printscreen are used to capture PNG image inserted into this cheat sheet).
+Draw.io schema XML code for the "[case 1 for network layer protection about flows that we want to prevent](https://github.com/OWASP/CheatSheetSeries/blob/b719b7ef2f74624981d6d9108683b4c810a70217/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_Case1_NetworkLayer_PreventFlow.xml)" schema (printscreen are used to capture PNG image inserted into this cheat sheet).
 
 ## References
 

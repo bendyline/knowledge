@@ -62,7 +62,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | Active Development | Maintenance Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 | 2025-05-06 | No | No | 3.10.1 | 2026-11-24 | <https://opensearch.org/blog/introducing-opensearch-3-6/> |
-| 2 | 2022-05-26 | 2025-05-06 | No | 2.19.8 | 2026-11-24 | <https://github.com/opensearch-project/opensearch-build/blob/main/release-notes/opensearch-release-notes-2.19.8.md> |
+| 2 | 2022-05-26 | 2025-05-06 | No | 2.19.9 | 2026-12-16 | <https://github.com/opensearch-project/opensearch-build/blob/main/release-notes/opensearch-release-notes-2.19.9.md> |
 | 1 | 2021-07-12 | 2022-05-26 | 2025-05-06 | 1.3.20 | 2024-12-11 | <https://github.com/opensearch-project/opensearch-build/blob/main/release-notes/opensearch-release-notes-1.3.20.md> |
 
 Changelog link template: `https://github.com/opensearch-project/opensearch-build/blob/main/release-notes/opensearch-release-notes-__LATEST__.md`

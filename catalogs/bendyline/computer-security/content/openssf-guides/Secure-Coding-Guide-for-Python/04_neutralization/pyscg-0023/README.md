@@ -18,7 +18,7 @@ Security-related concerns during object serialization and deserialization includ
 
 The `noncompliant01.py`  code demonstrates arbitrary code execution using `os.system` to launch a program during unpickling when `pickle.loads()` [[Checkoway Oct 2013](https://checkoway.net/musings/pickle/)]
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0023/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0023/noncompliant01.py):*
 
 ```py
 """ Non-Compliant Code Example """
@@ -102,7 +102,7 @@ The deserializating `Preserver.uncan()` method has no solution to verify the con
 > The pickled object is not encrypted and key-handling is inappropriate!
 > Consider using proper key management with `x509` and encryption [[pyca/cryptography 2023]](https://cryptography.io/en/latest/).
 
-*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0023/example01.py):*
+*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0023/example01.py):*
 
 ```py
 """ Compliant Code Example """
@@ -203,7 +203,7 @@ The `compliant01.py`  code only allows serializing and deserialization of object
 
 Consider converting binary data into text using `Base64` encoding for performance and size irrelevant operations.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0023/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0023/compliant01.py):*
 
 ```py
 """ Compliant Code Example """

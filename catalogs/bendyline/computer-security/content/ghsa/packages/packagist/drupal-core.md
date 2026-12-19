@@ -9,20 +9,25 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "drupal/core"
-  advisories: 260
+  advisories: 265
+  high: 74
   critical: 43
   moderate: 128
   low: 20
-  high: 69
   latest: "2026-11-26"
 ---
 
 # drupal/core
 
-Security advisories reviewed by GitHub for the Packagist package drupal/core: 260 advisories (43 critical, 69 high, 128 moderate, 20 low), most recently published 2026-11-26. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=drupal%2Fcore>.
+Security advisories reviewed by GitHub for the Packagist package drupal/core: 265 advisories (43 critical, 74 high, 128 moderate, 20 low), most recently published 2026-11-26. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=drupal%2Fcore>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-qqvx-wc6h-6prm](../../2026/11/GHSA-qqvx-wc6h-6prm.md) (CVE-2026-136716) (known exploited: [CVE-2026-136716](../../../kev/2026/CVE-2026-136716.md)) | HIGH | Drupal core allows site takeover via the installer in unusual or incomplete install states | introduced 0, fixed 10.6.23 | 10.6.23 | 2026-11-26 |
+| [GHSA-qqvx-wc6h-6prm](../../2026/11/GHSA-qqvx-wc6h-6prm.md) (CVE-2026-136716) (known exploited: [CVE-2026-136716](../../../kev/2026/CVE-2026-136716.md)) | HIGH | Drupal core allows site takeover via the installer in unusual or incomplete install states | introduced 11.0.0-alpha1, fixed 11.3.23 | 11.3.23 | 2026-11-26 |
+| [GHSA-qqvx-wc6h-6prm](../../2026/11/GHSA-qqvx-wc6h-6prm.md) (CVE-2026-136716) (known exploited: [CVE-2026-136716](../../../kev/2026/CVE-2026-136716.md)) | HIGH | Drupal core allows site takeover via the installer in unusual or incomplete install states | introduced 11.4.0-beta1, fixed 11.4.14 | 11.4.14 | 2026-11-26 |
+| [GHSA-qqvx-wc6h-6prm](../../2026/11/GHSA-qqvx-wc6h-6prm.md) (CVE-2026-136716) (known exploited: [CVE-2026-136716](../../../kev/2026/CVE-2026-136716.md)) | HIGH | Drupal core allows site takeover via the installer in unusual or incomplete install states | introduced 11.5.0-beta1, fixed 11.5.0-rc1 | 11.5.0-rc1 | 2026-11-26 |
+| [GHSA-qqvx-wc6h-6prm](../../2026/11/GHSA-qqvx-wc6h-6prm.md) (CVE-2026-136716) (known exploited: [CVE-2026-136716](../../../kev/2026/CVE-2026-136716.md)) | HIGH | Drupal core allows site takeover via the installer in unusual or incomplete install states | introduced 12.0.0-alpha1, fixed 12.0.0-rc1 | 12.0.0-rc1 | 2026-11-26 |
 | [GHSA-rxxp-22w8-2353](../../2026/11/GHSA-rxxp-22w8-2353.md) (CVE-2026-132165) (known exploited: [CVE-2026-132165](../../../kev/2026/CVE-2026-132165.md)) | CRITICAL | Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels | introduced 0, fixed 10.6.22 | 10.6.22 | 2026-11-26 |
 | [GHSA-rxxp-22w8-2353](../../2026/11/GHSA-rxxp-22w8-2353.md) (CVE-2026-132165) (known exploited: [CVE-2026-132165](../../../kev/2026/CVE-2026-132165.md)) | CRITICAL | Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels | introduced 11.0.0, fixed 11.3.22 | 11.3.22 | 2026-11-26 |
 | [GHSA-rxxp-22w8-2353](../../2026/11/GHSA-rxxp-22w8-2353.md) (CVE-2026-132165) (known exploited: [CVE-2026-132165](../../../kev/2026/CVE-2026-132165.md)) | CRITICAL | Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels | introduced 11.4.0, fixed 11.4.13 | 11.4.13 | 2026-11-26 |

@@ -30,7 +30,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Commercial Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 26 | 2026-05-05 | 2026-10-28 | 2027-10-27 | 2029-04-30 |  | 26.15.0 | 2026-12-09 | <https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.15.0> |
+| 26 | 2026-05-05 | 2026-10-28 | 2027-10-27 | 2029-04-30 |  | 26.15.1 | 2026-12-17 | <https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V26.md#26.15.1> |
 | 25 | 2025-10-15 |  | 2026-04-01 | 2026-06-01 |  | 25.9.0 | 2026-04-01 | <https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V25.md#25.9.0> |
 | 24 | 2025-05-06 | 2025-10-28 | 2026-10-20 | 2028-04-30 |  | 24.24.0 | 2026-12-09 | <https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V24.md#24.24.0> |
 | 23 | 2024-10-16 |  | 2025-04-01 | 2025-06-01 |  | 23.11.1 | 2025-05-14 | <https://github.com/nodejs/node/blob/main/doc/changelogs/CHANGELOG_V23.md#23.11.1> |

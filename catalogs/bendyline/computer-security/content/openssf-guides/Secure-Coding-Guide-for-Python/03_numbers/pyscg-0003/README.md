@@ -28,7 +28,7 @@ Bitwise operations are fine when data is actually a bit collection: flags/masks,
 
 Multiplication by `4` can be achieved by a `2x` left shift. The `noncompliant01.py` code demonstrates an attempt to calculate `8 * 4 + 10` in one line.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0003/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0003/noncompliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -44,7 +44,7 @@ The `noncompliant01.py` code results in printing `32768` instead of `42`. Adding
 
 The statement in `compliant01.py` clarifies the programmer's intention.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0003/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0003/compliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -60,7 +60,7 @@ It is recommended by *[pyscg-0002: Guard Fixed-Width Numbers Against Overflow](.
 
 Flags are commonly packed into a single integer and combined with bitwise OR (for example `re.IGNORECASE | re.MULTILINE` or `os.O_RDWR | os.O_CREAT`). The `noncompliant02.py` code treats such a bitfield as a number and uses arithmetic `+=` to set a flag.
 
-*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0003/noncompliant02.py):*
+*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0003/noncompliant02.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -86,7 +86,7 @@ Adding `FLAG_WRITE` the first time happens to work, but adding it a second time 
 
 The `compliant02.py` code uses bitwise OR `|=` to set the flag. Unlike addition, OR is idempotent, so setting an already-set flag is harmless.
 
-*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0003/compliant02.py):*
+*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0003/compliant02.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors

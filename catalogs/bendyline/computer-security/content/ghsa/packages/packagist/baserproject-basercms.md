@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "baserproject/basercms"
-  advisories: 66
-  high: 19
+  advisories: 67
+  high: 20
   critical: 8
   moderate: 34
   low: 5
-  latest: "2026-03-31"
+  latest: "2026-12-17"
 ---
 
 # baserproject/basercms
 
-Security advisories reviewed by GitHub for the Packagist package baserproject/basercms: 66 advisories (8 critical, 19 high, 34 moderate, 5 low), most recently published 2026-03-31. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=baserproject%2Fbasercms>.
+Security advisories reviewed by GitHub for the Packagist package baserproject/basercms: 67 advisories (8 critical, 20 high, 34 moderate, 5 low), most recently published 2026-12-17. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=baserproject%2Fbasercms>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-w8m6-r35w-9xrq](../../2026/12/GHSA-w8m6-r35w-9xrq.md) (CVE-2026-59872) | HIGH | baserCMS Admin API SQL injection via unvalidated query conditions | introduced 5.0.0, fixed 5.2.10 | 5.2.10 | 2026-12-17 |
 | [GHSA-677c-xv24-crgx](https://github.com/advisories/GHSA-677c-xv24-crgx) (CVE-2026-32734) | HIGH | baserCMS is Vulnerable to Cross-site Scripting | introduced 0, fixed 5.2.3 | 5.2.3 | 2026-03-31 |
 | [GHSA-c5c6-37vq-pjcq](https://github.com/advisories/GHSA-c5c6-37vq-pjcq) (CVE-2026-30940) | HIGH | baserCMS Path Traversal Leads to Arbitrary File Write and RCE via Theme File API | introduced 0, fixed 5.2.3 | 5.2.3 | 2026-03-31 |
 | [GHSA-6hpg-8rx3-cwgv](https://github.com/advisories/GHSA-6hpg-8rx3-cwgv) (CVE-2026-30880) | CRITICAL | baserCMS has OS command injection vulnerability in installer | introduced 0, fixed 5.2.3 | 5.2.3 | 2026-03-31 |

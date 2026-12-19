@@ -32,10 +32,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | General Availability | Full Support | Limited Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2.16 | 2026-11-30 | No | No | 2.16.0 | 2026-11-30 | <https://github.com/rancher/rancher/releases/tag/v2.16.0> |
-| 2.15 | 2026-08-27 | 2027-02-27 | 2028-02-27 | 2.15.4 | 2026-11-25 | <https://github.com/rancher/rancher/releases/tag/v2.15.4> |
-| 2.14 | 2026-04-30 | 2026-10-30 | 2027-10-10 | 2.14.8 | 2026-11-25 | <https://github.com/rancher/rancher/releases/tag/v2.14.8> |
-| 2.13 | 2025-12-17 | 2026-06-17 | 2027-06-17 | 2.13.12 | 2026-11-25 | <https://github.com/rancher/rancher/releases/tag/v2.13.12> |
-| 2.12 | 2025-08-29 | 2026-02-28 | 2027-02-28 | 2.12.16 | 2026-11-25 | <https://github.com/rancher/rancher/releases/tag/v2.12.16> |
+| 2.15 | 2026-08-27 | 2027-02-27 | 2028-02-27 | 2.15.5 | 2026-12-16 | <https://github.com/rancher/rancher/releases/tag/v2.15.5> |
+| 2.14 | 2026-04-30 | 2026-10-30 | 2027-10-10 | 2.14.9 | 2026-12-16 | <https://github.com/rancher/rancher/releases/tag/v2.14.9> |
+| 2.13 | 2025-12-17 | 2026-06-17 | 2027-06-17 | 2.13.13 | 2026-12-16 | <https://github.com/rancher/rancher/releases/tag/v2.13.13> |
+| 2.12 | 2025-08-29 | 2026-02-28 | 2027-02-28 | 2.12.17 | 2026-12-16 | <https://github.com/rancher/rancher/releases/tag/v2.12.17> |
 | 2.11 | 2025-04-24 | 2025-10-24 | 2026-10-24 | 2.11.19 | 2026-10-28 | <https://github.com/rancher/rancher/releases/tag/v2.11.19> |
 | 2.10 | 2024-12-19 | 2025-06-19 | 2026-06-19 | 2.10.12 | 2026-05-27 | <https://github.com/rancher/rancher/releases/tag/v2.10.12> |
 | 2.9 | 2024-08-26 | 2025-02-26 | 2026-02-26 | 2.9.12 | 2025-09-24 | <https://github.com/rancher/rancher/releases/tag/v2.9.12> |

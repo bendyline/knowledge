@@ -10,7 +10,7 @@ In Python, use the `with` statement to ensure handles are cleaned up automatical
 
 In this `noncompliant01.py` code example, two elements are added to the list. Although the list continues to hold these two elements, they are never properly released, leading to retained memory that is never reclaimed. This can cause resource exhaustion or leaks.
 
-[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0051/noncompliant01.py)
+[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0051/noncompliant01.py)
 
 ```py
 """Non-Compliant Code Example"""
@@ -43,7 +43,7 @@ if not any(resource["active"] for resource in my_list):
 
 After adding two elements, to the list, the list in this `compliant01.py` code example now contains zero elements because they have been cleared and properly released.
 
-[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0051/compliant01.py)
+[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0051/compliant01.py)
 
 ```py
 """Compliant Code Example"""

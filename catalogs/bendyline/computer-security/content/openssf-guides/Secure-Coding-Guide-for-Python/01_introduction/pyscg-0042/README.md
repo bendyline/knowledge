@@ -25,7 +25,7 @@ type
 
 Expressions such as `2 ** 3`, or two to the power of three, are evaluated from right to left [[python power 2025](https://docs.python.org/3/reference/expressions.html#index-59)] as demonstrated in `example01.py`
 
-_[example01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0042/example01.py)_
+_[example01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0042/example01.py)_
 
 ```py
 """Code Example"""
@@ -39,7 +39,7 @@ print(2**9)
 The first expression would print `64` if Python would resolve from left-to-right but prints `512` as it calculates `3**2` before using its result with `2**9`.
 The `example02.py` behaves 'normal' for a programmer but makes no  sense as a mathematical formular.
 
-_[example02.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0042/example02.py)_
+_[example02.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0042/example02.py)_
 
 ```py
 z = 2
@@ -53,7 +53,7 @@ If a method changes an object’s state (has side effects) and is called multipl
 
 `noncompliant01.py` demonstrates an operator precedence logic error that can lead to a buffer overflow vulnerability. This code example is based on a real vulnerability ([CVE-2026-7270](https://nvd.nist.gov/vuln/detail/CVE-2026-7270)) that occurred in 'FreeBSD's' execve argument handling. The code fails to use parentheses to clarify the intended order of operations, causing the bounds check to pass when it should fail.
 
-_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0042/noncompliant01.py):_
+_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0042/noncompliant01.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -88,7 +88,7 @@ The bounds check incorrectly passes because the expression evaluates left-to-rig
 
 The compliant solution fixes the operator precedence by comparing additions instead of subtracting, making the code clear, with no precedence trap. While adding parentheses like `ARG_MAX_BYTES - (USED + LENGTH)` would fix the precedence issue also, restructuring to `USED + LENGTH > ARG_MAX_BYTES` is clearer and avoids confusing negative values.
 
-_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0042/compliant01.py):_
+_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0042/compliant01.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

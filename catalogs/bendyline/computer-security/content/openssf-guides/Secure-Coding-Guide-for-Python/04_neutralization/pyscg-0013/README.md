@@ -15,7 +15,7 @@ Python has a 'hard coded' and 'soft coded' search path lists:
 
 The `example01.py` code prints the content of `sysconfig` and `sys.path`.
 
-_[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0013/example01.py)_:
+_[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0013/example01.py)_:
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -50,7 +50,7 @@ Setting `--check-hash-based-pycs` to `default` or `never` skips integrity verifi
 
 The following `noncompliant01.bash` code uses the Python standard library `http.server` as an example of a Python process started from a bash script without hash-based verification:
 
-_[noncompliant01.bash](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0013/noncompliant01.bash):_
+_[noncompliant01.bash](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0013/noncompliant01.bash):_
 
 ```bash
 # Non-compliant Code Example
@@ -59,7 +59,7 @@ python3 -m http.server -b 127.0.0.42 8080
 
 An attacker can exploit this by manipulating the `PYTHONPATH` to inject their code that can go unnoticed without hash-based verification as shown in the following example:
 
-_[example01.bash](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0013/example01.bash)_
+_[example01.bash](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0013/example01.bash)_
 
 ```bash
 cd
@@ -81,7 +81,7 @@ In the following compliant solution, a user custom `PYTHONPATH` is suppressed wi
 
 compliant01.bash:
 
-_[compliant01.bash](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0013/compliant01.bash):_
+_[compliant01.bash](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0013/compliant01.bash):_
 
 ```bash
 # Compliant Code Example

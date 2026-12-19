@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package msdoc-viewer: 1 advis
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-3753-m2x2-q623](../../2026/09/GHSA-3753-m2x2-q623.md) (CVE-2026-91127) | HIGH | File Viewer: DOM XSS via unsafe hyperlink schemes in the legacy DOC renderer | introduced 0, fixed 0.2.2 | 0.2.2 | 2026-09-18 |
+| [GHSA-3753-m2x2-q623](https://github.com/advisories/GHSA-3753-m2x2-q623) (CVE-2026-91127) | HIGH | File Viewer: DOM XSS via unsafe hyperlink schemes in the legacy DOC renderer | introduced 0, fixed 0.2.2 | 0.2.2 | 2026-09-18 |

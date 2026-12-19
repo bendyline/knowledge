@@ -35,15 +35,15 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0.66 | 2026-12-01 |  | 2027-02-01 | 0.66.1.1 | 2026-12-15 | <https://github.com/metabase/metabase/releases/tag/v0.66.1.1> |
-| 0.65 | 2026-10-12 |  | 2027-01-01 | 0.65.10.2 | 2026-12-16 | <https://github.com/metabase/metabase/releases/tag/v0.65.10.2> |
-| 0.64 | 2026-09-16 | Yes | 2027-12-01 | 0.64.12 | 2026-12-14 | <https://github.com/metabase/metabase/releases/tag/v0.64.12> |
+| 0.66 | 2026-12-01 |  | 2027-03-01 | 0.66.2 | 2026-12-18 | <https://github.com/metabase/metabase/releases/tag/v0.66.2> |
+| 0.65 | 2026-10-12 |  | 2027-02-01 | 0.65.11.1 | 2026-12-18 | <https://github.com/metabase/metabase/releases/tag/v0.65.11.1> |
+| 0.64 | 2026-09-16 | Yes | 2027-12-01 | 0.64.13 | 2026-12-18 | <https://github.com/metabase/metabase/releases/tag/v0.64.13> |
 | 0.63 | 2026-07-07 |  | 2026-11-01 | 0.63.23 | 2026-12-14 | <https://github.com/metabase/metabase/releases/tag/v0.63.23> |
 | 0.62 | 2026-06-01 |  | 2026-09-01 | 0.62.20 | 2026-12-14 | <https://github.com/metabase/metabase/releases/tag/v0.62.20> |
 | 0.61 | 2026-04-30 |  | 2026-09-01 | 0.61.22 | 2026-12-14 | <https://github.com/metabase/metabase/releases/tag/v0.61.22> |
 | 0.60 | 2026-03-26 |  | 2026-09-01 | 0.60.28 | 2026-12-14 | <https://github.com/metabase/metabase/releases/tag/v0.60.28> |
 | 0.59 | 2026-02-12 |  | 2026-09-01 | 0.59.32 | 2026-12-14 | <https://github.com/metabase/metabase/releases/tag/v0.59.32> |
-| 0.58 | 2025-12-17 | Yes | 2027-02-17 | 0.58.46 | 2026-12-14 | <https://github.com/metabase/metabase/releases/tag/v0.58.46> |
+| 0.58 | 2025-12-17 | Yes | 2027-02-17 | 0.58.47 | 2026-12-18 | <https://github.com/metabase/metabase/releases/tag/v0.58.47> |
 | 0.57 | 2025-11-01 |  | 2026-05-31 | 0.57.20 | 2026-06-08 | <https://github.com/metabase/metabase/releases/tag/v0.57.20> |
 | 0.56 | 2025-08-01 |  | 2026-05-31 | 0.56.25.1 | 2026-05-08 | <https://github.com/metabase/metabase/releases/tag/v0.56.25.1> |
 | 0.55 | 2025-06-02 |  | 2026-05-31 | 0.55.24.1 | 2026-05-08 | <https://github.com/metabase/metabase/releases/tag/v0.55.24.1> |

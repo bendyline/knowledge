@@ -48,14 +48,14 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12.2 | 2026-12-16 |  | 2027-03-15 | 12.2.0 | 2026-12-16 | <https://docs.mattermost.com/upgrade/version-archive> |
-| 12.1 | 2026-11-16 |  | 2027-02-15 | 12.1.1 | 2026-12-01 | <https://docs.mattermost.com/upgrade/version-archive> |
-| 12.0 | 2026-10-16 |  | 2027-01-15 | 12.0.3 | 2026-12-01 | <https://docs.mattermost.com/upgrade/version-archive> |
-| 11.11 | 2026-09-16 |  | 2026-12-15 | 11.11.5 | 2026-11-27 | <https://docs.mattermost.com/upgrade/version-archive> |
+| 12.2 | 2026-12-16 |  | 2027-03-15 | 12.2.1 | 2026-12-16 | <https://docs.mattermost.com/upgrade/version-archive> |
+| 12.1 | 2026-11-16 |  | 2027-02-15 | 12.1.2 | 2026-12-17 | <https://docs.mattermost.com/upgrade/version-archive> |
+| 12.0 | 2026-10-16 |  | 2027-01-15 | 12.0.4 | 2026-12-17 | <https://docs.mattermost.com/upgrade/version-archive> |
+| 11.11 | 2026-09-16 |  | 2026-12-15 | 11.11.6 | 2026-12-17 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 11.10 | 2026-08-14 |  | 2026-11-15 | 11.10.5 | 2026-11-05 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 11.9 | 2026-07-16 |  | 2026-10-15 | 11.9.2 | 2026-09-15 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 11.8 | 2026-06-16 |  | 2026-09-15 | 11.8.5 | 2026-08-13 | <https://docs.mattermost.com/upgrade/version-archive> |
-| 11.7 | 2026-05-15 |  | 2027-05-15 | 11.7.16 | 2026-12-01 | <https://docs.mattermost.com/upgrade/version-archive> |
+| 11.7 | 2026-05-15 |  | 2027-05-15 | 11.7.17 | 2026-12-17 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 11.6 | 2026-04-16 |  | 2026-07-15 | 11.6.6 | 2026-06-26 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 11.5 | 2026-03-16 |  | 2026-06-15 | 11.5.7 | 2026-05-27 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 11.4 | 2026-02-16 |  | 2026-05-15 | 11.4.5 | 2026-04-22 | <https://docs.mattermost.com/upgrade/version-archive> |
@@ -64,7 +64,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 11.1 | 2025-11-14 |  | 2026-02-15 | 11.1.3 | 2026-01-15 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 11.0 | 2025-10-16 |  | 2026-01-15 | 11.0.7 | 2025-12-17 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 10.12 | 2025-09-16 |  | 2025-12-15 | 10.12.4 | 2025-11-21 | <https://docs.mattermost.com/upgrade/version-archive> |
-| 10.11 | 2025-08-15 |  | 2026-08-15 | 10.11.26 | 2026-11-05 | <https://docs.mattermost.com/upgrade/version-archive> |
+| 10.11 | 2025-08-15 |  | 2026-08-15 | 10.11.27 | 2026-12-17 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 10.10 | 2025-07-16 |  | 2025-10-15 | 10.10.3 | 2025-09-16 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 10.9 | 2025-06-16 |  | 2025-09-15 | 10.9.5 | 2025-08-15 | <https://docs.mattermost.com/upgrade/version-archive> |
 | 10.8 | 2025-05-16 |  | 2025-08-15 | 10.8.4 | 2025-07-22 | <https://docs.mattermost.com/upgrade/version-archive> |

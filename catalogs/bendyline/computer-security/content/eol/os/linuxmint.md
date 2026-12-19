@@ -47,6 +47,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Codename | Released | LTS | End of life | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
+| 27 |  | Adrien | 2026-12-18 | Yes | 2031-04-30 | <https://blog.linuxmint.com/?p=5131> |
 | 22.3 |  | Zena | 2026-01-11 | Yes | 2029-04-30 | <https://www.linuxmint.com/rel_zena.php> |
 | lmde7 | LMDE 7 '\_\_CODENAME\_\_' | Gigi | 2025-10-14 |  | No | <https://blog.linuxmint.com/?p=4924> |
 | 22.2 |  | Zara | 2025-09-04 | Yes | 2029-04-30 | <https://blog.linuxmint.com/?p=4881> |

@@ -4,7 +4,7 @@ Prevent unexpected states by applying correct initialized of local objects as th
 
 > [!NOTE]
 > Prerequisite to understand this page:
-> [Intro to multiprocessing and multithreading](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/Intro_to_multiprocessing_and_multithreading/readme.md)
+> [Intro to multiprocessing and multithreading](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/Intro_to_multiprocessing_and_multithreading/readme.md)
 
 The `TheadPoolExecutor` provides an interface to a thread pool and resources which it reserved from the Operating System (OS). A thread in a thread-pool also known as "workers" can share an instance of a local object without overwriting each other's values inside of it [[Python docs 2023]](https://docs.python.org/3/library/threading.html#thread-local-data).
 
@@ -27,7 +27,7 @@ In `SessionPool()` we spawn tasks and access control in the following order:
 
 Configuring `self.num_of_threads = 2` in `SessionPool` reduces the sample size to make  it easier to spot the unwanted behaviour in the output.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0029/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0029/noncompliant01.py):*
 
 ```py
 """ Non-compliant Code Example """
@@ -132,7 +132,7 @@ Table listing a possible execution order:
 
 In `noncompliant02.py` the `self.num_of_threads` is increased by one in an attempt to mitigate the issue:
 
-*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0029/noncompliant02.py):*
+*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0029/noncompliant02.py):*
 
 ```py
 """ Non-compliant Code Example """
@@ -237,7 +237,7 @@ ThreadPoolExecutor-0_2: Working concurrently as User.ADMIN
 
 The `finally` block in `SessionPoolwork_as_admin()` restores the initial state of the user value from the Session class by calling `set_user_as_guest()` in the `compliant01.py` code.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0029/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0029/compliant01.py):*
 
 ```py
 """ Compliant Code Example """
@@ -328,7 +328,7 @@ ThreadPoolExecutor-0_1: Performing thread specific tasks as User.GUEST
 
 In the `compliant02.py` example, the user variable is reinitialized at the beginning of the `work_as_guest()`. Like the `try-finally` clause, reinitializing the local values before the execution of a proper task will ensure the worker thread contains the desired values.
 
-*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0029/compliant02.py):*
+*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0029/compliant02.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors

@@ -14,7 +14,7 @@ In Python there is two documented ways to create temporary files using the `temp
 
 In the `noncompliant01.py` example, a temporary file is created but is not removed after completion.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0035/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0035/noncompliant01.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -27,7 +27,7 @@ f.close()
 
 In `noncompliant02.py`, we are using the `mkstemp` method to generate the temporary file. This will create a more secure temporary file but doesn't do clean-up of the file after the end of execution.
 
-*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0035/noncompliant02.py):*
+*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0035/noncompliant02.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -51,7 +51,7 @@ In `compliant01.py` we use the `tempfile` module to generate our temporary file.
 
 Thanks to the use of the `with` statement we ensure that the file is closed after writing to it, even if an error is to occur.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0035/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0035/compliant01.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

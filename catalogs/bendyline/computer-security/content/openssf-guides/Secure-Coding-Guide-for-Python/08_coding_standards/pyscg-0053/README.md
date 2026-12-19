@@ -15,7 +15,7 @@ Python libraries and frameworks evolve over time and their maintainers phase out
 
 The `noncompliant01.py` example imports the abstract base class `Mapping` straight from `collections`. That import path was deprecated back in Python 3.3 and removed for good in Python 3.10 [[docs.python.org collections.abc 2026](https://docs.python.org/3.9/library/collections.abc.html)]. So the same three lines behave differently depending on the interpreter: a `DeprecationWarning` on Python 3.9, an `ImportError` on Python 3.10 and later.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0053/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0053/noncompliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -48,7 +48,7 @@ A `DeprecationWarning` is a deadline, not a suggestion. Code that merely warns t
 
 The `compliant01.py` solution imports `Mapping` from `collections.abc`, its supported home, and does the exact same job. No warning on 3.9, no error on 3.10+.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0053/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0053/compliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -78,7 +78,7 @@ Take `datetime.utcnow()`, used in `noncompliant02.py` and deprecated since Pytho
 * `datetime.utcnow().timestamp()` assumes the naive value is local time, producing a POSIX timestamp that is wrong by the machine's UTC offset on any non-UTC host.
 * Comparing the result against a timezone-aware `datetime` raises `TypeError: can't compare offset-naive and offset-aware datetimes`.
 
-*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0053/noncompliant02.py):*
+*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0053/noncompliant02.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -110,7 +110,7 @@ On Python 3.12+ this prints `DeprecationWarning: datetime.datetime.utcnow() is d
 
 The `compliant02.py` solution switches to `datetime.now(timezone.utc)`. This returns a timezone-aware value that carries `tzinfo=UTC`, so `.timestamp()` produces the correct POSIX time and comparisons against other aware datetimes succeed instead of raising `TypeError`. No warning on any supported version either. On Python 3.11+ this may also be written as `datetime.now(datetime.UTC)`.
 
-*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0053/compliant02.py):*
+*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0053/compliant02.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors

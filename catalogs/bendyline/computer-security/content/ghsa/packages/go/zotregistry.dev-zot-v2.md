@@ -20,5 +20,5 @@ Security advisories reviewed by GitHub for the Go package zotregistry.dev/zot/v2
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-qg67-7m6v-qg25](../../2026/09/GHSA-qg67-7m6v-qg25.md) (CVE-2026-61833) | HIGH | zot: Bearer authentication maps DELETE to push scope, allowing unauthorized deletion | introduced 0, fixed 2.1.18 | 2.1.18 | 2026-09-18 |
+| [GHSA-qg67-7m6v-qg25](https://github.com/advisories/GHSA-qg67-7m6v-qg25) (CVE-2026-61833) | HIGH | zot: Bearer authentication maps DELETE to push scope, allowing unauthorized deletion | introduced 0, fixed 2.1.18 | 2.1.18 | 2026-09-18 |
 | [GHSA-85jx-fm8m-x8c6](https://github.com/advisories/GHSA-85jx-fm8m-x8c6) (CVE-2026-31801) | HIGH | zot’s create-only policy allows overwrite attempts of existing latest tag (update permission not required) | introduced 0, fixed 2.1.15 | 2.1.15 | 2026-03-10 |

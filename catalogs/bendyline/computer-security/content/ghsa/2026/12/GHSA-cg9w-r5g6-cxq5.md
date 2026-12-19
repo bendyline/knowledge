@@ -1,6 +1,6 @@
 ---
 id: "ghsa-cg9w-r5g6-cxq5"
-title: "GHSA-cg9w-r5g6-cxq5: Bahmni Core High Risk Patient Search is Vulnerable to SQL Injection"
+title: "GHSA-cg9w-r5g6-cxq5: Bahmni-Core: High Risk Patient Search is Vulnerable to SQL Injection"
 aliases:
   - "GHSA-cg9w-r5g6-cxq5"
   - "CVE-2026-63192"
@@ -9,7 +9,7 @@ ghsa:
   id: "GHSA-cg9w-r5g6-cxq5"
   severity: "HIGH"
   published: "2026-12-01T17:22:16Z"
-  modified: "2026-12-01T17:22:16Z"
+  modified: "2026-12-01T17:25:03Z"
   ecosystems:
     - "Maven"
   packages:
@@ -18,7 +18,7 @@ ghsa:
     - "CWE-89"
 ---
 
-# GHSA-cg9w-r5g6-cxq5: Bahmni Core High Risk Patient Search is Vulnerable to SQL Injection
+# GHSA-cg9w-r5g6-cxq5: Bahmni-Core: High Risk Patient Search is Vulnerable to SQL Injection
 
 | Field | Value |
 | --- | --- |
@@ -28,7 +28,7 @@ ghsa:
 | CVSS_V4 | `CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/` |
 | Weaknesses | [CWE-89](https://cwe.mitre.org/data/definitions/89.html) |
 | Published | 2026-12-01T17:22:16Z |
-| Modified | 2026-12-01T17:22:16Z |
+| Modified | 2026-12-01T17:25:03Z |
 | Reviewed by GitHub | 2026-12-01T17:22:16Z |
 | Published by NVD | 2026-11-11T03:16:52Z |
 | GitHub reviewed | true |

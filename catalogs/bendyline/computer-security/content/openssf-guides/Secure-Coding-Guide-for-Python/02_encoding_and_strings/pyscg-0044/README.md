@@ -50,7 +50,7 @@ Character Encoding systems such as `ASCII`, `Windows-1252`, or `UTF-8` consist o
 
 The `NFKC` and `NFKD`compatibility mode causes a `ONE DOT LEADER` to become a `FULL STOP` as demonstrated in `example01.py` [[python.org 2023]](https://docs.python.org/3/library/unicodedata.html)
 
-__[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0044/example01.py):__
+__[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0044/example01.py):__
 
 ```py
 """ Code Example """
@@ -79,7 +79,7 @@ Reducing the list of allowed characters or switching between different encodings
 
 The `noncompliant01.py` code is attempting to detect a directory traversal attack but only normalizes for logging `unicodedata.normalize()`
 
-__[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0044/noncompliant01.py):__
+__[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0044/noncompliant01.py):__
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -114,7 +114,7 @@ The `re.search("./"` can not detect the "`ONE DOT LEADER`" or "`FULLWIDTH SOLIDU
 
 This compliant solution normalizes the string before testing it and according to _annex #15_ [[Davis 2008]](https://wiki.sei.cmu.edu/confluence/display/java/Rule+AA.+References#RuleAA.References-Davis08), and [[Batchelder 2022]](https://www.youtube.com/watch?v=sgHbC6udIqc) we want to ensure that strings have a unique binary representation within our code.
 
-__[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0044/compliant01.py):__
+__[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0044/compliant01.py):__
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

@@ -22,4 +22,4 @@ Security advisories reviewed by GitHub for the Maven package io.moquette\:moquet
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-5f42-97gr-vfhq](../../2026/09/GHSA-5f42-97gr-vfhq.md) (CVE-2026-85724) | CRITICAL | Moquette: Pattern-ACL wildcard injection (cross-tenant authorization bypass) plus a remote-unauthenticated DoS cluster, a Will-message authorization bypass, and a cross-session durable-corruption bug | introduced 0, fixed 0.18.1 | 0.18.1 | 2026-09-23 |
-| [GHSA-9jjc-fw8x-fmwx](../../2026/09/GHSA-9jjc-fw8x-fmwx.md) (CVE-2026-85058) | HIGH | io.moquette\:moquette-broker has a Missing Authorization issue | introduced 0, fixed 0.18.1 | 0.18.1 | 2026-09-18 |
+| [GHSA-9jjc-fw8x-fmwx](https://github.com/advisories/GHSA-9jjc-fw8x-fmwx) (CVE-2026-85058) | HIGH | io.moquette\:moquette-broker has a Missing Authorization issue | introduced 0, fixed 0.18.1 | 0.18.1 | 2026-09-18 |

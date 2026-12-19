@@ -30,8 +30,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2.3 | 2026-09-28 |  | 2027-06-30 | 2027-12-31 | 2.3.4 | 2026-12-08 | <https://github.com/Sylius/Sylius/releases/tag/v2.3.4> |
-| 2.2 | 2025-12-17 |  | 2027-12-31 | 2028-12-31 | 2.2.14 | 2026-12-08 | <https://github.com/Sylius/Sylius/releases/tag/v2.2.14> |
+| 2.3 | 2026-09-28 |  | 2027-06-30 | 2027-12-31 | 2.3.5 | 2026-12-17 | <https://github.com/Sylius/Sylius/releases/tag/v2.3.5> |
+| 2.2 | 2025-12-17 |  | 2027-12-31 | 2028-12-31 | 2.2.15 | 2026-12-17 | <https://github.com/Sylius/Sylius/releases/tag/v2.2.15> |
 | 2.1 | 2025-06-04 |  | 2026-03-31 | 2026-09-30 | 2.1.18 | 2026-12-08 | <https://github.com/Sylius/Sylius/releases/tag/v2.1.18> |
 | 2.0 | 2024-11-12 |  | 2025-08-31 | 2026-02-28 | 2.0.19 | 2026-12-08 | <https://github.com/Sylius/Sylius/releases/tag/v2.0.19> |
 | 1.14 | 2024-11-12 | Yes | 2025-12-31 | 2026-12-31 | 1.14.23 | 2026-12-08 | <https://github.com/Sylius/Sylius/releases/tag/v1.14.23> |

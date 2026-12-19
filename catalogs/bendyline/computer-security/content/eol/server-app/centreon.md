@@ -29,7 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | OSS Support | Commercial Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 26.10 | 2026-10-20 | 2029-10-31 | 2029-10-31 | 26.10.2 | 2026-12-02 | <https://docs.centreon.com/docs/releases/centreon-os/> |
+| 26.10 | 2026-10-20 | 2029-10-31 | 2029-10-31 | 26.10.3 | 2026-12-17 | <https://docs.centreon.com/docs/releases/centreon-os/> |
 | 25.10 | 2025-11-04 | 2027-04-30 | 2027-04-30 | 25.10.21 | 2026-12-15 | <https://docs.centreon.com/docs/releases/centreon-os/> |
 | 24.10 | 2024-10-31 | 2027-10-31 | 2027-10-31 | 24.10.34 | 2026-12-15 |  |
 | 24.04 | 2024-04-22 | 2026-04-30 | 2026-04-30 | 24.04.26 | 2026-05-11 |  |

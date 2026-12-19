@@ -32,7 +32,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active Development | Active Maintenance | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.0 | 2026-10-04 | No | No | 8.0.1 | 2026-12-09 | <https://github.com/apache/grails-core/releases/tag/v8.0.1> |
+| 8.0 | 2026-10-04 | No | No | 8.0.2 | 2026-12-17 | <https://github.com/apache/grails-core/releases/tag/v8.0.2> |
 | 7 | 2025-10-19 | No | No | 7.2.5 | 2026-12-09 | <https://github.com/apache/grails-core/releases/tag/v7.2.5> |
 | 6 | 2023-07-24 | 2025-01-03 | 2025-10-19 | 6.2.3 | 2025-01-03 | <https://github.com/apache/grails-core/releases/tag/v6.2.3> |
 | 5 | 2021-10-12 | 2023-07-24 | 2025-01-09 | 5.3.6 | 2024-01-09 | <https://github.com/apache/grails-core/releases/tag/v5.3.6> |

@@ -8,8 +8,8 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "mlflow"
-  advisories: 89
-  high: 49
+  advisories: 90
+  high: 50
   moderate: 15
   critical: 23
   low: 2
@@ -18,7 +18,7 @@ ghsaPackage:
 
 # mlflow
 
-Security advisories reviewed by GitHub for the PyPI package mlflow: 89 advisories (23 critical, 49 high, 15 moderate, 2 low), most recently published 2026-10-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=mlflow>.
+Security advisories reviewed by GitHub for the PyPI package mlflow: 90 advisories (23 critical, 50 high, 15 moderate, 2 low), most recently published 2026-10-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=mlflow>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@ Security advisories reviewed by GitHub for the PyPI package mlflow: 89 advisorie
 | [GHSA-2wqp-q3c6-ccj5](https://github.com/advisories/GHSA-2wqp-q3c6-ccj5) (CVE-2026-115886) | MODERATE | MLflow: SSRF on unauthenticated MLflow servers via third-party scorer kwargs in the scorer invoke, register, and GenAI evaluate endpoints | introduced 3.12.0rc0, fixed 3.17.0 | 3.17.0 | 2026-10-23 |
 | [GHSA-wqmh-qccw-pqwf](../../2026/10/GHSA-wqmh-qccw-pqwf.md) (CVE-2026-53995) | HIGH | MLflow FileStore trace IDs allow path traversal and arbitrary file writes | introduced 0, fixed 3.18.0 | 3.18.0 | 2026-10-20 |
 | [GHSA-gqvg-gmmx-x4hm](https://github.com/advisories/GHSA-gqvg-gmmx-x4hm) | HIGH | MLFLOW_ALLOW_PICKLE_DESERIALIZATION=False safety control bypassed by mlflow.statsmodels flavor — RCE via crafted model artifact | introduced 2.1.0, fixed 3.15.0 | 3.15.0 | 2026-09-01 |
+| [GHSA-gqch-g4w5-7qcw](https://github.com/advisories/GHSA-gqch-g4w5-7qcw) (CVE-2026-69148) | HIGH | MLflow: CreateModelVersion source validation does not check READ permission on referenced run_id | introduced 0, fixed 3.15.0 | 3.15.0 | 2026-08-17 |
 | [GHSA-7gwp-5pfp-969j](https://github.com/advisories/GHSA-7gwp-5pfp-969j) (CVE-2026-64849) (known exploited: [CVE-2026-64849](../../../kev/2026/CVE-2026-64849.md)) | HIGH | MLflow: Unauthenticated full-read SSRF in webhook delivery: \_validate_webhook_url bypassed via unvalidated HTTP redirects (and DNS rebinding) | introduced 3.10.0, fixed 3.15.0 | 3.15.0 | 2026-08-17 |
 | [GHSA-h7x2-h6g9-p789](https://github.com/advisories/GHSA-h7x2-h6g9-p789) (CVE-2026-71211) | HIGH | MLflow AI Gateway permits SSRF through an unvalidated api_base | introduced 3.13.0, last_affected 3.15.2 |  | 2026-08-05 |
 | [GHSA-2cm6-r77w-6g96](https://github.com/advisories/GHSA-2cm6-r77w-6g96) (CVE-2026-8147) | HIGH | MLflow: trace API endpoints lack proper authorization validators | introduced 2.14.0rc0, fixed 3.13.0rc0 | 3.13.0rc0 | 2026-07-02 |

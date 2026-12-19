@@ -22,5 +22,5 @@ Security advisories reviewed by GitHub for the Maven package org.bahmni.module\:
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-pmw7-2mfv-4592](../../2026/12/GHSA-pmw7-2mfv-4592.md) (CVE-2026-63194) | HIGH | Bahmni-Core: Path traversal enables arbitrary file write via admin CSV import | introduced 0, fixed 0.93.1 | 0.93.1 | 2026-12-01 |
 | [GHSA-pmw7-2mfv-4592](../../2026/12/GHSA-pmw7-2mfv-4592.md) (CVE-2026-63194) | HIGH | Bahmni-Core: Path traversal enables arbitrary file write via admin CSV import | introduced 1.0.0, fixed 2.0.1 | 2.0.1 | 2026-12-01 |
-| [GHSA-cg9w-r5g6-cxq5](../../2026/12/GHSA-cg9w-r5g6-cxq5.md) (CVE-2026-63192) | HIGH | Bahmni Core High Risk Patient Search is Vulnerable to SQL Injection | introduced 0, fixed 0.93.1 | 0.93.1 | 2026-12-01 |
-| [GHSA-cg9w-r5g6-cxq5](../../2026/12/GHSA-cg9w-r5g6-cxq5.md) (CVE-2026-63192) | HIGH | Bahmni Core High Risk Patient Search is Vulnerable to SQL Injection | introduced 1.0.0, fixed 2.0.1 | 2.0.1 | 2026-12-01 |
+| [GHSA-cg9w-r5g6-cxq5](../../2026/12/GHSA-cg9w-r5g6-cxq5.md) (CVE-2026-63192) | HIGH | Bahmni-Core: High Risk Patient Search is Vulnerable to SQL Injection | introduced 0, fixed 0.93.1 | 0.93.1 | 2026-12-01 |
+| [GHSA-cg9w-r5g6-cxq5](../../2026/12/GHSA-cg9w-r5g6-cxq5.md) (CVE-2026-63192) | HIGH | Bahmni-Core: High Risk Patient Search is Vulnerable to SQL Injection | introduced 1.0.0, fixed 2.0.1 | 2.0.1 | 2026-12-01 |

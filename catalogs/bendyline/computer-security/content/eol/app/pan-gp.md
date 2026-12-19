@@ -25,7 +25,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | Active support ends | End-of-life Date | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
 | 6.3 | 2024-06-13 | 2028-06-30 | 2028-06-30 | 6.3.3-c1205 | 2026-11-18 | <https://docs.paloaltonetworks.com/globalprotect/release-notes/6-3/globalprotect-addressed-issues> |
-| 6.2 | 2023-05-23 | 2027-06-30 | 2027-06-30 | 6.2.8-c1085 | 2026-11-05 | <https://docs.paloaltonetworks.com/globalprotect/release-notes/6-2/globalprotect-addressed-issues> |
+| 6.2 | 2023-05-23 | 2027-06-30 | 2027-06-30 | 6.2.8-c1088 | 2026-12-17 | <https://docs.paloaltonetworks.com/globalprotect/release-notes/6-2/globalprotect-addressed-issues> |
 | 6.1 | 2022-09-01 | 2025-03-01 | 2025-12-31 | 6.1.5 | 2024-06-20 | <https://docs.paloaltonetworks.com/globalprotect/release-notes/6-1/globalprotect-addressed-issues> |
 | 6.0 | 2022-02-22 | 2025-12-31 | 2025-12-31 | 6.0.13 | 2026-05-12 | <https://docs.paloaltonetworks.com/globalprotect/release-notes/6-0/globalprotect-addressed-issues> |
 | 5.3 | 2021-06-01 | 2022-12-01 | 2023-06-01 | 5.3.4 | 2022-05-31 | <https://web.archive.org/web/20221203201532/https://docs.paloaltonetworks.com/globalprotect/5-3/globalprotect-app-release-notes/gp-app-release-information> |
