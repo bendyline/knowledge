@@ -90,7 +90,7 @@ test('six new feed types sync together, cross-link, and keep their licenses', as
   const catalog = await securityCatalog(['kev', 'ghsa', 'malicious', 'codeql', 'cwe', 'owasp-cheat-sheets', 'owasp-llm-top-10', 'openssf-guides']);
   const kevFeed = json({ title: 'CISA Catalog of Known Exploited Vulnerabilities', catalogVersion: '2026.12.11', dateReleased: '2026-12-11T00:00:00Z', count: 1, vulnerabilities: [{ cveID: 'CVE-2021-44228', vendorProject: 'Apache', product: 'Log4j2', vulnerabilityName: 'Apache Log4j2 Remote Code Execution Vulnerability', dateAdded: '2021-12-10', shortDescription: 'JNDI lookups allow code execution.', requiredAction: 'Apply updates.', dueDate: '2021-12-24' }] });
   const advisory = (id, published, severity, name) => json({ schema_version: '1.4.0', id, modified: published, published, aliases: ['CVE-2021-44228'], summary: `Issue in ${name}`, details: 'Details with iam:PassRole.', affected: [{ package: { ecosystem: 'npm', name }, ranges: [{ type: 'ECOSYSTEM', events: [{ introduced: '0' }, { fixed: '1.0.1' }] }] }], database_specific: { severity, cwe_ids: ['CWE-89'] } });
-  const malicious = (id, published) => json({ id, published, modified: published, schema_version: '1.7.4', summary: 'Malicious code in evil-pkg (npm)', details: 'Steals tokens.', affected: [{ package: { ecosystem: 'npm', name: 'evil-pkg' }, ranges: [{ type: 'SEMVER', events: [{ introduced: '0' }] }] }], database_specific: { iocs: { urls: ['https://bad.example/payload.sh'] } } });
+  const malicious = (id, published) => json({ id, published, modified: published, schema_version: '1.7.4', summary: 'Malicious code in evil-pkg (npm)', details: 'Steals tokens.\u0000\n', affected: [{ package: { ecosystem: 'npm', name: 'evil-pkg' }, ranges: [{ type: 'SEMVER', events: [{ introduced: '0' }] }] }], database_specific: { iocs: { urls: ['https://bad.example/payload.sh'] } } });
   const archive = await zip({
     [`malicious-packages-${commit}/osv/malicious/npm/evil-pkg/MAL-2026-1.json`]: malicious('MAL-2026-1', '2026-12-10T00:00:00Z'),
     [`malicious-packages-${commit}/osv/malicious/npm/old-pkg/MAL-2025-9.json`]: malicious('MAL-2025-9', '2025-01-01T00:00:00Z'),
@@ -150,6 +150,7 @@ test('six new feed types sync together, cross-link, and keep their licenses', as
   assert.match(await read('ghsa/2026/11/GHSA-jfh8-c2jp-5v3q.md'), /iam\\:PassRole/);
 
   const mal = await read('malicious/npm/MAL-2026-1.md');
+  assert.match(mal, /Steals tokens\.\uFFFD/);
   assert.match(mal, /title: "Malicious package: evil-pkg \(npm\)"/);
   assert.match(mal, /- "evil-pkg"\n {2}- "npm\/evil-pkg"\n {2}- "pkg:npm\/evil-pkg"/);
   assert.match(mal, /- urls: `https:\/\/bad\.example\/payload\.sh`/);

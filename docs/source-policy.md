@@ -69,7 +69,9 @@ hashes prevent no-op commits. Wikipedia batches title/revision lookups serially 
 downloads canonical, CDN-cached article pages with eight workers and at most eight
 requests per second, within Wikimedia's website limits. Each page's embedded
 revision and page ID are checked; an edit between lookup and download is recorded
-using the revision actually rendered. Website downloads honor robots.txt and
+using the revision actually rendered. A linked article that becomes a redirect or is deleted in that
+interval, as when editors merge news articles, is left out of that sync, and links
+to it point to Wikipedia; a seed or daily page that changes this way still fails. Website downloads honor robots.txt and
 Retry-After. A checked local render cache permits resuming interrupted
 syncs; it expires after 24 hours because templates can change independently of article
 revision IDs. Canonical page IDs deduplicate redirects and repeated daily mentions.

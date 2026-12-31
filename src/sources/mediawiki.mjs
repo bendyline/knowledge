@@ -9,7 +9,7 @@ const pause = (ms) => new Promise((done) => setTimeout(done, ms));
 export function websiteArticle(html, expectedPageId) {
   const id = Number(/"wgArticleId":(\d+)/.exec(html)?.[1]);
   const revid = Number(/"wgRevisionId":(\d+)/.exec(html)?.[1]);
-  if (id !== expectedPageId || !revid) throw new Error(`Wikipedia article identity changed or revision metadata is missing: ${expectedPageId}`);
+  if (id !== expectedPageId || !revid) throw Object.assign(new Error(`Wikipedia article identity changed or revision metadata is missing: ${expectedPageId}`), { pageChanged: id !== expectedPageId });
   const find = (nodes, predicate) => {
     for (const node of nodes) {
       if (node.type !== 'htmlElement') continue;
@@ -153,5 +153,10 @@ export function mediaWikiClient(catalog, { query, cacheMaxAgeMs = 86400000, onMe
     }
     statistics.renderedDownloads++; return html;
   };
-  return { ask, resolveTitles, render, prepare, statistics, origin };
+  // Whether a page has become a redirect or been deleted since it was looked up.
+  const changedSinceLookup = async (pageid) => {
+    const page = (await ask({ action: 'query', pageids: String(pageid), prop: 'info' })).query?.pages?.[0];
+    return !page || Boolean(page.missing || page.invalid || page.redirect);
+  };
+  return { ask, resolveTitles, render, changedSinceLookup, prepare, statistics, origin };
 }

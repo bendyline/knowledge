@@ -94,6 +94,12 @@ export async function wikipediaSnapshot(catalog, { query, now = new Date(), prog
       pages.set(page.pageid, { ...page, revision: page.revisions[0], depth, date, parents: new Set(parents) });
     } else for (const parent of parents) pages.get(page.pageid).parents.add(parent);
   };
+  const leaveOut = (page) => {
+    pages.delete(page.pageid);
+    for (const [title, id] of aliases) if (id === page.pageid) { aliases.delete(title); skipped.add(title); }
+    for (const parent of page.parents) discovered.get(parent)?.delete(page.pageid);
+    report(`${page.title} became a redirect or was deleted during the sync; it is left out until the next sync`, true);
+  };
   const initial = await client.resolveTitles(seeds.map((s) => s.title));
   for (const [name, id] of initial.aliases) aliases.set(name, id);
   for (const seed of seeds) {
@@ -106,7 +112,16 @@ export async function wikipediaSnapshot(catalog, { query, now = new Date(), prog
     const level = [...pages.values()].filter((p) => p.depth === depth);
     const next = new Map(); let processed = 0;
     await mapConcurrent(level, query ? 1 : 8, async (page) => {
-      const raw = await client.render(page);
+      let raw;
+      try { raw = await client.render(page); } catch (error) {
+        // Editors often merge or delete news articles while a sync runs. A linked
+        // article that changed that way is left out: links to it point to
+        // Wikipedia, and the next sync follows them. Seed and daily pages still fail.
+        if (!depth || !(error.pageChanged || error.status === 404) || !await client.changedSinceLookup(page.pageid)) throw error;
+        leaveOut(page);
+        processed++;
+        return;
+      }
       total += Buffer.byteLength(raw);
       if (total > m.sync.maxTotalBytes) throw new Error('Wikipedia snapshot exceeds byte budget. No partial snapshot will be applied.');
       const cleaned = articleHtml(raw, { currentEvents: Boolean(page.date), origin });

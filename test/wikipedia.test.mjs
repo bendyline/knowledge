@@ -159,3 +159,42 @@ test('a rolling news window ends yesterday while today has no news, but an empty
   assert.deepEqual((await snapshot([])).files.map((f) => f.path), ['days/2026-10-02.md', 'days/2026-10-03.md']);
   await assert.rejects(snapshot([2]), /produced no text/);
 });
+
+// The nightly sync of 2026-12-31: a linked article became a redirect between
+// its lookup and its download, so Wikipedia served the redirect's target.
+test('a linked article that becomes a redirect during the sync is left out, but other identity changes fail', async (t) => {
+  const c = await fixture();
+  c.manifest.source = { type: 'wikipedia', language: 'en', currentEvents: { days: 1, endDate: '2026-10-03' }, depth: 1, maxPages: 5, userAgent: 'Example/1.0 (https://example.com)' };
+  c.manifest.licensing.licenses[0].spdx = 'CC-BY-SA-4.0';
+  const day = 'Portal:Current events/2026 October 3';
+  const ids = { [day]: 1, Kept: 2, Merged: 3 };
+  const article = (id, body) => `<script>{"wgArticleId":${id},"wgRevisionId":${id * 10}}</script><div id="mw-content-text"><div class="mw-parser-output">${body}</div></div>`;
+  let stillAnArticle = false;
+  const original = globalThis.fetch;
+  t.after(() => { globalThis.fetch = original; });
+  globalThis.fetch = async (input) => {
+    const url = new URL(input);
+    const p = Object.fromEntries(url.searchParams);
+    if (url.pathname === '/robots.txt') return new Response('User-agent: *\nDisallow:\n');
+    if (url.pathname === '/w/api.php' && p.titles) return Response.json({ query: { pages: p.titles.split('|').map((title) => ({ pageid: ids[title], title, ns: title === day ? 100 : 0, revisions: [{ revid: ids[title] * 10, timestamp: '2026-10-03T00:00:00Z' }] })) } });
+    if (url.pathname === '/w/api.php' && p.pageids === '3') return Response.json({ query: { pages: [{ pageid: 3, ns: 0, title: 'Merged', ...(stillAnArticle ? {} : { redirect: true }) }] } });
+    const title = decodeURIComponent(url.pathname.slice(6)).replaceAll('_', ' ');
+    if (title === day) return new Response(article(1, '<div class="current-events-content"><p><a href="/wiki/Kept">Kept</a> and <a href="/wiki/Merged">Merged</a></p></div>'));
+    if (title === 'Kept') return new Response(article(2, '<p>Kept body</p>'));
+    if (title === 'Merged') return new Response(article(4, '<p>The article it now redirects to</p>'));
+    throw new Error(`Unexpected fetch ${url}`);
+  };
+  const result = await wikipediaSnapshot(c, { progress: () => {} });
+  assert.deepEqual(result.files.map((f) => f.path), ['days/2026-10-03.md', 'articles/2.md']);
+  const daily = await readFile(result.files[0].sourcePath, 'utf8');
+  assert.match(daily, /\[Kept\]\(\.\.\/articles\/2.md\)/);
+  assert.match(daily, /\[Merged\]\(https:\/\/en.wikipedia.org\/wiki\/Merged\)/);
+  const selection = JSON.parse(result.legal.find((f) => f.path.endsWith('selection.json')).bytes);
+  assert.deepEqual(selection.skippedTitles, ['Merged']);
+  assert.deepEqual(selection.dailyPages.map((d) => d.articleIds), [[2]]);
+  await write(resolve(c.dir, 'LICENSES/selection.json'), JSON.stringify(selection));
+  await validateWikipediaSelection(c, result.files.map((f) => f.provenance));
+  // If Wikipedia still reports a normal article, a different page is a fault.
+  stillAnArticle = true;
+  await assert.rejects(wikipediaSnapshot(c, { progress: () => {} }), /identity changed/);
+});

@@ -18,7 +18,9 @@ function months(start, end) {
 }
 
 export async function detailsMarkdown(text, label) {
-  const { markdown, transformation } = await normalizeDocument(Buffer.from(text), 'details.md', { images: 'omit' });
+  // Some records contain a stray NUL. Catalog Markdown may not, and CommonMark
+  // readers show it as U+FFFD, so write that character instead.
+  const { markdown, transformation } = await normalizeDocument(Buffer.from(text.replaceAll('\0', '\uFFFD')), 'details.md', { images: 'omit' });
   // Demote ATX headings two levels so they sit below "## Details".
   const offsets = [];
   walkMarkdownTree(parseMarkdown(markdown), (node) => {
