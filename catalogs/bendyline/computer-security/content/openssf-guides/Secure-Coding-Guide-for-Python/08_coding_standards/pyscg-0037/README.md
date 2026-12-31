@@ -23,7 +23,7 @@ The non-compliant code example is checking for invalid arguments by using assert
 
 If the script is run normally, the assertions will catch the invalid arguments. If the script is run in optimized mode, assertions are removed from the bytecode and the function will not work as intended. To simplify the exploit code, the specific exception raised by the argument is caught.
 
-[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0037/noncompliant01.py)
+[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0037/noncompliant01.py)
 
 ```py
 """ Non-compliant Code Example """
@@ -89,7 +89,7 @@ must be real number, not str
 
 The `my_exp()` function raises a `ValueError` exception if an invalid argument is supplied. This works if the script is run in an optimized mode or not.
 
-[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0037/compliant01.py)
+[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0037/compliant01.py)
 
 ```py
 """ Compliant Code Example """

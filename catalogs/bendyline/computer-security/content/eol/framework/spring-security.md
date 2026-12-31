@@ -24,9 +24,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | OSS support | Commercial Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 7.2 | 2026-11-20 | 2027-12-31 | 2028-12-31 | 7.2.0 | 2026-11-20 | <https://github.com/spring-projects/spring-security/releases/tag/7.2.0> |
-| 7.1 | 2026-06-09 | 2027-07-31 | 2028-07-31 | 7.1.3 | 2026-11-20 | <https://github.com/spring-projects/spring-security/releases/tag/7.1.3> |
-| 7.0 | 2025-11-17 | 2026-12-31 | 2027-12-31 | 7.0.9 | 2026-11-20 | <https://github.com/spring-projects/spring-security/releases/tag/7.0.9> |
+| 7.2 | 2026-11-20 | 2027-12-31 | 2028-12-31 | 7.2.1 | 2026-12-18 | <https://github.com/spring-projects/spring-security/releases/tag/7.2.1> |
+| 7.1 | 2026-06-09 | 2027-07-31 | 2028-07-31 | 7.1.4 | 2026-12-17 | <https://github.com/spring-projects/spring-security/releases/tag/7.1.4> |
+| 7.0 | 2025-11-17 | 2026-12-31 | 2027-12-31 | 7.0.10 | 2026-12-17 | <https://github.com/spring-projects/spring-security/releases/tag/7.0.10> |
 | 6.5 | 2025-05-19 | 2026-06-30 | 2032-06-30 | 6.5.11 | 2026-06-09 | <https://github.com/spring-projects/spring-security/releases/tag/6.5.11> |
 | 6.4 | 2024-11-18 | 2025-12-31 | 2026-12-31 | 6.4.13 | 2025-11-17 | <https://github.com/spring-projects/spring-security/releases/tag/6.4.13> |
 | 6.3 | 2024-05-20 | 2025-06-30 | 2026-06-30 | 6.3.10 | 2025-06-16 | <https://github.com/spring-projects/spring-security/releases/tag/6.3.10> |

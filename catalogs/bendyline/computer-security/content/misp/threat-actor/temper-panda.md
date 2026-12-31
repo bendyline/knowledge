@@ -66,5 +66,5 @@ China-based cyber threat group. It has previously used newsworthy events as lure
 
 - <https://www.fireeye.com/blog/threat-research/2013/10/know-your-enemy-tracking-a-rapidly-evolving-apt-actor.html>
 - <https://www.fireeye.com/blog/threat-research/2015/11/china-based-threat.html>
-- <https://www.cfr.org/interactive/cyber-operations/admin338>
+- <https://www.cfr.org/cyber-operations/admin338>
 - <https://attack.mitre.org/groups/G0018/>

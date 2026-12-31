@@ -16,6 +16,7 @@ eol:
 > audio, transcription, embedding, and open-weight models available through the OpenAI API.
 
 {: .warning }
+
 > This page tracks stable model availability in the OpenAI API.
 > It does not include models in preview or available only through ChatGPT or third-party platforms.
 > OpenAI Daybreak Blue and OpenAI Daybreak Red models are also not documented on this page.
@@ -23,7 +24,8 @@ eol:
 OpenAI uses the following terms to describe the model lifecycle:
 
 - **Active**: The model is fully supported and recommended for use.
-- **Deprecated**: The model has been announced for retirement and is no longer recommended for new work. Requests to deprecated models will continue to work until retirement.
+- **Deprecated**: The model has been announced for retirement and is no longer recommended for new work.
+  Requests to deprecated models will continue to work until retirement.
 - **Shut down** or **sunsetted**: The model is no longer accessible. Requests to retired models will fail.
 
 Before shutting down a model, OpenAI generally provides at least six months' notice for generally available models
@@ -35,6 +37,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | Active support | Deprecated support | Changelog | recommendedReplacement | staleReleaseThresholdDays |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| gpt-6.2-cyber | GPT-6.2 Cyber | 2026-12-21 | No | No | <https://developers.openai.com/api/docs/models/gpt-6.2-cyber> |  |  |
+| gpt-live-1.2 | GPT-Live-1.2 | 2026-12-18 | No | No | <https://developers.openai.com/api/docs/models/gpt-live-1.2> |  |  |
+| gpt-6.3-astra | GPT-6.3 Astra | 2026-12-11 | No | No | <https://developers.openai.com/api/docs/models/gpt-6.3-astra> |  |  |
 | gpt-live-1.1 | GPT-Live-1.1 | 2026-11-19 | No | No | <https://developers.openai.com/api/docs/models/gpt-live-1.1> | N/A |  |
 | gpt-6.2-astra | GPT-6.2 Astra | 2026-11-17 | No | No | <https://developers.openai.com/api/docs/models/gpt-6.2-astra> |  |  |
 | gpt-6.2-sol | GPT-6.2 Sol | 2026-11-17 | No | No | <https://developers.openai.com/api/docs/models/gpt-6.2-sol> |  |  |
@@ -133,6 +138,18 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | text-moderation-latest | text-moderation | 2022-08-10 | 2025-04-28 | 2025-10-27 | <https://developers.openai.com/api/docs/models/text-moderation-latest> | omni-moderation |  |
 | text-moderation-stable | text-moderation-stable | 2022-08-10 | 2025-04-28 | 2025-10-27 | <https://developers.openai.com/api/docs/models/text-moderation-stable> | omni-moderation |  |
 | text-embedding-ada-002 | text-embedding-ada-002 | 2022-01-25 | No | No | <https://developers.openai.com/api/docs/models/text-embedding-ada-002> | N/A | 1460 |
+
+### Release gpt-6.2-cyber details
+
+- **aliases**: (none)
+
+### Release gpt-live-1.2 details
+
+- **aliases**: (none)
+
+### Release gpt-6.3-astra details
+
+- **aliases**: (none)
 
 ### Release gpt-live-1.1 details
 

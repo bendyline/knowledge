@@ -21,7 +21,7 @@ Security advisories reviewed by GitHub for the npm package unleash-server: 11 ad
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-72h8-wp98-7hch](../../2026/09/GHSA-72h8-wp98-7hch.md) (CVE-2026-77426) | HIGH | Unleash: Missing await on permission check + cross-project IDOR in admin API | introduced 0, fixed 8.0.3 | 8.0.3 | 2026-09-22 |
+| [GHSA-72h8-wp98-7hch](https://github.com/advisories/GHSA-72h8-wp98-7hch) (CVE-2026-77426) | HIGH | Unleash: Missing await on permission check + cross-project IDOR in admin API | introduced 0, fixed 8.0.3 | 8.0.3 | 2026-09-22 |
 | [GHSA-5ffh-6f9q-5hhr](https://github.com/advisories/GHSA-5ffh-6f9q-5hhr) (CVE-2026-77425) | MODERATE | Unleash: A project member can reorder activation strategies belonging to any other project / environment (cross-project integrity write), bypassing project RBAC and the audit log | introduced 0, fixed 8.0.3 | 8.0.3 | 2026-09-22 |
 | [GHSA-8xcj-9hfr-fh9j](https://github.com/advisories/GHSA-8xcj-9hfr-fh9j) (CVE-2026-76910) | MODERATE | Unleash: Clone-feature lets a user copy a feature from a project they cannot read | introduced 0, fixed 8.0.3 | 8.0.3 | 2026-09-22 |
 | [GHSA-7hvx-28gp-mf6j](https://github.com/advisories/GHSA-7hvx-28gp-mf6j) (CVE-2026-76909) | LOW | Unleash: CR-approval email renders user-controlled raw HTML | introduced 0, fixed 8.0.3 | 8.0.3 | 2026-09-22 |

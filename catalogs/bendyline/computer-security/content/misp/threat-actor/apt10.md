@@ -98,7 +98,7 @@ menuPass is a threat group that has been active since at least 2006. Individual 
 ## References
 
 - <https://unit42.paloaltonetworks.com/unit42-menupass-returns-new-malware-new-attacks-japanese-academics-organizations/>
-- <https://www.cfr.org/interactive/cyber-operations/apt-10>
+- <https://www.cfr.org/cyber-operations/apt-10>
 - <https://www.ncsc.gov.uk/content/files/protected_files/article_files/Joint%20report%20on%20publicly%20available%20hacking%20tools%20%28NCSC%29.pdf>
 - <https://www.pwc.co.uk/cyber-security/pdf/cloud-hopper-report-final-v4.pdf>
 - <https://www.fireeye.com/blog/threat-research/2017/04/apt10_menupass_grou.html>

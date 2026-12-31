@@ -4,7 +4,7 @@ title: "DragonBreath"
 aliases:
   - "DragonBreath"
   - "Golden Eye Dog"
-  - "APT-Q-27,"
+  - "APT-Q-27"
 misp:
   cluster: "threat-actor"
   uuid: "708102cb-0bdd-4a3a-bc15-bcd3d15a7c7b"
@@ -23,7 +23,7 @@ Golden Eye Dog targets Chinese-speaking users engaged in online gambling, employ
 ## Also known as
 
 - Golden Eye Dog
-- APT-Q-27,
+- APT-Q-27
 
 ## References
 

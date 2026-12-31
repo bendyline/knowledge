@@ -47,6 +47,7 @@ Changelog link template: `https://github.com/dovecot/pigeonhole/releases/tag/__L
 
 ### Identifiers
 
+- **purl**: `pkg:github/dovecot/pigeonhole`
 - **repology**: dovecot-pigeonhole
 - **cpe**: `cpe:2.3:a:dovecot:pigeonhole`
 

@@ -46,7 +46,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 2026.4 | 2026-07-23 |  | 2026-09-29 | 2026-09-29 | 2026.4.1 | 2026-08-07 | <https://community.sonarsource.com/t/sonarqube-server-2026-release-4/186483> |
 | 2026.3 | 2026-05-21 |  | 2026-07-23 | 2026-07-23 | 2026.3.1 | 2026-06-02 | <https://community.sonarsource.com/t/sonarqube-server-2026-release-3-1/183153> |
 | 2026.2 | 2026-03-24 |  | 2026-05-21 | 2026-05-21 | 2026.2.1 | 2026-03-30 | <https://community.sonarsource.com/t/sonarqube-server-2026-release-2-1/180528> |
-| 2026.1 | 2026-01-30 | Yes | 2027-01-30 | 2027-08-02 | 2026.1.9 | 2026-11-25 | <https://community.sonarsource.com/t/sonarqube-server-2026-release-1-4-lta/186558> |
+| 2026.1 | 2026-01-30 | Yes | 2027-01-30 | 2027-08-02 | 2026.1.10 | 2026-12-17 | <https://community.sonarsource.com/t/sonarqube-server-2026-release-1-4-lta/186558> |
 | 2025.6 | 2025-12-12 |  | 2026-01-30 | 2026-01-30 | 2025.6.1 | 2025-12-24 | <https://community.sonarsource.com/t/sonarqube-server-2025-release-6/153802> |
 | 2025.5 | 2025-09-26 |  | 2025-12-12 | 2025-12-12 | 2025.5 | 2025-09-26 | <https://community.sonarsource.com/t/sonarqube-server-2025-release-4-2/146252> |
 | 2025.4 | 2025-07-30 | Yes | 2026-07-30 | 2027-01-30 | 2025.4.12 | 2026-11-25 | <https://community.sonarsource.com/t/sonarqube-server-2025-release-4-8-lta/186559> |

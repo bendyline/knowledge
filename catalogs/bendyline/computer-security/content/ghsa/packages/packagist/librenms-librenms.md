@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "librenms/librenms"
-  advisories: 108
+  advisories: 109
+  moderate: 58
   high: 40
-  moderate: 57
   low: 6
   critical: 5
-  latest: "2026-08-26"
+  latest: "2026-12-29"
 ---
 
 # librenms/librenms
 
-Security advisories reviewed by GitHub for the Packagist package librenms/librenms: 108 advisories (5 critical, 40 high, 57 moderate, 6 low), most recently published 2026-08-26. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=librenms%2Flibrenms>.
+Security advisories reviewed by GitHub for the Packagist package librenms/librenms: 109 advisories (5 critical, 40 high, 58 moderate, 6 low), most recently published 2026-12-29. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=librenms%2Flibrenms>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-c6fm-453r-fqww](https://github.com/advisories/GHSA-c6fm-453r-fqww) (CVE-2026-161964) | MODERATE | LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner | introduced 0, fixed 26.11.0 | 26.11.0 | 2026-12-29 |
 | [GHSA-7w8c-qgxg-m7jx](https://github.com/advisories/GHSA-7w8c-qgxg-m7jx) | HIGH | LibreNMS — Stored XSS via SNMP/Syslog Data in Legacy Templates | introduced 0, fixed 26.5.0 | 26.5.0 | 2026-08-26 |
 | [GHSA-7gww-x7fh-jf9j](https://github.com/advisories/GHSA-7gww-x7fh-jf9j) | HIGH | LibreNMS: SSRF-driven stored XSS via Oxidized API response fields in device showconfig page | introduced 0, fixed 26.7.0 | 26.7.0 | 2026-08-18 |
 | [GHSA-7cj5-v4pp-v632](https://github.com/advisories/GHSA-7cj5-v4pp-v632) | MODERATE | LibreNMS: Stored XSS via graph_descr admin config settings echoed without escaping to all authenticated users | introduced 0, fixed 26.7.0 | 26.7.0 | 2026-08-18 |

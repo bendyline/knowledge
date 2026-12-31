@@ -31,7 +31,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Service Status | Latest version | Latest release date | Changelog | outOfOrder |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3.0 | 2026-08-05 | No | 3.0.0 | 2026-08-05 | <https://github.com/apache/hbase/releases/tag/rel%2F3.0.0> |  |
+| 3.0 | 2026-08-05 | No | 3.0.1 | 2026-12-21 | <https://github.com/apache/hbase/releases/tag/rel%2F3.0.0> |  |
 | 2.6 | 2024-05-17 | No | 2.6.7 | 2026-10-01 | <https://github.com/apache/hbase/blob/rel/2.6.7/RELEASENOTES.md> |  |
 | 2.5 | 2022-08-31 | No | 2.5.16 | 2026-10-01 | <https://github.com/apache/hbase/blob/rel/2.5.16/RELEASENOTES.md> |  |
 | 2.4 | 2020-12-15 | 2025-05-25 | 2.4.18 | 2024-05-25 | <https://github.com/apache/hbase/blob/rel/2.4.18/RELEASENOTES.md> |  |
@@ -58,6 +58,7 @@ Changelog link template: `https://github.com/apache/hbase/blob/rel/__LATEST__/RE
 
 ### Identifiers
 
+- **purl**: `pkg:github/apache/hbase`
 - **repology**: hbase
 - **cpe**: `cpe:/a:apache:hbase`
 - **cpe**: `cpe:2.3:a:apache:hbase`

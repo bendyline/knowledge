@@ -28,7 +28,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 8 | 2026-09-17 | No | 8.3.0 | 2026-12-10 | <https://sourcegraph.com/changelog/releases/8.3.0> |
+| 8 | 2026-09-17 | No | 8.3.2510 | 2026-12-24 | <https://sourcegraph.com/changelog/releases/8.3.2510> |
 | 7 | 2026-02-25 | 2026-09-17 | 7.7.359 | 2026-08-27 | <https://sourcegraph.com/changelog/releases/7.7.359> |
 | 6 | 2025-01-29 | 2026-02-25 | 6.12.5040 | 2026-02-10 | <https://sourcegraph.com/changelog/releases/6.12.5040> |
 | 5 | 2023-03-22 | 2025-01-29 | 5.11.6271 | 2025-01-23 | <https://sourcegraph.com/changelog/releases/5.11.6271> |
@@ -49,6 +49,7 @@ Changelog link template: `https://sourcegraph.com/changelog/releases/__LATEST__`
 ### Identifiers
 
 - **purl**: `pkg:docker/sourcegraph/sg`
+- **purl**: `pkg:github/sourcegraph/deploy-sourcegraph-docker`
 - **cpe**: `cpe:2.3:a:sourcegraph:sourcegraph`
 
 ### Auto

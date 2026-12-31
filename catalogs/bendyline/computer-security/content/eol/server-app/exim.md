@@ -24,7 +24,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 4.100 | 2026-08-20 | No | 4.100.3 | 2026-11-28 | <https://code.exim.org/exim/exim/releases/tag/exim-4.100.3> |
+| 4.100 | 2026-08-20 | No | 4.100.4 | 2026-12-20 | <https://code.exim.org/exim/exim/releases/tag/exim-4.100.4> |
 | 4.99 | 2025-10-28 | 2026-08-20 | 4.99.5 | 2026-07-14 | <https://code.exim.org/exim/exim/releases/tag/exim-4.99.5> |
 | 4.98 | 2024-07-10 | 2025-10-28 | 4.98.2 | 2025-03-21 | <https://code.exim.org/exim/exim/releases/tag/exim-4.98.2> |
 | 4.97 | 2023-11-04 | 2024-07-10 | 4.97.1 | 2023-12-25 | <https://code.exim.org/exim/exim/releases/tag/exim-4.97.1> |
@@ -84,4 +84,4 @@ Changelog link template: `https://code.exim.org/exim/exim/releases/tag/exim-__LA
 ### Auto
 
 - **methods**:
-  - **git**: <https://code.exim.org/exim/exim>; **regex**: `^exim-(?P<major>[3-9])(\.|_)(?P<minor>\d+)((\.|_)(?P<patch>\d+)((\.|_)(?P<tiny>\d+))?)?$`
+  - **git**: <https://code.exim.org/exim/exim>; use_git_user_agent: true; **regex**: `^exim-(?P<major>[3-9])(\.|_)(?P<minor>\d+)((\.|_)(?P<patch>\d+)((\.|_)(?P<tiny>\d+))?)?$`

@@ -9,19 +9,20 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "net.snowflake:snowflake-jdbc"
-  advisories: 7
+  advisories: 8
+  high: 3
   moderate: 3
   low: 2
-  high: 2
-  latest: "2026-10-05"
+  latest: "2026-12-22"
 ---
 
 # net.snowflake\:snowflake-jdbc
 
-Security advisories reviewed by GitHub for the Maven package net.snowflake\:snowflake-jdbc: 7 advisories (2 high, 3 moderate, 2 low), most recently published 2026-10-05. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=net.snowflake%3Asnowflake-jdbc>.
+Security advisories reviewed by GitHub for the Maven package net.snowflake\:snowflake-jdbc: 8 advisories (3 high, 3 moderate, 2 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=net.snowflake%3Asnowflake-jdbc>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-q57w-g8rw-8595](../../2026/12/GHSA-q57w-g8rw-8595.md) (CVE-2026-86600) | HIGH | Snowflake drivers: Workload identity attestation generated before login host validation | introduced 3.24.0, fixed 4.3.4 | 4.3.4 | 2026-12-22 |
 | [GHSA-qqj6-54q6-cxv6](https://github.com/advisories/GHSA-qqj6-54q6-cxv6) (CVE-2026-86597) | MODERATE | Snowflake drivers writes sensitive information to logs | introduced 0, fixed 4.3.4 | 4.3.4 | 2026-10-05 |
 | [GHSA-gx6c-pv62-9mcf](https://github.com/advisories/GHSA-gx6c-pv62-9mcf) (CVE-2026-3293) | LOW | Snowflake JDBC Driver is Vulnerable to Uncontrolled Resource Consumption through SdkProxyRoutePlanner | introduced 0, last_affected 4.0.1 |  | 2026-02-27 |
 | [GHSA-q298-375f-5q63](https://github.com/advisories/GHSA-q298-375f-5q63) (CVE-2025-27496) | LOW | Snowflake JDBC Driver client-side encryption key in DEBUG logs | introduced 3.0.13, fixed 3.23.1 | 3.23.1 | 2025-03-13 |

@@ -20,5 +20,5 @@ Security advisories reviewed by GitHub for the npm package suneditor: 2 advisori
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-6rf4-v2fh-m6p4](../../2026/09/GHSA-6rf4-v2fh-m6p4.md) (CVE-2026-59167) | CRITICAL | SunEditor: Critical XSS vulnerability - sanitizer bypass | introduced 0, fixed 2.47.11 | 2.47.11 | 2026-09-24 |
+| [GHSA-6rf4-v2fh-m6p4](https://github.com/advisories/GHSA-6rf4-v2fh-m6p4) (CVE-2026-59167) | CRITICAL | SunEditor: Critical XSS vulnerability - sanitizer bypass | introduced 0, fixed 2.47.11 | 2.47.11 | 2026-09-24 |
 | [GHSA-w93q-cq9w-58p7](https://github.com/advisories/GHSA-w93q-cq9w-58p7) (CVE-2026-54606) | HIGH | SunEditor Embed Plugin has DOM XSS via External Script Element After Iframe Embed | introduced 3.0.0, fixed 3.1.4 | 3.1.4 | 2026-08-26 |

@@ -8,19 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "pillow"
-  advisories: 75
+  advisories: 77
+  moderate: 18
   critical: 10
   high: 49
-  moderate: 16
-  latest: "2026-10-23"
+  latest: "2026-12-22"
 ---
 
 # pillow
 
-Security advisories reviewed by GitHub for the PyPI package pillow: 75 advisories (10 critical, 49 high, 16 moderate), most recently published 2026-10-23. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=pillow>.
+Security advisories reviewed by GitHub for the PyPI package pillow: 77 advisories (10 critical, 49 high, 18 moderate), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=pillow>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-rr9w-vmjp-9cg9](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9) (CVE-2026-137940) | MODERATE | Pillow: ImageMath integer division and modulo can trigger a hardware exception | introduced 0, last_affected 13.0.0 |  | 2026-12-22 |
+| [GHSA-fmhg-jj2c-g77v](https://github.com/advisories/GHSA-fmhg-jj2c-g77v) (withdrawn) | MODERATE | Duplicate Advisory: SIGFPE in ImageMath division and modulo on a mode-I image | introduced 0, last_affected 13.0.0 |  | 2026-11-27 |
 | [GHSA-5x8w-8jj5-q52h](../../2026/10/GHSA-5x8w-8jj5-q52h.md) (CVE-2026-112398) | CRITICAL | Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution | introduced 0, fixed 13.0.0 | 13.0.0 | 2026-10-23 |
 | [GHSA-78g4-xqwv-q3g8](../../2026/10/GHSA-78g4-xqwv-q3g8.md) | HIGH | Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load() | introduced 11.1.0, fixed 13.0.0 | 13.0.0 | 2026-10-22 |
 | [GHSA-4rm8-3hmm-39fg](https://github.com/advisories/GHSA-4rm8-3hmm-39fg) (CVE-2026-96641) | MODERATE | Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise | introduced 0, fixed 13.0.0 | 13.0.0 | 2026-10-22 |

@@ -9,7 +9,7 @@ ghsa:
   id: "GHSA-788w-68h3-cvxp"
   severity: "HIGH"
   published: "2026-10-07T20:43:08Z"
-  modified: "2026-10-07T20:43:08Z"
+  modified: "2026-12-28T21:09:50Z"
   ecosystems:
     - "npm"
   packages:
@@ -29,7 +29,7 @@ ghsa:
 | CVSS_V3 | `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H` |
 | Weaknesses | [CWE-1395](https://cwe.mitre.org/data/definitions/1395.html), [CWE-94](https://cwe.mitre.org/data/definitions/94.html) |
 | Published | 2026-10-07T20:43:08Z |
-| Modified | 2026-10-07T20:43:08Z |
+| Modified | 2026-12-28T21:09:50Z |
 | Reviewed by GitHub | 2026-10-07T20:43:08Z |
 | Published by NVD | 2026-10-05T19:17:18Z |
 | GitHub reviewed | true |
@@ -41,7 +41,7 @@ Ranges list OSV events: a version is affected from each "introduced" version up 
 
 | Ecosystem | Package | Affected ranges | Last known affected |
 | --- | --- | --- | --- |
-| npm | ghost | introduced 6.56.0, fixed 6.67.0 |  |
+| npm | ghost | introduced 6.56.0, fixed 6.67.0 | \<= 6.65.0 |
 
 ## Details
 
@@ -75,4 +75,5 @@ If you have any questions or comments about this advisory, email us at [security
 
 - WEB: <https://github.com/TryGhost/Ghost/security/advisories/GHSA-788w-68h3-cvxp>
 - ADVISORY: <https://nvd.nist.gov/vuln/detail/CVE-2026-105642>
+- WEB: <https://github.com/TryGhost/Ghost/commit/1be06f4e95a5eb159d14abda7660e689af13cff1>
 - PACKAGE: <https://github.com/TryGhost/Ghost>

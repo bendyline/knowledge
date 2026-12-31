@@ -14,8 +14,13 @@ Kairos is an extortion group that emerged with a data-leak site on 13 November 2
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/kairos> |
 | UUID | 4d3c9666-6e08-4186-854c-cc0f8c28f5b6 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: c1384254-0269-57e0-91e0-5298035bc612 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

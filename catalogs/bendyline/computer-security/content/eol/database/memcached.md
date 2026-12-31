@@ -49,6 +49,7 @@ Changelog link template: `https://github.com/memcached/memcached/wiki/ReleaseNot
 - **purl**: `pkg:rpm/redhat/memcached`
 - **purl**: `pkg:rpm/centos/memcached`
 - **purl**: `pkg:docker/library/memcached`
+- **purl**: `pkg:github/memcached/memcached`
 - **repology**: memcached
 - **cpe**: `cpe:2.3:a:memcached:memcached`
 

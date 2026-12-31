@@ -8,20 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "transformers"
-  advisories: 24
-  high: 8
+  advisories: 25
+  high: 9
   moderate: 13
   low: 2
   critical: 1
-  latest: "2026-09-01"
+  latest: "2026-12-06"
 ---
 
 # transformers
 
-Security advisories reviewed by GitHub for the PyPI package transformers: 24 advisories (1 critical, 8 high, 13 moderate, 2 low), most recently published 2026-09-01. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=transformers>.
+Security advisories reviewed by GitHub for the PyPI package transformers: 25 advisories (1 critical, 9 high, 13 moderate, 2 low), most recently published 2026-12-06. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=transformers>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-p9cj-vqc4-6qf6](../../2026/12/GHSA-p9cj-vqc4-6qf6.md) (CVE-2026-145808) | HIGH | Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution | introduced 0, fixed 5.25.0 | 5.25.0 | 2026-12-06 |
 | [GHSA-x9r9-c232-4q39](https://github.com/advisories/GHSA-x9r9-c232-4q39) (CVE-2026-80047) | HIGH | Hugging Face Transformers downloads custom generation code before trust consent | introduced 4.49.0, last_affected 5.8.1 |  | 2026-09-01 |
 | [GHSA-xrqw-3rrv-vx5w](https://github.com/advisories/GHSA-xrqw-3rrv-vx5w) (CVE-2026-9856) | HIGH | Transformers save_pretrained path traversal allows arbitrary file writes through chat template names | introduced 0, fixed 5.10.0 | 5.10.0 | 2026-08-02 |
 | [GHSA-fgcw-684q-jj6r](https://github.com/advisories/GHSA-fgcw-684q-jj6r) (CVE-2026-5241) | HIGH | huggingface/transformers: Arbitrary Code Execution During Model Initialization in the LightGlue Model Loading Path | introduced 0, fixed 5.5.0 | 5.5.0 | 2026-06-03 |

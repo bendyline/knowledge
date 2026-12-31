@@ -84,7 +84,8 @@ Targets Saudi Arabia, Israel, US, Iran, high ranking defense officials, embassie
 - similar: [Clever Kitten](clever-kitten.md) (d56c99fa-4710-472c-81a6-41b7a84ea4be) — `estimative-language:likelihood-probability="likely"`
 - similar: [CHRYSENE](chrysene.md) (a0082cfa-32e2-42b8-92d8-5c7a7409dcf1) — `estimative-language:likelihood-probability="likely"`
 - similar: 8f5e8dc7-739d-4f5e-a8a1-a66e004d7063 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
-- similar: b96e02f1-4037-463f-b158-5a964352f8d9 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- similar: 4ca1929c-7d64-4aab-b849-badbfc0c760d (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- similar: fa19de15-6169-428d-9cd6-3ca3d56075b7 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
@@ -96,4 +97,5 @@ Targets Saudi Arabia, Israel, US, Iran, high ranking defense officials, embassie
 - <https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=5758557d-6e3a-4174-90f3-fa92a712ecd9&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments>
 - <https://researchcenter.paloaltonetworks.com/2017/02/unit42-magic-hound-campaign-attacks-saudi-targets/>
 - <https://en.wikipedia.org/wiki/Rocket_Kitten>
-- <https://www.cfr.org/interactive/cyber-operations/rocket-kitten>
+- <https://www.cfr.org/cyber-operations/rocket-kitten>
+- <https://attack.mitre.org/groups/G0130/>

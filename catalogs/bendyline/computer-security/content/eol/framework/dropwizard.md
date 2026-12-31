@@ -22,7 +22,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 5.0 | 2025-09-16 | No | 5.0.2 | 2026-05-31 | <https://github.com/dropwizard/dropwizard/releases/tag/v5.0.2> |
+| 5.0 | 2025-09-16 | No | 5.0.3 | 2026-12-23 | <https://github.com/dropwizard/dropwizard/releases/tag/v5.0.3> |
 | 4.0 | 2023-03-30 | 2026-01-31 | 4.0.17 | 2026-01-27 | <https://github.com/dropwizard/dropwizard/releases/tag/v4.0.17> |
 | 3.0 | 2023-03-30 | 2026-01-31 | 3.0.17 | 2026-01-27 | <https://github.com/dropwizard/dropwizard/releases/tag/v3.0.17> |
 | 2.1 | 2022-05-23 | 2024-01-31 | 2.1.12 | 2024-01-31 | <https://github.com/dropwizard/dropwizard/releases/tag/v2.1.12> |

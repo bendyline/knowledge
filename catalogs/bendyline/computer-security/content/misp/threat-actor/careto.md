@@ -59,5 +59,5 @@ More than 380 unique victims in 31 countries have been observed to date.What mak
 ## References
 
 - <https://securelist.com/the-caretomask-apt-frequently-asked-questions/58254/>
-- <https://www.cfr.org/interactive/cyber-operations/careto>
+- <https://web.archive.org/web/20250704002440/https://www.cfr.org/cyber-operations/careto>
 - <https://d2538mqrb7brka.cloudfront.net/wp-content/uploads/sites/43/2018/03/20133638/unveilingthemask_v1.0.pdf>

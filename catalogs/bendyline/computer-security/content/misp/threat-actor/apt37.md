@@ -95,7 +95,7 @@ APT37 has likely been active since at least 2012 and focuses on targeting the pu
 - <https://www2.fireeye.com/rs/848-DID-242/images/rpt_APT37.pdf>
 - <http://blog.talosintelligence.com/2018/01/korea-in-crosshairs.html>
 - <https://twitter.com/mstoned7/status/966126706107953152>
-- <https://www.cfr.org/interactive/cyber-operations/apt-37>
+- <https://www.cfr.org/cyber-operations/apt-37>
 - <https://www.bleepingcomputer.com/news/security/report-ties-north-korean-attacks-to-new-malware-linked-by-word-macros/>
 - <https://unit42.paloaltonetworks.com/unit42-freemilk-highly-targeted-spear-phishing-campaign/>
 - <https://blog.talosintelligence.com/2018/01/korea-in-crosshairs.html>

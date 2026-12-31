@@ -8,18 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "pnpm"
-  advisories: 51
+  advisories: 53
+  critical: 2
   high: 30
   moderate: 21
-  latest: "2026-09-02"
+  latest: "2026-12-22"
 ---
 
 # pnpm
 
-Security advisories reviewed by GitHub for the npm package pnpm: 51 advisories (30 high, 21 moderate), most recently published 2026-09-02. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=pnpm>.
+Security advisories reviewed by GitHub for the npm package pnpm: 53 advisories (2 critical, 30 high, 21 moderate), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=pnpm>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-jg5c-8mvg-5wph](../../2026/12/GHSA-jg5c-8mvg-5wph.md) (CVE-2026-145650) | CRITICAL | pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store | introduced 12.0.0, fixed 12.10.0 | 12.10.0 | 2026-12-22 |
+| [GHSA-385w-h9pq-mg7q](../../2026/12/GHSA-385w-h9pq-mg7q.md) (withdrawn) | CRITICAL | Duplicate Advisory: pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store | introduced 12.0.0 |  | 2026-12-06 |
 | [GHSA-c59q-g84q-2gj5](https://github.com/advisories/GHSA-c59q-g84q-2gj5) (CVE-2026-82392) | HIGH | pnpm: Virtual store linker path traversal via unvalidated depPath name in lockfileToDepGraph | introduced 0, fixed 10.34.5 | 10.34.5 | 2026-09-02 |
 | [GHSA-c59q-g84q-2gj5](https://github.com/advisories/GHSA-c59q-g84q-2gj5) (CVE-2026-82392) | HIGH | pnpm: Virtual store linker path traversal via unvalidated depPath name in lockfileToDepGraph | introduced 11.0.0, fixed 11.11.0 | 11.11.0 | 2026-09-02 |
 | [GHSA-vq4v-j7r6-jq4m](https://github.com/advisories/GHSA-vq4v-j7r6-jq4m) (CVE-2026-82393) | HIGH | pnpm: A tarball dependency's manifest \`name\` escapes node_modules → arbitrary file write/overwrite on install | introduced 0, fixed 10.34.5 | 10.34.5 | 2026-09-02 |

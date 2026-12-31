@@ -9,18 +9,24 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.apache.tomcat:tomcat-tribes"
-  advisories: 16
+  advisories: 21
+  critical: 5
   moderate: 5
   high: 11
-  latest: "2026-06-29"
+  latest: "2026-07-14"
 ---
 
 # org.apache.tomcat\:tomcat-tribes
 
-Security advisories reviewed by GitHub for the Maven package org.apache.tomcat\:tomcat-tribes: 16 advisories (11 high, 5 moderate), most recently published 2026-06-29. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.tomcat%3Atomcat-tribes>.
+Security advisories reviewed by GitHub for the Maven package org.apache.tomcat\:tomcat-tribes: 21 advisories (5 critical, 11 high, 5 moderate), most recently published 2026-07-14. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.tomcat%3Atomcat-tribes>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 11.0.0-M1, fixed 11.0.24 | 11.0.24 | 2026-07-14 |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 10.1.0-M1, fixed 10.1.57 | 10.1.57 | 2026-07-14 |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 9.0.13, fixed 9.0.120 | 9.0.120 | 2026-07-14 |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 8.5.38, last_affected 8.5.100 |  | 2026-07-14 |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 7.0.100, last_affected 7.0.109 |  | 2026-07-14 |
 | [GHSA-c5ph-rghf-fjfj](https://github.com/advisories/GHSA-c5ph-rghf-fjfj) (CVE-2026-55955) | MODERATE | Apache Tomcat has an Improper Authentication vulnerability | introduced 11.0.0-M1, fixed 11.0.23 | 11.0.23 | 2026-06-29 |
 | [GHSA-c5ph-rghf-fjfj](https://github.com/advisories/GHSA-c5ph-rghf-fjfj) (CVE-2026-55955) | MODERATE | Apache Tomcat has an Improper Authentication vulnerability | introduced 10.1.0-M1, fixed 10.1.56 | 10.1.56 | 2026-06-29 |
 | [GHSA-c5ph-rghf-fjfj](https://github.com/advisories/GHSA-c5ph-rghf-fjfj) (CVE-2026-55955) | MODERATE | Apache Tomcat has an Improper Authentication vulnerability | introduced 9.0.13, fixed 9.0.119 | 9.0.119 | 2026-06-29 |

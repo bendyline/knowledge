@@ -76,6 +76,7 @@ Changelog link template: `https://github.com/godotengine/godot/releases/tag/{{'_
 
 ### Identifiers
 
+- **purl**: `pkg:github/godotengine/godot`
 - **repology**: godot
 - **cpe**: `cpe:/a:godotengine:godot`
 - **cpe**: `cpe:2.3:a:godotengine:godot`

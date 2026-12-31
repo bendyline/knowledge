@@ -15,8 +15,13 @@ RansomHub is a rapidly growing ransomware group believed to be an updated versio
 | Field | Value |
 | --- | --- |
 | Name attributed by | `RansomHub:e583434b-7fb8-42c8-90ce-89aa8ed35f0c` |
+| ransomlook-reference | <https://www.ransomlook.io/group/ransomhub> |
 | UUID | 9d218bb3-fc59-43e0-a273-a0a0fb5c463e |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 9a1bfbf8-e07c-55d0-9ca5-3bcfa67f2468 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

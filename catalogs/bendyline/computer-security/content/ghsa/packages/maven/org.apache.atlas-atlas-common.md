@@ -9,18 +9,19 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.apache.atlas:atlas-common"
-  advisories: 7
+  advisories: 8
+  high: 3
   moderate: 5
-  high: 2
-  latest: "2022-05-17"
+  latest: "2026-07-29"
 ---
 
 # org.apache.atlas\:atlas-common
 
-Security advisories reviewed by GitHub for the Maven package org.apache.atlas\:atlas-common: 7 advisories (2 high, 5 moderate), most recently published 2022-05-17. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.atlas%3Aatlas-common>.
+Security advisories reviewed by GitHub for the Maven package org.apache.atlas\:atlas-common: 8 advisories (3 high, 5 moderate), most recently published 2026-07-29. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.atlas%3Aatlas-common>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-w667-wgvw-q2hc](https://github.com/advisories/GHSA-w667-wgvw-q2hc) (CVE-2026-50622) | HIGH | Apache Atlas Missing Authorization | introduced 0.8, fixed 2.6.0 | 2.6.0 | 2026-07-29 |
 | [GHSA-wvmq-w7m8-g9xm](https://github.com/advisories/GHSA-wvmq-w7m8-g9xm) (CVE-2017-3150) | MODERATE | Insecure cookie storage in Apache Atlas | introduced 0.6.0-incubating, fixed 0.7.1-incubating | 0.7.1-incubating | 2022-05-17 |
 | [GHSA-m2rr-h6g4-9cm9](https://github.com/advisories/GHSA-m2rr-h6g4-9cm9) (CVE-2016-8752) | HIGH | Path Traversal in Apache Atlas | introduced 0.6.0-incubating, fixed 0.8-incubating | 0.8-incubating | 2022-05-17 |
 | [GHSA-9xwq-72vp-5j3c](https://github.com/advisories/GHSA-9xwq-72vp-5j3c) (CVE-2017-3152) | MODERATE | Cross-site Scripting in Apache Atlas | introduced 0.6.0-incubating, fixed 0.7.1-incubating | 0.7.1-incubating | 2022-05-17 |

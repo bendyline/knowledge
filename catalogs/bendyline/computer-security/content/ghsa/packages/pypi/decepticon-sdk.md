@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the PyPI package decepticon-sdk: 1 ad
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-g5f9-3xfg-p9mf](../../2026/09/GHSA-g5f9-3xfg-p9mf.md) (CVE-2026-61732) | CRITICAL | Decepticon: Role-boundary forgery via ChatML special-token literals in web crawl output composed into LLM context | introduced 0, fixed 1.1.17 | 1.1.17 | 2026-09-24 |
+| [GHSA-g5f9-3xfg-p9mf](https://github.com/advisories/GHSA-g5f9-3xfg-p9mf) (CVE-2026-61732) | CRITICAL | Decepticon: Role-boundary forgery via ChatML special-token literals in web crawl output composed into LLM context | introduced 0, fixed 1.1.17 | 1.1.17 | 2026-09-24 |

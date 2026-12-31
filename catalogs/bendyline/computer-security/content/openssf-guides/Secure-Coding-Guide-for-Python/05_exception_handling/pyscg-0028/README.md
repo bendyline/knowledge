@@ -6,7 +6,7 @@ Do not use `return`, `break` or `continue` statements in a try-finally block, as
 
 The `return` statement is within the finally block, which means the exception will have no effect.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0028/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0028/noncompliant01.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -35,7 +35,7 @@ This code sample will print: `logic done`.
 
 The `return` statement has been moved to the end of the method, so the code sample will successfully raise the exception.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0028/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0028/compliant01.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -64,7 +64,7 @@ do_logic()
 
 It is permissible to use control flow statements that lead into a finally block, as long as they do not attempt to exit from within it. For example, the following code complies with this rule because the break statement is used to exit a while loop and does not attempt to break out of the finally block itself.
 
-*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0028/compliant02.py):*
+*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0028/compliant02.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

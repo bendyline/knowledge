@@ -8,7 +8,7 @@ For example, a `Decimal` object must be created from a `string`, but it is inacc
 
 Since Python 3.5, the division of integers yields a float [[Python docs](https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations)]. The string representation of such a division will contain a decimal point. In `noncompliant01.py`, the decimal point was omitted while comparing strings. `2.0` and `2` are two different strings, thus the `if` condition is not met.
 
-[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0006/noncompliant01.py)
+[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0006/noncompliant01.py)
 
 ```py
 """ Non-compliant Code Example """
@@ -25,7 +25,7 @@ if s == "2":
 
 The compliant code uses `Decimal` as it offers alterable precision up to 28 decimal places and is more human-friendly. In the `compliant01.py`  example, the variable `t` is still `2.0`. Unlike `String`, `Decimal` realizes that `2.0` equals `2`.
 
-[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0006/compliant01.py)
+[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0006/compliant01.py)
 
 ```py
 """ Compliant Code Example """

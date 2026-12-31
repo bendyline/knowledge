@@ -9,20 +9,26 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.springframework.security:spring-security-core"
-  advisories: 78
+  advisories: 84
+  moderate: 46
   low: 6
-  moderate: 40
   high: 24
   critical: 8
-  latest: "2026-04-22"
+  latest: "2026-08-27"
 ---
 
 # org.springframework.security\:spring-security-core
 
-Security advisories reviewed by GitHub for the Maven package org.springframework.security\:spring-security-core: 78 advisories (8 critical, 24 high, 40 moderate, 6 low), most recently published 2026-04-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework.security%3Aspring-security-core>.
+Security advisories reviewed by GitHub for the Maven package org.springframework.security\:spring-security-core: 84 advisories (8 critical, 24 high, 46 moderate, 6 low), most recently published 2026-08-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework.security%3Aspring-security-core>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 7.1.0, fixed 7.1.1 | 7.1.1 | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 7.0.0, fixed 7.0.7 | 7.0.7 | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 6.5.0, last_affected 6.5.11 |  | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 6.4.0, last_affected 6.4.13 |  | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 5.8.0, last_affected 5.8.16 |  | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 5.7.0, last_affected 5.7.14 |  | 2026-08-27 |
 | [GHSA-vxf7-qj7q-83fh](https://github.com/advisories/GHSA-vxf7-qj7q-83fh) (CVE-2026-22746) | LOW | Spring Security Vulnerable to User Attribute Enumeration when Using DaoAuthenticationProvider | introduced 5.7.0, last_affected 5.7.22 |  | 2026-04-22 |
 | [GHSA-vxf7-qj7q-83fh](https://github.com/advisories/GHSA-vxf7-qj7q-83fh) (CVE-2026-22746) | LOW | Spring Security Vulnerable to User Attribute Enumeration when Using DaoAuthenticationProvider | introduced 5.8.0, last_affected 5.8.24 |  | 2026-04-22 |
 | [GHSA-vxf7-qj7q-83fh](https://github.com/advisories/GHSA-vxf7-qj7q-83fh) (CVE-2026-22746) | LOW | Spring Security Vulnerable to User Attribute Enumeration when Using DaoAuthenticationProvider | introduced 6.3.0, last_affected 6.3.15 |  | 2026-04-22 |

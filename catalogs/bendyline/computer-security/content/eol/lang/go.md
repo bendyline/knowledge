@@ -80,6 +80,7 @@ Changelog link template: `https://go.dev/doc/devel/release#go__RELEASE_CYCLE__.m
 - **purl**: `pkg:docker/cimg/go`
 - **purl**: `pkg:docker/bitnami/golang`
 - **purl**: `pkg:brew/go`
+- **purl**: `pkg:github/golang/go`
 - **cpe**: `cpe:2.3:a:golang:go`
 
 ### Auto

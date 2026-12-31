@@ -68,4 +68,5 @@ Changelog link template: `https://github.com/PowerDNS/weakforced/releases/tag/v_
 
 ### Identifiers
 
+- **purl**: `pkg:github/powerdns/weakforced`
 - **repology**: weakforced

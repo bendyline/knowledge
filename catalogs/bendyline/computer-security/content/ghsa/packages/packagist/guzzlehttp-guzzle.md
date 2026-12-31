@@ -9,18 +9,20 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "guzzlehttp/guzzle"
-  advisories: 25
+  advisories: 27
+  moderate: 13
   high: 14
-  moderate: 11
-  latest: "2026-08-03"
+  latest: "2026-12-22"
 ---
 
 # guzzlehttp/guzzle
 
-Security advisories reviewed by GitHub for the Packagist package guzzlehttp/guzzle: 25 advisories (14 high, 11 moderate), most recently published 2026-08-03. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=guzzlehttp%2Fguzzle>.
+Security advisories reviewed by GitHub for the Packagist package guzzlehttp/guzzle: 27 advisories (14 high, 13 moderate), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=guzzlehttp%2Fguzzle>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-2g6w-c7gx-fxj8](https://github.com/advisories/GHSA-2g6w-c7gx-fxj8) (CVE-2026-147643) | MODERATE | Guzzle: Reparsed URI string can bypass host-based checks | introduced 8.0.0, fixed 8.5.5 | 8.5.5 | 2026-12-22 |
+| [GHSA-73g8-hq76-gmpg](https://github.com/advisories/GHSA-73g8-hq76-gmpg) (withdrawn) | MODERATE | Duplicate Advisory: Reparsed URI string can bypass host-based checks in guzzlehttp/guzzle | introduced 8.0.0 |  | 2026-12-11 |
 | [GHSA-v5mv-p594-2x33](https://github.com/advisories/GHSA-v5mv-p594-2x33) (CVE-2026-69246) | HIGH | Guzzle: Noncanonical host can bypass host-based checks | introduced 0, fixed 7.15.2 | 7.15.2 | 2026-08-03 |
 | [GHSA-v5mv-p594-2x33](https://github.com/advisories/GHSA-v5mv-p594-2x33) (CVE-2026-69246) | HIGH | Guzzle: Noncanonical host can bypass host-based checks | introduced 8.0.0, fixed 8.0.1 | 8.0.1 | 2026-08-03 |
 | [GHSA-f7vp-7xgx-4w4r](https://github.com/advisories/GHSA-f7vp-7xgx-4w4r) (CVE-2026-69245) | MODERATE | Guzzle: Noncanonical cookie domain keeps subdomain scope | introduced 0, fixed 7.15.2 | 7.15.2 | 2026-08-03 |

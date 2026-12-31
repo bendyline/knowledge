@@ -100,7 +100,7 @@ A Russian group that collects intelligence on the energy industry.
 - <https://paper.seebug.org/papers/APT/APT_CyberCriminal_Campagin/2014/Dragonfly_Threat_Against_Western_Energy_Suppliers.pdf>
 - <http://www.netresec.com/?page=Blog&month=2014-10&post=Full-Disclosure-of-Havex-Trojans>
 - <https://threatpost.com/energy-watering-hole-attack-used-lightsout-exploit-kit/104772/>
-- <https://www.cfr.org/interactive/cyber-operations/crouching-yeti>
+- <https://www.cfr.org/cyber-operations/crouching-yeti>
 - <https://www.reuters.com/article/us-ukraine-cyber-attack-energy-idUSKBN1521BA>
 - <https://dragos.com/wp-content/uploads/CrashOverride-01.pdf>
 - <https://www.independent.ie/irish-news/statesponsored-hackers-targeted-eirgrid-electricity-network-in-devious-attack-36005921.html>
@@ -112,4 +112,4 @@ A Russian group that collects intelligence on the energy industry.
 - <https://www.secureworks.com/research/resurgent-iron-liberty-targeting-energy-sector>
 - <https://dragos.com/adversaries.html>
 - <https://dragos.com/media/2017-Review-Industrial-Control-System-Threats.pdf>
-- <https://www.cfr.org/interactive/cyber-operations/dymalloy>
+- <https://www.cfr.org/cyber-operations/dymalloy>

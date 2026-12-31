@@ -36,10 +36,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active Support | Security Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5.0 | 2026-10-05 | Yes | 2028-10-05 | 2029-10-05 | 5.0.1 | 2026-10-26 | <https://pulsar.apache.org/release-notes/versioned/pulsar-5.0.1/> |
-| 4.2 | 2026-03-24 |  | 2026-09-24 | 2026-09-24 | 4.2.5 | 2026-10-05 | <https://pulsar.apache.org/release-notes/versioned/pulsar-4.2.5/> |
+| 5.0 | 2026-10-05 | Yes | 2028-10-05 | 2029-10-05 | 5.0.2 | 2026-12-22 | <https://pulsar.apache.org/release-notes/versioned/pulsar-5.0.2/> |
+| 4.2 | 2026-03-24 |  | 2026-09-24 | 2026-09-24 | 4.2.6 | 2026-12-22 | <https://pulsar.apache.org/release-notes/versioned/pulsar-4.2.6/> |
 | 4.1 | 2025-09-08 |  | 2026-03-08 | 2026-03-08 | 4.1.3 | 2026-02-19 | <https://pulsar.apache.org/release-notes/versioned/pulsar-4.1.3/> |
-| 4.0 | 2024-10-21 | Yes | 2026-10-21 | 2027-10-21 | 4.0.14 | 2026-10-05 | <https://pulsar.apache.org/release-notes/versioned/pulsar-4.0.14/> |
+| 4.0 | 2024-10-21 | Yes | 2026-10-21 | 2027-10-21 | 4.0.15 | 2026-12-22 | <https://pulsar.apache.org/release-notes/versioned/pulsar-4.0.15/> |
 | 3.3 | 2024-06-05 |  | 2024-12-05 | 2024-12-05 | 3.3.9 | 2025-09-27 | <https://pulsar.apache.org/release-notes/versioned/pulsar-3.3.9/> |
 | 3.2 | 2024-02-05 |  | 2024-08-05 | 2024-08-05 | 3.2.4 | 2024-08-01 | <https://pulsar.apache.org/release-notes/versioned/pulsar-3.2.4/> |
 | 3.1 | 2023-08-10 |  | 2024-02-10 | 2024-02-10 | 3.1.3 | 2024-03-08 | <https://pulsar.apache.org/release-notes/versioned/pulsar-3.1.3/> |
@@ -71,6 +71,7 @@ Changelog link template: `https://pulsar.apache.org/release-notes/versioned/puls
 
 ### Identifiers
 
+- **purl**: `pkg:github/apache/pulsar`
 - **cpe**: `cpe:2.3:a:apache:pulsar`
 
 ### Auto

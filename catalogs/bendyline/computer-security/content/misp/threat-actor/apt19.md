@@ -88,7 +88,7 @@ Adversary group targeting financial, technology, non-profit organisations.
 
 - <http://cybercampaigns.net/wp-content/uploads/2013/06/Deep-Panda.pdf>
 - <https://docs.huihoo.com/rsaconference/usa-2014/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries-final.pdf>
-- <https://www.cfr.org/interactive/cyber-operations/deep-panda>
+- <https://www.cfr.org/cyber-operations/deep-panda>
 - <https://eromang.zataz.com/2012/12/29/attack-and-ie-0day-informations-used-against-council-on-foreign-relations/>
 - <https://eromang.zataz.com/2013/01/02/capstone-turbine-corporation-also-targeted-in-the-cfr-watering-hole-attack-and-more/>
 - <https://www.crowdstrike.com/blog/department-labor-strategic-web-compromise/>

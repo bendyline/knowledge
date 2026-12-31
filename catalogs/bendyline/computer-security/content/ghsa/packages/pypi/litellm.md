@@ -8,8 +8,8 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "litellm"
-  advisories: 57
-  high: 24
+  advisories: 58
+  high: 25
   moderate: 17
   critical: 7
   low: 9
@@ -18,7 +18,7 @@ ghsaPackage:
 
 # litellm
 
-Security advisories reviewed by GitHub for the PyPI package litellm: 57 advisories (7 critical, 24 high, 17 moderate, 9 low), most recently published 2026-10-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=litellm>.
+Security advisories reviewed by GitHub for the PyPI package litellm: 58 advisories (7 critical, 25 high, 17 moderate, 9 low), most recently published 2026-10-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=litellm>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
@@ -38,6 +38,7 @@ Security advisories reviewed by GitHub for the PyPI package litellm: 57 advisori
 | [GHSA-3cv6-jpf6-8222](https://github.com/advisories/GHSA-3cv6-jpf6-8222) (CVE-2026-84377) | MODERATE | LiteLLM: Authenticated SSRF and provider-credential exfiltration via unvalidated request-body routing parameters | introduced 1.94.0, fixed 1.94.3 | 1.94.3 | 2026-09-30 |
 | [GHSA-3cv6-jpf6-8222](https://github.com/advisories/GHSA-3cv6-jpf6-8222) (CVE-2026-84377) | MODERATE | LiteLLM: Authenticated SSRF and provider-credential exfiltration via unvalidated request-body routing parameters | introduced 1.95.0, fixed 1.95.1 | 1.95.1 | 2026-09-30 |
 | [GHSA-3cv6-jpf6-8222](https://github.com/advisories/GHSA-3cv6-jpf6-8222) (CVE-2026-84377) | MODERATE | LiteLLM: Authenticated SSRF and provider-credential exfiltration via unvalidated request-body routing parameters | introduced 1.96.0, fixed 1.96.2 | 1.96.2 | 2026-09-30 |
+| [GHSA-237m-2qxv-ww7c](https://github.com/advisories/GHSA-237m-2qxv-ww7c) (CVE-2026-89032) | HIGH | LiteLLM: semantic cache can return cross-tenant responses | introduced 1.90.0rc1, fixed 1.101.0 | 1.101.0 | 2026-09-25 |
 | [GHSA-hx8v-g79f-8w5f](https://github.com/advisories/GHSA-hx8v-g79f-8w5f) (CVE-2026-59823) | MODERATE | LiteLLM Proxy has server-side request forgery via the \`user_config\` request parameter | introduced 0, fixed 1.83.9 | 1.83.9 | 2026-09-17 |
 | [GHSA-6wvf-77m9-58rm](https://github.com/advisories/GHSA-6wvf-77m9-58rm) (CVE-2026-37004) | CRITICAL | LiteLLM vulnerable to server-side template injection in the /prompts/test endpoint | introduced 0, fixed 1.83.7 | 1.83.7 | 2026-08-27 |
 | [GHSA-72m8-9m7m-h278](https://github.com/advisories/GHSA-72m8-9m7m-h278) (CVE-2026-59821) | LOW | LiteLLM: Custom Code Guardrails production endpoints bypass code safety checks | introduced 0, fixed 1.82.0 | 1.82.0 | 2026-07-22 |

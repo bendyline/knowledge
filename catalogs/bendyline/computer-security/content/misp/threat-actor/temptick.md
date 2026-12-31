@@ -31,6 +31,12 @@ This threat actor targets organizations in the finance, defense, aerospace, tech
 - Government
 - Private sector
 
+## Related
+
+- similar: [Tick](tick.md) (add6554a-815a-4ac3-9b22-9337b9661ab8) — `estimative-language:likelihood-probability="likely"`
+- similar: 93f52415-0fe4-4d3d-896c-fc9b8e88ab90 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/temptick>
+- <https://www.cfr.org/cyber-operations/tick>
+- <https://attack.mitre.org/groups/G0060/>

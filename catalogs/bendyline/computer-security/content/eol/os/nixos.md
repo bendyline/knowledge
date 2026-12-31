@@ -25,6 +25,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Codename | Released | End of life | Changelog |
 | --- | --- | --- | --- | --- |
+| 26.11 | Zokor | 2026-12-03 | 2027-06-30 | <https://nixos.org/manual/nixos/stable/release-notes.html#sec-release-26.11> |
 | 26.05 | Yarara | 2026-05-30 | 2026-12-31 | <https://nixos.org/manual/nixos/stable/release-notes.html#sec-release-26.05> |
 | 25.11 | Xantusia | 2025-11-30 | 2026-06-30 | <https://nixos.org/manual/nixos/stable/release-notes.html#sec-release-25.11> |
 | 25.05 | Warbler | 2025-05-23 | 2025-12-31 | <https://nixos.org/manual/nixos/stable/release-notes.html#sec-release-25.05> |

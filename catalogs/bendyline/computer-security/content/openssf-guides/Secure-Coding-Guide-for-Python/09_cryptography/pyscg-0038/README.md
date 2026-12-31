@@ -17,7 +17,7 @@ Instead, for generating random numbers for security purposes, use an appropriate
 
 `example01.py`, demonstrates how the same seed value produces identical sequences of random numbers, showing the predictable nature of Python's random module.
 
-*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/09_cryptography/pyscg-0038/example01.py):*
+*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/09_cryptography/pyscg-0038/example01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -47,7 +47,7 @@ for seed_value in [12345, 67890]:
 
 In `noncompliant01.py`, we generate a random web token using Python's random module. This makes the token predictable and vulnerable to exploitation, as the sequence of numbers is always the same for any specified seed value.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/09_cryptography/pyscg-0038/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/09_cryptography/pyscg-0038/noncompliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -77,7 +77,7 @@ Pure randomness can not be produced in software alone [[cloudflare 2017]](https:
 
  The `compliant01.py` solution uses the `secrets` module to generate the random numbers. The `secrets` module provides access to the most secure source of randomness that an OS provides through `os.urandom()`.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/09_cryptography/pyscg-0038/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/09_cryptography/pyscg-0038/compliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors

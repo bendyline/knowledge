@@ -61,7 +61,7 @@ misp:
 ## References
 
 - <https://securelist.com/blog/research/35936/nettraveler-is-running-red-star-apt-attacks-compromise-high-profile-victims/>
-- <https://www.cfr.org/interactive/cyber-operations/nettraveler>
+- <https://www.cfr.org/cyber-operations/nettraveler>
 - <https://www.kaspersky.com/about/press-releases/2013_kaspersky-lab-uncovers--operation-nettraveler--a-global-cyberespionage-campaign-targeting-government-affiliated-organizations-and-research-institutes>
 - <https://www.kaspersky.com/about/press-releases/2014_nettraveler-gets-a-makeover-for-10th-anniversary>
 - <https://unit42.paloaltonetworks.com/nettraveler-spear-phishing-email-targets-diplomat-of-uzbekistan/>

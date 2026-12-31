@@ -23,9 +23,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Maintenance Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1.20 | 2026-07-29 | No | 1.20.5 | 2026-11-17 | <https://github.com/cilium/cilium/releases/tag/v1.20.5> |
-| 1.19 | 2026-02-03 | No | 1.19.11 | 2026-11-17 | <https://github.com/cilium/cilium/releases/tag/v1.19.11> |
-| 1.18 | 2025-07-29 | No | 1.18.17 | 2026-11-17 | <https://github.com/cilium/cilium/releases/tag/v1.18.17> |
+| 1.20 | 2026-07-29 | No | 1.20.6 | 2026-12-17 | <https://github.com/cilium/cilium/releases/tag/v1.20.6> |
+| 1.19 | 2026-02-03 | No | 1.19.12 | 2026-12-17 | <https://github.com/cilium/cilium/releases/tag/v1.19.12> |
+| 1.18 | 2025-07-29 | No | 1.18.18 | 2026-12-17 | <https://github.com/cilium/cilium/releases/tag/v1.18.18> |
 | 1.17 | 2025-02-04 | 2026-07-29 | 1.17.18 | 2026-07-16 | <https://github.com/cilium/cilium/releases/tag/v1.17.18> |
 | 1.16 | 2024-07-24 | 2026-02-03 | 1.16.19 | 2026-01-13 | <https://github.com/cilium/cilium/releases/tag/v1.16.19> |
 | 1.15 | 2024-01-31 | 2025-07-29 | 1.15.19 | 2025-07-16 | <https://github.com/cilium/cilium/releases/tag/v1.15.19> |

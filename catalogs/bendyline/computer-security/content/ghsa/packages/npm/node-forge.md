@@ -8,19 +8,49 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "node-forge"
-  advisories: 38
-  low: 10
-  high: 18
-  moderate: 10
-  latest: "2026-12-01"
+  advisories: 68
+  low: 17
+  high: 32
+  moderate: 19
+  latest: "2026-12-30"
 ---
 
 # node-forge
 
-Security advisories reviewed by GitHub for the npm package node-forge: 38 advisories (18 high, 10 moderate, 10 low), most recently published 2026-12-01. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=node-forge>.
+Security advisories reviewed by GitHub for the npm package node-forge: 68 advisories (32 high, 19 moderate, 17 low), most recently published 2026-12-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=node-forge>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-2c5r-wgj8-9fr5](https://github.com/advisories/GHSA-2c5r-wgj8-9fr5) (CVE-2026-159085) | LOW | Forge: pem.decode() reads a different PEM message than other parsers | introduced 0, fixed 1.5.0 | 1.5.0 | 2026-12-30 |
+| [GHSA-6jp5-wpxx-g65c](../../2026/12/GHSA-6jp5-wpxx-g65c.md) (CVE-2026-159083) | HIGH | Forge: Denial of service via many signature checks in certificate chain verification | introduced 0, fixed 1.5.0 | 1.5.0 | 2026-12-30 |
+| [GHSA-gf9w-p28v-g2cc](https://github.com/advisories/GHSA-gf9w-p28v-g2cc) (CVE-2026-161285) | MODERATE | Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs | introduced 0, fixed 1.4.6 | 1.4.6 | 2026-12-30 |
+| [GHSA-w9q8-q27m-pgqx](https://github.com/advisories/GHSA-w9q8-q27m-pgqx) (CVE-2026-161283) | MODERATE | Forge: TLS client certificate requirement bypass via session resumption | introduced 0, fixed 1.4.6 | 1.4.6 | 2026-12-30 |
+| [GHSA-wh4r-fjr5-fj52](../../2026/12/GHSA-wh4r-fjr5-fj52.md) (CVE-2026-161284) | HIGH | Forge: TLS server certificate verification bypass via sessions of other hosts | introduced 0, fixed 1.4.6 | 1.4.6 | 2026-12-30 |
+| [GHSA-7v6x-962f-pq9p](../../2026/12/GHSA-7v6x-962f-pq9p.md) (CVE-2026-161286) | HIGH | Forge: TLS certificate verification bypass when replies are processed synchronously | introduced 0, fixed 1.4.6 | 1.4.6 | 2026-12-30 |
+| [GHSA-54mv-5qqw-jjmg](../../2026/12/GHSA-54mv-5qqw-jjmg.md) (CVE-2026-161287) | HIGH | Forge: Denial of service via long host names in X.509 name constraint checks | introduced 1.4.5, fixed 1.4.6; versions 1.4.5 | 1.4.6 | 2026-12-30 |
+| [GHSA-g43v-85q5-vxpx](../../2026/12/GHSA-g43v-85q5-vxpx.md) (CVE-2026-161290) | HIGH | Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain() | introduced 1.4.3, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-v534-89xw-5wvm](../../2026/12/GHSA-v534-89xw-5wvm.md) (CVE-2026-161288) | HIGH | Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain() | introduced 1.4.3, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-hvfg-x766-5wj9](../../2026/12/GHSA-hvfg-x766-5wj9.md) (CVE-2026-161291) | HIGH | Forge: ASN.1 quadratic parsing time via BIT STRING decoding | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-6pgf-8pq2-6hv6](../../2026/12/GHSA-6pgf-8pq2-6hv6.md) (CVE-2026-161292) | HIGH | Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-c8g7-6j84-27x3](https://github.com/advisories/GHSA-c8g7-6j84-27x3) (CVE-2026-161305) | LOW | Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-fmgx-xj44-xhxr](../../2026/12/GHSA-fmgx-xj44-xhxr.md) (CVE-2026-161304) | HIGH | Forge: RSA public-key operations accept keys of any size | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-2j99-9xr9-8qvj](https://github.com/advisories/GHSA-2j99-9xr9-8qvj) (CVE-2026-161308) | LOW | Forge: Incomplete PKCS#7 padding validation in RC2 decryption | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-ch2x-r546-f75q](https://github.com/advisories/GHSA-ch2x-r546-f75q) (CVE-2026-161306) | LOW | Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-c2f4-jhh5-6jxf](https://github.com/advisories/GHSA-c2f4-jhh5-6jxf) (CVE-2026-161312) | MODERATE | Forge: Prototype pollution in forge.form.serialize() via form field names | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-7748-3pxh-4r6r](https://github.com/advisories/GHSA-7748-3pxh-4r6r) (CVE-2026-161314) | MODERATE | Forge: TLS crash on resuming a session whose handshake did not complete | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-mvv2-m5qf-cfcc](https://github.com/advisories/GHSA-mvv2-m5qf-cfcc) (CVE-2026-161315) | MODERATE | Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV | introduced 0.9.1, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-x728-49rf-gm68](https://github.com/advisories/GHSA-x728-49rf-gm68) (CVE-2026-161316) | MODERATE | Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-fx9c-v7fv-x2gr](https://github.com/advisories/GHSA-fx9c-v7fv-x2gr) (CVE-2026-161317) | MODERATE | Forge: X.509 name constraints bypass via directoryName string types | introduced 1.4.3, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-3749-gxg9-4qm7](../../2026/12/GHSA-3749-gxg9-4qm7.md) (CVE-2026-161318) | HIGH | Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID | introduced 1.4.3, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-m29p-c7xq-xwj3](../../2026/12/GHSA-m29p-c7xq-xwj3.md) (CVE-2026-161319) | HIGH | Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate | introduced 1.4.3, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-4f2g-8g52-xpr2](../../2026/12/GHSA-4f2g-8g52-xpr2.md) (CVE-2026-161320) | HIGH | Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain() | introduced 0, fixed 1.4.5 | 1.4.5 | 2026-12-29 |
+| [GHSA-j9p8-jr9h-jf4f](https://github.com/advisories/GHSA-j9p8-jr9h-jf4f) (CVE-2026-159116) | MODERATE | Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain() | introduced 0, fixed 1.5.0 | 1.5.0 | 2026-12-28 |
+| [GHSA-9qhm-wq3j-j774](../../2026/12/GHSA-9qhm-wq3j-j774.md) (CVE-2026-159117) | HIGH | Forge: Host name check of forge.http ignores the names in subjectAltName | introduced 1.4.3, fixed 1.5.0 | 1.5.0 | 2026-12-28 |
+| [GHSA-q5xr-2c22-5qfr](../../2026/12/GHSA-q5xr-2c22-5qfr.md) (CVE-2026-161164) | HIGH | Forge: Certificates can be changed without invalidating their signature through a misplaced "=" in base64 data | introduced 0, fixed 1.4.6 | 1.4.6 | 2026-12-28 |
+| [GHSA-cr65-7wx4-q5vw](https://github.com/advisories/GHSA-cr65-7wx4-q5vw) (CVE-2026-159118) | LOW | Forge: X.509 name constraints bypass via multi-valued RDNs in directory names | introduced 1.4.3, fixed 1.4.6 | 1.4.6 | 2026-12-28 |
+| [GHSA-v27q-xm59-5w47](https://github.com/advisories/GHSA-v27q-xm59-5w47) (CVE-2026-159119) | MODERATE | Forge: Certificates can be issued for a different name if a name has characters above 0xFF | introduced 0, fixed 1.4.6 | 1.4.6 | 2026-12-28 |
+| [GHSA-8vcw-c7rf-mfwq](https://github.com/advisories/GHSA-8vcw-c7rf-mfwq) (CVE-2026-159084) | LOW | Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names | introduced 1.4.3, fixed 1.5.0 | 1.5.0 | 2026-12-28 |
+| [GHSA-4f24-j528-49r3](https://github.com/advisories/GHSA-4f24-j528-49r3) (CVE-2026-159115) | LOW | Forge: Certificates can be changed without invalidating their signature through another encoding | introduced 0, fixed 1.5.0 | 1.5.0 | 2026-12-28 |
 | [GHSA-w73w-hhm4-q25p](https://github.com/advisories/GHSA-w73w-hhm4-q25p) (CVE-2026-140099) | LOW | Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus | introduced 0, fixed 1.4.4 | 1.4.4 | 2026-12-01 |
 | [GHSA-2g46-22mc-6gwp](../../2026/12/GHSA-2g46-22mc-6gwp.md) (CVE-2026-85393) | HIGH | node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm | introduced 0, fixed 1.4.1 | 1.4.1 | 2026-12-01 |
 | [GHSA-6889-vf6x-f3g5](https://github.com/advisories/GHSA-6889-vf6x-f3g5) (CVE-2026-125335) | LOW | Forge: Ed25519 signature verification accepts small-order public keys | introduced 0, fixed 1.4.3 | 1.4.3 | 2026-11-10 |

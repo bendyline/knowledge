@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the NuGet package AlastairLundy.CliIn
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-h4rx-7jm8-fr3g](../../2026/12/GHSA-h4rx-7jm8-fr3g.md) (CVE-2026-149199) | HIGH | CliInvoke has argument injection via missing option terminator in RunnerConfigurationFactory non-shell branch | versions 2.0.2 |  | 2026-12-11 |
-| [GHSA-j73w-8hfr-4gc9](../../2026/09/GHSA-j73w-8hfr-4gc9.md) (CVE-2026-100369) | HIGH | CliInvoke: Argument Injection in Extensibility Runner Factory | introduced 2.0.0-alpha.1, fixed 2.0.2 | 2.0.2 | 2026-09-25 |
+| [GHSA-j73w-8hfr-4gc9](https://github.com/advisories/GHSA-j73w-8hfr-4gc9) (CVE-2026-100369) | HIGH | CliInvoke: Argument Injection in Extensibility Runner Factory | introduced 2.0.0-alpha.1, fixed 2.0.2 | 2.0.2 | 2026-09-25 |

@@ -87,7 +87,7 @@ The MuddyWater attacks are primarily against Middle Eastern nations. However, we
 ## References
 
 - <https://unit42.paloaltonetworks.com/unit42-muddying-the-water-targeted-attacks-in-the-middle-east/>
-- <https://www.cfr.org/interactive/cyber-operations/muddywater>
+- <https://www.cfr.org/cyber-operations/muddywater>
 - <https://www.fireeye.com/blog/threat-research/2018/03/iranian-threat-group-updates-ttps-in-spear-phishing-campaign.html>
 - <https://blog.trendmicro.com/trendlabs-security-intelligence/campaign-possibly-connected-muddywater-surfaces-middle-east-central-asia/>
 - <https://blog.trendmicro.com/trendlabs-security-intelligence/another-potential-muddywater-campaign-uses-powershell-based-prb-backdoor/>

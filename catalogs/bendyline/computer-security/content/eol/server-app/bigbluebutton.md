@@ -44,6 +44,7 @@ Changelog link template: `https://github.com/bigbluebutton/bigbluebutton/release
 
 ### Identifiers
 
+- **purl**: `pkg:github/bigbluebutton/bigbluebutton`
 - **cpe**: `cpe:2.3:a:bigbluebutton:bigbluebutton`
 
 ### Auto

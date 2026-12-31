@@ -29,7 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025 | 2025-02-25 | 2030-04-08 | 2031-04-08 | 2025.0.15.332116 | 2026-12-08 | <https://helpx.adobe.com/coldfusion/kb/coldfusion-2025-updates.html> |
 | 2023 | 2022-05-16 | 2028-05-16 | 2029-05-16 | 2023.0.27.331060 | 2026-12-08 | <https://helpx.adobe.com/coldfusion/kb/coldfusion-2023-updates.html> |
-| 2021 | 2020-11-11 | 2025-12-09 | 2026-11-10 | 2021.0.23.330486 | 2025-12-09 | <https://helpx.adobe.com/coldfusion/kb/coldfusion-2021-updates.html> |
+| 2021 | 2020-11-11 | 2025-12-09 | 2026-11-10 | 2021.0.23.330864 | 2025-12-09 | <https://helpx.adobe.com/coldfusion/kb/coldfusion-2021-updates.html> |
 | 2018 | 2018-07-12 | 2023-07-19 | 2024-07-13 | 2018.0.19.330149 | 2023-07-19 | <https://helpx.adobe.com/coldfusion/kb/coldfusion-2018-updates.html> |
 | 2016 | 2016-02-16 | 2021-03-22 | 2022-02-17 | 2016.0.17.325979 | 2021-03-22 | <https://helpx.adobe.com/coldfusion/kb/coldfusion-2016-updates.html> |
 | 11 | 2014-04-29 | 2019-06-11 | 2021-04-30 | 11.0.19.314546 | 2019-06-11 | <https://helpx.adobe.com/coldfusion/kb/coldfusion-11-updates.html> |
@@ -57,9 +57,6 @@ Changelog link template: `https://helpx.adobe.com/coldfusion/kb/coldfusion-__REL
 
 - **disabled**: true
 - **methods**:
-  - **coldfusion**: <https://helpx.adobe.com/coldfusion/kb/coldfusion-10-updates.html>
-  - **coldfusion**: <https://helpx.adobe.com/coldfusion/kb/coldfusion-11-updates.html>
-  - **coldfusion**: <https://helpx.adobe.com/coldfusion/kb/coldfusion-2016-updates.html>
   - **coldfusion**: <https://helpx.adobe.com/coldfusion/kb/coldfusion-2018-updates.html>
   - **coldfusion**: <https://helpx.adobe.com/coldfusion/kb/coldfusion-2021-updates.html>
   - **coldfusion**: <https://helpx.adobe.com/coldfusion/kb/coldfusion-2023-updates.html>

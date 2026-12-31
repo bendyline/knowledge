@@ -26,4 +26,4 @@ This threat actor targets Uighurs—a minority ethnic group located primarily in
 
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/henbox>
+- <https://www.cfr.org/cyber-operations/henbox>

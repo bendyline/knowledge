@@ -8,20 +8,23 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "better-auth"
-  advisories: 30
+  advisories: 33
+  high: 21
+  moderate: 4
   low: 4
-  high: 19
   critical: 4
-  moderate: 3
-  latest: "2026-10-27"
+  latest: "2026-12-22"
 ---
 
 # better-auth
 
-Security advisories reviewed by GitHub for the npm package better-auth: 30 advisories (4 critical, 19 high, 3 moderate, 4 low), most recently published 2026-10-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=better-auth>.
+Security advisories reviewed by GitHub for the npm package better-auth: 33 advisories (4 critical, 21 high, 4 moderate, 4 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=better-auth>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-q747-mqgr-4gh7](../../2026/12/GHSA-q747-mqgr-4gh7.md) (CVE-2026-141323) | HIGH | better-auth: Phone numbers can be claimed before they are verified | introduced 0.4.12-beta.7, fixed 1.7.16 | 1.7.16 | 2026-12-22 |
+| [GHSA-q747-mqgr-4gh7](../../2026/12/GHSA-q747-mqgr-4gh7.md) (CVE-2026-141323) | HIGH | better-auth: Phone numbers can be claimed before they are verified | introduced 1.8.0-beta.0, fixed 1.8.0-beta.5 | 1.8.0-beta.5 | 2026-12-22 |
+| [GHSA-vr8j-hjfq-3p96](https://github.com/advisories/GHSA-vr8j-hjfq-3p96) (withdrawn) | MODERATE | Duplicate Advisory: better-auth: Phone numbers can be claimed before they are verified | introduced 0.4.12-beta.7 |  | 2026-12-01 |
 | [GHSA-44jh-23m7-hpcf](https://github.com/advisories/GHSA-44jh-23m7-hpcf) | LOW | @better-auth/drizzle-adapter: Concurrent requests can exceed rate limits on PostgreSQL | introduced 1.6.17, fixed 1.7.7 | 1.7.7 | 2026-10-27 |
 | [GHSA-r4xp-prcw-77qf](../../2026/10/GHSA-r4xp-prcw-77qf.md) | HIGH | better-auth: OAuth Proxy lets an attacker sign in as another user | introduced 1.5.0-beta.12, fixed 1.7.7 | 1.7.7 | 2026-10-27 |
 | [GHSA-965c-763c-88jm](../../2026/10/GHSA-965c-763c-88jm.md) (CVE-2026-114607) | CRITICAL | better-auth: OAuth state can be used as a Magic Link to sign in as another user | introduced 1.4.0-beta.18, fixed 1.7.7 | 1.7.7 | 2026-10-27 |

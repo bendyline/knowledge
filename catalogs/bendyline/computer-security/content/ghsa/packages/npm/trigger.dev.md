@@ -29,5 +29,5 @@ Security advisories reviewed by GitHub for the npm package trigger.dev: 10 advis
 | [GHSA-gg6r-gp4c-89hp](../../2026/10/GHSA-gg6r-gp4c-89hp.md) | CRITICAL | Trigger.dev: V1 coordinator default-secret unauth Socket.IO | introduced 0, fixed 4.5.4 | 4.5.4 | 2026-10-02 |
 | [GHSA-q567-cr4x-96w4](https://github.com/advisories/GHSA-q567-cr4x-96w4) | MODERATE | Trigger.dev: Blind SSRF via alert-channel webhook | introduced 0, fixed 4.5.2 | 4.5.2 | 2026-10-02 |
 | [GHSA-pp95-gc86-jq6q](../../2026/10/GHSA-pp95-gc86-jq6q.md) | HIGH | Trigger.dev: Missing Authentication in Run Replay Action Allows Cross-Organization Task Execution (IDOR) | introduced 0, fixed 4.5.2 | 4.5.2 | 2026-10-02 |
-| [GHSA-xxv7-2vv3-h682](../../2026/10/GHSA-xxv7-2vv3-h682.md) | HIGH | Trigger.dev: Server-side request forgery via unvalidated webhook alert-channel URL | introduced 0, fixed 4.5.2 | 4.5.2 | 2026-10-02 |
-| [GHSA-qxpp-qjg8-x4jv](../../2026/10/GHSA-qxpp-qjg8-x4jv.md) | HIGH | Trigger.dev: Run replay injects a task run into an attacker-chosen environment (cross-tenant write) | introduced 0, fixed 4.5.2 | 4.5.2 | 2026-10-02 |
+| [GHSA-xxv7-2vv3-h682](https://github.com/advisories/GHSA-xxv7-2vv3-h682) | HIGH | Trigger.dev: Server-side request forgery via unvalidated webhook alert-channel URL | introduced 0, fixed 4.5.2 | 4.5.2 | 2026-10-02 |
+| [GHSA-qxpp-qjg8-x4jv](https://github.com/advisories/GHSA-qxpp-qjg8-x4jv) | HIGH | Trigger.dev: Run replay injects a task run into an attacker-chosen environment (cross-tenant write) | introduced 0, fixed 4.5.2 | 4.5.2 | 2026-10-02 |

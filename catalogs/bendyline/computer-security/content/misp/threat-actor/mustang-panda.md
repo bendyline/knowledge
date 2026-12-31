@@ -20,6 +20,7 @@ aliases:
   - "Hive0154"
   - "Mustang Panda"
   - "UNK_SteadySplit"
+  - "PKPLUG"
 misp:
   cluster: "threat-actor"
   uuid: "78bf726c-a9e6-11e8-9e43-77249a2f7339"
@@ -64,6 +65,7 @@ Recently, Falcon Intelligence observed new activity from MUSTANG PANDA, using a 
 - Hive0154
 - Mustang Panda
 - UNK_SteadySplit
+- PKPLUG
 
 ## Suspected victims (CFR)
 
@@ -83,10 +85,11 @@ Recently, Falcon Intelligence observed new activity from MUSTANG PANDA, using a 
 ## Related
 
 - overlaps: [RedDelta](reddelta.md) (fceed509-938e-4f9e-acd4-76e6c28dc6f1) — `estimative-language:likelihood-probability="likely"`
+- uses: 64fa0de0-6240-41f4-8638-f4ca7ed528fd (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/mustang-panda>
+- <https://www.cfr.org/cyber-operations/mustang-panda>
 - <https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/>
 - <https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2020CrowdStrikeGlobalThreatReport.pdf>
 - <https://www.secureworks.com/research/threat-profiles/bronze-president>
@@ -105,3 +108,6 @@ Recently, Falcon Intelligence observed new activity from MUSTANG PANDA, using a 
 - <https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf>
 - <https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/>
 - <https://www.ibm.com/think/x-force/trapping-a-mustang-panda>
+- <https://www.cfr.org/cyber-operations/pkplug>
+- <https://unit42.paloaltonetworks.com/pkplug_chinese_cyber_espionage_group_attacking_asia/>
+- <https://unit42.paloaltonetworks.com/thor-plugx-variant/>

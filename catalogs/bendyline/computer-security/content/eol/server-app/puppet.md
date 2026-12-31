@@ -57,6 +57,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 ### Identifiers
 
+- **purl**: `pkg:github/puppetlabs/puppet`
 - **repology**: puppet
 - **cpe**: `cpe:/a:puppet:puppet`
 - **cpe**: `cpe:2.3:a:puppet:puppet`

@@ -47,5 +47,5 @@ Sowbug has been conducting highly targeted cyber attacks against organizations i
 ## References
 
 - <https://www.symantec.com/connect/blogs/sowbug-cyber-espionage-group-targets-south-american-and-southeast-asian-governments>
-- <https://www.cfr.org/interactive/cyber-operations/sowbug>
+- <https://www.cfr.org/cyber-operations/sowbug>
 - <https://attack.mitre.org/groups/G0054/>

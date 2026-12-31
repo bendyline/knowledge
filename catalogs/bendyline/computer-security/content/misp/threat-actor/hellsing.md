@@ -39,5 +39,5 @@ This threat actor uses spear-phishing techniques to compromise diplomatic target
 
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/hellsing>
+- <https://www.cfr.org/cyber-operations/hellsing>
 - <https://securelist.com/the-chronicles-of-the-hellsing-apt-the-empire-strikes-back/69567/>

@@ -63,8 +63,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 ### Auto
 
 - **methods**:
-  - version_table: <https://sort.veritas.com/eosl?prod=58991>; render_javascript: true; render_javascript_wait_for: #eosl_tbl tbody tr; name_column: Version; date_column: Release Date(GA); **regex**: ^(?P\<value\>\\d+(?:\\.\\d+)\{1,3\}(?: MR\\d+)?)\$; **template**: `{{value}}`
-  - release_table: <https://sort.veritas.com/eosl?prod=58991>; render_javascript: true; render_javascript_wait_for: #eosl_tbl tbody tr; **selector**: #eosl_tbl
+  - version_table: <https://sort.veritas.com/eosl?prod=58991>; render_javascript: true; user_agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0; render_javascript_wait_for: #eosl_tbl tbody tr; name_column: Version; date_column: Release Date(GA); **regex**: ^(?P\<value\>\\d+(?:\\.\\d+)\{1,3\}(?: MR\\d+)?)\$; **template**: `{{value}}`
+  - release_table: <https://sort.veritas.com/eosl?prod=58991>; render_javascript: true; user_agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0; render_javascript_wait_for: #eosl_tbl tbody tr; **selector**: #eosl_tbl
     - **fields**:
       - **releaseCycle**:
         - **column**: Version

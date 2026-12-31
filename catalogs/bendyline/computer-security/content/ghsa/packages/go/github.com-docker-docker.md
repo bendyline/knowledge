@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Go"
   name: "github.com/docker/docker"
-  advisories: 49
+  advisories: 50
+  high: 12
   moderate: 29
-  high: 11
   low: 4
   critical: 5
-  latest: "2026-12-03"
+  latest: "2026-12-21"
 ---
 
 # github.com/docker/docker
 
-Security advisories reviewed by GitHub for the Go package github.com/docker/docker: 49 advisories (5 critical, 11 high, 29 moderate, 4 low), most recently published 2026-12-03. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2Fdocker%2Fdocker>.
+Security advisories reviewed by GitHub for the Go package github.com/docker/docker: 50 advisories (5 critical, 12 high, 29 moderate, 4 low), most recently published 2026-12-21. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2Fdocker%2Fdocker>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-7cfq-22r6-qp73](../../2026/12/GHSA-7cfq-22r6-qp73.md) (CVE-2026-92543) | HIGH | Docker Engine insecure-registry fallback via malicious DNS responses | introduced 0, last_affected 28.5.2 |  | 2026-12-21 |
 | [GHSA-6m9p-4h64-m6vh](https://github.com/advisories/GHSA-6m9p-4h64-m6vh) (CVE-2026-92542) | MODERATE | Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks | introduced 0, fixed 25.0.19-0.20260930191804-250d0dd1b699 | 25.0.19-0.20260930191804-250d0dd1b699 | 2026-12-03 |
 | [GHSA-6m9p-4h64-m6vh](https://github.com/advisories/GHSA-6m9p-4h64-m6vh) (CVE-2026-92542) | MODERATE | Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks | introduced 26.0.0-rc1, last_affected 28.5.2 |  | 2026-12-03 |
 | [GHSA-rg2x-37c3-w2rh](https://github.com/advisories/GHSA-rg2x-37c3-w2rh) (CVE-2026-42306) | HIGH | Docker: Race condition in docker cp allows bind mount redirection to host path | introduced 0, last_affected 28.5.2 |  | 2026-05-18 |

@@ -26,7 +26,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date |
 | --- | --- | --- | --- | --- | --- |
-| 25.12 | 2026-03-06 | No | 2027-02-28 | 25.12.6 | 2026-10-18 |
+| 25.12 | 2026-03-06 | No | 2027-02-28 | 25.12.7 | 2026-12-19 |
 | 24.10 | 2025-02-06 | 2026-03-05 | 2026-09-30 | 24.10.8 | 2026-07-25 |
 | 23.05 | 2023-10-13 | 2025-02-04 | 2025-08-31 | 23.05.6 | 2025-08-16 |
 | 22.03 | 2022-09-06 | 2023-10-11 | 2024-07-31 | 22.03.7 | 2024-07-23 |

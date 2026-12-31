@@ -101,6 +101,7 @@ This threat actor targets industrial control systems, using a tool called Black 
 - similar: 473eb51c-36cb-5e3a-8347-2f57df809be9 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: b4fbf3b0-1a5e-4bdc-8977-74fff1db19ff (not in this catalog) — `estimative-language:likelihood-probability="almost-certain"`
 - similar: 0fdab65b-3e2b-5fd8-be36-cc18c7bcc1d7 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- uses: 00c31914-bc0e-11e8-8241-3ff3b5e4671d (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
@@ -130,3 +131,4 @@ This threat actor targets industrial control systems, using a tool called Black 
 - <https://services.google.com/fh/files/misc/apt44-unearthing-sandworm.pdf>
 - <https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/>
 - <https://cert.gov.ua/article/4279195>
+- <https://attack.mitre.org/software/S0368/>

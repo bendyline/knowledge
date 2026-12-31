@@ -27,7 +27,7 @@ Note that using `except Exception` is still too broad as per [pyscg-0015: Handle
 
 The `noncompliant01.py` code demonstrates a bare `except` on a `ZeroDivisionError` and must be run on the command line in order to experience the issue.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0016/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0016/noncompliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -61,7 +61,7 @@ The process will have to be terminated or killed in order to stop it. A programm
 
 The `compliant01.py` code example can be stopped via `CTRL+C` on the command line as it is catching the self created `ZeroDivisionError` instead of using a bare exception.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0016/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0016/compliant01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -90,7 +90,7 @@ If recovery from an exception remains impossible, it is often best practice to w
 
 `example01.py` assist in the understanding of Java's SEI Cert exceptions [SEI CERT ERR00-J 2025](https://wiki.sei.cmu.edu/confluence/display/java/ERR00-J.+Do+not+suppress+or+ignore+checked+exceptions) by providing a use-case specific explanation `slice_cake:You got to give me plates` when re-throwing `ZeroDivisionError`.
 
-*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0016/example01.py):*
+*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0016/example01.py):*
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors

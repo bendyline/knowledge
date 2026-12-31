@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the NuGet package AlastairLundy.CliIn
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-wrvw-254r-wpmv](../../2026/09/GHSA-wrvw-254r-wpmv.md) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 1.0.0-rc.1, fixed 2.0.2 | 2.0.2 | 2026-09-25 |
+| [GHSA-wrvw-254r-wpmv](https://github.com/advisories/GHSA-wrvw-254r-wpmv) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 1.0.0-rc.1, fixed 2.0.2 | 2.0.2 | 2026-09-25 |

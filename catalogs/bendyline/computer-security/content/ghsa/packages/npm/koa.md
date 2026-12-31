@@ -8,20 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "koa"
-  advisories: 13
+  advisories: 14
+  low: 4
   high: 2
   moderate: 4
-  low: 3
   critical: 4
-  latest: "2026-02-26"
+  latest: "2026-12-02"
 ---
 
 # koa
 
-Security advisories reviewed by GitHub for the npm package koa: 13 advisories (4 critical, 2 high, 4 moderate, 3 low), most recently published 2026-02-26. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=koa>.
+Security advisories reviewed by GitHub for the npm package koa: 14 advisories (4 critical, 2 high, 4 moderate, 4 low), most recently published 2026-12-02. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=koa>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-hmmp-q352-cg4j](https://github.com/advisories/GHSA-hmmp-q352-cg4j) (CVE-2026-142247) | LOW | Koa: Host header validation bypass can poison generated URLs | introduced 0, last_affected 3.3.0 |  | 2026-12-02 |
 | [GHSA-7gcc-r8m5-44qm](https://github.com/advisories/GHSA-7gcc-r8m5-44qm) (CVE-2026-27959) | HIGH | Koa has Host Header Injection via ctx.hostname | introduced 3.0.0, fixed 3.1.2 | 3.1.2 | 2026-02-26 |
 | [GHSA-7gcc-r8m5-44qm](https://github.com/advisories/GHSA-7gcc-r8m5-44qm) (CVE-2026-27959) | HIGH | Koa has Host Header Injection via ctx.hostname | introduced 0, fixed 2.16.4 | 2.16.4 | 2026-02-26 |
 | [GHSA-g8mr-fgfg-5qpc](https://github.com/advisories/GHSA-g8mr-fgfg-5qpc) (CVE-2025-62595) | MODERATE | Koa Vulnerable to Open Redirect via Trailing Double-Slash (//) in back Redirect Logic | introduced 3.0.1, fixed 3.0.3 | 3.0.3 | 2025-10-21 |

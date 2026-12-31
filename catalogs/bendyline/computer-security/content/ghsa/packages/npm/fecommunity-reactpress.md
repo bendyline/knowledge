@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package @fecommunity/reactpre
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-wmw4-mw6x-6vfm](../../2026/09/GHSA-wmw4-mw6x-6vfm.md) (CVE-2026-61685) | HIGH | ReactPress has SQL injection via dynamic column names in TypeORM query builders | introduced 0, fixed 3.7.0 | 3.7.0 | 2026-09-23 |
+| [GHSA-wmw4-mw6x-6vfm](https://github.com/advisories/GHSA-wmw4-mw6x-6vfm) (CVE-2026-61685) | HIGH | ReactPress has SQL injection via dynamic column names in TypeORM query builders | introduced 0, fixed 3.7.0 | 3.7.0 | 2026-09-23 |

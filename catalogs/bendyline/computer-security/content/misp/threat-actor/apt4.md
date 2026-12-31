@@ -57,6 +57,6 @@ misp:
 - <https://www.alienvault.com/open-threat-exchange/blog/new-sykipot-developments>
 - <http://blog.trendmicro.com/trendlabs-security-intelligence/sykipot-now-targeting-us-civil-aviation-sector-information/>
 - <https://www.sans.org/reading-room/whitepapers/malicious/detailed-analysis-sykipot-smartcard-proxy-variant-33919>
-- <https://www.cfr.org/interactive/cyber-operations/sykipot>
+- <https://web.archive.org/web/20250704002531/https://www.cfr.org/cyber-operations/sykipot>
 - <https://www.secureworks.com/research/threat-profiles/bronze-edison>
 - <https://www.mandiant.com/resources/insights/apt-groups>

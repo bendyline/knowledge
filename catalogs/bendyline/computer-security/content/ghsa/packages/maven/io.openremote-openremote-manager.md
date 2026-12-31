@@ -9,19 +9,20 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "io.openremote:openremote-manager"
-  advisories: 9
-  moderate: 2
+  advisories: 10
+  moderate: 3
   high: 5
   critical: 2
-  latest: "2026-11-20"
+  latest: "2026-12-18"
 ---
 
 # io.openremote\:openremote-manager
 
-Security advisories reviewed by GitHub for the Maven package io.openremote\:openremote-manager: 9 advisories (2 critical, 5 high, 2 moderate), most recently published 2026-11-20. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=io.openremote%3Aopenremote-manager>.
+Security advisories reviewed by GitHub for the Maven package io.openremote\:openremote-manager: 10 advisories (2 critical, 5 high, 3 moderate), most recently published 2026-12-18. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=io.openremote%3Aopenremote-manager>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-fv8q-rwj8-2c55](https://github.com/advisories/GHSA-fv8q-rwj8-2c55) | MODERATE | OpenRemote: Cross-Realm Syslog Information Disclosure | introduced 0, fixed 1.26.2 | 1.26.2 | 2026-12-18 |
 | [GHSA-3h6w-xcw3-9xjj](https://github.com/advisories/GHSA-3h6w-xcw3-9xjj) (CVE-2026-104885) | MODERATE | OpenRemote: Cross-realm MQTT session disconnect without authorization | introduced 0, fixed 1.31.0 | 1.31.0 | 2026-11-20 |
 | [GHSA-cgfv-jrfp-2r7v](https://github.com/advisories/GHSA-cgfv-jrfp-2r7v) | HIGH | OpenRemote has Authenticated SQL Injection via Datapoint Crosstab Export | introduced 0, fixed 1.26.0 | 1.26.0 | 2026-07-06 |
 | [GHSA-xqr9-4wvv-gvch](https://github.com/advisories/GHSA-xqr9-4wvv-gvch) (CVE-2026-54641) | HIGH | OpenRemote has Cross-Realm User Information Disclosure in UserResourceImpl | introduced 0, fixed 1.24.2 | 1.24.2 | 2026-07-06 |

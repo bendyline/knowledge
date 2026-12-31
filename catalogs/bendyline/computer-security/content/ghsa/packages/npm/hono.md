@@ -8,19 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "hono"
-  advisories: 61
-  moderate: 48
-  low: 6
+  advisories: 63
+  low: 7
+  moderate: 49
   high: 7
-  latest: "2026-11-12"
+  latest: "2026-12-22"
 ---
 
 # hono
 
-Security advisories reviewed by GitHub for the npm package hono: 61 advisories (7 high, 48 moderate, 6 low), most recently published 2026-11-12. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=hono>.
+Security advisories reviewed by GitHub for the npm package hono: 63 advisories (7 high, 49 moderate, 7 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=hono>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-fchq-xxfc-3c5m](https://github.com/advisories/GHSA-fchq-xxfc-3c5m) (CVE-2026-154431) | LOW | Hono: AWS Lambda adapters put the \`Host\` header into the request URL without a check, leading to path confusion behind an Application Load Balancer | introduced 0, fixed 4.13.26 | 4.13.26 | 2026-12-22 |
+| [GHSA-wh4w-qw73-cw25](https://github.com/advisories/GHSA-wh4w-qw73-cw25) (withdrawn) | MODERATE | Duplicate Advisory: AWS Lambda adapters put the \`Host\` header into the request URL without a check, leading to path confusion behind an Application Load Balancer | introduced 0 |  | 2026-12-17 |
 | [GHSA-46wx-v44x-9hh2](https://github.com/advisories/GHSA-46wx-v44x-9hh2) (CVE-2026-126355) | MODERATE | Hono: \`csrf()\` does not check requests sent by hyperlink auditing (\`text/ping\`) | introduced 0, fixed 4.13.16 | 4.13.16 | 2026-11-12 |
 | [GHSA-4h7h-rv7c-7m2v](https://github.com/advisories/GHSA-4h7h-rv7c-7m2v) (CVE-2026-126356) | MODERATE | Hono: \`validator('form')\` skips validation for \`multipart/form-data\` requests with extra parameters | introduced 4.5.1, fixed 4.13.16 | 4.13.16 | 2026-11-12 |
 | [GHSA-4m76-xfj5-7975](https://github.com/advisories/GHSA-4m76-xfj5-7975) (CVE-2026-126357) | MODERATE | Hono: \`mount()\` and \`app.mount()\` can forward a path that bypasses middleware scoped inside the mount prefix | introduced 0, fixed 4.13.16 | 4.13.16 | 2026-11-12 |

@@ -29,12 +29,12 @@ depending on the support level, is available using the commercial distribution o
 
 Dates are when each phase ends. "Yes" means the phase has ended without a published date; "No" means no end is announced.
 
-| Release cycle | Released | Support | Confluent Community software End of Support | Latest version | Latest release date | Changelog |
+| Release cycle | Released | Support | Confluent Enterprise Standard End of Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
 | 4.4 | 2026-10-13 | No | 2028-10-27 | 4.4.0 | 2026-10-13 | <https://archive.apache.org/dist/kafka/4.4.0/RELEASE_NOTES.html> |
 | 4.3 | 2026-05-20 | No | 2028-06-17 | 4.3.2 | 2026-10-20 | <https://archive.apache.org/dist/kafka/4.3.2/RELEASE_NOTES.html> |
 | 4.2 | 2026-02-17 | No | 2028-03-04 | 4.2.2 | 2026-09-28 | <https://archive.apache.org/dist/kafka/4.2.2/RELEASE_NOTES.html> |
-| 4.1 | 2025-09-02 | No | 2027-10-15 | 4.1.2 | 2026-03-16 | <https://archive.apache.org/dist/kafka/4.1.2/RELEASE_NOTES.html> |
+| 4.1 | 2025-09-02 | 2026-10-26 | 2027-10-15 | 4.1.2 | 2026-03-16 | <https://archive.apache.org/dist/kafka/4.1.2/RELEASE_NOTES.html> |
 | 4.0 | 2025-03-18 | 2026-07-03 | 2027-06-11 | 4.0.2 | 2026-03-18 | <https://archive.apache.org/dist/kafka/4.0.2/RELEASE_NOTES.html> |
 | 3.9 | 2024-11-06 | 2026-07-03 | 2027-02-19 | 3.9.2 | 2026-02-21 | <https://archive.apache.org/dist/kafka/3.9.2/RELEASE_NOTES.html> |
 | 3.8 | 2024-07-26 | 2024-11-06 | 2026-12-02 | 3.8.1 | 2024-10-29 | <https://archive.apache.org/dist/kafka/3.8.1/RELEASE_NOTES.html> |
@@ -73,7 +73,7 @@ Changelog link template: `https://archive.apache.org/dist/kafka/__LATEST__/RELEA
 - **iconSlug**: apachekafka
 - **permalink**: /apache-kafka
 - **eolColumn**: Support
-- **eoesColumn**: Confluent Community software End of Support
+- **eoesColumn**: Confluent Enterprise Standard End of Support
 - **versionCommand**: \$\{KAFKA_HOME\}/bin/kafka-topics.sh --version
 
 ### Alternate urls

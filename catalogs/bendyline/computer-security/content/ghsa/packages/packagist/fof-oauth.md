@@ -20,5 +20,5 @@ Security advisories reviewed by GitHub for the Packagist package fof/oauth: 2 ad
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-g7vj-c29h-3h5m](../../2026/09/GHSA-g7vj-c29h-3h5m.md) (CVE-2026-92161) | CRITICAL | FriendsOfFlarum OAuth: Unauthenticated account takeover via unverified email trust in Discord OAuth provider | introduced 0, fixed 1.7.4 | 1.7.4 | 2026-09-25 |
-| [GHSA-g7vj-c29h-3h5m](../../2026/09/GHSA-g7vj-c29h-3h5m.md) (CVE-2026-92161) | CRITICAL | FriendsOfFlarum OAuth: Unauthenticated account takeover via unverified email trust in Discord OAuth provider | introduced 2.0.0-beta.1, fixed 2.0.0-beta.4 | 2.0.0-beta.4 | 2026-09-25 |
+| [GHSA-g7vj-c29h-3h5m](https://github.com/advisories/GHSA-g7vj-c29h-3h5m) (CVE-2026-92161) | CRITICAL | FriendsOfFlarum OAuth: Unauthenticated account takeover via unverified email trust in Discord OAuth provider | introduced 0, fixed 1.7.4 | 1.7.4 | 2026-09-25 |
+| [GHSA-g7vj-c29h-3h5m](https://github.com/advisories/GHSA-g7vj-c29h-3h5m) (CVE-2026-92161) | CRITICAL | FriendsOfFlarum OAuth: Unauthenticated account takeover via unverified email trust in Discord OAuth provider | introduced 2.0.0-beta.1, fixed 2.0.0-beta.4 | 2.0.0-beta.4 | 2026-09-25 |

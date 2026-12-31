@@ -45,10 +45,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Codename | Released | Active support ends | End of life | Latest version | Latest release date | Changelog | supportedPhpVersions | staleReleaseThresholdDays |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5.4 | Chiffon | 2026-07-19 | No | No | 5.4.5 | 2026-11-22 | <https://github.com/cakephp/cakephp/releases/5.4.5> | 8.2 - 8.5 |  |
-| 5.3 | Chiffon | 2026-01-09 | 2026-07-20 | No | 5.3.9 | 2026-11-22 | <https://github.com/cakephp/cakephp/releases/5.3.9> | 8.2 - 8.5 |  |
-| 5.2 | Chiffon | 2025-03-29 | 2026-01-10 | No | 5.2.17 | 2026-11-22 | <https://github.com/cakephp/cakephp/releases/5.2.17> | 8.1 - 8.5 |  |
-| 4.6 | Strawberry | 2025-03-22 | 2025-09-09 | No | 4.6.7 | 2026-11-22 | <https://github.com/cakephp/cakephp/releases/4.6.7> | 7.4 - 8.3 |  |
+| 5.4 | Chiffon | 2026-07-19 | No | No | 5.4.6 | 2026-12-20 | <https://github.com/cakephp/cakephp/releases/5.4.6> | 8.2 - 8.5 |  |
+| 5.3 | Chiffon | 2026-01-09 | 2026-07-20 | No | 5.3.10 | 2026-12-20 | <https://github.com/cakephp/cakephp/releases/5.3.10> | 8.2 - 8.5 |  |
+| 5.2 | Chiffon | 2025-03-29 | 2026-01-10 | No | 5.2.18 | 2026-12-20 | <https://github.com/cakephp/cakephp/releases/5.2.18> | 8.1 - 8.5 |  |
+| 4.6 | Strawberry | 2025-03-22 | 2025-09-09 | No | 4.6.8 | 2026-12-20 | <https://github.com/cakephp/cakephp/releases/4.6.8> | 7.4 - 8.3 |  |
 | 5.1 | Chiffon | 2024-09-13 | 2025-03-30 | 2026-07-19 | 5.1.10 | 2026-07-16 | <https://github.com/cakephp/cakephp/releases/5.1.10> | 8.1 - 8.5 | 500 |
 | 4.5 | Strawberry | 2023-10-14 | 2025-03-23 | 2026-09-09 | 4.5.12 | 2026-07-14 | <https://github.com/cakephp/cakephp/releases/4.5.12> | 7.4 - 8.3 |  |
 | 5.0 | Chiffon | 2023-09-09 | 2024-09-14 | 2026-01-09 | 5.0.11 | 2024-09-12 | <https://github.com/cakephp/cakephp/releases/5.0.11> | 8.1 - 8.3 | 500 |
@@ -105,6 +105,8 @@ Changelog link template: `https://github.com/cakephp/cakephp/releases/__LATEST__
 
 ### Identifiers
 
+- **purl**: `pkg:composer/cakephp/cakephp`
+- **purl**: `pkg:github/cakephp/cakephp`
 - **repology**: cakephp
 - **cpe**: `cpe:/a:cakephp:cakephp`
 - **cpe**: `cpe:2.3:a:cakephp:cakephp`

@@ -50,6 +50,7 @@ Changelog link template: `https://docs.joomla.org/Special:MyLanguage/Joomla_{{'_
 
 ### Identifiers
 
+- **purl**: `pkg:github/joomla/joomla-cms`
 - **repology**: joomla
 - **cpe**: `cpe:2.3:a:joomla:joomla\!`
 

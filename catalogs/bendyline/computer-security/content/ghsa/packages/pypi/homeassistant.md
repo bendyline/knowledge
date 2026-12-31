@@ -8,8 +8,8 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "homeassistant"
-  advisories: 12
-  critical: 2
+  advisories: 13
+  critical: 3
   moderate: 4
   high: 4
   low: 2
@@ -18,13 +18,14 @@ ghsaPackage:
 
 # homeassistant
 
-Security advisories reviewed by GitHub for the PyPI package homeassistant: 12 advisories (2 critical, 4 high, 4 moderate, 2 low), most recently published 2026-09-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=homeassistant>.
+Security advisories reviewed by GitHub for the PyPI package homeassistant: 13 advisories (3 critical, 4 high, 4 moderate, 2 low), most recently published 2026-09-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=homeassistant>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-wx4m-69m9-gx3m](../../2026/09/GHSA-wx4m-69m9-gx3m.md) (CVE-2026-91130) | CRITICAL | Home Assistant: XSS in Statistics Graph Card | introduced 0, fixed 2026.7.0 | 2026.7.0 | 2026-09-22 |
+| [GHSA-wx4m-69m9-gx3m](https://github.com/advisories/GHSA-wx4m-69m9-gx3m) (CVE-2026-91130) | CRITICAL | Home Assistant: XSS in Statistics Graph Card | introduced 0, fixed 2026.7.0 | 2026.7.0 | 2026-09-22 |
 | [GHSA-4ghv-53cq-7wp3](https://github.com/advisories/GHSA-4ghv-53cq-7wp3) (CVE-2026-91129) | MODERATE | Home Assistant: mDNS Server-Side Request Forgery | introduced 0, fixed 2026.2.3 | 2026.2.3 | 2026-09-22 |
 | [GHSA-5hxg-r395-fqxx](https://github.com/advisories/GHSA-5hxg-r395-fqxx) (CVE-2026-64825) | CRITICAL | Home Assistant Core vulnerable to Path Traversal via backup upload during onboarding | introduced 0, fixed 2026.6.0 | 2026.6.0 | 2026-07-21 |
+| [GHSA-cwh8-w64c-4j5h](https://github.com/advisories/GHSA-cwh8-w64c-4j5h) (CVE-2026-64824) | CRITICAL | Home Assistant Core contains symlink path traversal RCE via backup-restore | introduced 0, fixed 2026.7.0 | 2026.7.0 | 2026-07-21 |
 | [GHSA-x84v-g949-293w](https://github.com/advisories/GHSA-x84v-g949-293w) (CVE-2026-54317) | HIGH | Home Assistant: Konnected alarm-panel switch state and zone topology disclosed to unauthenticated actors on the LAN | introduced 0, fixed 2026.6.0 | 2026.6.0 | 2026-06-19 |
 | [GHSA-46j8-vpx8-6p72](https://github.com/advisories/GHSA-46j8-vpx8-6p72) (CVE-2026-33045) | LOW | Home Assistant has stored XSS in history-graphs | introduced 2025.02, fixed 2026.01 | 2026.01 | 2026-03-27 |
 | [GHSA-r584-6283-p7xc](https://github.com/advisories/GHSA-r584-6283-p7xc) (CVE-2026-33044) | LOW | Home Assistant has stored XSS in Map-card through malicious device name | introduced 2020.02, fixed 2026.01 | 2026.01 | 2026-03-27 |

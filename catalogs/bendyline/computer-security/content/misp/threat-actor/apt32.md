@@ -91,7 +91,6 @@ Cyber espionage actors, now designated by FireEye as APT32 (OceanLotus Group), a
 ## Related
 
 - similar: 247cb30b-955f-42eb-97a5-a89fef69341e (not in this catalog) — `estimative-language:likelihood-probability="likely"`
-- similar: 7e5a571f-dee2-4cae-a960-f8ab8a8fb1cf (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: 37808cab-cbb3-560b-bebd-375fa328ea1e (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: ad1a6df6-2251-5e47-a245-8693c1ace8fb (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
@@ -103,7 +102,7 @@ Cyber espionage actors, now designated by FireEye as APT32 (OceanLotus Group), a
 - <https://www.scmagazineuk.com/ocean-lotus-groupapt-32-identified-as-vietnamese-apt-group/article/663565/>
 - <https://www.brighttalk.com/webcast/10703/261205>
 - <https://github.com/eset/malware-research/tree/master/oceanlotus>
-- <https://www.cfr.org/interactive/cyber-operations/ocean-lotus>
+- <https://www.cfr.org/cyber-operations/ocean-lotus>
 - <https://www.accenture.com/us-en/blogs/blogs-pond-loach-delivers-badcake-malware>
 - <https://www.secureworks.com/research/threat-profiles/tin-woodlawn>
 - <https://www.volexity.com/blog/2020/11/06/oceanlotus-extending-cyber-espionage-operations-through-fake-websites/>

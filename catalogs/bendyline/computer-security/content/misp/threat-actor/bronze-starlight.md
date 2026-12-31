@@ -39,9 +39,16 @@ CTU researchers assess with moderate confidence that BRONZE STARLIGHT is located
 - Cinnamon Tempest\:d0c33595-b684-45ef-91c3-e2f5ce1a8191
 - BRONZE STARLIGHT\:a7119872-bc6b-494b-9f7a-8c50faaf53a9
 
+## ransomlook-reference
+
+- <https://www.ransomlook.io/group/atomsilo>
+- <https://www.ransomlook.io/group/cheers>
+
 ## Related
 
 - similar: 43fe584d-88e5-5f2b-a9fd-a866e62040bb (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- related-to: a322f03f-4bc8-455f-b302-e8724c46f80c (not in this catalog) — `ransomlook:relationship="threat-actor"`
+- related-to: eac9a5d5-509b-421a-a2d2-d91f7b27383a (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

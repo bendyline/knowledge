@@ -91,6 +91,7 @@ Changelog link template: `https://experienceleague.adobe.com/docs/commerce-opera
 
 ### Identifiers
 
+- **purl**: `pkg:github/magento/magento2`
 - **cpe**: `cpe:/a:magento:magento`
 - **cpe**: `cpe:2.3:a:magento:magento`
 

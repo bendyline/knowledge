@@ -25,6 +25,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Maintenance Support | Lifecycle Support |
 | --- | --- | --- | --- | --- |
+| 5.1 | 2026-08-13 |  | No | No |
 | 5.0 | 2025-09-24 |  | 2026-12-08 | 2027-03-08 |
 | 4.8 | 2024-07-02 | Yes | 2029-12-31 | 2030-03-31 |
 | 4.7 | 2023-10-31 |  | 2024-11-12 | 2025-02-12 |

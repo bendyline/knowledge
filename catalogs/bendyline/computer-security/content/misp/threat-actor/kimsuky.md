@@ -99,11 +99,12 @@ This threat actor targets South Korean think tanks, industry, nuclear power oper
 - similar: 84e18657-3995-5837-88f1-f823520382a8 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: [Opal Sleet](opal-sleet.md) (5f71a9ea-511d-4fdd-9807-271ef613f488) — `estimative-language:likelihood-probability="likely"`
 - similar: [Ruby Sleet](ruby-sleet.md) (03ff54cf-f7d4-4606-a531-2ca6d4fa6a54) — `estimative-language:likelihood-probability="likely"`
+- overlaps: [APT43](apt43.md) (aac49b4e-74e9-49fa-84f9-e340cf8bafbc) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
 - <https://securelist.com/the-kimsuky-operation-a-north-korean-apt/57915/>
-- <https://www.cfr.org/interactive/cyber-operations/kimsuky>
+- <https://www.cfr.org/cyber-operations/kimsuky>
 - <https://www.pwc.co.uk/issues/cyber-security-data-privacy/research/tracking-kimsuky-north-korea-based-cyber-espionage-group-part-2.html>
 - <https://youtu.be/hAsKp43AZmM?t=1027>
 - <https://www.bloomberglaw.com/document/public/subdoc/X67FPNDOUBV9VOPS35A4864BFIU?imagename=1>
@@ -121,3 +122,4 @@ This threat actor targets South Korean think tanks, industry, nuclear power oper
 - <https://ctoatncsc.substack.com/p/cto-at-ncsc-summary-week-ending-may-16b>
 - <https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/springtail-kimsuky-backdoor-espionage>
 - <https://unit42.paloaltonetworks.com/kimsuky-new-keylogger-backdoor-variant/>
+- <https://attack.mitre.org/groups/G0094/>

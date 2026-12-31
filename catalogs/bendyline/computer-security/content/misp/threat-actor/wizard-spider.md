@@ -97,10 +97,17 @@ GRIM SPIDER is a sophisticated eCrime group that has been operating the Ryuk ran
 - `Storm-0230:d0c33595-b684-45ef-91c3-e2f5ce1a8191`
 - GOLD BLACKBURN\:a7119872-bc6b-494b-9f7a-8c50faaf53a9
 
+## ransomlook-reference
+
+- <https://www.ransomlook.io/group/conti>
+- <https://www.ransomlook.io/group/diavol>
+
 ## Related
 
 - similar: 120dc1ae-e850-5059-a4fb-520748ca6881 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: 567ea386-a78f-5550-ae7c-9c9eacdf45af (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- related-to: 201eff54-d41e-4f70-916c-5dfb9301730a (not in this catalog) — `ransomlook:relationship="threat-actor"`
+- related-to: 6c4b88a4-64d6-4fa2-a552-99974794de16 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

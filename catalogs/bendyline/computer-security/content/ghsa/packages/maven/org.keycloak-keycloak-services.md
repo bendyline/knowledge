@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.keycloak:keycloak-services"
-  advisories: 171
+  advisories: 173
+  critical: 6
   high: 53
-  moderate: 90
-  critical: 5
+  moderate: 91
   low: 23
-  latest: "2026-11-03"
+  latest: "2026-12-15"
 ---
 
 # org.keycloak\:keycloak-services
 
-Security advisories reviewed by GitHub for the Maven package org.keycloak\:keycloak-services: 171 advisories (5 critical, 53 high, 90 moderate, 23 low), most recently published 2026-11-03. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.keycloak%3Akeycloak-services>.
+Security advisories reviewed by GitHub for the Maven package org.keycloak\:keycloak-services: 173 advisories (6 critical, 53 high, 91 moderate, 23 low), most recently published 2026-12-15. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.keycloak%3Akeycloak-services>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-rhfc-r2wr-85hh](../../2026/12/GHSA-rhfc-r2wr-85hh.md) (CVE-2026-127227) | CRITICAL | Keycloak: Authentication bypass via Identity Provider brokering and password reset | introduced 0, fixed 26.8.3 | 26.8.3 | 2026-12-15 |
 | [GHSA-j97h-3f8r-mrjr](../../2026/11/GHSA-j97h-3f8r-mrjr.md) (CVE-2026-11800) | HIGH | Keycloak has authentication bypass via jwt algorithm confusion | introduced 0, fixed 26.6.4 | 26.6.4 | 2026-11-03 |
 | [GHSA-v3f7-2p4r-mwfw](../../2026/10/GHSA-v3f7-2p4r-mwfw.md) (CVE-2026-9086) | HIGH | Keycloak vulnerable to cross-site scripting (xss) via case-insensitive uri validation bypass | introduced 0, fixed 26.6.4 | 26.6.4 | 2026-10-29 |
 | [GHSA-9jrw-8xf7-xqhq](https://github.com/advisories/GHSA-9jrw-8xf7-xqhq) (CVE-2026-9083) | MODERATE | Keycloak vulnerable to information disclosure through arbitrary filesystem path probing | introduced 0, fixed 26.6.4 | 26.6.4 | 2026-10-29 |
@@ -32,6 +33,7 @@ Security advisories reviewed by GitHub for the Maven package org.keycloak\:keycl
 | [GHSA-4gv3-mc9p-5wqc](https://github.com/advisories/GHSA-4gv3-mc9p-5wqc) (CVE-2026-18963) | CRITICAL | Keycloak: Unauthenticated account takeover via reset-credentials flow bypass | introduced 26.0.0, fixed 26.4.15 | 26.4.15 | 2026-08-18 |
 | [GHSA-4gv3-mc9p-5wqc](https://github.com/advisories/GHSA-4gv3-mc9p-5wqc) (CVE-2026-18963) | CRITICAL | Keycloak: Unauthenticated account takeover via reset-credentials flow bypass | introduced 26.5.0, fixed 26.6.6 | 26.6.6 | 2026-08-18 |
 | [GHSA-4gv3-mc9p-5wqc](https://github.com/advisories/GHSA-4gv3-mc9p-5wqc) (CVE-2026-18963) | CRITICAL | Keycloak: Unauthenticated account takeover via reset-credentials flow bypass | introduced 26.7.0, fixed 26.7.2 | 26.7.2 | 2026-08-18 |
+| [GHSA-4w3x-69m8-478c](https://github.com/advisories/GHSA-4w3x-69m8-478c) (CVE-2026-17059) | MODERATE | Keycloak Services: Role-Users Endpoint Allows Sensitive User Data Exposure | introduced 0, fixed 26.7.3 | 26.7.3 | 2026-07-24 |
 | [GHSA-794g-x443-36f7](https://github.com/advisories/GHSA-794g-x443-36f7) (CVE-2026-2092) | HIGH | Keycloak: Unauthorized access via improper validation of encrypted SAML assertions | introduced 0, last_affected 26.2.5 |  | 2026-07-02 |
 | [GHSA-794g-x443-36f7](https://github.com/advisories/GHSA-794g-x443-36f7) (CVE-2026-2092) | HIGH | Keycloak: Unauthorized access via improper validation of encrypted SAML assertions | introduced 26.3.0, last_affected 26.4.7 |  | 2026-07-02 |
 | [GHSA-794g-x443-36f7](https://github.com/advisories/GHSA-794g-x443-36f7) (CVE-2026-2092) | HIGH | Keycloak: Unauthorized access via improper validation of encrypted SAML assertions | introduced 26.5.0, fixed 26.5.5 | 26.5.5 | 2026-07-02 |

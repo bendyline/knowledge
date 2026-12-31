@@ -29,7 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 3 | 2019-11-15 | No | 3.31.1 | 2026-11-24 | <https://github.com/twigphp/Twig/blob/3.x/CHANGELOG> |
+| 3 | 2019-11-15 | No | 3.32.1 | 2026-12-21 | <https://github.com/twigphp/Twig/blob/3.x/CHANGELOG> |
 | 2 | 2017-01-05 | 2023-12-31 | 2.16.1 | 2024-09-09 | <https://github.com/twigphp/Twig/blob/2.x/CHANGELOG> |
 | 1 | 2011-03-27 | 2022-09-28 | 1.44.8 | 2024-09-09 | <https://github.com/twigphp/Twig/blob/1.x/CHANGELOG> |
 

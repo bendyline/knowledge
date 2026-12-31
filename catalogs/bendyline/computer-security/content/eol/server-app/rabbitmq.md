@@ -72,6 +72,7 @@ Changelog link template: `https://github.com/rabbitmq/rabbitmq-server/releases/t
 
 ### Identifiers
 
+- **purl**: `pkg:github/rabbitmq/rabbitmq-server`
 - **repology**: rabbitmq-server
 - **cpe**: `cpe:/a:pivotal_software:rabbitmq`
 - **cpe**: `cpe:2.3:a:pivotal_software:rabbitmq`

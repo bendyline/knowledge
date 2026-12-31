@@ -43,3 +43,4 @@ Changelog link template: `https://goaccess.io/release-notes#release-__LATEST__`
 
 - **repology**: goaccess
 - **purl**: `pkg:docker/allinurl/goaccess`
+- **purl**: `pkg:github/allinurl/goaccess`

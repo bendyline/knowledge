@@ -29,7 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Standard Maintenance | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 2.7 | 2026-09-23 | No | 2.7.3 | 2026-11-19 | <https://github.com/openbao/openbao/releases/tag/v2.7.3> |
+| 2.7 | 2026-09-23 | No | 2.7.4 | 2026-12-17 | <https://github.com/openbao/openbao/releases/tag/v2.7.4> |
 | 2.6 | 2026-07-14 | 2026-10-01 | 2.6.6 | 2026-11-19 | <https://github.com/openbao/openbao/releases/tag/v2.6.6> |
 | 2.5 | 2026-02-05 | 2026-07-14 | 2.5.5 | 2026-06-17 | <https://github.com/openbao/openbao/releases/tag/v2.5.5> |
 | 2.4 | 2025-08-28 | 2026-02-05 | 2.4.4 | 2025-11-24 | <https://github.com/openbao/openbao/releases/tag/v2.4.4> |

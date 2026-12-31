@@ -23,10 +23,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | embeddedHAProxy | supportedKubernetesVersion | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0.16 | 2026-03-23 | No | 0.16.4 | 2026-11-25 | 2.8 | 1.21+ | <https://github.com/n42-gateway/n42-gateway/releases/tag/v0.16.4> |
-| 0.15 | 2025-10-15 | No | 0.15.7 | 2026-11-25 | 2.6 | 1.21+ | <https://github.com/n42-gateway/n42-gateway/releases/tag/v0.15.7> |
-| 0.14 | 2022-12-26 | No | 0.14.15 | 2026-11-25 | 2.4 | 1.19+ | <https://github.com/n42-gateway/n42-gateway/releases/tag/v0.14.15> |
-| 0.13 | 2021-08-13 | No | 0.13.22 | 2026-11-25 | 2.4 | 1.19+ | <https://github.com/n42-gateway/n42-gateway/releases/tag/v0.13.22> |
+| 0.16 | 2026-03-23 | No | 0.16.5 | 2026-12-27 | 2.8 | 1.21+ | <https://github.com/n42-gateway/n42-gateway/releases/tag/v0.16.5> |
+| 0.15 | 2025-10-15 | No | 0.15.8 | 2026-12-27 | 2.6 | 1.21+ | <https://github.com/n42-gateway/n42-gateway/releases/tag/v0.15.8> |
+| 0.14 | 2022-12-26 | No | 0.14.16 | 2026-12-27 | 2.4 | 1.19+ | <https://github.com/n42-gateway/n42-gateway/releases/tag/v0.14.16> |
+| 0.13 | 2021-08-13 | No | 0.13.23 | 2026-12-27 | 2.4 | 1.19+ | <https://github.com/n42-gateway/n42-gateway/releases/tag/v0.13.23> |
 | 0.12 | 2021-02-27 | 2025-10-15 | 0.12.22 | 2025-07-29 | 2.2 | 1.18\` - \`1.21 | <https://github.com/n42-gateway/n42-gateway/releases/tag/v0.12.22> |
 
 Changelog link template: `https://github.com/n42-gateway/n42-gateway/releases/tag/v__LATEST__`

@@ -14,8 +14,13 @@ WhiteArmor is a data-theft and extortion group that appeared in October 2026. It
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/whitearmor> |
 | UUID | 6722873c-8fe6-44d9-98ea-91e6c32c7f2c |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 99f7021b-fe64-54e0-9539-6bf6460aa2c7 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

@@ -102,7 +102,7 @@ Leviathan is an espionage actor targeting organizations and high-value targets i
 
 - <https://www.proofpoint.com/us/threat-insight/post/leviathan-espionage-actor-spearphishes-maritime-and-defense-targets>
 - <https://www.fireeye.com/blog/threat-research/2018/03/suspected-chinese-espionage-group-targeting-maritime-and-engineering-industries.html>
-- <https://www.cfr.org/interactive/cyber-operations/apt-40>
+- <https://www.cfr.org/cyber-operations/apt-40>
 - <https://www.fireeye.com/blog/threat-research/2019/03/apt40-examining-a-china-nexus-espionage-actor.html>
 - <https://www.recordedfuture.com/chinese-threat-actor-tempperiscope/>
 - <https://www.fireeye.com/blog/threat-research/2018/07/chinese-espionage-group-targets-cambodia-ahead-of-elections.html>

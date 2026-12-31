@@ -76,6 +76,7 @@ Changelog link template: `https://github.com/SonarSource/sonarqube/releases/tag/
 
 ### Identifiers
 
+- **purl**: `pkg:github/sonarsource/sonarqube`
 - **repology**: sonarqube
 - **cpe**: `cpe:2.3:a:sonarsource:sonarqube`
 

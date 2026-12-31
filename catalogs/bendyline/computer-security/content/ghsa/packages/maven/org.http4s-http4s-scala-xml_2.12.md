@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Maven package org.http4s\:http4s-
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-cjx3-73hr-rpw7](../../2026/09/GHSA-cjx3-73hr-rpw7.md) (CVE-2026-61741) | CRITICAL | http4s-scala-xml has an XML External Entity (XXE) processing issue | introduced 0, fixed 0.24.1 | 0.24.1 | 2026-09-24 |
+| [GHSA-cjx3-73hr-rpw7](https://github.com/advisories/GHSA-cjx3-73hr-rpw7) (CVE-2026-61741) | CRITICAL | http4s-scala-xml has an XML External Entity (XXE) processing issue | introduced 0, fixed 0.24.1 | 0.24.1 | 2026-09-24 |

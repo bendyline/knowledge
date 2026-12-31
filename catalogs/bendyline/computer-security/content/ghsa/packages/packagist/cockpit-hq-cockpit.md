@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "cockpit-hq/cockpit"
-  advisories: 26
+  advisories: 27
+  high: 14
   moderate: 9
-  high: 13
   critical: 3
   low: 1
-  latest: "2026-05-15"
+  latest: "2026-07-02"
 ---
 
 # cockpit-hq/cockpit
 
-Security advisories reviewed by GitHub for the Packagist package cockpit-hq/cockpit: 26 advisories (3 critical, 13 high, 9 moderate, 1 low), most recently published 2026-05-15. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=cockpit-hq%2Fcockpit>.
+Security advisories reviewed by GitHub for the Packagist package cockpit-hq/cockpit: 27 advisories (3 critical, 14 high, 9 moderate, 1 low), most recently published 2026-07-02. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=cockpit-hq%2Fcockpit>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-f6g9-3r3j-32rg](https://github.com/advisories/GHSA-f6g9-3r3j-32rg) (CVE-2026-58467) | HIGH | cockpit-hq/cockpit: Path traversal and local file inclusion | introduced 0, fixed 2.14.1 | 2.14.1 | 2026-07-02 |
 | [GHSA-ch4j-vcf5-58x5](https://github.com/advisories/GHSA-ch4j-vcf5-58x5) (CVE-2026-23695) | MODERATE | Cockpit CMS: Stored cross-site scripting vulnerability in the Set field type's Display template option | introduced 0, last_affected 2.14.0 |  | 2026-05-15 |
 | [GHSA-j2rx-4jg9-79mw](https://github.com/advisories/GHSA-j2rx-4jg9-79mw) (CVE-2026-38991) | HIGH | Cockpit Vulnerable to Unrestricted Upload of File with Dangerous Type | introduced 0, fixed 2.14.0 | 2.14.0 | 2026-04-29 |
 | [GHSA-p46p-7pmj-m34f](https://github.com/advisories/GHSA-p46p-7pmj-m34f) (CVE-2026-38993) | MODERATE | Cockpit is vulnerable to directory traversal | introduced 0, fixed 2.14.0 | 2.14.0 | 2026-04-29 |

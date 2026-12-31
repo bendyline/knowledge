@@ -62,6 +62,6 @@ misp:
 
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/sneaky-panda>
+- <https://web.archive.org/web/20250516113623/https://www.cfr.org/cyber-operations/sneaky-panda>
 - <https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=3b0d679a-3707-4075-a2a9-37d1af16d411&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments>
 - <https://attack.mitre.org/groups/G0066/>

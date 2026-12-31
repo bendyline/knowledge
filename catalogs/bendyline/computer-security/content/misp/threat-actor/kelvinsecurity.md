@@ -16,8 +16,13 @@ KelvinSecurity is a hacker group that has been active since at least 2015. They 
 | Field | Value |
 | --- | --- |
 | Country | ES |
+| ransomlook-reference | <https://www.ransomlook.io/group/kelvin%20security> |
 | UUID | 7b8845d9-d7f5-4895-9dcc-54da3492bd55 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 3c61d677-a2a6-40fb-aadd-72974f68e62c (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

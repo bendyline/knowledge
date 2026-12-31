@@ -81,6 +81,7 @@ Changelog link template: `https://www.qt.io/blog/qt-{{'__LATEST__' | drop_zero_p
 
 ### Identifiers
 
+- **purl**: `pkg:github/qt/qt5`
 - **repology**: qt
 - **cpe**: `cpe:/a:qt:qt`
 - **cpe**: `cpe:2.3:a:qt:qt`

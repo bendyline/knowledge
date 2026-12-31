@@ -9,19 +9,31 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.springframework.security:spring-security-web"
-  advisories: 29
-  moderate: 11
+  advisories: 41
+  moderate: 23
   critical: 15
   high: 3
-  latest: "2026-06-10"
+  latest: "2026-12-02"
 ---
 
 # org.springframework.security\:spring-security-web
 
-Security advisories reviewed by GitHub for the Maven package org.springframework.security\:spring-security-web: 29 advisories (15 critical, 3 high, 11 moderate), most recently published 2026-06-10. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework.security%3Aspring-security-web>.
+Security advisories reviewed by GitHub for the Maven package org.springframework.security\:spring-security-web: 41 advisories (15 critical, 3 high, 23 moderate), most recently published 2026-12-02. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework.security%3Aspring-security-web>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-jvvm-h938-83p5](https://github.com/advisories/GHSA-jvvm-h938-83p5) (CVE-2026-59273) | MODERATE | Spring Security ELRequestMatcher permits code execution through unrestricted SpEL evaluation | introduced 7.1.0, fixed 7.1.3 | 7.1.3 | 2026-12-02 |
+| [GHSA-jvvm-h938-83p5](https://github.com/advisories/GHSA-jvvm-h938-83p5) (CVE-2026-59273) | MODERATE | Spring Security ELRequestMatcher permits code execution through unrestricted SpEL evaluation | introduced 7.0.0, fixed 7.0.9 | 7.0.9 | 2026-12-02 |
+| [GHSA-jvvm-h938-83p5](https://github.com/advisories/GHSA-jvvm-h938-83p5) (CVE-2026-59273) | MODERATE | Spring Security ELRequestMatcher permits code execution through unrestricted SpEL evaluation | introduced 6.5.0, last_affected 6.5.11 |  | 2026-12-02 |
+| [GHSA-jvvm-h938-83p5](https://github.com/advisories/GHSA-jvvm-h938-83p5) (CVE-2026-59273) | MODERATE | Spring Security ELRequestMatcher permits code execution through unrestricted SpEL evaluation | introduced 6.4.0, last_affected 6.4.13 |  | 2026-12-02 |
+| [GHSA-jvvm-h938-83p5](https://github.com/advisories/GHSA-jvvm-h938-83p5) (CVE-2026-59273) | MODERATE | Spring Security ELRequestMatcher permits code execution through unrestricted SpEL evaluation | introduced 5.8.0, last_affected 5.8.16 |  | 2026-12-02 |
+| [GHSA-jvvm-h938-83p5](https://github.com/advisories/GHSA-jvvm-h938-83p5) (CVE-2026-59273) | MODERATE | Spring Security ELRequestMatcher permits code execution through unrestricted SpEL evaluation | introduced 0, last_affected 5.7.14 |  | 2026-12-02 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 7.1.0, fixed 7.1.1 | 7.1.1 | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 7.0.0, fixed 7.0.7 | 7.0.7 | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 6.5.0, last_affected 6.5.11 |  | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 6.4.0, last_affected 6.4.13 |  | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 5.8.0, last_affected 5.8.16 |  | 2026-08-27 |
+| [GHSA-vj7f-9q44-g5xv](https://github.com/advisories/GHSA-vj7f-9q44-g5xv) (CVE-2026-59276) | MODERATE | Spring Security uses non-constant-time comparisons for security-sensitive values | introduced 5.7.0, last_affected 5.7.14 |  | 2026-08-27 |
 | [GHSA-293q-567p-wmwq](https://github.com/advisories/GHSA-293q-567p-wmwq) (CVE-2026-47838) | MODERATE | Spring Security Vulnerable to Unauthorized User Impersonation when Using X.509 Client Certificates | introduced 6.5.0, fixed 6.5.11 | 6.5.11 | 2026-06-10 |
 | [GHSA-293q-567p-wmwq](https://github.com/advisories/GHSA-293q-567p-wmwq) (CVE-2026-47838) | MODERATE | Spring Security Vulnerable to Unauthorized User Impersonation when Using X.509 Client Certificates | introduced 6.4.0, last_affected 6.4.13 |  | 2026-06-10 |
 | [GHSA-293q-567p-wmwq](https://github.com/advisories/GHSA-293q-567p-wmwq) (CVE-2026-47838) | MODERATE | Spring Security Vulnerable to Unauthorized User Impersonation when Using X.509 Client Certificates | introduced 6.0.0, last_affected 6.3.10 |  | 2026-06-10 |

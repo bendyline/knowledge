@@ -16,6 +16,7 @@ Karakurt actors have employed a variety of tactics, techniques, and procedures (
 | Field | Value |
 | --- | --- |
 | Incident types (CFR) | Extortion |
+| ransomlook-reference | <https://www.ransomlook.io/group/karakurt> |
 | UUID | 035fbd5c-e4a1-4c7b-80fb-f5a89a361aed |
 | Galaxy cluster | threat-actor |
 
@@ -35,6 +36,7 @@ Karakurt actors have employed a variety of tactics, techniques, and procedures (
 - uses: 1a1d3ea4-972e-4c48-8d85-08d9db8f1550 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - uses: 588fb91d-59c6-4667-b299-94676d48b17b (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - uses: 7d71d21e-68f0-4595-beee-7c353471463d (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- related-to: a7623a1b-4551-4e5a-a622-2b91dea16b42 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

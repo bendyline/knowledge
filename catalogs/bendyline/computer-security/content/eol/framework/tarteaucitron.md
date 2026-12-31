@@ -20,7 +20,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2018-08-28 | No | 1.39.0 | 2026-12-09 | <https://github.com/AmauriC/tarteaucitron.js/releases/tag/v1.39.0> |
+| 1 | 2018-08-28 | No | 1.40.0 | 2026-12-21 | <https://github.com/AmauriC/tarteaucitron.js/releases/tag/v1.40.0> |
 
 Changelog link template: `https://github.com/AmauriC/tarteaucitron.js/releases/tag/v__LATEST__`
 

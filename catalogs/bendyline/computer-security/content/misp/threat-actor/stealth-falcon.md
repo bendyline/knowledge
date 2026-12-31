@@ -50,6 +50,6 @@ This threat actor targets civil society groups and Emirati journalists, activist
 ## References
 
 - <https://citizenlab.ca/2016/05/stealth-falcon/>
-- <https://www.cfr.org/interactive/cyber-operations/stealth-falcon>
+- <https://www.cfr.org/cyber-operations/stealth-falcon>
 - <https://securelist.com/cve-2019-0797-zero-day-vulnerability/89885/>
 - <https://attack.mitre.org/groups/G0038/>

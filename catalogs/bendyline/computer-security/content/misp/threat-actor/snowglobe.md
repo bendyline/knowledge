@@ -61,5 +61,5 @@ In 2014, researchers at Kaspersky Lab discovered and reported on three zero-days
 - <https://web.archive.org/web/20150311013500/http://www.cyphort.com/evilbunny-malware-instrumented-lua/>
 - <https://web.archive.org/web/20150218192803/http://www.cyphort.com/babar-suspected-nation-state-spyware-spotlight/>
 - <https://www.gdatasoftware.com/blog/2015/02/24270-babar-espionage-software-finally-found-and-put-under-the-microscope>
-- <https://www.cfr.org/interactive/cyber-operations/snowglobe>
+- <https://web.archive.org/web/20250614081659/https://www.cfr.org/cyber-operations/snowglobe>
 - <https://resources.infosecinstitute.com/animal-farm-apt-and-the-shadow-of-france-intelligence/>

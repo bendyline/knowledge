@@ -22,7 +22,7 @@ Security advisories reviewed by GitHub for the npm package @astrojs/node: 10 adv
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-r3h5-4585-7x3w](https://github.com/advisories/GHSA-r3h5-4585-7x3w) (CVE-2026-126364) | MODERATE | Astro: Image endpoint in @astrojs/node can read files from a case-variant sibling of the output directory on case-sensitive filesystems | introduced 0, last_affected 11.1.11 |  | 2026-11-13 |
-| [GHSA-qh8j-hqjv-7m4x](../../2026/09/GHSA-qh8j-hqjv-7m4x.md) (CVE-2026-102984) | HIGH | Astro: Malformed port in the Host header can crash the Node adapter | introduced 0, fixed 11.1.3 | 11.1.3 | 2026-09-30 |
+| [GHSA-qh8j-hqjv-7m4x](https://github.com/advisories/GHSA-qh8j-hqjv-7m4x) (CVE-2026-102984) | HIGH | Astro: Malformed port in the Host header can crash the Node adapter | introduced 0, fixed 11.1.3 | 11.1.3 | 2026-09-30 |
 | [GHSA-r557-wffq-wvrc](https://github.com/advisories/GHSA-r557-wffq-wvrc) (CVE-2026-59730) | LOW | @astrojs/node: Backslash-prefixed paths not recognized as internal by trailing-slash redirect | introduced 8.1.0, fixed 11.0.2 | 11.0.2 | 2026-07-20 |
 | [GHSA-c57f-mm3j-27q9](https://github.com/advisories/GHSA-c57f-mm3j-27q9) (CVE-2026-41322) | MODERATE | Astro: Cache Poisoning due to incorrect error handling when if-match header is malformed | introduced 0, fixed 10.0.5 | 10.0.5 | 2026-04-23 |
 | [GHSA-3rmj-9m5h-8fpv](https://github.com/advisories/GHSA-3rmj-9m5h-8fpv) (CVE-2026-29772) | MODERATE | Astro: Memory exhaustion DoS due to missing request body size limit in Server Islands | introduced 0, fixed 10.0.0 | 10.0.0 | 2026-03-24 |

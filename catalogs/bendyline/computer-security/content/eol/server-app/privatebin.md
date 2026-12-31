@@ -49,5 +49,6 @@ Changelog link template: `https://github.com/PrivateBin/PrivateBin/releases/tag/
 
 ### Identifiers
 
+- **purl**: `pkg:github/privatebin/privatebin`
 - **repology**: privatebin
 - **cpe**: `cpe:2.3:a:privatebin:privatebin`

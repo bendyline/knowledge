@@ -21,8 +21,8 @@ Security advisories reviewed by GitHub for the RubyGems package openc3: 13 advis
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-jjq7-m736-w977](../../2026/09/GHSA-jjq7-m736-w977.md) (CVE-2026-77602) | CRITICAL | OpenC3 COSMOS: Authenticated remote code execution via the user-writable config overlay (table definitions, cmd/tlm definitions, and script suites) | introduced 5.1.0, fixed 7.3.0 | 7.3.0 | 2026-09-23 |
-| [GHSA-vp3w-52v9-q57f](../../2026/09/GHSA-vp3w-52v9-q57f.md) (CVE-2026-77601) | HIGH | OpenC3 COSMOS: Authenticated OS command injection via the \`pypi_url\` setting | introduced 5.12.0, fixed 7.3.0 | 7.3.0 | 2026-09-23 |
+| [GHSA-jjq7-m736-w977](https://github.com/advisories/GHSA-jjq7-m736-w977) (CVE-2026-77602) | CRITICAL | OpenC3 COSMOS: Authenticated remote code execution via the user-writable config overlay (table definitions, cmd/tlm definitions, and script suites) | introduced 5.1.0, fixed 7.3.0 | 7.3.0 | 2026-09-23 |
+| [GHSA-vp3w-52v9-q57f](https://github.com/advisories/GHSA-vp3w-52v9-q57f) (CVE-2026-77601) | HIGH | OpenC3 COSMOS: Authenticated OS command injection via the \`pypi_url\` setting | introduced 5.12.0, fixed 7.3.0 | 7.3.0 | 2026-09-23 |
 | [GHSA-2wvh-87g2-89hr](https://github.com/advisories/GHSA-2wvh-87g2-89hr) | CRITICAL | OpenC3 COSMOS: Permissions Bypass Provides User Access to Unassigned Administrative Actions via Script Runner Tool | introduced 0, fixed 7.0.0-rc3 | 7.0.0-rc3 | 2026-04-23 |
 | [GHSA-v529-vhwc-wfc5](https://github.com/advisories/GHSA-v529-vhwc-wfc5) (CVE-2026-42087) | CRITICAL | OpenC3 COSMOS has SQL Injection in QuestDB Time-Series Database | introduced 6.7.0, fixed 7.0.0-rc3 | 7.0.0-rc3 | 2026-04-23 |
 | [GHSA-ffq5-qpvf-xq7x](https://github.com/advisories/GHSA-ffq5-qpvf-xq7x) (CVE-2026-42086) | MODERATE | OpenC3 COSMOS is Vulnerable to Self-XSS Through the Command Sender | introduced 0, fixed 7.0.0 | 7.0.0 | 2026-04-22 |

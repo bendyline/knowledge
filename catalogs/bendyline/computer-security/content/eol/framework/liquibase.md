@@ -46,6 +46,7 @@ Changelog link template: `https://github.com/liquibase/liquibase/releases/tag/v_
 
 ### Identifiers
 
+- **purl**: `pkg:github/liquibase/liquibase`
 - **repology**: liquibase
 - **cpe**: `cpe:2.3:a:liquibase:liquibase`
 

@@ -71,6 +71,7 @@ Changelog link template: `https://perldoc.perl.org/__LATEST__/perldelta`
 - **purl**: `pkg:deb/debian/perl`
 - **purl**: `pkg:deb/debian/perl-base`
 - **purl**: `pkg:generic/perl`
+- **purl**: `pkg:github/perl/perl5`
 - **repology**: perl
 - **cpe**: `cpe:2.3:a:perl:perl`
 - **cpe**: `cpe:/a:perl:perl`

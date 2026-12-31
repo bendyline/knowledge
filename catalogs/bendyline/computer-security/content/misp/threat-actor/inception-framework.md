@@ -73,9 +73,13 @@ This threat actor uses spear-phishing techniques to target private-sector energy
 - Cloud Atlas:0d4886f9-97e1-4cb2-8822-580fd09540e5
 - `G0100:a1ad5090-2487-46d2-8237-6151a2dd5063`
 
+## Related
+
+- similar: ead23196-d7b6-4ce6-a124-4ab4b67d81bd (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/inception-framework>
+- <https://web.archive.org/web/20221208091419/https://www.cfr.org/cyber-operations/inception-framework>
 - <https://web.archive.org/web/20160710180729/https://www.bluecoat.com/security-blog/2014-12-09/blue-coat-exposes-%E2%80%9C-inception-framework%E2%80%9D-very-sophisticated-layered-malware>
 - <https://paper.seebug.org/papers/APT/APT_CyberCriminal_Campagin/2015/Inception_APT_Analysis_Bluecoat.pdf>
 - <https://logrhythm.com/blog/catching-the-inception-framework-phishing-attack>
@@ -93,6 +97,6 @@ This threat actor uses spear-phishing techniques to target private-sector energy
 - <https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-annex-download.pdf>
 - <https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf>
 - <https://unit42.paloaltonetworks.com/atoms/clean-ursa>
-- <https://www.cfr.org/interactive/cyber-operations/cloud-atlas>
-- <https://www.cfr.org/cyber-operations/red-october>
+- <https://web.archive.org/web/20220919015251/https://www.cfr.org/cyber-operations/cloud-atlas>
+- <https://web.archive.org/web/20220803115123/https://www.cfr.org/cyber-operations/red-october>
 - <https://attack.mitre.org/groups/G0100>

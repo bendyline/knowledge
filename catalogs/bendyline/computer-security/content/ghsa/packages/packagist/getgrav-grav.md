@@ -9,17 +9,17 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "getgrav/grav"
-  advisories: 126
+  advisories: 127
   high: 62
   moderate: 48
-  critical: 11
+  critical: 12
   low: 5
   latest: "2026-09-17"
 ---
 
 # getgrav/grav
 
-Security advisories reviewed by GitHub for the Packagist package getgrav/grav: 126 advisories (11 critical, 62 high, 48 moderate, 5 low), most recently published 2026-09-17. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=getgrav%2Fgrav>.
+Security advisories reviewed by GitHub for the Packagist package getgrav/grav: 127 advisories (12 critical, 62 high, 48 moderate, 5 low), most recently published 2026-09-17. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=getgrav%2Fgrav>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
@@ -72,6 +72,7 @@ Security advisories reviewed by GitHub for the Packagist package getgrav/grav: 1
 | [GHSA-mmwh-j75q-gxp8](https://github.com/advisories/GHSA-mmwh-j75q-gxp8) (withdrawn) | HIGH | Duplicate Advisory: Grav: Path Traversal in ImageMedium:\:watermark() — arbitrary file disclosure via publicly-cached images | versions 2.0.10 |  | 2026-08-03 |
 | [GHSA-vj8j-973f-r65j](https://github.com/advisories/GHSA-vj8j-973f-r65j) (withdrawn) | HIGH | Duplicate Advisory: Grav: Incomplete callable validation in blueprint dynamic fields allows arbitrary static method invocation and file disclosure | introduced 2.0.7, last_affected 2.0.10 |  | 2026-08-03 |
 | [GHSA-pp9r-ppc4-25w4](https://github.com/advisories/GHSA-pp9r-ppc4-25w4) (withdrawn) | HIGH | Duplicate Advisory: Grav: FlexDirectory:\:dynamicDataField() executes arbitrary callables from blueprint data with no validation | introduced 1.7.0 |  | 2026-07-23 |
+| [GHSA-3q93-h5p2-5mx8](https://github.com/advisories/GHSA-3q93-h5p2-5mx8) (withdrawn) | CRITICAL | Duplicate Advisory: Grav: Remote code execution via unrestricted callable in Blueprint:\:dynamicData() | introduced 0, fixed 2.0.7 | 2.0.7 | 2026-07-21 |
 | [GHSA-373m-p57p-8665](https://github.com/advisories/GHSA-373m-p57p-8665) (withdrawn) | MODERATE | Duplicate Advisory: Grav: XSS Blueprint Validation Bypass via Twig String Concatenation | versions 2.0.0 |  | 2026-07-15 |
 | [GHSA-v626-428r-43p8](https://github.com/advisories/GHSA-v626-428r-43p8) (withdrawn) | HIGH | Duplicate Advisory: Grav: Decompression-bomb size cap bypassed by forged ZIP size in ZipArchiver/Installer | versions 2.0.1 |  | 2026-07-15 |
 | [GHSA-4wj4-79rr-pvff](https://github.com/advisories/GHSA-4wj4-79rr-pvff) (withdrawn) | MODERATE | Duplicate Advisory: Grav: Stored CSS injection via Markdown image resize() bypasses prior media style sanitizers in Grav | versions 2.0.0-rc.9 |  | 2026-07-08 |

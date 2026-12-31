@@ -114,7 +114,7 @@ A China-based actor that targets foreign embassies to collect data on government
 - <https://web.archive.org/web/20140129192702/https://www.scmagazineuk.com/iran-and-russia-blamed-for-state-sponsored-espionage/article/330401/>
 - <https://labs.bitdefender.com/2018/02/operation-pzchao-a-possible-return-of-the-iron-tiger-apt/>
 - <https://www.bitdefender.com/files/News/CaseStudies/study/185/Bitdefender-Business-2017-WhitePaper-PZCHAO-crea2452-en-EN-GenericUse.pdf>
-- <https://www.cfr.org/interactive/cyber-operations/iron-tiger>
+- <https://www.cfr.org/cyber-operations/iron-tiger>
 - <https://www.bleepingcomputer.com/news/security/chinese-cyber-espionage-group-hacked-government-data-center/>
 - <https://www.secureworks.com/research/bronze-union>
 - <http://newsroom.trendmicro.com/blog/operation-iron-tiger-attackers-shift-east-asia-united-states>

@@ -19,8 +19,8 @@ Security advisories reviewed by GitHub for the NuGet package CliInvoke.Specializ
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-wrvw-254r-wpmv](../../2026/09/GHSA-wrvw-254r-wpmv.md) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 2.2.0, fixed 2.8.5 | 2.8.5 | 2026-09-25 |
-| [GHSA-wrvw-254r-wpmv](../../2026/09/GHSA-wrvw-254r-wpmv.md) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 2.9.0, fixed 2.9.4 | 2.9.4 | 2026-09-25 |
-| [GHSA-wrvw-254r-wpmv](../../2026/09/GHSA-wrvw-254r-wpmv.md) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 2.10.0, fixed 2.10.5 | 2.10.5 | 2026-09-25 |
-| [GHSA-wrvw-254r-wpmv](../../2026/09/GHSA-wrvw-254r-wpmv.md) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 3.0.0-alpha.1, fixed 3.0.0-beta.1 | 3.0.0-beta.1 | 2026-09-25 |
-| [GHSA-wrvw-254r-wpmv](../../2026/09/GHSA-wrvw-254r-wpmv.md) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 3.0.0-alpha.8, fixed 3.0.0-beta.1 | 3.0.0-beta.1 | 2026-09-25 |
+| [GHSA-wrvw-254r-wpmv](https://github.com/advisories/GHSA-wrvw-254r-wpmv) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 2.2.0, fixed 2.8.5 | 2.8.5 | 2026-09-25 |
+| [GHSA-wrvw-254r-wpmv](https://github.com/advisories/GHSA-wrvw-254r-wpmv) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 2.9.0, fixed 2.9.4 | 2.9.4 | 2026-09-25 |
+| [GHSA-wrvw-254r-wpmv](https://github.com/advisories/GHSA-wrvw-254r-wpmv) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 2.10.0, fixed 2.10.5 | 2.10.5 | 2026-09-25 |
+| [GHSA-wrvw-254r-wpmv](https://github.com/advisories/GHSA-wrvw-254r-wpmv) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 3.0.0-alpha.1, fixed 3.0.0-beta.1 | 3.0.0-beta.1 | 2026-09-25 |
+| [GHSA-wrvw-254r-wpmv](https://github.com/advisories/GHSA-wrvw-254r-wpmv) (CVE-2026-100368) | HIGH | CliInvoke.Specializations has command injection in PowerShell and Cmd shell wrappers | introduced 3.0.0-alpha.8, fixed 3.0.0-beta.1 | 3.0.0-beta.1 | 2026-09-25 |

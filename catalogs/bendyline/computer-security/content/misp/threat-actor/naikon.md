@@ -39,7 +39,6 @@ Kaspersky described Naikon in a 2015 report as: 'The Naikon group is mostly acti
 - Camerashy
 - BRONZE GENEVA
 - G0019
-- Naikon
 - BRONZE STERLING
 - G0013
 - NAIKON CASTLE

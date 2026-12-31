@@ -14,8 +14,13 @@ Lamashtu is a financially motivated data-theft and extortion group that emerged 
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/lamashtu> |
 | UUID | 480b325a-7a08-44ae-8690-1ba5eaf9c899 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 314769be-4953-513e-9d27-171ee8cd3c4e (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

@@ -8,15 +8,15 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "datamodel-code-generator"
-  advisories: 13
-  high: 12
+  advisories: 14
+  high: 13
   low: 1
   latest: "2026-10-08"
 ---
 
 # datamodel-code-generator
 
-Security advisories reviewed by GitHub for the PyPI package datamodel-code-generator: 13 advisories (12 high, 1 low), most recently published 2026-10-08. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=datamodel-code-generator>.
+Security advisories reviewed by GitHub for the PyPI package datamodel-code-generator: 14 advisories (13 high, 1 low), most recently published 2026-10-08. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=datamodel-code-generator>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
@@ -33,3 +33,4 @@ Security advisories reviewed by GitHub for the PyPI package datamodel-code-gener
 | [GHSA-r5vv-ff45-prp2](https://github.com/advisories/GHSA-r5vv-ff45-prp2) (CVE-2026-55403) | LOW | datamodel-code-generator: Authorization / request headers leaked to cross-origin redirect target when fetching remote schemas | introduced 0, fixed 0.63.0 | 0.63.0 | 2026-07-28 |
 | [GHSA-rfr2-mq9m-x2qx](https://github.com/advisories/GHSA-rfr2-mq9m-x2qx) (CVE-2026-54691) | HIGH | datamodel-code-generator vulnerable to SSRF via --url: no host/IP validation, follows redirects | introduced 0.9.1, fixed 0.61.0 | 0.61.0 | 2026-07-28 |
 | [GHSA-442q-2j6p-642g](https://github.com/advisories/GHSA-442q-2j6p-642g) (CVE-2026-55390) | HIGH | datamodel-code-generator vulnerable to arbitrary local file read via XSD \`schemaLocation\` (\`xs\:include\`/\`xs\:import\`) path traversal, with no remote-ref gate | introduced 0.59.0, fixed 0.62.0 | 0.62.0 | 2026-07-28 |
+| [GHSA-7x49-hhjc-29rg](https://github.com/advisories/GHSA-7x49-hhjc-29rg) (CVE-2026-63720) | HIGH | datamodel-code-generator contains a code injection vulnerability | introduced 0, fixed 0.70.0 | 0.70.0 | 2026-07-26 |

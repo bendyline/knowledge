@@ -35,7 +35,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2.9 | 2026-06-25 |  | No | 2.9.9 | 2026-12-08 | <https://github.com/denoland/deno/releases/tag/v2.9.9> |
+| 2.9 | 2026-06-25 |  | No | 2.9.10 | 2026-12-22 | <https://github.com/denoland/deno/releases/tag/v2.9.10> |
 | 2.8 | 2026-05-22 |  | 2026-06-25 | 2.8.3 | 2026-06-11 | <https://github.com/denoland/deno/releases/tag/v2.8.3> |
 | 2.7 | 2026-02-25 |  | 2026-05-22 | 2.7.14 | 2026-04-28 | <https://github.com/denoland/deno/releases/tag/v2.7.14> |
 | 2.6 | 2025-12-10 |  | 2026-02-25 | 2.6.10 | 2026-02-17 | <https://github.com/denoland/deno/releases/tag/v2.6.10> |

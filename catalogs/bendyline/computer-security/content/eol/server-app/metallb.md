@@ -41,6 +41,7 @@ Changelog link template: `https://metallb.io/release-notes/#version-{{'__LATEST_
 
 ### Identifiers
 
+- **purl**: `pkg:github/metallb/metallb`
 - **repology**: metallb
 
 ### Auto

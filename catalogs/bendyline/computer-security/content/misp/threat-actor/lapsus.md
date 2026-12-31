@@ -22,6 +22,7 @@ An actor group conducting large-scale social engineering and extortion campaign 
 | --- | --- |
 | origin\:DEV-0537 | Microsoft |
 | origin\:UNC3661 | Mandiant |
+| ransomlook-reference | <https://www.ransomlook.io/group/lapsus%24> |
 | UUID | d9e5be22-1a04-4956-af6c-37af02330980 |
 | Galaxy cluster | threat-actor |
 
@@ -47,6 +48,7 @@ An actor group conducting large-scale social engineering and extortion campaign 
 ## Related
 
 - similar: d4dfb329-822c-5db3-a078-a8c0f77924da (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- related-to: e2e035aa-eb95-48af-98a7-f18ddfcc347b (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

@@ -109,5 +109,6 @@ Changelog link template: `https://www.postgresql.org/docs/release/__LATEST__/`
 - **purl**: `pkg:generic/postgresql`
 - **purl**: `pkg:docker/library/postgres`
 - **purl**: `pkg:deb/ubuntu/postgresql`
+- **purl**: `pkg:github/postgres/postgres`
 - **cpe**: `cpe:2.3:a:postgresql:postgresql`
 - **cpe**: `cpe:/a:postgresql:postgresql`

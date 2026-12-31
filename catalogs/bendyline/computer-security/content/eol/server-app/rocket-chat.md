@@ -57,13 +57,13 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 9.1 | 2026-12-03 |  | 2026-12-03 | 2027-06-30 | 9.1.0 | 2026-12-03 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.0> |
-| 9.0 | 2026-11-10 |  | 2026-11-10 | 2027-05-31 | 9.0.1 | 2026-12-04 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/9.0.1> |
-| 8.9 | 2026-10-05 | Yes | 2026-10-05 | 2027-10-31 | 8.9.2 | 2026-12-04 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.9.2> |
-| 8.8 | 2026-09-01 |  | 2026-09-01 | 2027-03-31 | 8.8.3 | 2026-12-04 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.8.3> |
-| 8.7 | 2026-08-07 |  | 2026-08-07 | 2027-02-28 | 8.7.3 | 2026-12-04 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.7.3> |
-| 8.6 | 2026-07-03 |  | 2026-07-03 | 2027-01-31 | 8.6.5 | 2026-12-04 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.6.5> |
-| 8.5 | 2026-06-10 | Yes | 2026-06-10 | 2027-06-30 | 8.5.6 | 2026-12-04 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.5.6> |
+| 9.1 | 2026-12-03 |  | 2026-12-03 | 2027-06-30 | 9.1.2 | 2026-12-22 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.2> |
+| 9.0 | 2026-11-10 |  | 2026-11-10 | 2027-05-31 | 9.0.2 | 2026-12-22 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/9.0.2> |
+| 8.9 | 2026-10-05 | Yes | 2026-10-05 | 2027-10-31 | 8.9.3 | 2026-12-22 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.9.3> |
+| 8.8 | 2026-09-01 |  | 2026-09-01 | 2027-03-31 | 8.8.4 | 2026-12-22 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.8.4> |
+| 8.7 | 2026-08-07 |  | 2026-08-07 | 2027-02-28 | 8.7.4 | 2026-12-22 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.7.4> |
+| 8.6 | 2026-07-03 |  | 2026-07-03 | 2027-01-31 | 8.6.6 | 2026-12-22 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.6.6> |
+| 8.5 | 2026-06-10 | Yes | 2026-06-10 | 2027-06-30 | 8.5.7 | 2026-12-22 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.5.7> |
 | 8.4 | 2026-04-30 |  | 2026-04-30 | 2026-10-31 | 8.4.6 | 2026-08-19 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.4.6> |
 | 8.3 | 2026-04-07 |  | 2026-04-07 | 2026-10-31 | 8.3.8 | 2026-08-19 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.3.8> |
 | 8.2 | 2026-03-02 |  | 2026-03-02 | 2026-09-30 | 8.2.8 | 2026-08-19 | <https://github.com/RocketChat/Rocket.Chat/releases/tag/8.2.8> |

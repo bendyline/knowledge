@@ -37,7 +37,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of Fix | End of Support | Latest version | Latest release date |
 | --- | --- | --- | --- | --- | --- |
-| 8 | 2024-09-03 | No | 2026-09-03 | 8.7.2.7 | 2026-12-01 |
+| 8 | 2024-09-03 | No | 2026-09-03 | 8.7.5.7 | 2026-12-17 |
 | 7 | 2023-02-28 | 2023-12-28 | 2026-06-28 | 7.1.0.2031 | 2024-04-24 |
 | 6 | 2022-03-09 | 2023-02-28 | 2024-03-09 | 6.1.0.1015 | 2023-03-28 |
 | 5 | 2020-12-03 | 2022-03-09 | 2023-12-02 | 5.0.3.1063 | 2022-02-08 |

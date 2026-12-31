@@ -4,6 +4,7 @@ title: "Nura end-of-life and support dates"
 aliases:
   - "Nura"
   - "nura"
+  - "postmarketos"
 eol:
   product: "nura"
   category: "os"
@@ -11,8 +12,7 @@ eol:
 
 # Nura end-of-life and support dates
 
-> [Nura](https://nura.eco/) extends Alpine Linux to run on smartphones and other mobile devices.
-> It was formerly known as [postmarketOS](/postmarketos), and was renamed in September 2026.
+> [Nura](https://nura.eco/), [formerly known as postmarketOS](https://nura.eco/blog/2026/09/27/nura-rename/), extends Alpine Linux to run on smartphones and other mobile devices.
 
 Releases are created roughly every six months, following the release cycle of Alpine Linux.
 The release branches receive security updates as necessary (from both Alpine and Nura).
@@ -26,11 +26,24 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Changelog |
 | --- | --- | --- | --- |
+| 26.12 | 2026-12-18 | 2027-07-31 | <https://nura.eco/blog/2026/12/18/v26.12-release/> |
 | 26.06 | 2026-06-21 | 2027-01-31 | <https://nura.eco/blog/2026/06/21/v26.06-release/> |
+| 25.12 | 2025-12-23 | 2026-07-31 | <https://nura.eco/blog/2025/12/23/v25.12-release/> |
+| 25.06 | 2025-06-22 | 2026-01-23 | <https://nura.eco/blog/2025/06/22/v25.06-release/> |
+| 24.12 | 2024-12-23 | 2025-07-23 | <https://nura.eco/blog/2024/12/23/v24.12-release/> |
+| 24.06 | 2024-06-16 | 2025-01-23 | <https://nura.eco/blog/2024/06/16/v24.06-release/> |
+| 23.12 | 2023-12-18 | 2024-07-16 | <https://nura.eco/blog/2023/12/18/v23.12-release/> |
+| 23.06 | 2023-06-07 | 2024-01-18 | <https://nura.eco/blog/2023/06/07/v23.06-release/> |
+| 22.12 | 2022-12-18 | 2023-07-07 | <https://nura.eco/blog/2022/12/18/v22.12-release/> |
+| 22.06 | 2022-06-12 | 2023-01-18 | <https://nura.eco/blog/2022/06/12/v22.06-release/> |
+| 21.12 | 2021-12-29 | 2022-07-12 | <https://nura.eco/blog/2021/12/29/v21.12-release/> |
+| 21.06 | 2021-07-04 | 2022-01-29 | <https://nura.eco/blog/2021/07/04/v21.06-release/> |
+| 21.03 | 2021-03-31 | 2021-08-04 | <https://nura.eco/blog/2021/03/31/v21.03-release/> |
+| 20.05 | 2020-05-31 | 2021-04-30 | <https://nura.eco/blog/2020/05/31/three-years/#stable-release-channel> |
 
 ## Product details
 
-- **addedAt**: 2026-10-15
+- **addedAt**: 2024-04-10
 - **category**: os
 - **tags**: linux-distribution
 - **permalink**: /nura
@@ -38,10 +51,14 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 - **releasePolicyLink**: <https://docs.nura.eco/pmaports/main/releases.html>
 - **latestColumn**: false
 
+### Alternate urls
+
+- /postmarketos
+
 ### Auto
 
 - **methods**:
-  - release_table: <https://docs.nura.eco/pmaports/main/releases.html#active-and-planned> table; remove_if_undefined: releaseDate
+  - release_table: <https://docs.nura.eco/pmaports/main/releases.html#active-and-planned%20table>; remove_if_undefined: releaseDate
     - **fields**:
       - **releaseCycle**: Release
       - **releaseDate**: Announcement

@@ -64,11 +64,12 @@ The Equation Group is a highly sophisticated threat actor described by its disco
 - uses: 2407bd9a-a3a4-40c4-86de-be6965243c67 (not in this catalog) — `estimative-language:likelihood-probability="very-likely"`
 - uses: 1e25d254-3f03-4752-b8d6-023a23e7d4ae (not in this catalog) — `estimative-language:likelihood-probability="very-likely"`
 - uses: 21f7a57b-7778-4b3e-9b50-5289ae3b445d (not in this catalog) — `estimative-language:likelihood-probability="very-likely"`
+- similar: 96e239be-ad99-49eb-b127-3007b8c1bec9 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
 - <https://en.wikipedia.org/wiki/Equation_Group>
-- <https://www.cfr.org/interactive/cyber-operations/equation-group>
+- <https://www.cfr.org/cyber-operations/equation-group>
 - <https://arstechnica.com/information-technology/2015/02/how-omnipotent-hackers-tied-to-the-nsa-hid-for-14-years-and-were-found-at-last/>
 - <https://www.dropbox.com/s/buxkfotx1kei0ce/Whitepaper%20Shadow%20Broker%20-%20Equation%20Group%20Hack.pdf?dl=0>
 - <https://en.wikipedia.org/wiki/Stuxnet>

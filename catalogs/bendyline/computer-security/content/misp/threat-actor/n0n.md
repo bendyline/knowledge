@@ -14,8 +14,13 @@ n0n is a financially motivated data-theft and destructive-extortion group active
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/n0n> |
 | UUID | 944c3e9d-003d-43f9-bffd-f098bec755d7 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 0fba34bb-dafe-55f5-814c-dd27982c921e (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

@@ -14,8 +14,13 @@ The Belsen Group has exploited the CVE-2022-40684 vulnerability in Fortinet devi
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/belsen%20group> |
 | UUID | 3ef31ccd-60a9-4abc-a1a3-713ce625cbb7 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 4e9af451-72a5-5d12-8dde-75cffe4a9627 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

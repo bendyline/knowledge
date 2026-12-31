@@ -8,19 +8,22 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "apache-iotdb"
-  advisories: 8
-  critical: 3
+  advisories: 11
+  high: 3
+  critical: 5
   moderate: 3
-  high: 2
-  latest: "2025-09-24"
+  latest: "2026-07-06"
 ---
 
 # apache-iotdb
 
-Security advisories reviewed by GitHub for the PyPI package apache-iotdb: 8 advisories (3 critical, 2 high, 3 moderate), most recently published 2025-09-24. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=apache-iotdb>.
+Security advisories reviewed by GitHub for the PyPI package apache-iotdb: 11 advisories (5 critical, 3 high, 3 moderate), most recently published 2026-07-06. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=apache-iotdb>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-m38g-pffj-4hcr](https://github.com/advisories/GHSA-m38g-pffj-4hcr) (CVE-2026-24012) | HIGH | Apache IoTDB has an Uncontrolled Resource Consumption vulnerability | introduced 1.3.3, fixed 2.0.8 | 2.0.8 | 2026-07-06 |
+| [GHSA-qx5v-jm63-wqfj](https://github.com/advisories/GHSA-qx5v-jm63-wqfj) (CVE-2026-24013) | CRITICAL | Apache IoTDB has an Authentication Bypass by Spoofing vulnerability | introduced 1.3.3, fixed 2.0.8 | 2.0.8 | 2026-07-06 |
+| [GHSA-rpg4-r93p-w6gg](https://github.com/advisories/GHSA-rpg4-r93p-w6gg) (CVE-2026-24014) | CRITICAL | Apache IoTDB uses uploaded Trigger JAR name to build a file path without sufficient validation | introduced 1.3.3, fixed 2.0.8 | 2.0.8 | 2026-07-06 |
 | [GHSA-776q-jw43-fhjx](https://github.com/advisories/GHSA-776q-jw43-fhjx) (CVE-2025-48459) | CRITICAL | Apache IoTDB: Deserialization of untrusted Data | introduced 1.0.0, fixed 2.0.5 | 2.0.5 | 2025-09-24 |
 | [GHSA-5fc3-pqf2-57cx](https://github.com/advisories/GHSA-5fc3-pqf2-57cx) (CVE-2025-26864) | MODERATE | Apache IoTDB Discloses Sensitive Information via Log Files | introduced 0.10.0, fixed 1.3.4 | 1.3.4 | 2025-05-14 |
 | [GHSA-5fc3-pqf2-57cx](https://github.com/advisories/GHSA-5fc3-pqf2-57cx) (CVE-2025-26864) | MODERATE | Apache IoTDB Discloses Sensitive Information via Log Files | introduced 2.0.1b0, fixed 2.0.2 | 2.0.2 | 2025-05-14 |

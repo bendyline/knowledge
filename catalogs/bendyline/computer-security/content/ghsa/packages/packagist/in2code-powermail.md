@@ -9,19 +9,23 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "in2code/powermail"
-  advisories: 20
+  advisories: 23
+  critical: 3
   moderate: 15
   high: 4
   low: 1
-  latest: "2025-07-22"
+  latest: "2026-08-25"
 ---
 
 # in2code/powermail
 
-Security advisories reviewed by GitHub for the Packagist package in2code/powermail: 20 advisories (4 high, 15 moderate, 1 low), most recently published 2025-07-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=in2code%2Fpowermail>.
+Security advisories reviewed by GitHub for the Packagist package in2code/powermail: 23 advisories (3 critical, 4 high, 15 moderate, 1 low), most recently published 2026-08-25. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=in2code%2Fpowermail>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-6956-f2gq-2c74](https://github.com/advisories/GHSA-6956-f2gq-2c74) (CVE-2026-77136) | CRITICAL | Powermail: Unauthenticated server-side template injection in the TYPO3 extension | introduced 13.0.0, fixed 13.2.1 | 13.2.1 | 2026-08-25 |
+| [GHSA-6956-f2gq-2c74](https://github.com/advisories/GHSA-6956-f2gq-2c74) (CVE-2026-77136) | CRITICAL | Powermail: Unauthenticated server-side template injection in the TYPO3 extension | introduced 11.0.0, fixed 12.6.1 | 12.6.1 | 2026-08-25 |
+| [GHSA-6956-f2gq-2c74](https://github.com/advisories/GHSA-6956-f2gq-2c74) (CVE-2026-77136) | CRITICAL | Powermail: Unauthenticated server-side template injection in the TYPO3 extension | introduced 0, fixed 10.9.3 | 10.9.3 | 2026-08-25 |
 | [GHSA-x769-3cwv-f8hc](https://github.com/advisories/GHSA-x769-3cwv-f8hc) (CVE-2025-7899) | MODERATE | Powermail extension for TYPO3 allows Insecure Direct Object Reference | introduced 12.0.0, fixed 12.5.3 | 12.5.3 | 2025-07-22 |
 | [GHSA-x769-3cwv-f8hc](https://github.com/advisories/GHSA-x769-3cwv-f8hc) (CVE-2025-7899) | MODERATE | Powermail extension for TYPO3 allows Insecure Direct Object Reference | introduced 13.0.0, fixed 13.0.1; versions 13.0.0 | 13.0.1 | 2025-07-22 |
 | [GHSA-q25c-r482-77p9](https://github.com/advisories/GHSA-q25c-r482-77p9) (CVE-2024-47047) | MODERATE | powermail TYPO3 extension has Insecure Direct Object Reference | introduced 0, fixed 7.5.1 | 7.5.1 | 2024-09-17 |

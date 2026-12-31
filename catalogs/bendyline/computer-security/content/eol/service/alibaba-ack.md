@@ -22,7 +22,8 @@ release cycle, iterating through the creation, maintenance, and discontinuation 
 
 Starting from v1.31, ACK has expanded its support for Kubernetes versions from only even-numbered minor releases,
 such as v1.28 and v1.30, to include all minor versions. Additionally, for Kubernetes minor versions 1.31 and later,
-the ACK support cycle has been adjusted to one year.
+the standard support cycle is one year. For Kubernetes 1.34 and later, ACK Managed Pro clusters can optionally receive
+12 months of extended support after standard support ends. The EOL dates listed here are the standard support end dates.
 
 ## Upgrading
 
@@ -48,6 +49,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of Support |
 | --- | --- | --- |
+| 1.37 | 2026-10-31 | 2027-10-31 |
+| 1.36 | 2026-05-31 | 2027-05-30 |
+| 1.35 | 2026-02-28 | 2027-02-28 |
 | 1.34 | 2025-09-30 | 2026-09-30 |
 | 1.33 | 2025-05-31 | 2026-05-31 |
 | 1.32 | 2025-01-31 | 2026-01-31 |
@@ -81,12 +85,11 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 ### Auto
 
-- **disabled**: true
 - **methods**:
-  - release_table: <https://www.alibabacloud.com/help/en/ack/ack-managed-and-ack-dedicated/user-guide/support-for-kubernetes-versions/>; header_selector: `tr:nth-of-type(1)`
+  - release_table: <https://www.alibabacloud.com/help/en/ack/ack-managed-and-ack-dedicated/user-guide/support-for-kubernetes-versions/>; **disabled**: true; header_selector: `tr:nth-of-type(1)`; render_javascript: true; render_javascript_headless: false
     - **fields**:
       - **releaseCycle**: Version
       - **releaseDate**: ACK Release date
       - **eol**:
-        - **column**: ACK end of life date
+        - **column**: ACK end of support
         - **regex**: `^(?P<value>.+\s+\d+).*$`

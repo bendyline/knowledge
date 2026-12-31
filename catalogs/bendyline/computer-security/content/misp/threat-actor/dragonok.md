@@ -57,7 +57,7 @@ Threat group that has targeted Japanese organizations with phishing emails. Due 
 - <https://attack.mitre.org/wiki/Groups>
 - <https://www.forcepoint.com/de/blog/x-labs/trojanized-adobe-installer-used-install-dragonok-s-new-custom-backdoor>
 - <https://github.com/m0n0ph1/APT_CyberCriminal_Campagin_Collections-1/blob/master/2017/2017.02.15.deep-dive-dragonok-rambo-backdoor/Deep%20Dive%20on%20the%20DragonOK%20Rambo%20Backdoor%20_%20Morphick%20Cyber%20Security.pdf>
-- <https://www.cfr.org/interactive/cyber-operations/moafee>
+- <https://www.cfr.org/cyber-operations/moafee>
 - <https://unit42.paloaltonetworks.com/unit-42-identifies-new-dragonok-backdoor-malware-deployed-against-japanese-targets/>
 - <https://unit42.paloaltonetworks.com/unit42-dragonok-updates-toolset-targets-multiple-geographic-regions/>
 - <https://www.phnompenhpost.com/national/kingdom-targeted-new-malware>

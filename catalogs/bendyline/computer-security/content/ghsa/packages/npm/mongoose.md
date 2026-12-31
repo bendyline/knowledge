@@ -8,21 +8,25 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "mongoose"
-  advisories: 57
-  moderate: 22
+  advisories: 61
+  moderate: 26
   high: 20
   low: 1
   critical: 14
-  latest: "2026-12-09"
+  latest: "2026-12-30"
 ---
 
 # mongoose
 
-Security advisories reviewed by GitHub for the npm package mongoose: 57 advisories (14 critical, 20 high, 22 moderate, 1 low), most recently published 2026-12-09. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=mongoose>.
+Security advisories reviewed by GitHub for the npm package mongoose: 61 advisories (14 critical, 20 high, 26 moderate, 1 low), most recently published 2026-12-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=mongoose>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-5554-xpxf-j3jr](https://github.com/advisories/GHSA-5554-xpxf-j3jr) (CVE-2026-142597) | MODERATE | Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys | introduced 0, last_affected 6.13.13 |  | 2026-12-09 |
+| [GHSA-5cx5-32j5-vrmm](https://github.com/advisories/GHSA-5cx5-32j5-vrmm) (CVE-2026-162116) | MODERATE | Mongoose: Own \`\_\_proto\_\_\` keys in query and aggregate options inject inherited options, bypassing application-side option filtering | introduced 6.0.0-0, fixed 6.13.15 | 6.13.15 | 2026-12-30 |
+| [GHSA-5cx5-32j5-vrmm](https://github.com/advisories/GHSA-5cx5-32j5-vrmm) (CVE-2026-162116) | MODERATE | Mongoose: Own \`\_\_proto\_\_\` keys in query and aggregate options inject inherited options, bypassing application-side option filtering | introduced 7.0.0-0, fixed 7.8.17 | 7.8.17 | 2026-12-30 |
+| [GHSA-5cx5-32j5-vrmm](https://github.com/advisories/GHSA-5cx5-32j5-vrmm) (CVE-2026-162116) | MODERATE | Mongoose: Own \`\_\_proto\_\_\` keys in query and aggregate options inject inherited options, bypassing application-side option filtering | introduced 8.0.0-0, fixed 8.24.14 | 8.24.14 | 2026-12-30 |
+| [GHSA-5cx5-32j5-vrmm](https://github.com/advisories/GHSA-5cx5-32j5-vrmm) (CVE-2026-162116) | MODERATE | Mongoose: Own \`\_\_proto\_\_\` keys in query and aggregate options inject inherited options, bypassing application-side option filtering | introduced 9.0.0-0, fixed 9.13.5 | 9.13.5 | 2026-12-30 |
+| [GHSA-5554-xpxf-j3jr](https://github.com/advisories/GHSA-5554-xpxf-j3jr) (CVE-2026-142597) | MODERATE | Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys | introduced 0, fixed 6.13.13 | 6.13.13 | 2026-12-09 |
 | [GHSA-5554-xpxf-j3jr](https://github.com/advisories/GHSA-5554-xpxf-j3jr) (CVE-2026-142597) | MODERATE | Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys | introduced 7.0.0-rc0, fixed 7.8.14 | 7.8.14 | 2026-12-09 |
 | [GHSA-5554-xpxf-j3jr](https://github.com/advisories/GHSA-5554-xpxf-j3jr) (CVE-2026-142597) | MODERATE | Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys | introduced 8.0.0-rc0, fixed 8.24.10 | 8.24.10 | 2026-12-09 |
 | [GHSA-5554-xpxf-j3jr](https://github.com/advisories/GHSA-5554-xpxf-j3jr) (CVE-2026-142597) | MODERATE | Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys | introduced 9.0.0-rc0, fixed 9.12.2 | 9.12.2 | 2026-12-09 |

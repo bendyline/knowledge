@@ -8,20 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "gradio"
-  advisories: 53
-  high: 22
+  advisories: 54
+  high: 23
   low: 5
   moderate: 22
   critical: 4
-  latest: "2026-07-01"
+  latest: "2026-11-23"
 ---
 
 # gradio
 
-Security advisories reviewed by GitHub for the PyPI package gradio: 53 advisories (4 critical, 22 high, 22 moderate, 5 low), most recently published 2026-07-01. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=gradio>.
+Security advisories reviewed by GitHub for the PyPI package gradio: 54 advisories (4 critical, 23 high, 22 moderate, 5 low), most recently published 2026-11-23. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=gradio>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-4cx6-qfwr-9vfq](../../2026/11/GHSA-4cx6-qfwr-9vfq.md) (CVE-2026-134825) | HIGH | Gradio run-history endpoints can use the operator's Hugging Face token through a forged Host header | introduced 6.27.0, fixed 6.32.0 | 6.32.0 | 2026-11-23 |
 | [GHSA-j36p-7w88-g82j](https://github.com/advisories/GHSA-j36p-7w88-g82j) (CVE-2026-49119) | HIGH | Gradio FileExplorer preprocess path traversal allows files outside root_dir to reach callbacks | introduced 0, fixed 6.16.0 | 6.16.0 | 2026-07-01 |
 | [GHSA-6655-8ph2-63j3](https://github.com/advisories/GHSA-6655-8ph2-63j3) (CVE-2026-10783) | LOW | Gradio: Audio cache key ignores metadata when saving numpy audio outputs | introduced 0, fixed 6.15.1 | 6.15.1 | 2026-06-04 |
 | [GHSA-7hp7-4p35-3cx2](https://github.com/advisories/GHSA-7hp7-4p35-3cx2) (CVE-2026-48545) | HIGH | Gradio contains a cookie injection vulnerability | introduced 0, fixed 6.15.0 | 6.15.0 | 2026-05-27 |

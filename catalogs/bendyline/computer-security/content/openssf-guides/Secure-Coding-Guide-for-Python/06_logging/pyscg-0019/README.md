@@ -21,7 +21,7 @@ In a real-world scenario, the logging data printed by the `noncompliant01.py` wo
 
 Storing or displaying a password typically exposes it to a wider audience and must be avoided.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/noncompliant01.py):*
 
 ```py
 """ Non-compliant Code Example """
@@ -56,7 +56,7 @@ main()
 
 The `example01.py` solution uses a custom filter in Python's logging module to automatically mask sensitive data in the logs. While this is a good solution for central handling in large software project it does require that all modules use the same string such as `password=`, variations such as `pass=` or pass: won't work and continue to print the plain text password.
 
-*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/example01.py):*
+*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/example01.py):*
 
 ```py
 """ Code Example """
@@ -115,7 +115,7 @@ main()
 
 The `compliant01.py` solution doesn't log any sensitive information in the first place, which is a more ideal solution and position to be in.  Instead of trying to conceal logged strings at a later stage, control over "classification" is decided during the collection/creation of the data.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/compliant01.py):*
 
 ```py
 """ Compliant Code Example """
@@ -156,7 +156,7 @@ For security purposes, sensitive information should never be printed to the cons
 If we set the level to `DEBUG` or `INFO` we will see the info and debug logs being printed to the console.
 The `noncompliant02.py` code has the log level set to DEBUG is causing the customer's address to appear in the console.
 
-*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/noncompliant02.py):*
+*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/noncompliant02.py):*
 
 ```py
 """ Non-compliant Code Example """
@@ -183,7 +183,7 @@ process_order("10 Grafton Street")
 
 In the `compliant02.py` solution we set the log level to INFO , this ensures that only Info logs will get outputted to the console. The log level should only be set to DEBUG when the code is not on a live deployment. This configuration should be managed at the service or deployment level, not within individual code files.
 
-*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/compliant02.py):*
+*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/compliant02.py):*
 
 ```py
 """ Compliant Code Example """

@@ -22,7 +22,7 @@ Security advisories reviewed by GitHub for the npm package engine.io: 12 advisor
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-c8pq-854x-25q2](../../2026/12/GHSA-c8pq-854x-25q2.md) (CVE-2026-144306) | HIGH | Socket.IO: Engine.IO DoS via memory exhaustion | introduced 0, fixed 6.6.13 | 6.6.13 | 2026-12-04 |
 | [GHSA-v775-f652-7rv6](../../2026/12/GHSA-v775-f652-7rv6.md) (CVE-2026-137200) | HIGH | Socket.IO: Engine.IO DoS via unhandled upgrade error | introduced 0, fixed 6.6.12 | 6.6.12 | 2026-12-01 |
-| [GHSA-2gc4-cqfq-p2gv](../../2026/09/GHSA-2gc4-cqfq-p2gv.md) (CVE-2026-102599) | HIGH | Socket.IO: Engine.IO Protocol Revision Mismatch DoS | introduced 6.6.0, fixed 6.6.10 | 6.6.10 | 2026-09-29 |
+| [GHSA-2gc4-cqfq-p2gv](https://github.com/advisories/GHSA-2gc4-cqfq-p2gv) (CVE-2026-102599) | HIGH | Socket.IO: Engine.IO Protocol Revision Mismatch DoS | introduced 6.6.0, fixed 6.6.10 | 6.6.10 | 2026-09-29 |
 | [GHSA-gr94-w7qr-f4j3](https://github.com/advisories/GHSA-gr94-w7qr-f4j3) (CVE-2026-59724) | HIGH | Socket.IO: Engine.IO WebTransport SID DoS | introduced 6.5.0, fixed 6.6.7 | 6.6.7 | 2026-08-31 |
 | [GHSA-r635-g3xr-vw7x](https://github.com/advisories/GHSA-r635-g3xr-vw7x) (CVE-2026-59725) | HIGH | Socket.IO: Engine.IO Polling Transport Connection Exhaustion | introduced 4.1.0, fixed 6.6.7 | 6.6.7 | 2026-07-20 |
 | [GHSA-q9mw-68c2-j6m5](https://github.com/advisories/GHSA-q9mw-68c2-j6m5) (CVE-2023-31125) | MODERATE | engine.io Uncaught Exception vulnerability | introduced 5.1.0, fixed 6.4.2 | 6.4.2 | 2023-05-03 |

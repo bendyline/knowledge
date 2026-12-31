@@ -30,11 +30,12 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | General Support | Critical Support | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 10.9 | 10.9 | 2026-05-13 | 2027-05-13 | 2028-05-13 | <https://help.zerto.com/bundle/RN.HTML.10.9/page/release_notes_for_zerto_10_9.html> |
+| 10.10 | 10.10 | 2026-12-08 | 2027-12-08 | 2028-12-08 | <https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.10_en_us&docLocale=en_US> |
+| 10.9 | 10.9 | 2026-05-13 | 2027-05-13 | 2028-05-13 | <https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.9_en_us&docLocale=en_US> |
 | 10.8.11 | 10.8.11 | 2026-03-03 | 2027-03-03 | 2028-03-03 | <https://help.zerto.com/bundle/RN.HTML.10.8/page/release_notes_for_hpe_zerto_software_10_8_11.html> |
-| 10.8 | 10.8 | 2025-10-28 | 2026-10-28 | 2027-10-28 | <https://help.zerto.com/bundle/RN.HTML.10.8/page/release_notes_for_zerto_10_8.html> |
-| 10.0_u7 | 10.0 Update 7 | 2025-05-06 | 2026-05-06 | 2027-05-06 | <https://help.zerto.com/bundle/RN.HTML.10.0_U7/page/release_notes_for_zerto_10_0_update_7.html> |
-| 10.0_u6 | 10.0 Update 6 | 2024-12-03 | 2026-12-03 | 2027-12-03 | <https://help.zerto.com/bundle/RN.HTML.10.0_U6/page/release_notes_for_zerto_10_0_update_6.html> |
+| 10.8 | 10.8 | 2025-10-28 | 2026-10-28 | 2027-10-28 | <https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.8_en_us&docLocale=en_US> |
+| 10.0_u7 | 10.0 Update 7 | 2025-05-06 | 2026-05-06 | 2027-05-06 | <https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.0_U7_en_us&docLocale=en_US> |
+| 10.0_u6 | 10.0 Update 6 | 2024-12-03 | 2026-12-03 | 2027-12-03 | <https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.0_U6_en_us&page=index.html> |
 | 10.0_u5 | 10.0 Update 5 | 2024-08-06 | 2024-12-03 | 2026-08-06 | <https://help.zerto.com/bundle/RN.HTML.10.0_U5/page/release_notes_for_zerto_10_0_update_5.html> |
 | 10.0_u4 | 10.0 Update 4 | 2024-05-15 | 2024-08-06 | 2026-05-15 | <https://help.zerto.com/bundle/RN.HTML.10.0_U4/page/release_notes_for_zerto_10_0_update_4.html> |
 | 10.0_u3 | 10.0 Update 3 | 2024-02-12 | 2024-05-15 | 2026-02-12 | <https://help.zerto.com/bundle/RN.HTML.10.0_U3/page/what_s_new_in_zerto_10_0_update_3.html> |
@@ -60,7 +61,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 - **tags**: hpe zerto
 - **iconSlug**: hp
 - **permalink**: /zerto
-- **releasePolicyLink**: <https://help.zerto.com/bundle/Lifecycle.Matrix.HTML/page/product_version_lifecycle_matrix_for_zerto.html>
+- **releasePolicyLink**: <https://support.hpe.com/hpesc/public/docDisplay?docId=Lifecycle.Matrix.HTML_en_us&page=product_version_lifecycle_matrix_for_zerto.html>
 - **latestColumn**: false
 - **eoasColumn**: General Support
 - **eolColumn**: Critical Support

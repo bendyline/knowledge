@@ -8,20 +8,22 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "apache-superset"
-  advisories: 85
+  advisories: 87
+  moderate: 66
   high: 17
-  moderate: 64
   low: 2
   critical: 2
-  latest: "2026-02-24"
+  latest: "2026-07-30"
 ---
 
 # apache-superset
 
-Security advisories reviewed by GitHub for the PyPI package apache-superset: 85 advisories (2 critical, 17 high, 64 moderate, 2 low), most recently published 2026-02-24. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=apache-superset>.
+Security advisories reviewed by GitHub for the PyPI package apache-superset: 87 advisories (2 critical, 17 high, 66 moderate, 2 low), most recently published 2026-07-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=apache-superset>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-92hr-7q6h-w7c4](https://github.com/advisories/GHSA-92hr-7q6h-w7c4) (CVE-2026-23985) | MODERATE | Apache Superset Regular Expression Denial of Service (ReDoS) vulnerability | introduced 0, fixed 6.0.0 | 6.0.0 | 2026-07-30 |
+| [GHSA-m2w6-cg52-6hhj](https://github.com/advisories/GHSA-m2w6-cg52-6hhj) (CVE-2026-23981) | MODERATE | Apache Superset Improper Authorization vulnerability | introduced 0, fixed 6.0.0 | 6.0.0 | 2026-07-30 |
 | [GHSA-3m2g-v7jf-7fxc](https://github.com/advisories/GHSA-3m2g-v7jf-7fxc) (CVE-2026-23982) | HIGH | Apache Superset Improper Authorization allows low-privileged users to bypass access controls | introduced 0, fixed 6.0.0 | 6.0.0 | 2026-02-24 |
 | [GHSA-48m2-v2r8-h23m](https://github.com/advisories/GHSA-48m2-v2r8-h23m) (CVE-2026-23969) | MODERATE | Apache Superset: Incomplete DISALLOWED_SQL_FUNCTIONS default list for ClickHouse engine | introduced 0, fixed 4.1.2 | 4.1.2 | 2026-02-24 |
 | [GHSA-gvxg-9hqx-f4rg](https://github.com/advisories/GHSA-gvxg-9hqx-f4rg) (CVE-2026-23980) | MODERATE | Apache Superset allows privileged users to conduct error-based SQL Injection | introduced 0, fixed 6.0.0 | 6.0.0 | 2026-02-24 |

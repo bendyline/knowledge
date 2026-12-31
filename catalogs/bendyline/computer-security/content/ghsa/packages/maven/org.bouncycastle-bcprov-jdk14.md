@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.bouncycastle:bcprov-jdk14"
-  advisories: 30
+  advisories: 31
+  high: 11
   critical: 3
   moderate: 16
-  high: 10
   low: 1
-  latest: "2026-04-17"
+  latest: "2026-08-03"
 ---
 
 # org.bouncycastle\:bcprov-jdk14
 
-Security advisories reviewed by GitHub for the Maven package org.bouncycastle\:bcprov-jdk14: 30 advisories (3 critical, 10 high, 16 moderate, 1 low), most recently published 2026-04-17. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.bouncycastle%3Abcprov-jdk14>.
+Security advisories reviewed by GitHub for the Maven package org.bouncycastle\:bcprov-jdk14: 31 advisories (3 critical, 11 high, 16 moderate, 1 low), most recently published 2026-08-03. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.bouncycastle%3Abcprov-jdk14>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-cggx-vw4r-j93f](https://github.com/advisories/GHSA-cggx-vw4r-j93f) (CVE-2026-12860) | HIGH | Bouncy Castle Java RSA PKCS#1 verification skips final hash bytes for NULL-omitted DigestInfo | introduced 0, fixed 1.85 | 1.85 | 2026-08-03 |
 | [GHSA-574f-3g2m-x479](https://github.com/advisories/GHSA-574f-3g2m-x479) (CVE-2025-14813) | CRITICAL | Bouncy Castle for Java GOST 28147 CTR mode reuses keystream after 255 blocks | introduced 1.59, last_affected 1.80.1 |  | 2026-04-17 |
 | [GHSA-574f-3g2m-x479](https://github.com/advisories/GHSA-574f-3g2m-x479) (CVE-2025-14813) | CRITICAL | Bouncy Castle for Java GOST 28147 CTR mode reuses keystream after 255 blocks | versions 1.81.0 |  | 2026-04-17 |
 | [GHSA-574f-3g2m-x479](https://github.com/advisories/GHSA-574f-3g2m-x479) (CVE-2025-14813) | CRITICAL | Bouncy Castle for Java GOST 28147 CTR mode reuses keystream after 255 blocks | introduced 1.82, fixed 1.84 | 1.84 | 2026-04-17 |

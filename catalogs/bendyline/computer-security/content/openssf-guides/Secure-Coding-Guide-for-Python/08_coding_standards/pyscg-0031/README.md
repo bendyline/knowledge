@@ -8,7 +8,7 @@ In-place modification of mutable types such as `list`, `dict`, or `set` that are
 
 This `noncompliant01.py` example will remove only one name that starts with `B` despite trying to remove them all without any exception raised. This happens because removing an element shifts all subsequent elements one position left, causing the iterator to skip the next element:
 
-[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/noncompliant01.py)
+[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/noncompliant01.py)
 
 ```py
 """ Non-compliant Code Example """
@@ -33,7 +33,7 @@ Modified list: ['Alice', 'Bill', 'Charlie']
 
 This `noncompliant02.py` example attempts to delete a dictionary entry, which will result in a `RuntimeError:  Dictionary changed size during iteration error` being thrown.
 
-[*noncompliant02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/noncompliant02.py)
+[*noncompliant02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/noncompliant02.py)
 
 ```py
 """ Non-compliant Code Example """
@@ -51,7 +51,7 @@ print(f'Modified dict: {userdict}')
 
 The `noncompliant03.py` example attempts to remove Bob from `userset`, which will result in a `RuntimeError: Set changed size during iteration error` being thrown.
 
-[*noncompliant03.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/noncompliant03.py)
+[*noncompliant03.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/noncompliant03.py)
 
 ```py
 """ Non-compliant Code Example """
@@ -66,7 +66,7 @@ for user in userset:
 
 The `compliant01.py` solution demonstrates both strategies. The first example creates a copy of the `userlist` list to be iterated over, and then removes the item from the original userlist . The second examples creates a new list `activeusers` and adds all users except Bob to `activeusers`.
 
-[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/compliant01.py)
+[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/compliant01.py)
 
 ```py
 """ Compliant Code Example """
@@ -98,7 +98,7 @@ The requirement to use `copy()` or `deepcopy()` will vary depending on the probl
 
 The `compliant02.py` code demonstrates both strategies. The first example creates a copy of the userdict dict to be iterated over, and then removes the item from the original `userdict`. The second examples creates a new dict `activeusersdict`, and adds the active users to `activeusers`.
 
-[*compliant02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/compliant02.py)
+[*compliant02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/compliant02.py)
 
 ```py
 """ Compliant Code Example """
@@ -128,7 +128,7 @@ The requirement to use `copy()` or `deepcopy()` will vary depending on the probl
 
 The `compliant03.py` code demonstrates both strategies. The first example creates a copy of the `userset` set to be iterated over, and then removes the item from the original `userset`. The second examples creates a new set `activeusersset`, and adds all users except for Bob to `activeusers`.
 
-[*compliant03.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/compliant03.py)
+[*compliant03.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/compliant03.py)
 
 ```py
 """ Compliant Code Example """

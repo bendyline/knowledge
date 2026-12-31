@@ -6,7 +6,7 @@ Floating-point arithmetic can only represent a finite subset of real numbers [[I
 
 Side effects of using `float` as a counter is demonstrated in `example01.py` showcasing that calculating `0.1 + 0.2` does not end up as `0.3`.
 
-[*example01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/example01.py)
+[*example01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/example01.py)
 
 ```py
 """ Code Example """
@@ -37,7 +37,7 @@ while value <= 1:
 
  The `noncompliant01.py` code demonstrates a side effect when a floating point counter is used.
 
-[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/noncompliant01.py)
+[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/noncompliant01.py)
 
 ```py
 """ Non-compliant Code Example """
@@ -55,7 +55,7 @@ The `noncompliant01.py` code will never print "we are at 0.8" due to lack of pre
 
 The `compliant01.py` makes use of integer as long as possible and only converts to `float` where needed.
 
-[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/compliant01.py)
+[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/compliant01.py)
 
 ```py
 """ Compliant Code Example """
@@ -74,7 +74,7 @@ The use of `range(10)` is more compact and prohibits `float`.
 
 Python `float` has a limit in precision as demonstrated in `example02.py`
 
-[*example02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/example02.py)
+[*example02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/example02.py)
 
 ```py
 """ Code Example """
@@ -91,7 +91,7 @@ print(f"{1.0 + 1e-15:.20f}")
 
 Below `noncompliant02.py` code tries to increment a floating-point `COUNTER` by a too small value causing an infinite loop.
 
-[*noncompliant02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/noncompliant02.py)
+[*noncompliant02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/noncompliant02.py)
 
 ```py
 """ Non-compliant Code Example """
@@ -110,7 +110,7 @@ The code will loop forever due to missing precision in the initial calculation o
 
 Use of an `int` loop counter that is only converted to `float` when required is demonstrated in `compliant2.py`.
 
-[*compliant02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/compliant02.py)
+[*compliant02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/compliant02.py)
 
 ```py
 """ Compliant Code Example """

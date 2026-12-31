@@ -39,6 +39,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | Active support | Deprecated support | Changelog | recommendedReplacement |
 | --- | --- | --- | --- | --- | --- | --- |
+| claude-opus-5-6 | Claude Opus 5.6 | 2026-12-21 | No | 2027-12-21 | <https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6> | N/A |
+| claude-sonnet-5-6 | Claude Sonnet 5.6 | 2026-12-21 | No | 2027-12-21 | <https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6> | N/A |
 | claude-mythos-5-2 | Claude Mythos 5.2 | 2026-11-09 | No | 2027-11-09 | <https://www.anthropic.com/claude-fable-and-mythos-5-2> | N/A |
 | claude-fable-5-2 | Claude Fable 5.2 | 2026-11-09 | No | 2027-11-09 | <https://www.anthropic.com/claude-fable-and-mythos-5-2> | N/A |
 | claude-haiku-5-5 | Claude Haiku 5.5 | 2026-10-07 | No | 2027-10-07 | <https://www.anthropic.com/claude-haiku-5-5> | N/A |
@@ -54,9 +56,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | claude-opus-4-7 | Claude Opus 4.7 | 2026-04-16 | No | 2027-04-16 | <https://www.anthropic.com/news/claude-opus-4-7> | N/A |
 | claude-sonnet-4-6 | Claude Sonnet 4.6 | 2026-02-17 | No | 2027-02-17 | <https://www.anthropic.com/news/claude-sonnet-4-6> | N/A |
 | claude-opus-4-6 | Claude Opus 4.6 | 2026-02-05 | No | 2027-02-05 | <https://www.anthropic.com/news/claude-opus-4-6> | N/A |
-| claude-opus-4-5-20251101 | Claude Opus 4.5 | 2025-11-24 | 2026-11-23 | 2027-01-22 | <https://www.anthropic.com/news/claude-opus-4-5> | claude-opus-5-5 |
+| claude-opus-4-5-20251101 | Claude Opus 4.5 | 2025-11-24 | 2026-11-23 | 2027-01-22 | <https://www.anthropic.com/news/claude-opus-4-5> | claude-opus-5-6 or claude-opus-5-5 |
 | claude-haiku-4-5-20251001 | Claude Haiku 4.5 | 2025-10-15 | No | 2026-10-15 | <https://www.anthropic.com/news/claude-haiku-4-5> | N/A |
-| claude-sonnet-4-5-20250929 | Claude Sonnet 4.5 | 2025-09-29 | 2026-09-30 | 2026-11-30 | <https://platform.claude.com/docs/en/about-claude/model-deprecations> | claude-sonnet-5-5 |
+| claude-sonnet-4-5-20250929 | Claude Sonnet 4.5 | 2025-09-29 | 2026-09-30 | 2026-11-30 | <https://platform.claude.com/docs/en/about-claude/model-deprecations> | claude-sonnet-5-6 |
 | claude-opus-4-1-20250805 | Claude Opus 4.1 | 2025-08-05 | 2026-06-05 | 2026-08-05 | <https://www.anthropic.com/news/claude-opus-4-1> | claude-opus-4-8 |
 | claude-sonnet-4-20250514 | Claude Sonnet 4 | 2025-05-22 | 2026-04-14 | 2026-06-15 | <https://www.anthropic.com/news/claude-4> | claude-sonnet-5-5 |
 | claude-opus-4-20250514 | Claude Opus 4 | 2025-05-22 | 2026-04-14 | 2026-06-15 | <https://www.anthropic.com/news/claude-4> | claude-opus-4-8 |

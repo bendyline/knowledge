@@ -57,6 +57,7 @@ Changelog link template: `https://plone.org/download/releases/__LATEST__`
 
 ### Identifiers
 
+- **purl**: `pkg:github/plone/products.cmfplone`
 - **repology**: plone
 - **cpe**: `cpe:2.3:a:plone:plone`
 

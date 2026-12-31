@@ -19,6 +19,7 @@ Storm-1567 is the threat actor behind the Ransomware-as-a-Service Akira. They at
 | --- | --- |
 | origin\:GOLD SAHARA | Secureworks |
 | origin\:Storm-1567 | Microsoft |
+| ransomlook-reference | <https://www.ransomlook.io/group/akira> |
 | UUID | 3a912680-6f38-4fe7-9941-744f0e2280b3 |
 | Galaxy cluster | threat-actor |
 
@@ -37,6 +38,7 @@ Storm-1567 is the threat actor behind the Ransomware-as-a-Service Akira. They at
 ## Related
 
 - similar: ba96d568-f803-50c9-907b-d11947123257 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- related-to: 74f4aa81-d494-41b0-90dd-b5958fa4a822 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

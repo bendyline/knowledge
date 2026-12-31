@@ -70,6 +70,6 @@ Thanks to information we have been able to collect during the course of our rese
 - <http://researchcenter.paloaltonetworks.com/2016/05/prince-of-persia-infy-malware-active-in-decade-of-targeted-attacks/>
 - <http://researchcenter.paloaltonetworks.com/2016/06/unit42-prince-of-persia-game-over/>
 - <https://researchcenter.paloaltonetworks.com/2017/08/unit42-prince-persia-ride-lightning-infy-returns-foudre/>
-- <https://www.cfr.org/interactive/cyber-operations/prince-persia>
+- <https://www.cfr.org/cyber-operations/prince-persia>
 - <https://unit42.paloaltonetworks.com/prince-of-persia-infy-malware-active-in-decade-of-targeted-attacks/>
 - <https://unit42.paloaltonetworks.com/unit42-prince-persia-ride-lightning-infy-returns-foudre/>

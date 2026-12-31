@@ -31,8 +31,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active Support | Security Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.1 | 2025-10-22 | 2026-10-10 | 2027-10-10 | 8.1.4.1 | 2026-11-03 | <https://github.com/rails/rails/releases/tag/v8.1.4.1> |
-| 8.0 | 2024-11-07 | 2026-05-07 | 2026-11-07 | 8.0.5.2 | 2026-11-03 | <https://github.com/rails/rails/releases/tag/v8.0.5.2> |
+| 8.1 | 2025-10-22 | 2027-07-01 | 2027-10-10 | 8.1.4.1 | 2026-11-03 | <https://github.com/rails/rails/releases/tag/v8.1.4.1> |
+| 8.0 | 2024-11-07 | 2027-01-31 | 2027-01-31 | 8.0.5.2 | 2026-11-03 | <https://github.com/rails/rails/releases/tag/v8.0.5.2> |
 | 7.2 | 2024-08-09 | 2025-08-09 | 2026-08-09 | 7.2.4 | 2026-09-24 | <https://github.com/rails/rails/releases/tag/v7.2.4> |
 | 7.1 | 2023-10-05 | 2024-10-01 | 2025-10-01 | 7.1.6 | 2025-10-28 | <https://github.com/rails/rails/releases/tag/v7.1.6> |
 | 7.0 | 2021-12-15 | 2023-10-15 | 2025-04-01 | 7.0.10 | 2025-10-28 | <https://github.com/rails/rails/releases/tag/v7.0.10> |

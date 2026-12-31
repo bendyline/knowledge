@@ -9,18 +9,23 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "typo3/cms-form"
-  advisories: 27
-  moderate: 8
+  advisories: 32
+  moderate: 13
   high: 19
-  latest: "2026-08-31"
+  latest: "2026-12-28"
 ---
 
 # typo3/cms-form
 
-Security advisories reviewed by GitHub for the Packagist package typo3/cms-form: 27 advisories (19 high, 8 moderate), most recently published 2026-08-31. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=typo3%2Fcms-form>.
+Security advisories reviewed by GitHub for the Packagist package typo3/cms-form: 32 advisories (19 high, 13 moderate), most recently published 2026-12-28. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=typo3%2Fcms-form>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-98gj-8653-gqjx](https://github.com/advisories/GHSA-98gj-8653-gqjx) (CVE-2026-125160) (known exploited: [CVE-2026-125160](../../../kev/2026/CVE-2026-125160.md)) | MODERATE | TYPO3 CMS: Information Disclosure in Form Framework | introduced 14.0.0, fixed 14.3.12 | 14.3.12 | 2026-12-28 |
+| [GHSA-98gj-8653-gqjx](https://github.com/advisories/GHSA-98gj-8653-gqjx) (CVE-2026-125160) (known exploited: [CVE-2026-125160](../../../kev/2026/CVE-2026-125160.md)) | MODERATE | TYPO3 CMS: Information Disclosure in Form Framework | introduced 13.0.0, fixed 13.4.40 | 13.4.40 | 2026-12-28 |
+| [GHSA-98gj-8653-gqjx](https://github.com/advisories/GHSA-98gj-8653-gqjx) (CVE-2026-125160) (known exploited: [CVE-2026-125160](../../../kev/2026/CVE-2026-125160.md)) | MODERATE | TYPO3 CMS: Information Disclosure in Form Framework | introduced 12.0.0, fixed 12.4.52 | 12.4.52 | 2026-12-28 |
+| [GHSA-98gj-8653-gqjx](https://github.com/advisories/GHSA-98gj-8653-gqjx) (CVE-2026-125160) (known exploited: [CVE-2026-125160](../../../kev/2026/CVE-2026-125160.md)) | MODERATE | TYPO3 CMS: Information Disclosure in Form Framework | introduced 11.0.0, fixed 11.5.57 | 11.5.57 | 2026-12-28 |
+| [GHSA-98gj-8653-gqjx](https://github.com/advisories/GHSA-98gj-8653-gqjx) (CVE-2026-125160) (known exploited: [CVE-2026-125160](../../../kev/2026/CVE-2026-125160.md)) | MODERATE | TYPO3 CMS: Information Disclosure in Form Framework | introduced 10.0.0, fixed 10.4.63 | 10.4.63 | 2026-12-28 |
 | [GHSA-mfqj-cqv3-h7xw](https://github.com/advisories/GHSA-mfqj-cqv3-h7xw) (CVE-2026-15305) | MODERATE | TYPO3 CMS - Unrestricted File Upload in Form Framework | introduced 14.2.0, fixed 14.3.5 | 14.3.5 | 2026-08-31 |
 | [GHSA-p8pr-442q-qf8g](https://github.com/advisories/GHSA-p8pr-442q-qf8g) (withdrawn) | MODERATE | Duplicate Advisory: TYPO3-CORE-SA-2026-020: TYPO3 CMS - Unrestricted File Upload in Form Framework | introduced 14.2.0, fixed 14.3.5 | 14.3.5 | 2026-07-14 |
 | [GHSA-pjpj-v387-x4vq](https://github.com/advisories/GHSA-pjpj-v387-x4vq) (CVE-2026-11607) | HIGH | TYPO3 CMS has Broken Access Control in its Form Framework | introduced 0, fixed 10.4.57 | 10.4.57 | 2026-06-12 |

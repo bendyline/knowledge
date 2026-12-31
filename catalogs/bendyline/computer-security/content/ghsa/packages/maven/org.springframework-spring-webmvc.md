@@ -9,8 +9,8 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.springframework:spring-webmvc"
-  advisories: 84
-  critical: 12
+  advisories: 89
+  critical: 17
   moderate: 41
   high: 23
   low: 8
@@ -19,10 +19,15 @@ ghsaPackage:
 
 # org.springframework\:spring-webmvc
 
-Security advisories reviewed by GitHub for the Maven package org.springframework\:spring-webmvc: 84 advisories (12 critical, 23 high, 41 moderate, 8 low), most recently published 2026-08-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework%3Aspring-webmvc>.
+Security advisories reviewed by GitHub for the Maven package org.springframework\:spring-webmvc: 89 advisories (17 critical, 23 high, 41 moderate, 8 low), most recently published 2026-08-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework%3Aspring-webmvc>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-cqhh-73qg-8434](https://github.com/advisories/GHSA-cqhh-73qg-8434) (CVE-2026-59313) | CRITICAL | Spring MVC functional Server-Sent Events stream corruption | introduced 7.0.0, fixed 7.0.9 | 7.0.9 | 2026-08-27 |
+| [GHSA-cqhh-73qg-8434](https://github.com/advisories/GHSA-cqhh-73qg-8434) (CVE-2026-59313) | CRITICAL | Spring MVC functional Server-Sent Events stream corruption | introduced 6.2.0, last_affected 6.2.19 |  | 2026-08-27 |
+| [GHSA-cqhh-73qg-8434](https://github.com/advisories/GHSA-cqhh-73qg-8434) (CVE-2026-59313) | CRITICAL | Spring MVC functional Server-Sent Events stream corruption | introduced 6.1.0, last_affected 6.1.21 |  | 2026-08-27 |
+| [GHSA-cqhh-73qg-8434](https://github.com/advisories/GHSA-cqhh-73qg-8434) (CVE-2026-59313) | CRITICAL | Spring MVC functional Server-Sent Events stream corruption | introduced 6.0.0, last_affected 6.0.23 |  | 2026-08-27 |
+| [GHSA-cqhh-73qg-8434](https://github.com/advisories/GHSA-cqhh-73qg-8434) (CVE-2026-59313) | CRITICAL | Spring MVC functional Server-Sent Events stream corruption | introduced 5.3.0, last_affected 5.3.39 |  | 2026-08-27 |
 | [GHSA-j9f9-w8pj-32f8](https://github.com/advisories/GHSA-j9f9-w8pj-32f8) (CVE-2026-47890) | CRITICAL | Spring Framework Server Sent Event stream corruption while rendering fragments | introduced 6.2.0, last_affected 6.2.19 |  | 2026-08-27 |
 | [GHSA-j9f9-w8pj-32f8](https://github.com/advisories/GHSA-j9f9-w8pj-32f8) (CVE-2026-47890) | CRITICAL | Spring Framework Server Sent Event stream corruption while rendering fragments | introduced 7.0.0, fixed 7.0.9 | 7.0.9 | 2026-08-27 |
 | [GHSA-pc63-qcmh-9cmg](https://github.com/advisories/GHSA-pc63-qcmh-9cmg) (CVE-2026-47884) | CRITICAL | Spring Framework Improper Path Limitation in XsltView | introduced 0, last_affected 5.2.25.RELEASE |  | 2026-08-27 |

@@ -14,8 +14,13 @@ Mimori is a data-extortion / ransomware group first observed on 2026-10-20, when
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/mimori> |
 | UUID | a5a31ba2-d519-4b5d-9122-656714c28641 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 1dda0321-1a8d-5598-8487-a001d5b380c0 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

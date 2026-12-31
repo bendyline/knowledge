@@ -46,11 +46,11 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | Bug and Security Fixes | Latest version | Latest release date | staleReleaseThresholdDays | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 6.0 | 2026-09-19 | No | No | 6.0.1 | 2026-11-27 |  | <https://groovy-lang.org/changelogs/changelog-6.0.1.html> |
-| 5.1 | 2026-08-15 | 2026-09-19 | No | 5.1.4 | 2026-11-27 |  | <https://groovy-lang.org/changelogs/changelog-5.1.4.html> |
+| 6.0 | 2026-09-19 | No | No | 6.0.2 | 2026-12-19 |  | <https://groovy-lang.org/changelogs/changelog-6.0.2.html> |
+| 5.1 | 2026-08-15 | 2026-09-19 | No | 5.1.5 | 2026-12-19 |  | <https://groovy-lang.org/changelogs/changelog-5.1.5.html> |
 | 5.0 | 2025-08-21 | 2026-08-15 | No | 5.0.8 | 2026-07-29 |  | <https://groovy-lang.org/changelogs/changelog-5.0.8.html> |
-| 4.0 | 2022-01-25 | 2025-08-21 | No | 4.0.33 | 2026-07-29 |  | <https://groovy-lang.org/changelogs/changelog-4.0.33.html> |
-| 3.0 | 2020-02-10 | 2022-01-25 | No | 3.0.25 | 2025-05-24 | 500 | <https://groovy-lang.org/changelogs/changelog-3.0.25.html> |
+| 4.0 | 2022-01-25 | 2025-08-21 | No | 4.0.34 | 2026-12-19 |  | <https://groovy-lang.org/changelogs/changelog-4.0.34.html> |
+| 3.0 | 2020-02-10 | 2022-01-25 | No | 3.0.25 | 2025-05-24 | 730 | <https://groovy-lang.org/changelogs/changelog-3.0.25.html> |
 | 2.5 | 2018-05-30 | Yes | 2026-04-30 | 2.5.23 | 2023-08-19 |  | <https://groovy-lang.org/changelogs/changelog-2.5.23.html> |
 | 2.4 | 2015-01-21 | Yes | Yes | 2.4.21 | 2020-11-30 |  | <https://groovy-lang.org/changelogs/changelog-2.4.21.html> |
 
@@ -81,6 +81,7 @@ Changelog link template: `https://groovy-lang.org/changelogs/changelog-__LATEST_
 - **purl**: `pkg:maven/org.apache.groovy/groovy`
 - **purl**: `pkg:maven/org.codehaus.groovy/groovy`
 - **purl**: `pkg:maven/org.codehaus.groovy/groovy-all`
+- **purl**: `pkg:github/apache/groovy`
 
 ### Auto
 

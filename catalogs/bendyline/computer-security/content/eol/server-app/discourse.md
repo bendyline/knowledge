@@ -24,11 +24,12 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026.11 | 2026-11-24 |  | 2027-01-26 | 2026.11.0 | 2026-11-24 | <https://releases.discourse.org/changelog/v2026.11.0> |
-| 2026.10 | 2026-10-27 |  | 2026-12-22 | 2026.10.3 | 2026-11-24 | <https://releases.discourse.org/changelog/v2026.10.3> |
+| 2026.12 | 2026-12-22 |  | 2027-02-23 | 2026.12.0 | 2026-12-22 | <https://releases.discourse.org/changelog/v2026.12.0> |
+| 2026.11 | 2026-11-24 |  | 2027-01-26 | 2026.11.1 | 2026-12-22 | <https://releases.discourse.org/changelog/v2026.11.1> |
+| 2026.10 | 2026-10-27 |  | 2026-12-22 | 2026.10.4 | 2026-12-22 | <https://releases.discourse.org/changelog/v2026.10.4> |
 | 2026.9 | 2026-09-22 |  | 2026-11-24 | 2026.9.4 | 2026-11-24 | <https://releases.discourse.org/changelog/v2026.9.4> |
 | 2026.8 | 2026-08-25 |  | 2026-10-27 | 2026.8.2 | 2026-10-23 | <https://releases.discourse.org/changelog/v2026.8.2> |
-| 2026.7 | 2026-07-28 | Yes | 2027-03-30 | 2026.7.7 | 2026-11-24 | <https://releases.discourse.org/changelog/v2026.7.7> |
+| 2026.7 | 2026-07-28 | Yes | 2027-03-30 | 2026.7.8 | 2026-12-22 | <https://releases.discourse.org/changelog/v2026.7.8> |
 | 2026.6 | 2026-06-30 |  | 2026-08-25 | 2026.6.3 | 2026-08-25 | <https://releases.discourse.org/changelog/v2026.6.3> |
 | 2026.5 | 2026-05-28 |  | 2026-07-28 | 2026.5.2 | 2026-07-28 | <https://releases.discourse.org/changelog/v2026.5.2> |
 | 2026.4 | 2026-04-28 |  | 2026-06-30 | 2026.4.2 | 2026-06-30 | <https://releases.discourse.org/changelog/v2026.4.2> |
@@ -60,6 +61,7 @@ Changelog link template: `https://releases.discourse.org/changelog/v__LATEST__`
 - **cpe**: `cpe:2.3:a:discourse:discourse`
 - **purl**: `pkg:docker/bitnami/discourse`
 - **purl**: `pkg:docker/discourse/base`
+- **purl**: `pkg:github/discourse/discourse`
 
 ### Auto
 

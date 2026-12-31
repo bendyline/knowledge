@@ -62,6 +62,7 @@ Changelog link template: `https://github.com/LDAPAccountManager/lam/releases/tag
 
 ### Identifiers
 
+- **purl**: `pkg:github/ldapaccountmanager/lam`
 - **repology**: ldap-account-manager
 - **cpe**: `cpe:2.3:a:ldap-account-manager:ldap_account_manager`
 

@@ -66,10 +66,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 3.2 | 2022-08-31 |  | 2023-05-23 | 2023-05-23 | 3.2.2 | 2023-01-30 | <https://github.com/scala/scala3/releases/tag/3.2.2> |  |
 | 3.1 | 2021-10-18 |  | 2022-09-01 | 2022-09-01 | 3.1.3 | 2022-06-21 | <https://github.com/scala/scala3/releases/tag/3.1.3> |  |
 | 3.0 | 2021-05-13 |  | 2021-10-18 | 2021-10-18 | 3.0.2 | 2021-09-01 | <https://github.com/scala/scala3/releases/tag/3.0.2> |  |
-| 2.13 | 2019-06-07 |  | No | No | 2.13.18 | 2025-11-17 | <https://github.com/scala/scala/releases/tag/v2.13.18> |  |
+| 2.13 | 2019-06-07 |  | No | No | 2.13.18 | 2025-11-17 | <https://github.com/scala/scala/releases/tag/v2.13.18> | 730 |
 | 2.12 | 2016-10-28 |  | 2019-06-07 | No | 2.12.21 | 2025-12-08 | <https://github.com/scala/scala/releases/tag/v2.12.21> | 730 |
-| 2.11 | 2014-04-16 |  | 2016-11-03 | No | 2.11.12 | 2017-11-09 | <https://github.com/scala/scala/releases/tag/v2.11.12> | 3285 |
-| 2.10 | 2012-12-19 |  | 2014-04-17 | No | 2.10.7 | 2017-11-09 | <https://github.com/scala/scala/releases/tag/v2.10.7> | 3285 |
+| 2.11 | 2014-04-16 |  | 2016-11-03 | 2017-11-09 | 2.11.12 | 2017-11-09 | <https://github.com/scala/scala/releases/tag/v2.11.12> |  |
+| 2.10 | 2012-12-19 |  | 2014-04-17 | 2017-11-09 | 2.10.7 | 2017-11-09 | <https://github.com/scala/scala/releases/tag/v2.10.7> |  |
 
 Changelog link template: `https://github.com/scala/scala3/releases/tag/__LATEST__`
 
@@ -91,6 +91,8 @@ Changelog link template: `https://github.com/scala/scala3/releases/tag/__LATEST_
 
 ### Identifiers
 
+- **purl**: `pkg:github/scala/scala`
+- **purl**: `pkg:github/lampepfl/dotty`
 - **repology**: scala
 - **cpe**: `cpe:/a:scala-lang:scala`
 - **cpe**: `cpe:2.3:a:scala-lang:scala`

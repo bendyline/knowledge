@@ -8,7 +8,7 @@ ghsa:
   id: "GHSA-q54r-jf2p-rfr2"
   severity: "HIGH"
   published: "2026-10-23T20:52:28Z"
-  modified: "2026-10-23T20:52:28Z"
+  modified: "2026-12-21T16:49:06Z"
   ecosystems:
     - "crates.io"
   packages:
@@ -26,7 +26,7 @@ ghsa:
 | CVSS_V3 | `CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H` |
 | Weaknesses | [CWE-349](https://cwe.mitre.org/data/definitions/349.html) |
 | Published | 2026-10-23T20:52:28Z |
-| Modified | 2026-10-23T20:52:28Z |
+| Modified | 2026-12-21T16:49:06Z |
 | Reviewed by GitHub | 2026-10-23T20:52:28Z |
 | Published by NVD | null |
 | GitHub reviewed | true |
@@ -38,7 +38,7 @@ Ranges list OSV events: a version is affected from each "introduced" version up 
 
 | Ecosystem | Package | Affected ranges | Last known affected |
 | --- | --- | --- | --- |
-| crates.io | gix | introduced 0.88.0, fixed 0.90.0 | \<= 0.89.0 |
+| crates.io | gix | introduced 0.63.0, fixed 0.90.0 | \<= 0.89.0 |
 
 ## Details
 

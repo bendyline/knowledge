@@ -48,6 +48,10 @@ Changelog link template: `https://github.com/dapr/dapr/releases/tag/v__LATEST__`
 - **releasePolicyLink**: <https://docs.dapr.io/operations/support/support-release-policy/>
 - **releaseLabel**: Dapr Runtime \_\_RELEASE_CYCLE\_\_
 
+### Identifiers
+
+- **purl**: `pkg:github/dapr/dapr`
+
 ### Auto
 
 - **methods**:

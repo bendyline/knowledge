@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Packagist package phpcsstandards/
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-r6hr-vr92-vv28](../../2026/09/GHSA-r6hr-vr92-vv28.md) (CVE-2026-65954) | HIGH | PHPCSUtils: Remote code execution via eval() in AbstractArrayDeclarationSniff:\:getActualArrayKey() | introduced 1.0.0-alpha1, fixed 1.2.3 | 1.2.3 | 2026-09-29 |
+| [GHSA-r6hr-vr92-vv28](https://github.com/advisories/GHSA-r6hr-vr92-vv28) (CVE-2026-65954) | HIGH | PHPCSUtils: Remote code execution via eval() in AbstractArrayDeclarationSniff:\:getActualArrayKey() | introduced 1.0.0-alpha1, fixed 1.2.3 | 1.2.3 | 2026-09-29 |

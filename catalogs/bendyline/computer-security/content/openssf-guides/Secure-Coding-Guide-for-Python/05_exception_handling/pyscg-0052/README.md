@@ -10,7 +10,7 @@ The preferred approach in Python is the `with` statement. It provides a structur
 
 Operating without the `with` statement requires manual management, such as explicitly matching `lock.acquire()` and `lock.release()`, as demonstrated in the `example01.py` code.
 
-*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0052/example01.py):*
+*[example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0052/example01.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -35,7 +35,7 @@ When a context manager is not available, use `try...finally` to ensure cleanup i
 
 The `noncompliant01.py` script provides an example of a stateful resource. The `DbConnection` class imitates a data stream, simplifying it to the `connected` boolean attribute. It provides the `connect()` and `disconnect()` methods to manipulate this value, while the `read` method simulates an operation that results in an unexpected exception.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0052/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0052/noncompliant01.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -90,7 +90,7 @@ Because the `read_from_database` function manages the connection manually, the u
 
 The `compliant01.py` code example solves this by introducing the `with` statement to the `read_from_database` function and implementing the **context manager** protocol through the `__enter__` and `__exit__` special methods inside `DbConnection`. The `__enter__` method handles operations required when opening or entering the block, while `__exit__`  method is invoked when the `with` block is exited, allowing the context manager to perform cleanup.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0052/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0052/compliant01.py):*
 
 ## Compliant Code Example - `with` statement
 
@@ -153,7 +153,7 @@ The connection is now safely closed even if an exception occurs because `__exit_
 
 An alternative solution is the `@contextmanager` decorator from the `contextlib` standard library module. This allows you to define context manager behavior using a generator function instead of writing a dedicated class with magic methods. The `compliant02.py` code example demonstrates this approach by decorating the `connect` method.
 
-*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0052/compliant02.py):*
+*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0052/compliant02.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

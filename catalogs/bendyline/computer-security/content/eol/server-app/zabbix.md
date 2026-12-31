@@ -29,10 +29,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | Security Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 8.0 | 2026-11-05 | Yes | 2029-11-30 | 2031-11-30 | 8.0.0 | 2026-11-05 | <https://www.zabbix.com/rn/rn8.0.0> |
-| 7.4 | 2025-06-30 |  | 2026-11-12 | 2027-05-31 | 7.4.16 | 2026-10-20 | <https://www.zabbix.com/rn/rn7.4.16> |
+| 8.0 | 2026-11-05 | Yes | 2029-11-30 | 2031-11-30 | 8.0.1 | 2026-12-22 | <https://www.zabbix.com/rn/rn8.0.1> |
+| 7.4 | 2025-06-30 |  | 2026-11-12 | 2027-05-31 | 7.4.17 | 2026-12-21 | <https://www.zabbix.com/rn/rn7.4.17> |
 | 7.2 | 2024-12-10 |  | 2025-06-30 | 2025-12-31 | 7.2.15 | 2025-12-17 | <https://www.zabbix.com/rn/rn7.2.15> |
-| 7.0 | 2024-06-04 | Yes | 2027-06-30 | 2029-06-30 | 7.0.32 | 2026-10-20 | <https://www.zabbix.com/rn/rn7.0.32> |
+| 7.0 | 2024-06-04 | Yes | 2027-06-30 | 2029-06-30 | 7.0.33 | 2026-12-21 | <https://www.zabbix.com/rn/rn7.0.33> |
 | 6.4 | 2023-03-06 |  | 2024-06-30 | 2024-12-31 | 6.4.21 | 2025-01-27 | <https://www.zabbix.com/rn/rn6.4.21> |
 | 6.2 | 2022-07-04 |  | 2023-01-31 | 2023-02-28 | 6.2.9 | 2023-03-27 | <https://www.zabbix.com/rn/rn6.2.9> |
 | 6.0 | 2022-02-08 | Yes | 2025-02-28 | 2027-02-28 | 6.0.49 | 2026-10-20 | <https://www.zabbix.com/rn/rn6.0.49> |

@@ -21,7 +21,7 @@ Security advisories reviewed by GitHub for the Go package github.com/containers/
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-4hq8-gpf5-8p68](../../2026/09/GHSA-4hq8-gpf5-8p68.md) (CVE-2026-57231) | HIGH | Podman: Malformed Image can trick podman run into leaking host environment variables into the container | introduced 0, last_affected 3.4.7 |  | 2026-09-24 |
+| [GHSA-4hq8-gpf5-8p68](https://github.com/advisories/GHSA-4hq8-gpf5-8p68) (CVE-2026-57231) | HIGH | Podman: Malformed Image can trick podman run into leaking host environment variables into the container | introduced 0, last_affected 3.4.7 |  | 2026-09-24 |
 | [GHSA-q6r4-3wmg-fwcq](https://github.com/advisories/GHSA-q6r4-3wmg-fwcq) (CVE-2026-55686) | MODERATE | Podman: WORKDIR symlink traversal vulnerability | introduced 0, last_affected 3.4.7 |  | 2026-06-18 |
 | [GHSA-fhqq-8f65-5xfc](https://github.com/advisories/GHSA-fhqq-8f65-5xfc) (CVE-2024-9407) | MODERATE | Improper Input Validation in Buildah and Podman | introduced 0, fixed 5.2.4 | 5.2.4 | 2024-10-01 |
 | [GHSA-rpcc-p8xm-rc6p](https://github.com/advisories/GHSA-rpcc-p8xm-rc6p) (CVE-2024-3056) | HIGH | Podman vulnerable to memory-based denial of service | introduced 0, last_affected 5.2.0 |  | 2024-08-02 |

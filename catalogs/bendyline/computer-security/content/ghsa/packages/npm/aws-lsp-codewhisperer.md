@@ -19,5 +19,5 @@ Security advisories reviewed by GitHub for the npm package @aws/lsp-codewhispere
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-6v3r-4p5c-mrp5](../../2026/09/GHSA-6v3r-4p5c-mrp5.md) (CVE-2026-12958) | HIGH | Language Servers for AWS vulnerable to arbitrary file write | introduced 0, fixed 0.0.117 | 0.0.117 | 2026-09-24 |
-| [GHSA-xhcr-j4j9-3gh7](../../2026/09/GHSA-xhcr-j4j9-3gh7.md) (CVE-2026-12957) | HIGH | Language Servers for AWS Vulnerable to Arbitrary Code Execution | introduced 0, fixed 0.0.113 | 0.0.113 | 2026-09-24 |
+| [GHSA-6v3r-4p5c-mrp5](https://github.com/advisories/GHSA-6v3r-4p5c-mrp5) (CVE-2026-12958) | HIGH | Language Servers for AWS vulnerable to arbitrary file write | introduced 0, fixed 0.0.117 | 0.0.117 | 2026-09-24 |
+| [GHSA-xhcr-j4j9-3gh7](https://github.com/advisories/GHSA-xhcr-j4j9-3gh7) (CVE-2026-12957) | HIGH | Language Servers for AWS Vulnerable to Arbitrary Code Execution | introduced 0, fixed 0.0.113 | 0.0.113 | 2026-09-24 |

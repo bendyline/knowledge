@@ -27,7 +27,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active Support | Security Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2.56 | 2026-09-28 | No | No | 2.56.1 | 2026-10-26 | <https://raw.githubusercontent.com/git/git/refs/heads/master/Documentation/RelNotes/2.56.1.adoc> |
+| 2.98 | 2026-12-21 | No | No | 2.98.0 | 2026-12-21 | <https://raw.githubusercontent.com/git/git/refs/heads/master/Documentation/RelNotes/2.98.0.adoc> |
+| 2.56 | 2026-09-28 | 2026-12-21 | No | 2.56.1 | 2026-10-26 | <https://raw.githubusercontent.com/git/git/refs/heads/master/Documentation/RelNotes/2.56.1.adoc> |
 | 2.55 | 2026-06-29 | 2026-09-28 | No | 2.55.1 | 2026-11-03 | <https://raw.githubusercontent.com/git/git/refs/heads/master/Documentation/RelNotes/2.55.1.adoc> |
 | 2.54 | 2026-04-20 | 2026-06-29 | No | 2.54.1 | 2026-11-03 | <https://raw.githubusercontent.com/git/git/refs/heads/master/Documentation/RelNotes/2.54.1.adoc> |
 | 2.53 | 2026-02-02 | 2026-04-20 | No | 2.53.1 | 2026-11-03 | <https://raw.githubusercontent.com/git/git/refs/heads/master/Documentation/RelNotes/2.53.1.adoc> |
@@ -59,6 +60,7 @@ Changelog link template: `https://raw.githubusercontent.com/git/git/refs/heads/m
 - **cpe**: `cpe:2.3:a:git-scm:git`
 - **cpe**: `cpe:2.3:a:git:git`
 - **purl**: `pkg:generic/git`
+- **purl**: `pkg:github/git/git`
 
 ### Auto
 

@@ -31,7 +31,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Bug and Security Fixes | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1.33 | 2025-09-08 | No | 1.33.8 | 2026-10-31 | <https://github.com/projectcontour/contour/releases/tag/v1.33.8> |
+| 1.34 | 2026-12-20 | No | 1.34.0 | 2026-12-20 | <https://github.com/projectcontour/contour/releases/tag/v1.34.0> |
+| 1.33 | 2025-09-08 | 2026-12-20 | 1.33.8 | 2026-10-31 | <https://github.com/projectcontour/contour/releases/tag/v1.33.8> |
 | 1.32 | 2025-05-15 | 2026-05-29 | 1.32.5 | 2026-04-20 | <https://github.com/projectcontour/contour/releases/tag/v1.32.5> |
 | 1.31 | 2025-05-06 | 2026-05-29 | 1.31.6 | 2026-04-20 | <https://github.com/projectcontour/contour/releases/tag/v1.31.6> |
 | 1.30 | 2024-07-31 | 2025-09-08 | 1.30.5 | 2025-08-15 | <https://github.com/projectcontour/contour/releases/tag/v1.30.5> |

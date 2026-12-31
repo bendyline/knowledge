@@ -8,19 +8,20 @@ aliases:
 ghsaPackage:
   ecosystem: "crates.io"
   name: "smallvec"
-  advisories: 7
+  advisories: 8
+  high: 2
   critical: 5
-  high: 1
   moderate: 1
-  latest: "2022-05-24"
+  latest: "2026-12-29"
 ---
 
 # smallvec
 
-Security advisories reviewed by GitHub for the crates.io package smallvec: 7 advisories (5 critical, 1 high, 1 moderate), most recently published 2022-05-24. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=crates.io&q=smallvec>.
+Security advisories reviewed by GitHub for the crates.io package smallvec: 8 advisories (5 critical, 2 high, 1 moderate), most recently published 2026-12-29. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=crates.io&q=smallvec>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-q7pr-3hx6-cgc4](../../2026/12/GHSA-q7pr-3hx6-cgc4.md) (CVE-2026-161201) | HIGH | SmallVec: Safe Cow:\:Owned conversion leaves SmallVec owning freed memory | introduced 2.0.0-beta.5, fixed 2.0.0-rc.1; versions 2.0.0-beta.5 | 2.0.0-rc.1 | 2026-12-29 |
 | [GHSA-43w2-9j62-hq99](https://github.com/advisories/GHSA-43w2-9j62-hq99) (CVE-2021-25900) | CRITICAL | Buffer overflow in SmallVec:\:insert_many | introduced 0.6.3, fixed 0.6.14 | 0.6.14 | 2022-05-24 |
 | [GHSA-43w2-9j62-hq99](https://github.com/advisories/GHSA-43w2-9j62-hq99) (CVE-2021-25900) | CRITICAL | Buffer overflow in SmallVec:\:insert_many | introduced 1.0.0, fixed 1.6.1 | 1.6.1 | 2022-05-24 |
 | [GHSA-55m5-whcv-c49c](https://github.com/advisories/GHSA-55m5-whcv-c49c) (CVE-2018-25023) | HIGH | Use of Uninitialized Resource in smallvec | introduced 0, fixed 0.6.13 | 0.6.13 | 2022-01-06 |

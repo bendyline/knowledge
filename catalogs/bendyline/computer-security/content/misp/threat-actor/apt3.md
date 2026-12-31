@@ -70,7 +70,7 @@ Symantec described UPS in  2016 report as: 'Buckeye (also known as APT3, Gothic 
 
 - <https://www.fireeye.com/blog/threat-research/2015/06/operation-clandestine-wolf-adobe-flash-zero-day.html>
 - <https://web.archive.org/web/20160910124439/http://www.symantec.com/connect/blogs/buckeye-cyberespionage-group-shifts-gaze-us-hong-kong>
-- <https://www.cfr.org/interactive/cyber-operations/apt-3>
+- <https://www.cfr.org/cyber-operations/apt-3>
 - <https://www.secureworks.com/research/threat-profiles/bronze-mayfair>
 - <https://www.mandiant.com/resources/insights/apt-groups>
 - <https://www.fireeye.com/content/dam/fireeye-www/summit/cds-2019/presentations/cds19-executive-s08-achievement-unlocked.pdf>

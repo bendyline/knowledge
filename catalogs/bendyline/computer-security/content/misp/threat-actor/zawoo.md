@@ -15,12 +15,17 @@ ZaWoo is a ransomware group that has claimed multiple attacks on various organiz
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/zawoo> |
 | UUID | afd10845-ea76-4251-b385-f51a32c2dcec |
 | Galaxy cluster | threat-actor |
 
 ## Also known as
 
 - ZaWoo Team
+
+## Related
+
+- related-to: 4db2777b-a0f9-5a29-beef-7d08f08ad27c (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

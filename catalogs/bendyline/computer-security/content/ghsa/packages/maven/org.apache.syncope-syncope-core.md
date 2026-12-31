@@ -9,19 +9,37 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.apache.syncope:syncope-core"
-  advisories: 13
-  high: 8
-  critical: 1
+  advisories: 31
+  high: 11
+  critical: 16
   moderate: 4
-  latest: "2025-11-24"
+  latest: "2026-07-20"
 ---
 
 # org.apache.syncope\:syncope-core
 
-Security advisories reviewed by GitHub for the Maven package org.apache.syncope\:syncope-core: 13 advisories (1 critical, 8 high, 4 moderate), most recently published 2025-11-24. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.syncope%3Asyncope-core>.
+Security advisories reviewed by GitHub for the Maven package org.apache.syncope\:syncope-core: 31 advisories (16 critical, 11 high, 4 moderate), most recently published 2026-07-20. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.syncope%3Asyncope-core>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-9mhg-5crv-x4qr](https://github.com/advisories/GHSA-9mhg-5crv-x4qr) (CVE-2026-62418) | HIGH | Apache Syncope: Low-privileged authenticated Server-Side Request Forgery (SSRF) vulnerability | introduced 3.0.0-M0, last_affected 3.0.16 |  | 2026-07-20 |
+| [GHSA-9mhg-5crv-x4qr](https://github.com/advisories/GHSA-9mhg-5crv-x4qr) (CVE-2026-62418) | HIGH | Apache Syncope: Low-privileged authenticated Server-Side Request Forgery (SSRF) vulnerability | introduced 4.0.0-M0, fixed 4.0.7 | 4.0.7 | 2026-07-20 |
+| [GHSA-9mhg-5crv-x4qr](https://github.com/advisories/GHSA-9mhg-5crv-x4qr) (CVE-2026-62418) | HIGH | Apache Syncope: Low-privileged authenticated Server-Side Request Forgery (SSRF) vulnerability | introduced 4.1.0-M0, fixed 4.1.2 | 4.1.2 | 2026-07-20 |
+| [GHSA-c7pj-2f8j-jc8m](https://github.com/advisories/GHSA-c7pj-2f8j-jc8m) (CVE-2026-53421) | CRITICAL | Apache Syncope Improper Isolation or Compartmentalization vulnerability | introduced 3.0.0-M0, last_affected 3.0.16 |  | 2026-07-20 |
+| [GHSA-c7pj-2f8j-jc8m](https://github.com/advisories/GHSA-c7pj-2f8j-jc8m) (CVE-2026-53421) | CRITICAL | Apache Syncope Improper Isolation or Compartmentalization vulnerability | introduced 3.0.0-M0, last_affected 3.0.16 |  | 2026-07-20 |
+| [GHSA-c7pj-2f8j-jc8m](https://github.com/advisories/GHSA-c7pj-2f8j-jc8m) (CVE-2026-53421) | CRITICAL | Apache Syncope Improper Isolation or Compartmentalization vulnerability | introduced 4.0.0-M0, fixed 4.0.7 | 4.0.7 | 2026-07-20 |
+| [GHSA-c7pj-2f8j-jc8m](https://github.com/advisories/GHSA-c7pj-2f8j-jc8m) (CVE-2026-53421) | CRITICAL | Apache Syncope Improper Isolation or Compartmentalization vulnerability | introduced 4.0.0-M0, fixed 4.0.7 | 4.0.7 | 2026-07-20 |
+| [GHSA-c7pj-2f8j-jc8m](https://github.com/advisories/GHSA-c7pj-2f8j-jc8m) (CVE-2026-53421) | CRITICAL | Apache Syncope Improper Isolation or Compartmentalization vulnerability | introduced 4.1.0-M0, fixed 4.1.2 | 4.1.2 | 2026-07-20 |
+| [GHSA-c7pj-2f8j-jc8m](https://github.com/advisories/GHSA-c7pj-2f8j-jc8m) (CVE-2026-53421) | CRITICAL | Apache Syncope Improper Isolation or Compartmentalization vulnerability | introduced 4.1.0-M0, fixed 4.1.2 | 4.1.2 | 2026-07-20 |
+| [GHSA-fxgm-87fw-pcmm](https://github.com/advisories/GHSA-fxgm-87fw-pcmm) (CVE-2026-63071) | CRITICAL | Apache Syncope: Improper Isolation or Compartmentalization vulnerability | introduced 3.0.0-M0, last_affected 3.0.16 |  | 2026-07-20 |
+| [GHSA-fxgm-87fw-pcmm](https://github.com/advisories/GHSA-fxgm-87fw-pcmm) (CVE-2026-63071) | CRITICAL | Apache Syncope: Improper Isolation or Compartmentalization vulnerability | introduced 4.0.0-M0, fixed 4.0.7 | 4.0.7 | 2026-07-20 |
+| [GHSA-fxgm-87fw-pcmm](https://github.com/advisories/GHSA-fxgm-87fw-pcmm) (CVE-2026-63071) | CRITICAL | Apache Syncope: Improper Isolation or Compartmentalization vulnerability | introduced 4.1.0-M0, fixed 4.1.2 | 4.1.2 | 2026-07-20 |
+| [GHSA-p386-8623-243g](https://github.com/advisories/GHSA-p386-8623-243g) (CVE-2026-62183) | CRITICAL | Apache Syncope: Improper Privilege Management vulnerability | introduced 3.0.0-M0, last_affected 3.0.16 |  | 2026-07-20 |
+| [GHSA-p386-8623-243g](https://github.com/advisories/GHSA-p386-8623-243g) (CVE-2026-62183) | CRITICAL | Apache Syncope: Improper Privilege Management vulnerability | introduced 4.0.0-M0, fixed 4.0.7 | 4.0.7 | 2026-07-20 |
+| [GHSA-p386-8623-243g](https://github.com/advisories/GHSA-p386-8623-243g) (CVE-2026-62183) | CRITICAL | Apache Syncope: Improper Privilege Management vulnerability | introduced 4.1.0-M0, fixed 4.1.2 | 4.1.2 | 2026-07-20 |
+| [GHSA-vqgw-p6qv-w77q](https://github.com/advisories/GHSA-vqgw-p6qv-w77q) (CVE-2026-57308) | CRITICAL | Apache Syncope: SQL Injection vulnerability | introduced 3.0.0-M0, last_affected 3.0.16 |  | 2026-07-20 |
+| [GHSA-vqgw-p6qv-w77q](https://github.com/advisories/GHSA-vqgw-p6qv-w77q) (CVE-2026-57308) | CRITICAL | Apache Syncope: SQL Injection vulnerability | introduced 4.0.0-M0, fixed 4.0.7 | 4.0.7 | 2026-07-20 |
+| [GHSA-vqgw-p6qv-w77q](https://github.com/advisories/GHSA-vqgw-p6qv-w77q) (CVE-2026-57308) | CRITICAL | Apache Syncope: SQL Injection vulnerability | introduced 4.1.0-M0, fixed 4.1.2 | 4.1.2 | 2026-07-20 |
 | [GHSA-jqg8-m35q-jh7j](https://github.com/advisories/GHSA-jqg8-m35q-jh7j) (CVE-2025-65998) | HIGH | Apache Syncope's AES encryption stores hard-coded passwords in internal database | introduced 4.0.0, fixed 4.0.3 | 4.0.3 | 2025-11-24 |
 | [GHSA-jqg8-m35q-jh7j](https://github.com/advisories/GHSA-jqg8-m35q-jh7j) (CVE-2025-65998) | HIGH | Apache Syncope's AES encryption stores hard-coded passwords in internal database | introduced 0, fixed 3.0.15 | 3.0.15 | 2025-11-24 |
 | [GHSA-vjqw-r3ww-wj2w](https://github.com/advisories/GHSA-vjqw-r3ww-wj2w) (CVE-2020-1959) | CRITICAL | Expression Language Injection in Apache Syncope | introduced 0, fixed 2.1.6 | 2.1.6 | 2021-06-16 |

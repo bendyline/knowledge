@@ -64,12 +64,13 @@ El Machete is one of these threats that was first publicly disclosed and named b
 ## Related
 
 - similar: d0b9840d-efe2-5200-89d1-2f1a37737e30 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- similar: 38863958-a201-4ce1-9dbe-539b0b6804e0 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
 - <https://attack.mitre.org/groups/G0095/>
 - <https://securelist.com/el-machete/66108/>
 - <https://www.cylance.com/en_us/blog/el-machete-malware-attacks-cut-through-latam.html>
-- <https://www.cfr.org/interactive/cyber-operations/machete>
+- <https://www.cfr.org/cyber-operations/machete>
 - <https://threatvector.cylance.com/en_us/home/el-machete-malware-attacks-cut-through-latam.html>
 - <https://blog.360totalsecurity.com/en/apt-c-43-steals-venezuelan-military-secrets-to-provide-intelligence-support-for-the-reactionaries-hpreact-campaign/>

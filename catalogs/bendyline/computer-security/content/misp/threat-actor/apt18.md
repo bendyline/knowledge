@@ -70,6 +70,6 @@ Wekby was described by Palo Alto Networks in a 2015 report as: 'Wekby is a group
 ## References
 
 - <https://threatpost.com/apt-gang-branches-out-to-medical-espionage-in-community-health-breach/107828>
-- <https://www.cfr.org/interactive/cyber-operations/apt-18>
+- <https://www.cfr.org/cyber-operations/apt-18>
 - <https://attack.mitre.org/groups/G0026>
 - <https://www.mandiant.com/resources/insights/apt-groups>

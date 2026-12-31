@@ -9,19 +9,20 @@ aliases:
 ghsaPackage:
   ecosystem: "Go"
   name: "github.com/0xJacky/Nginx-UI"
-  advisories: 37
-  high: 26
+  advisories: 38
+  high: 27
   moderate: 6
   critical: 5
-  latest: "2026-10-15"
+  latest: "2026-12-29"
 ---
 
 # github.com/0xJacky/Nginx-UI
 
-Security advisories reviewed by GitHub for the Go package github.com/0xJacky/Nginx-UI: 37 advisories (5 critical, 26 high, 6 moderate), most recently published 2026-10-15. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2F0xJacky%2FNginx-UI>.
+Security advisories reviewed by GitHub for the Go package github.com/0xJacky/Nginx-UI: 38 advisories (5 critical, 27 high, 6 moderate), most recently published 2026-12-29. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2F0xJacky%2FNginx-UI>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-r7jh-phfh-fm3q](../../2026/12/GHSA-r7jh-phfh-fm3q.md) (CVE-2026-161188) | HIGH | Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api\:read) personal access tokens | introduced 1.9.10-0.20260730024017-2b3007ca4e73, fixed 1.9.10-0.20261105023258-e9c97f2e470c | 1.9.10-0.20261105023258-e9c97f2e470c | 2026-12-29 |
 | [GHSA-vc32-4gwf-77xp](../../2026/10/GHSA-vc32-4gwf-77xp.md) (CVE-2026-84360) | HIGH | Nginx UI: OTP secure-session step-up can be bypassed via MCP configuration tools | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
 | [GHSA-wq4w-vwvq-q3x9](https://github.com/advisories/GHSA-wq4w-vwvq-q3x9) (CVE-2026-84321) | MODERATE | Nginx UI: Standalone short tokens survive administrative revocation in cache and authenticate again after account re-enable | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |
 | [GHSA-cf23-7qxj-xmhr](../../2026/10/GHSA-cf23-7qxj-xmhr.md) (CVE-2026-84316) | HIGH | Nginx UI: nginx config directive denylist (ValidateConfigFile) is bypassable via same-line ";" separation → authenticated directive injection (RCE on the official image) | introduced 0, fixed 1.9.10-0.20260703131214-23d1934099b0 | 1.9.10-0.20260703131214-23d1934099b0 | 2026-10-15 |

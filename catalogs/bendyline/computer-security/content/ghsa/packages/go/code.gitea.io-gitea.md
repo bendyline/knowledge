@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Go"
   name: "code.gitea.io/gitea"
-  advisories: 109
+  advisories: 110
+  critical: 17
   high: 37
   moderate: 47
   low: 9
-  critical: 16
-  latest: "2026-07-21"
+  latest: "2026-09-08"
 ---
 
 # code.gitea.io/gitea
 
-Security advisories reviewed by GitHub for the Go package code.gitea.io/gitea: 109 advisories (16 critical, 37 high, 47 moderate, 9 low), most recently published 2026-07-21. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=code.gitea.io%2Fgitea>.
+Security advisories reviewed by GitHub for the Go package code.gitea.io/gitea: 110 advisories (17 critical, 37 high, 47 moderate, 9 low), most recently published 2026-09-08. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=code.gitea.io%2Fgitea>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-rcr6-4jqh-j84m](https://github.com/advisories/GHSA-rcr6-4jqh-j84m) (CVE-2026-60004) (known exploited: [CVE-2026-60004](../../../kev/2026/CVE-2026-60004.md)) | CRITICAL | Gitea: Remote Code Execution via diffpatch Git Hook Installation | introduced 1.17.0, fixed 1.27.1 | 1.27.1 | 2026-09-08 |
 | [GHSA-gx3v-q759-g323](https://github.com/advisories/GHSA-gx3v-q759-g323) (CVE-2026-20779) | HIGH | Gitea: TOTP TOCTOU race on web 2FA paths + missing replay check on Basic-Auth \`X-Gitea-OTP\` surface | introduced 1.5.0, fixed 1.26.3 | 1.26.3 | 2026-07-21 |
 | [GHSA-fq2p-5p22-8g6j](https://github.com/advisories/GHSA-fq2p-5p22-8g6j) (CVE-2026-58429) | MODERATE | Gitea: Public-Only Personal access tokens scope bypass in Organization and Permission Endpoints | introduced 0, fixed 1.27.0 | 1.27.0 | 2026-07-21 |
 | [GHSA-2wm4-vwp6-v7xc](https://github.com/advisories/GHSA-2wm4-vwp6-v7xc) (CVE-2026-59765) | MODERATE | Gitea: SSRF via Migration Asset Downloads Bypasses hostmatcher — Reads Internal Files and Cloud Metadata | introduced 0, fixed 1.27.0 | 1.27.0 | 2026-07-21 |

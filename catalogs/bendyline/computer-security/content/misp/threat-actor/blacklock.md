@@ -19,6 +19,7 @@ BlackLock is a ransomware group established around March 2024, operating under a
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/el%20dorado> |
 | UUID | eb8fb25d-ba4f-4970-ae8a-b0020b2b9841 |
 | Galaxy cluster | threat-actor |
 
@@ -29,6 +30,10 @@ BlackLock is a ransomware group established around March 2024, operating under a
 - Eldorado
 - Mamona
 - GLOBAL GROUP
+
+## Related
+
+- related-to: 15419dc6-8183-5805-aaba-9e7943bc164f (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

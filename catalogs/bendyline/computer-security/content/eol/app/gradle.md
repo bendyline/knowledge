@@ -103,6 +103,7 @@ Changelog link template: `https://github.com/gradle/gradle/releases/tag/v__LATES
 
 ### Identifiers
 
+- **purl**: `pkg:github/gradle/gradle`
 - **repology**: gradle
 - **cpe**: `cpe:/a:gradle:gradle`
 - **cpe**: `cpe:2.3:a:gradle:gradle`

@@ -59,7 +59,7 @@ Researchers at the CrySyS Lab in Hungary were alerted by the Hungarian National 
 ## References
 
 - <https://securelist.com/blog/incidents/35520/the-teamspy-crew-attacks-abusing-teamviewer-for-cyberespionage-8/>
-- <https://www.cfr.org/interactive/cyber-operations/team-spy-crew>
+- <https://www.cfr.org/cyber-operations/team-spy-crew>
 - <https://threatpost.com/researchers-uncover-teamspy-attack-campaign-targeting-government-research-targets-032013/77646/>
 - <https://www.crysys.hu/publications/files/teamspy.pdf>
 - <https://d2538mqrb7brka.cloudfront.net/wp-content/uploads/sites/43/2018/03/20134928/theteamspystory_final_t2.pdf>

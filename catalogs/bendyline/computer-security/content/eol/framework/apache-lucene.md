@@ -47,6 +47,7 @@ Changelog link template: `https://lucene.apache.org/core/{{'__LATEST__'|replace:
 
 ### Identifiers
 
+- **purl**: `pkg:github/apache/lucene`
 - **cpe**: `cpe:2.3:a:apache:lucene`
 
 ### Auto

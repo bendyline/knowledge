@@ -40,12 +40,12 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 13.4 | 2026-12-08 | No | 2028-03-08 | 13.4.0 | 2026-12-08 | <https://github.com/grafana/grafana/releases/tag/v13.4.0> |
-| 13.3 | 2026-10-20 | 2026-12-08 | 2027-07-20 | 13.3.3 | 2026-12-08 | <https://github.com/grafana/grafana/releases/tag/v13.3.3> |
-| 13.2 | 2026-08-18 | 2026-10-20 | 2027-05-18 | 13.2.8 | 2026-12-08 | <https://github.com/grafana/grafana/releases/tag/v13.2.8> |
-| 13.1 | 2026-06-23 | 2026-08-18 | 2027-03-20 | 13.1.12 | 2026-12-08 | <https://github.com/grafana/grafana/releases/tag/v13.1.12> |
-| 13.0 | 2026-04-14 | 2026-06-22 | 2027-01-09 | 13.0.15 | 2026-12-08 | <https://github.com/grafana/grafana/releases/tag/v13.0.15> |
-| 12.4 | 2026-02-24 | 2026-04-17 | 2027-05-24 | 12.4.17 | 2026-12-08 | <https://github.com/grafana/grafana/releases/tag/v12.4.17> |
+| 13.4 | 2026-12-08 | No | 2028-03-08 | 13.4.1 | 2026-12-22 | <https://github.com/grafana/grafana/releases/tag/v13.4.1> |
+| 13.3 | 2026-10-20 | 2026-12-08 | 2027-07-20 | 13.3.4 | 2026-12-22 | <https://github.com/grafana/grafana/releases/tag/v13.3.4> |
+| 13.2 | 2026-08-18 | 2026-10-20 | 2027-05-18 | 13.2.9 | 2026-12-22 | <https://github.com/grafana/grafana/releases/tag/v13.2.9> |
+| 13.1 | 2026-06-23 | 2026-08-18 | 2027-03-20 | 13.1.13 | 2026-12-22 | <https://github.com/grafana/grafana/releases/tag/v13.1.13> |
+| 13.0 | 2026-04-14 | 2026-06-22 | 2027-01-09 | 13.0.16 | 2026-12-22 | <https://github.com/grafana/grafana/releases/tag/v13.0.16> |
+| 12.4 | 2026-02-24 | 2026-04-17 | 2027-05-24 | 12.4.18 | 2026-12-22 | <https://github.com/grafana/grafana/releases/tag/v12.4.18> |
 | 12.3 | 2025-11-19 | 2026-02-24 | 2026-08-19 | 12.3.11 | 2026-08-18 | <https://github.com/grafana/grafana/releases/tag/v12.3.11> |
 | 12.2 | 2025-09-23 | 2025-11-19 | 2026-06-23 | 12.2.10 | 2026-06-23 | <https://github.com/grafana/grafana/releases/tag/v12.2.10> |
 | 12.1 | 2025-07-22 | 2025-09-23 | 2026-04-22 | 12.1.10+security-01 | 2026-03-25 | <https://github.com/grafana/grafana/releases/tag/v12.1.10+security-01> |

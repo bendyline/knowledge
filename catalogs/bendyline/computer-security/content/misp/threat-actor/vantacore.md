@@ -17,12 +17,17 @@ VantaCore is a ransomware group believed to be a rebrand of Thor, targeting Russ
 | Field | Value |
 | --- | --- |
 | Country | UA |
+| ransomlook-reference | <https://www.ransomlook.io/group/vantacore> |
 | UUID | f668a512-ecf2-40ef-b75d-51b3aa9a121a |
 | Galaxy cluster | threat-actor |
 
 ## Also known as
 
 - Thor
+
+## Related
+
+- related-to: c0ce301f-b25e-5979-a413-afee7c5d6d45 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

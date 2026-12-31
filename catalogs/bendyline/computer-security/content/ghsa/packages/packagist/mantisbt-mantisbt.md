@@ -9,20 +9,24 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "mantisbt/mantisbt"
-  advisories: 87
-  high: 23
-  moderate: 59
+  advisories: 91
+  moderate: 61
+  high: 24
+  low: 2
   critical: 4
-  low: 1
-  latest: "2026-07-15"
+  latest: "2026-12-28"
 ---
 
 # mantisbt/mantisbt
 
-Security advisories reviewed by GitHub for the Packagist package mantisbt/mantisbt: 87 advisories (4 critical, 23 high, 59 moderate, 1 low), most recently published 2026-07-15. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=mantisbt%2Fmantisbt>.
+Security advisories reviewed by GitHub for the Packagist package mantisbt/mantisbt: 91 advisories (4 critical, 24 high, 61 moderate, 2 low), most recently published 2026-12-28. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=mantisbt%2Fmantisbt>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-6x7h-hm8p-xch9](https://github.com/advisories/GHSA-6x7h-hm8p-xch9) (CVE-2026-161173) | MODERATE | MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold | introduced 0, fixed 2.29.0 | 2.29.0 | 2026-12-28 |
+| [GHSA-jpf2-wjmq-x6cf](../../2026/12/GHSA-jpf2-wjmq-x6cf.md) (CVE-2026-161167) | HIGH | MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying | introduced 0, fixed 2.29.0 | 2.29.0 | 2026-12-28 |
+| [GHSA-9p8q-vwgp-hx32](https://github.com/advisories/GHSA-9p8q-vwgp-hx32) (CVE-2026-161172) | LOW | MantisBT: Unauthorized attachments deletion by owner without access to the Issue | introduced 1.2.11, fixed 2.29.0 | 2.29.0 | 2026-12-28 |
+| [GHSA-5xh9-366r-7965](https://github.com/advisories/GHSA-5xh9-366r-7965) (CVE-2026-161168) | MODERATE | MantisBT: Custom-field write-access control bypass via group actions | introduced 1.0.0, fixed 2.29.0 | 2.29.0 | 2026-12-28 |
 | [GHSA-h2wf-967x-gxvw](https://github.com/advisories/GHSA-h2wf-967x-gxvw) (CVE-2026-62944) | HIGH | MantisBT: Stored XSS in print_all_bug_page_word.php | introduced 0, fixed 2.28.4 | 2.28.4 | 2026-07-15 |
 | [GHSA-4vpf-w7qv-5h3q](https://github.com/advisories/GHSA-4vpf-w7qv-5h3q) (CVE-2026-52883) | MODERATE | MantisBT: Injection of TIME_TRACKING and REMINDER Notes via REST and SOAP APIs | introduced 0, fixed 2.28.4 | 2.28.4 | 2026-07-15 |
 | [GHSA-3v2j-6fw9-f57c](https://github.com/advisories/GHSA-3v2j-6fw9-f57c) (CVE-2026-52882) | MODERATE | MantisBT: REST and SOAP API Issue Update Accepts Unreleased Product Versions From Updaters | introduced 0, fixed 2.28.4 | 2.28.4 | 2026-07-15 |

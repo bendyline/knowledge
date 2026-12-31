@@ -8,9 +8,9 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "dompurify"
-  advisories: 41
+  advisories: 42
   high: 6
-  moderate: 24
+  moderate: 25
   low: 9
   critical: 2
   latest: "2026-12-03"
@@ -18,15 +18,16 @@ ghsaPackage:
 
 # dompurify
 
-Security advisories reviewed by GitHub for the npm package dompurify: 41 advisories (2 critical, 6 high, 24 moderate, 9 low), most recently published 2026-12-03. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=dompurify>.
+Security advisories reviewed by GitHub for the npm package dompurify: 42 advisories (2 critical, 6 high, 25 moderate, 9 low), most recently published 2026-12-03. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=dompurify>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-hrxw-jjj6-2g2j](../../2026/12/GHSA-hrxw-jjj6-2g2j.md) (CVE-2026-144292) | HIGH | DOMPurify SAFE_FOR_TEMPLATES bypass: nested \<form\> makes a template expression reassemble when sanitized output is reparsed | introduced 0, fixed 3.5.0 | 3.5.0 | 2026-12-03 |
 | [GHSA-qm7q-q8h9-jg8q](https://github.com/advisories/GHSA-qm7q-q8h9-jg8q) (CVE-2026-140391) | MODERATE | DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested \<form\> and orphaned end tags) | introduced 0, fixed 3.4.18 | 3.4.18 | 2026-12-03 |
 | [GHSA-94h2-9755-qfgp](https://github.com/advisories/GHSA-94h2-9755-qfgp) (withdrawn) | MODERATE | Duplicate Advisory: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested \<form\> and orphaned end tags) | introduced 0 |  | 2026-12-01 |
+| [GHSA-77h4-4vqj-j7vc](https://github.com/advisories/GHSA-77h4-4vqj-j7vc) (withdrawn) | MODERATE | Duplicate Advisory: DOMPurify IN_PLACE: hook that removes a parent or sibling leaves the detached subtree's event handlers armed | introduced 0, fixed 3.4.17 | 3.4.17 | 2026-10-27 |
 | [GHSA-cg2g-xh64-v4q7](https://github.com/advisories/GHSA-cg2g-xh64-v4q7) | LOW | DOMPurify SAFE_FOR_TEMPLATES bypass: split template expressions survive in attached shadow root content on DOM output modes | introduced 3.4.4, fixed 3.4.17 | 3.4.17 | 2026-10-22 |
-| [GHSA-mrv2-3pqr-j5jr](https://github.com/advisories/GHSA-mrv2-3pqr-j5jr) | LOW | DOMPurify IN_PLACE: hook that removes a parent or sibling leaves the detached subtree's event handlers armed (incomplete fix for GHSA-p98j-92pf-mc4p) | introduced 0, fixed 3.4.17 | 3.4.17 | 2026-10-22 |
+| [GHSA-mrv2-3pqr-j5jr](https://github.com/advisories/GHSA-mrv2-3pqr-j5jr) (CVE-2026-116803) | LOW | DOMPurify IN_PLACE: hook that removes a parent or sibling leaves the detached subtree's event handlers armed (incomplete fix for GHSA-p98j-92pf-mc4p) | introduced 0, fixed 3.4.17 | 3.4.17 | 2026-10-22 |
 | [GHSA-c6gr-qvv4-5v3f](https://github.com/advisories/GHSA-c6gr-qvv4-5v3f) | LOW | DOMPurify: SMIL attributeName=href guard is skipped when PARSER_MEDIA_TYPE is application/xhtml+xml | introduced 0, fixed 3.4.17 | 3.4.17 | 2026-10-22 |
 | [GHSA-6688-9rhm-gjv2](https://github.com/advisories/GHSA-6688-9rhm-gjv2) | LOW | DOMPurify: IN_PLACE returns a force-removed rawtext root whose text carries attacker markup — pure HTML reparse executes | introduced 0, fixed 3.4.16 | 3.4.16 | 2026-10-05 |
 | [GHSA-p98j-92pf-mc4p](https://github.com/advisories/GHSA-p98j-92pf-mc4p) | LOW | DOMPurify: IN_PLACE: node-removing afterSanitize hook leaves detached subtree event handlers armed, causing DOM XSS | introduced 3.4.13, fixed 3.4.16 | 3.4.16 | 2026-09-30 |

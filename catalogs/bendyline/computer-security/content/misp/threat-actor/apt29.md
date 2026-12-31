@@ -117,7 +117,7 @@ A 2015 report by F-Secure describe APT29 as: 'The Dukes are a well-resourced, hi
 - <https://www2.fireeye.com/rs/848-DID-242/images/rpt-apt29-hammertoss.pdf>
 - <https://www.us-cert.gov/sites/default/files/publications/AR-17-20045_Enhanced_Analysis_of_GRIZZLY_STEPPE_Activity.pdf>
 - <https://www.fireeye.com/blog/threat-research/2017/03/dissecting_one_ofap.html>
-- <https://www.cfr.org/interactive/cyber-operations/dukes>
+- <https://www.cfr.org/cyber-operations/dukes>
 - <https://pylos.co/2018/11/18/cozybear-in-from-the-cold/>
 - <https://cloudblogs.microsoft.com/microsoftsecure/2018/12/03/analysis-of-cyberattack-on-u-s-think-tanks-non-profits-public-sector-by-unidentified-attackers/>
 - <https://www.secureworks.com/research/threat-profiles/iron-hemlock>

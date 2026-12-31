@@ -14,8 +14,13 @@ FulcrumSec is a financially motivated data-theft-extortion group known for sophi
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/fulcrumsec> |
 | UUID | cfcfd109-46ac-4406-aa6c-fd0c6011a8a7 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: dbab8df1-1080-5462-ba83-0ba6f856a7e7 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

@@ -14,8 +14,13 @@ IntelBroker is a threat actor known for orchestrating high-profile data breaches
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/endurance> |
 | UUID | 849d16c8-eaa3-46e7-9c1c-179ef680922e |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 14658178-6fea-43bb-ae11-4ae5c2f14560 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

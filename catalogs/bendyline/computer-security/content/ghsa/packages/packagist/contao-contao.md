@@ -9,20 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "contao/contao"
-  advisories: 52
+  advisories: 53
+  moderate: 29
   low: 6
-  moderate: 28
   high: 11
   critical: 7
-  latest: "2026-09-24"
+  latest: "2026-12-15"
 ---
 
 # contao/contao
 
-Security advisories reviewed by GitHub for the Packagist package contao/contao: 52 advisories (7 critical, 11 high, 28 moderate, 6 low), most recently published 2026-09-24. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=contao%2Fcontao>.
+Security advisories reviewed by GitHub for the Packagist package contao/contao: 53 advisories (7 critical, 11 high, 29 moderate, 6 low), most recently published 2026-12-15. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=contao%2Fcontao>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-pjrx-hg69-69c9](https://github.com/advisories/GHSA-pjrx-hg69-69c9) (withdrawn) | MODERATE | Duplicate Advisory: Contao has stored cross-site scripting via backend CSV import | introduced 4.0.0 |  | 2026-12-15 |
 | [GHSA-87mg-5grr-rhwh](https://github.com/advisories/GHSA-87mg-5grr-rhwh) (CVE-2026-57232) | LOW | Contao: Server-Side Request Forgery (SSRF) via Unvalidated RSS Feed URL in Feed Reader Module | introduced 5.3.35, fixed 5.3.48 | 5.3.48 | 2026-09-24 |
 | [GHSA-87mg-5grr-rhwh](https://github.com/advisories/GHSA-87mg-5grr-rhwh) (CVE-2026-57232) | LOW | Contao: Server-Side Request Forgery (SSRF) via Unvalidated RSS Feed URL in Feed Reader Module | introduced 5.4.0, fixed 5.7.9 | 5.7.9 | 2026-09-24 |
 | [GHSA-grm4-wm43-9jh5](https://github.com/advisories/GHSA-grm4-wm43-9jh5) (CVE-2026-55825) | LOW | Contao: Possible path traversal in job download URIs | introduced 5.7.0, fixed 5.7.7 | 5.7.7 | 2026-08-06 |

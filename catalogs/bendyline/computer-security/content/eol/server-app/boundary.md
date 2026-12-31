@@ -49,6 +49,7 @@ Changelog link template: `https://github.com/hashicorp/boundary/blob/release/__R
 
 ### Identifiers
 
+- **purl**: `pkg:github/hashicorp/boundary`
 - **repology**: boundary
 - **cpe**: `cpe:2.3:a:hashicorp:boundary`
 

@@ -86,7 +86,7 @@ PLA Unit 61398 (Chinese: 61398部队, Pinyin: 61398 bùduì) is the Military Uni
 
 - <https://en.wikipedia.org/wiki/PLA_Unit_61398>
 - <http://intelreport.mandiant.com/Mandiant_APT1_Report.pdf>
-- <https://www.cfr.org/interactive/cyber-operations/pla-unit-61398>
+- <https://www.cfr.org/cyber-operations/pla-unit-61398>
 - <https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf>
 - <https://blog.trendmicro.com/trendlabs-security-intelligence/the-siesta-campaign-a-new-targeted-attack-awakens/>
 - <https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html>

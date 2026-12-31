@@ -48,6 +48,7 @@ Changelog link template: `https://www.redmine.org/projects/redmine/wiki/Changelo
 
 ### Identifiers
 
+- **purl**: `pkg:github/redmine/redmine`
 - **repology**: redmine
 - **cpe**: `cpe:/a:redmine:redmine`
 - **cpe**: `cpe:2.3:a:redmine:redmine`

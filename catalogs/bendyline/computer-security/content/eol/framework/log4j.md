@@ -66,6 +66,7 @@ Changelog link template: `https://logging.apache.org/log4j/2.0/release-notes.htm
 - **cpe**: `cpe:2.3:a:apache:log4j`
 - **purl**: `pkg:maven/org.apache.logging.log4j/log4j-core`
 - **purl**: `pkg:maven/log4j/log4j`
+- **purl**: `pkg:github/apache/logging-log4j2`
 
 ### Auto
 

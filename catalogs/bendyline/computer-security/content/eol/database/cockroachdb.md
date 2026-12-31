@@ -97,6 +97,7 @@ Changelog link template: `https://docs.cockroachlabs.com/docs/releases/v__RELEAS
 
 ### Identifiers
 
+- **purl**: `pkg:github/cockroachdb/cockroach`
 - **repology**: cockroachdb
 
 ### Auto

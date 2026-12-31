@@ -23,6 +23,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support Status | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
+| 4.1 | 2026-12-25 | 2030-03-31 | 4.1.0 | 2026-12-25 | <https://github.com/ruby/ruby/releases/tag/v4.1.0> |
 | 4.0 | 2025-12-25 | 2029-03-31 | 4.0.10 | 2026-11-18 | <https://github.com/ruby/ruby/releases/tag/v4.0.10> |
 | 3.4 | 2024-12-24 | 2028-03-31 | 3.4.13 | 2026-11-19 |  |
 | 3.3 | 2023-12-25 | 2027-03-31 | 3.3.14 | 2026-11-19 |  |
@@ -67,5 +68,6 @@ Changelog link template: `https://github.com/ruby/ruby/releases/tag/v{{'__LATEST
 - **purl**: `pkg:rpm/fedora/ruby`
 - **purl**: `pkg:rpm/redhat/ruby`
 - **purl**: `pkg:rpm/centos/ruby`
+- **purl**: `pkg:github/ruby/ruby`
 - **cpe**: `cpe:/a:ruby-lang:ruby`
 - **cpe**: `cpe:2.3:a:ruby-lang:ruby`

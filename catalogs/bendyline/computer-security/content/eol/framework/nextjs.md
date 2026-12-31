@@ -39,7 +39,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active LTS | Maintenance LTS | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 16 | 2025-10-22 | Yes | 2026-10-22 | 2027-10-22 | 16.5.2 | 2026-12-15 | <https://github.com/vercel/next.js/releases/tag/v16.5.2> |
+| 16 | 2025-10-22 | Yes | 2026-10-22 | 2027-10-22 | 16.5.3 | 2026-12-17 | <https://github.com/vercel/next.js/releases/tag/v16.5.3> |
 | 15 | 2024-10-21 | Yes | 2025-10-22 | 2027-01-31 | 15.5.31 | 2026-12-15 | <https://github.com/vercel/next.js/releases/tag/v15.5.31> |
 | 14 | 2023-10-26 | Yes | 2024-10-26 | 2025-10-26 | 14.2.35 | 2025-12-11 | <https://github.com/vercel/next.js/releases/tag/v14.2.35> |
 | 13 | 2022-10-25 |  | 2023-10-25 | 2024-12-21 | 13.5.11 | 2025-03-27 | <https://github.com/vercel/next.js/releases/tag/v13.5.11> |

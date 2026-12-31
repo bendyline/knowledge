@@ -9,20 +9,23 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "contao/core-bundle"
-  advisories: 88
-  moderate: 54
+  advisories: 91
+  moderate: 57
   high: 15
   low: 12
   critical: 7
-  latest: "2026-11-20"
+  latest: "2026-12-22"
 ---
 
 # contao/core-bundle
 
-Security advisories reviewed by GitHub for the Packagist package contao/core-bundle: 88 advisories (7 critical, 15 high, 54 moderate, 12 low), most recently published 2026-11-20. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=contao%2Fcore-bundle>.
+Security advisories reviewed by GitHub for the Packagist package contao/core-bundle: 91 advisories (7 critical, 15 high, 57 moderate, 12 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=contao%2Fcore-bundle>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-mrxc-hhfq-r2qm](https://github.com/advisories/GHSA-mrxc-hhfq-r2qm) (CVE-2026-152641) | MODERATE | Contao: Stored cross-site scripting via the CSV import | introduced 4.0.0, fixed 5.3.56 | 5.3.56 | 2026-12-22 |
+| [GHSA-mrxc-hhfq-r2qm](https://github.com/advisories/GHSA-mrxc-hhfq-r2qm) (CVE-2026-152641) | MODERATE | Contao: Stored cross-site scripting via the CSV import | introduced 5.4.0, fixed 5.7.19 | 5.7.19 | 2026-12-22 |
+| [GHSA-mrxc-hhfq-r2qm](https://github.com/advisories/GHSA-mrxc-hhfq-r2qm) (CVE-2026-152641) | MODERATE | Contao: Stored cross-site scripting via the CSV import | introduced 6.0.0, fixed 6.0.9 | 6.0.9 | 2026-12-22 |
 | [GHSA-h57j-5f5m-789v](https://github.com/advisories/GHSA-h57j-5f5m-789v) (CVE-2026-104884) | MODERATE | contao/core-bundle: Cross-site scripting in the frontend search results | introduced 4.9.0, fixed 5.3.50 | 5.3.50 | 2026-11-20 |
 | [GHSA-h57j-5f5m-789v](https://github.com/advisories/GHSA-h57j-5f5m-789v) (CVE-2026-104884) | MODERATE | contao/core-bundle: Cross-site scripting in the frontend search results | introduced 5.4.0-RC1, fixed 5.7.12 | 5.7.12 | 2026-11-20 |
 | [GHSA-r9qp-pqx5-8369](../../2026/11/GHSA-r9qp-pqx5-8369.md) (CVE-2026-104883) | HIGH | contao/core-bundle: Non-admin users can self-grant permissions that implicitly make them administrators | introduced 5.0.0, fixed 5.3.50 | 5.3.50 | 2026-11-20 |

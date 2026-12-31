@@ -98,6 +98,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 - **cpe**: `cpe:/o:alpinelinux:alpine_linux`
 - **cpe**: `cpe:2.3:o:alpinelinux:alpine_linux`
 - **purl**: `pkg:swid/alpine?tag_id=alpine`
+- **purl**: `pkg:github/alpinelinux/aports`
 
 ### Auto
 

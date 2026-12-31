@@ -9,20 +9,28 @@ aliases:
 ghsaPackage:
   ecosystem: "Packagist"
   name: "magento/community-edition"
-  advisories: 1571
-  critical: 140
+  advisories: 1578
+  critical: 147
   high: 458
   moderate: 877
   low: 96
-  latest: "2026-07-14"
+  latest: "2026-09-07"
 ---
 
 # magento/community-edition
 
-Security advisories reviewed by GitHub for the Packagist package magento/community-edition: 1571 advisories (140 critical, 458 high, 877 moderate, 96 low), most recently published 2026-07-14. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=magento%2Fcommunity-edition>.
+Security advisories reviewed by GitHub for the Packagist package magento/community-edition: 1578 advisories (147 critical, 458 high, 877 moderate, 96 low), most recently published 2026-09-07. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Packagist&q=magento%2Fcommunity-edition>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-fj37-xm58-mf28](https://github.com/advisories/GHSA-fj37-xm58-mf28) (CVE-2026-75650) (known exploited: [CVE-2026-75650](../../../kev/2026/CVE-2026-75650.md)) | CRITICAL | Magento Open Source has a template injection vulnerability that allows unauthenticated remote code execution | introduced 0, last_affected 2.4.6-p15 |  | 2026-09-07 |
+| [GHSA-fj37-xm58-mf28](https://github.com/advisories/GHSA-fj37-xm58-mf28) (CVE-2026-75650) (known exploited: [CVE-2026-75650](../../../kev/2026/CVE-2026-75650.md)) | CRITICAL | Magento Open Source has a template injection vulnerability that allows unauthenticated remote code execution | versions 2.4.6 |  | 2026-09-07 |
+| [GHSA-fj37-xm58-mf28](https://github.com/advisories/GHSA-fj37-xm58-mf28) (CVE-2026-75650) (known exploited: [CVE-2026-75650](../../../kev/2026/CVE-2026-75650.md)) | CRITICAL | Magento Open Source has a template injection vulnerability that allows unauthenticated remote code execution | introduced 2.4.7-beta1, last_affected 2.4.7-p10 |  | 2026-09-07 |
+| [GHSA-fj37-xm58-mf28](https://github.com/advisories/GHSA-fj37-xm58-mf28) (CVE-2026-75650) (known exploited: [CVE-2026-75650](../../../kev/2026/CVE-2026-75650.md)) | CRITICAL | Magento Open Source has a template injection vulnerability that allows unauthenticated remote code execution | versions 2.4.7 |  | 2026-09-07 |
+| [GHSA-fj37-xm58-mf28](https://github.com/advisories/GHSA-fj37-xm58-mf28) (CVE-2026-75650) (known exploited: [CVE-2026-75650](../../../kev/2026/CVE-2026-75650.md)) | CRITICAL | Magento Open Source has a template injection vulnerability that allows unauthenticated remote code execution | introduced 2.4.8-beta1, last_affected 2.4.8-p5 |  | 2026-09-07 |
+| [GHSA-fj37-xm58-mf28](https://github.com/advisories/GHSA-fj37-xm58-mf28) (CVE-2026-75650) (known exploited: [CVE-2026-75650](../../../kev/2026/CVE-2026-75650.md)) | CRITICAL | Magento Open Source has a template injection vulnerability that allows unauthenticated remote code execution | versions 2.4.8 |  | 2026-09-07 |
+| [GHSA-fj37-xm58-mf28](https://github.com/advisories/GHSA-fj37-xm58-mf28) (CVE-2026-75650) (known exploited: [CVE-2026-75650](../../../kev/2026/CVE-2026-75650.md)) | CRITICAL | Magento Open Source has a template injection vulnerability that allows unauthenticated remote code execution | introduced 2.4.9-alpha1, last_affected 2.4.9-beta1 |  | 2026-09-07 |
+| [GHSA-fj37-xm58-mf28](https://github.com/advisories/GHSA-fj37-xm58-mf28) (CVE-2026-75650) (known exploited: [CVE-2026-75650](../../../kev/2026/CVE-2026-75650.md)) | CRITICAL | Magento Open Source has a template injection vulnerability that allows unauthenticated remote code execution | versions 2.4.9 |  | 2026-09-07 |
 | [GHSA-p3ch-8535-fp8j](https://github.com/advisories/GHSA-p3ch-8535-fp8j) (CVE-2026-48356) (known exploited: [CVE-2026-48356](../../../kev/2026/CVE-2026-48356.md)) | CRITICAL | Magento Open Source allows unrestricted file upload via REST API cart item custom options | introduced 0, last_affected 2.4.6-p15 |  | 2026-07-14 |
 | [GHSA-p3ch-8535-fp8j](https://github.com/advisories/GHSA-p3ch-8535-fp8j) (CVE-2026-48356) (known exploited: [CVE-2026-48356](../../../kev/2026/CVE-2026-48356.md)) | CRITICAL | Magento Open Source allows unrestricted file upload via REST API cart item custom options | versions 2.4.6 |  | 2026-07-14 |
 | [GHSA-p3ch-8535-fp8j](https://github.com/advisories/GHSA-p3ch-8535-fp8j) (CVE-2026-48356) (known exploited: [CVE-2026-48356](../../../kev/2026/CVE-2026-48356.md)) | CRITICAL | Magento Open Source allows unrestricted file upload via REST API cart item custom options | introduced 2.4.7-beta1, last_affected 2.4.7-p10 |  | 2026-07-14 |
@@ -75,7 +83,6 @@ Security advisories reviewed by GitHub for the Packagist package magento/communi
 | [GHSA-wh92-6q6g-px7j](https://github.com/advisories/GHSA-wh92-6q6g-px7j) (CVE-2025-54236) (known exploited: [CVE-2025-54236](../../../kev/2025/CVE-2025-54236.md)) | CRITICAL | Magento Community Edition Improper Input Validation vulnerability | versions 2.4.8 |  | 2025-09-09 |
 | [GHSA-wh92-6q6g-px7j](https://github.com/advisories/GHSA-wh92-6q6g-px7j) (CVE-2025-54236) (known exploited: [CVE-2025-54236](../../../kev/2025/CVE-2025-54236.md)) | CRITICAL | Magento Community Edition Improper Input Validation vulnerability | introduced 2.4.7-beta1, last_affected 2.4.7-p7 |  | 2025-09-09 |
 | [GHSA-wh92-6q6g-px7j](https://github.com/advisories/GHSA-wh92-6q6g-px7j) (CVE-2025-54236) (known exploited: [CVE-2025-54236](../../../kev/2025/CVE-2025-54236.md)) | CRITICAL | Magento Community Edition Improper Input Validation vulnerability | introduced 2.4.8-beta1, last_affected 2.4.8-p2 |  | 2025-09-09 |
-| [GHSA-wh92-6q6g-px7j](https://github.com/advisories/GHSA-wh92-6q6g-px7j) (CVE-2025-54236) (known exploited: [CVE-2025-54236](../../../kev/2025/CVE-2025-54236.md)) | CRITICAL | Magento Community Edition Improper Input Validation vulnerability | versions 2.4.9 |  | 2025-09-09 |
 | [GHSA-5777-jj7p-mpqw](https://github.com/advisories/GHSA-5777-jj7p-mpqw) (CVE-2025-49555) | HIGH | Magento Cross-Site Request Forgery (CSRF) vulnerability | introduced 2.4.9-alpha1, fixed 2.4.9-alpha2 | 2.4.9-alpha2 | 2025-08-12 |
 | [GHSA-5777-jj7p-mpqw](https://github.com/advisories/GHSA-5777-jj7p-mpqw) (CVE-2025-49555) | HIGH | Magento Cross-Site Request Forgery (CSRF) vulnerability | introduced 2.4.8-beta1, fixed 2.4.8-p2 | 2.4.8-p2 | 2025-08-12 |
 | [GHSA-5777-jj7p-mpqw](https://github.com/advisories/GHSA-5777-jj7p-mpqw) (CVE-2025-49555) | HIGH | Magento Cross-Site Request Forgery (CSRF) vulnerability | introduced 2.4.7-beta1, fixed 2.4.7-p7 | 2.4.7-p7 | 2025-08-12 |

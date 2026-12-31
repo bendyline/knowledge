@@ -21,7 +21,13 @@ misp:
 | UUID | aac49b4e-74e9-49fa-84f9-e340cf8bafbc |
 | Galaxy cluster | threat-actor |
 
+## Related
+
+- overlaps: [Kimsuky](kimsuky.md) (bcaaad6f-0597-4b89-b69b-84a6be2b7bc3) — `estimative-language:likelihood-probability="likely"`
+- similar: 0ec2f388-bf0f-4b5c-97b1-fc736d26c25f (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+
 ## References
 
 - <https://www.mandiant.com/resources/blog/apt43-north-korea-cybercrime-espionage>
 - <https://mandiant.widen.net/s/zvmfw5fnjs/apt43-report>
+- <https://attack.mitre.org/groups/G0094/>

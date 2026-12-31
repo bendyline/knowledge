@@ -8,7 +8,7 @@ order: 0
 
 Known or estimated adversary groups targeting organizations and employees. Adversary groups are regularly confused with their initial operation or campaign. threat-actor-classification meta can be used to clarify the understanding of the threat-actor if also considered as operation, campaign or activity group.
 
-This folder has one document for each of the cluster's 1,132 entries.
+This folder has one document for each of the cluster's 1,145 entries.
 
 | Field | Value |
 | --- | --- |
@@ -16,7 +16,7 @@ This folder has one document for each of the cluster's 1,132 entries.
 | Type | threat-actor |
 | Category | actor |
 | Source | MISP Project |
-| Version | 362 |
+| Version | 371 |
 | UUID | 7cdff317-a673-4474-84ec-4f1754947823 |
 
 ## Authors

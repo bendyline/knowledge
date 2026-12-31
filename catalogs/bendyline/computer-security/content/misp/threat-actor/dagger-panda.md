@@ -70,7 +70,7 @@ Operate since at least 2011, from several locations in China, with  members in K
 
 - <https://securelist.com/the-icefog-apt-a-tale-of-cloak-and-three-daggers/57331/>
 - <https://securelist.com/the-icefog-apt-hits-us-targets-with-java-backdoor/58209/>
-- <https://www.cfr.org/interactive/cyber-operations/icefog>
+- <https://web.archive.org/web/20250914054603/https://www.cfr.org/cyber-operations/icefog>
 - <https://d2538mqrb7brka.cloudfront.net/wp-content/uploads/sites/43/2018/03/20133739/icefog.pdf>
 - <https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf>
 - <https://go.recordedfuture.com/hubfs/reports/cta-2021-0616.pdf>

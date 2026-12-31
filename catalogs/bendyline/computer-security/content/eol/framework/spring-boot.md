@@ -32,9 +32,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | OSS support | Commercial Support | Latest version | Latest release date | Changelog | supportedJavaVersions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4.2 | 2026-11-30 | 2027-12-31 | 2028-12-31 | 4.2.0 | 2026-11-19 | <https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0> | 17 - 27 |
-| 4.1 | 2026-06-30 | 2027-07-31 | 2028-07-31 | 4.1.3 | 2026-11-19 | <https://github.com/spring-projects/spring-boot/releases/tag/v4.1.3> | 17 - 26 |
-| 4.0 | 2025-11-30 | 2026-12-31 | 2027-12-31 | 4.0.10 | 2026-11-19 | <https://github.com/spring-projects/spring-boot/releases/tag/v4.0.10> | 17 - 25 |
+| 4.2 | 2026-11-30 | 2027-12-31 | 2028-12-31 | 4.2.1 | 2026-12-17 | <https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1> | 17 - 27 |
+| 4.1 | 2026-06-30 | 2027-07-31 | 2028-07-31 | 4.1.4 | 2026-12-17 | <https://github.com/spring-projects/spring-boot/releases/tag/v4.1.4> | 17 - 26 |
+| 4.0 | 2025-11-30 | 2026-12-31 | 2027-12-31 | 4.0.11 | 2026-12-17 | <https://github.com/spring-projects/spring-boot/releases/tag/v4.0.11> | 17 - 25 |
 | 3.5 | 2025-05-31 | 2026-06-30 | 2032-06-30 | 3.5.16 | 2026-06-25 | <https://github.com/spring-projects/spring-boot/releases/tag/v3.5.16> | 17 - 25 |
 | 3.4 | 2024-11-30 | 2025-12-31 | 2026-12-31 | 3.4.13 | 2025-12-18 | <https://github.com/spring-projects/spring-boot/releases/tag/v3.4.13> | 17 - 24 |
 | 3.3 | 2024-05-31 | 2025-06-30 | 2026-06-30 | 3.3.13 | 2025-06-19 | <https://github.com/spring-projects/spring-boot/releases/tag/v3.3.13> | 17 - 23 |

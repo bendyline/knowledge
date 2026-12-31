@@ -101,6 +101,7 @@ Changelog link template: `https://www.mongodb.com/docs/v__RELEASE_CYCLE__/releas
 - **purl**: `pkg:rpm/amzn/mongodb-enterprise-server`
 - **purl**: `pkg:rpm/redhat/mongodb-enterprise-server`
 - **purl**: `pkg:rpm/centos/mongodb-enterprise-server`
+- **purl**: `pkg:github/mongodb/mongo`
 - **repology**: mongodb
 - **cpe**: `cpe:2.3:a:mongodb:mongodb`
 - **cpe**: `cpe:2.3:a:mongodb-org-server:mongodb-org-server`

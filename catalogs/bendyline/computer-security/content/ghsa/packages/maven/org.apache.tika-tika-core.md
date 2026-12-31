@@ -9,19 +9,20 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.apache.tika:tika-core"
-  advisories: 14
+  advisories: 15
+  moderate: 7
   critical: 2
-  moderate: 6
   high: 6
-  latest: "2025-12-04"
+  latest: "2026-07-30"
 ---
 
 # org.apache.tika\:tika-core
 
-Security advisories reviewed by GitHub for the Maven package org.apache.tika\:tika-core: 14 advisories (2 critical, 6 high, 6 moderate), most recently published 2025-12-04. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.tika%3Atika-core>.
+Security advisories reviewed by GitHub for the Maven package org.apache.tika\:tika-core: 15 advisories (2 critical, 6 high, 7 moderate), most recently published 2026-07-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.tika%3Atika-core>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-6m77-jgxr-wx9c](https://github.com/advisories/GHSA-6m77-jgxr-wx9c) (CVE-2026-66756) | MODERATE | Apache Tika: Improper Protection of Alternate Path vulnerability | introduced 4.0.0-alpha-1, fixed 4.0.0-beta-1 | 4.0.0-beta-1 | 2026-07-30 |
 | [GHSA-f58c-gq56-vjjf](https://github.com/advisories/GHSA-f58c-gq56-vjjf) (CVE-2025-66516) | CRITICAL | Apache Tika has XXE vulnerability | introduced 1.13, fixed 3.2.2 | 3.2.2 | 2025-12-04 |
 | [GHSA-qw3f-w4pf-jh5f](https://github.com/advisories/GHSA-qw3f-w4pf-jh5f) (CVE-2022-30973) | MODERATE | Regular expression denial of service in apache tika | introduced 1.17, fixed 1.28.3 | 1.28.3 | 2022-06-01 |
 | [GHSA-rpjm-422r-95mh](https://github.com/advisories/GHSA-rpjm-422r-95mh) (CVE-2022-30126) | MODERATE | Regular expression denial of service in apache tika | introduced 1.17, fixed 1.28.2 | 1.28.2 | 2022-05-17 |

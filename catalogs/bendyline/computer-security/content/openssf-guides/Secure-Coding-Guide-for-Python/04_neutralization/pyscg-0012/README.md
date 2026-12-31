@@ -18,7 +18,7 @@ Language specific packaging formats, such as Java `.jar` or Python `.whl`, also 
 
 To run the examples in the page, you can prepare a file by running the script on the page.
 
-_Simple zip bomb generator in [example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/example01.py):_
+_Simple zip bomb generator in [example01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/example01.py):_
 
 ```py
 """Code Example"""
@@ -102,7 +102,7 @@ Prefabricated zip bombs and zip slip archives for testing can be found on: [[por
 
 The `extractall()` method in `noncompliant01.py` will attempt to normalize the path name while making no attempt to control where the files are extracted to. The script uses the current working directory as a starting point and allows to escape the default path. Any archive from an untrusted source must be inspected prior to extraction and extracted forced below a specific path in order to prevent traversal attacks.
 
-_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/noncompliant01.py):_
+_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/noncompliant01.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -125,7 +125,7 @@ Experiment with the code by varying the `MAXSIZE`.
 
 The `noncompliant02.py` code example tries to check the `file_size` from the `ZipInfo`  instances provided by the `infolist()` method from `ZipFile`. This information is read from the `zip` archive metadata, so it is not reliable and can be forged by an attacker. The `extract()` method will attempt to normalize the path name. Again, there is no attempt to control where the files are extracted to in order to prevent traversal attacks. The underlying zip library may or may not prevent traversal attacks.
 
-_[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/noncompliant02.py):_
+_[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/noncompliant02.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -177,7 +177,7 @@ Please note that the following aspects of the compliant solution:
 
 Change the `MAXSIZE` and `MAXAMT` variables to explorer the protection code.
 
-_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/compliant01.py):_
+_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/compliant01.py):_
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

@@ -21,6 +21,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | supportedPhpVersions | supportedDrupalVersions | staleReleaseThresholdDays | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 | 2026-12-23 | No | 15.0.1 | 2026-12-25 | 8.3+ | 11.5 - 12 |  | <https://github.com/drush-ops/drush/releases/tag/15.0.1> |
 | 13 | 2024-08-02 | No | 13.8.1 | 2026-11-10 | 8.3+ | 10.2 - 11 |  | <https://github.com/drush-ops/drush/releases/tag/13.8.1> |
 | 12 | 2023-06-03 | No | 12.5.3 | 2024-08-02 | 8.1+ | 10 | 1095 | <https://github.com/drush-ops/drush/releases/tag/12.5.3> |
 | 11 | 2022-01-11 | 2023-11-30 | 11.6.0 | 2023-06-06 | 7.4+ | 9 - 10 |  | <https://github.com/drush-ops/drush/releases/tag/11.6.0> |
@@ -64,5 +65,6 @@ Changelog link template: `https://github.com/drush-ops/drush/releases/tag/__LATE
       - **releaseCycle**:
         - **column**: Drush Version
         - **regex**: ^Drush (?P\<value\>\\d+).\*\$
+        - regex_exclude: ^Drush 14.\*\$
       - **supportedPhpVersions**: PHP Version
       - **eol**: End Of Life

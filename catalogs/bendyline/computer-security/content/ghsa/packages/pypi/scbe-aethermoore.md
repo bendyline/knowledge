@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the PyPI package scbe-aethermoore: 1 
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-q986-4x7x-gx39](../../2026/09/GHSA-q986-4x7x-gx39.md) (CVE-2026-57443) | HIGH | SCBE-AETHERMOORE Unauthenticated AetherBrowser Ops API Exposes Operator Email Digests | introduced 4.0.2, fixed 4.2.1 | 4.2.1 | 2026-09-25 |
+| [GHSA-q986-4x7x-gx39](https://github.com/advisories/GHSA-q986-4x7x-gx39) (CVE-2026-57443) | HIGH | SCBE-AETHERMOORE Unauthenticated AetherBrowser Ops API Exposes Operator Email Digests | introduced 4.0.2, fixed 4.2.1 | 4.2.1 | 2026-09-25 |

@@ -32,4 +32,4 @@ This threat actor targets critical infrastructure entities in the oil and gas se
 
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/operation-bugdrop>
+- <https://www.cfr.org/cyber-operations/operation-bugdrop>

@@ -65,6 +65,7 @@ Changelog link template: `https://github.com/ansible/ansible/blob/stable-__RELEA
 
 ### Identifiers
 
+- **purl**: `pkg:github/ansible/ansible`
 - **repology**: ansible-core
 - **cpe**: `cpe:/a:redhat:ansible_engine`
 - **cpe**: `cpe:/a:ansible:ansible`

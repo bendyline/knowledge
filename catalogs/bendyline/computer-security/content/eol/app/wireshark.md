@@ -77,5 +77,6 @@ Changelog link template: `https://www.wireshark.org/docs/relnotes/wireshark-__LA
 - **purl**: `pkg:docker/linuxserver/wireshark?repository_url=lscr.io`
 - **purl**: `pkg:winget/WiresharkFoundation.Wireshark`
 - **purl**: `pkg:chocolatey/wireshark`
+- **purl**: `pkg:github/wireshark/wireshark`
 - **cpe**: `cpe:2.3:a:wireshark:wireshark`
 - **cpe**: `cpe:/a:wireshark:wireshark`

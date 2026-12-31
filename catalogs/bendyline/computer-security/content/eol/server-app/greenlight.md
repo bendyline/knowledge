@@ -22,7 +22,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 3 | 2023-02-16 | No | 3.9.3 | 2026-12-11 | <https://github.com/bigbluebutton/greenlight/releases/tag/release-3.9.3> |
+| 3 | 2023-02-16 | No | 3.9.5 | 2026-12-29 | <https://github.com/bigbluebutton/greenlight/releases/tag/release-3.9.5> |
 | 2 | 2018-09-14 | 2023-09-11 | 2.14.10 | 2024-05-03 | <https://github.com/bigbluebutton/greenlight/releases/tag/release-2.14.10> |
 
 Changelog link template: `https://github.com/bigbluebutton/greenlight/releases/tag/release-__LATEST__`
@@ -36,6 +36,7 @@ Changelog link template: `https://github.com/bigbluebutton/greenlight/releases/t
 
 ### Identifiers
 
+- **purl**: `pkg:github/bigbluebutton/greenlight`
 - **cpe**: `cpe:2.3:a:bigbluebutton:greenlight`
 
 ### Auto

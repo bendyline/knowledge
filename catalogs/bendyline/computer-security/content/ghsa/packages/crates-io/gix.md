@@ -20,7 +20,7 @@ Security advisories reviewed by GitHub for the crates.io package gix: 10 advisor
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-q54r-jf2p-rfr2](../../2026/10/GHSA-q54r-jf2p-rfr2.md) | HIGH | gitoxide gix: untrusted .git/config disables filesystem .git-protection path checks via unfiltered protect_options() | introduced 0.88.0, fixed 0.90.0 | 0.90.0 | 2026-10-23 |
+| [GHSA-q54r-jf2p-rfr2](../../2026/10/GHSA-q54r-jf2p-rfr2.md) | HIGH | gitoxide gix: untrusted .git/config disables filesystem .git-protection path checks via unfiltered protect_options() | introduced 0.63.0, fixed 0.90.0 | 0.90.0 | 2026-10-23 |
 | [GHSA-m4f9-c775-wg56](https://github.com/advisories/GHSA-m4f9-c775-wg56) (withdrawn) | HIGH | Duplicate Advisory: gitoxide: CommandForbiddenInModulesConfiguration Bypass in gix_submodule:\:File:\:update() Enables Arbitrary Command Execution via .gitmodules | introduced 0.31.0, fixed 0.83.0 | 0.83.0 | 2026-05-26 |
 | [GHSA-fr8x-3vfx-f45h](https://github.com/advisories/GHSA-fr8x-3vfx-f45h) | HIGH | gix and gitoxide: unvalidated submodule name traverses out of .git/modules and redirects state() / open() to another repository | introduced 0, fixed 0.83.0 | 0.83.0 | 2026-05-05 |
 | [GHSA-pg4w-g64p-qwhj](https://github.com/advisories/GHSA-pg4w-g64p-qwhj) | HIGH | gix and gitoxide's symlinked .gitmodules are followed and parsed from outside of the repository | introduced 0, fixed 0.83.0 | 0.83.0 | 2026-05-05 |

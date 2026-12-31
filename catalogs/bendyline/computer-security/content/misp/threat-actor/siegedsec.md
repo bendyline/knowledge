@@ -14,8 +14,13 @@ SiegedSec, a hacktivist collective, emerged coincidentally just days before Russ
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/siegedsec> |
 | UUID | 3c2f534a-a898-4af6-b3e8-f2740c473de0 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 89e5aab9-7d2d-5291-9f44-15001f97b981 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 
