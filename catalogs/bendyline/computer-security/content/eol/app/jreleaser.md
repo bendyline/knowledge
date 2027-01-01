@@ -21,7 +21,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | Security Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2022-04-10 | No | No | 1.27.0 | 2026-10-31 | <https://github.com/jreleaser/jreleaser/releases/tag/v1.27.0> |
+| 1 | 2022-04-10 | No | No | 1.28.0 | 2026-12-31 | <https://github.com/jreleaser/jreleaser/releases/tag/v1.28.0> |
 | 0 | 2021-04-10 | 2022-04-10 | 2022-04-10 | 0.10.0 | 2021-12-28 | <https://github.com/jreleaser/jreleaser/releases/tag/v0.10.0> |
 
 Changelog link template: `https://github.com/jreleaser/jreleaser/releases/tag/v__LATEST__`

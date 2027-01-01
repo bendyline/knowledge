@@ -54,7 +54,7 @@
         "CRITICAL",
         "HIGH"
       ],
-      "advisories": 1248,
+      "advisories": 1229,
       "reviewed": 39098,
       "packages": 14229
     },
@@ -70,7 +70,7 @@
         "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
       },
       "days": 30,
-      "records": 1627
+      "records": 1581
     },
     {
       "path": "codeql",
@@ -202,7 +202,7 @@
           "values": 1145,
           "file": {
             "path": "clusters/threat-actor.json",
-            "sha256": "422e39652d64ab040756571b5fab4b42d0548babf385aa2f11e85ac5f84e4e10"
+            "sha256": "6b8b851a19952272eee89a68bb6b3130b3ad7fcb41a9f15be44a9ad8f804977b"
           }
         }
       }

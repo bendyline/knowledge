@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Go package github.com/xtls/xray-c
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-5wf9-h793-w73c](../../2026/10/GHSA-5wf9-h793-w73c.md) | HIGH | Xray-core: Pinning a CA certificate via pinnedPeerCertSha256 can lead to the success of MITM attacks | introduced 1.260113.0, fixed 1.260327.1-0.20260710210335-64fada32b5b9 | 1.260327.1-0.20260710210335-64fada32b5b9 | 2026-10-02 |
+| [GHSA-5wf9-h793-w73c](https://github.com/advisories/GHSA-5wf9-h793-w73c) | HIGH | Xray-core: Pinning a CA certificate via pinnedPeerCertSha256 can lead to the success of MITM attacks | introduced 1.260113.0, fixed 1.260327.1-0.20260710210335-64fada32b5b9 | 1.260327.1-0.20260710210335-64fada32b5b9 | 2026-10-02 |

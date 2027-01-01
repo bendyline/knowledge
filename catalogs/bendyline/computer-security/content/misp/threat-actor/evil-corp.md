@@ -11,7 +11,7 @@ misp:
 
 # Evil Corp
 
-Evil Corp is an internaltional cybercrime network. In December of 2019 the US Federal Government offered a \$5M bounty for information leading to the arrest and conviction of Maksim V. Yakubets for allegedly orchestrating Evil Corp operations.  Responsible for stealing over \$100M from businesses and consumers.  The Evil Corp organization is known for utilizing custom strains of malware such as JabberZeus, Bugat and Dridex to steal banking credentials.
+Evil Corp is an international cybercrime network. In December of 2019 the US Federal Government offered a \$5M bounty for information leading to the arrest and conviction of Maksim V. Yakubets for allegedly orchestrating Evil Corp operations.  Responsible for stealing over \$100M from businesses and consumers.  The Evil Corp organization is known for utilizing custom strains of malware such as JabberZeus, Bugat and Dridex to steal banking credentials.
 
 | Field | Value |
 | --- | --- |

@@ -11,7 +11,7 @@ misp:
 
 # MALLARD SPIDER
 
-Crowdstrike tarcks the operators behind the Qbot as MALLARD SPIDER
+Crowdstrike tracks the operators behind the Qbot as MALLARD SPIDER
 
 | Field | Value |
 | --- | --- |
