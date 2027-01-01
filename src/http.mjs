@@ -57,7 +57,8 @@ export async function request(url, options = {}) {
   }
 }
 // GitHub explains refusals in a short JSON body, for example that Actions may
-// not create pull requests. Read at most 4 KB of it and keep only the message.
+// not create pull requests. A 422 says only "Validation Failed" and lists the
+// reasons under errors. Read at most 4 KB and keep only the messages.
 async function githubErrorMessage(response) {
   const chunks = []; let total = 0;
   try {
@@ -65,8 +66,10 @@ async function githubErrorMessage(response) {
       chunks.push(part); total += part.length;
       if (total >= 4096) break;
     }
-    const message = JSON.parse(Buffer.concat(chunks).toString('utf8')).message;
-    return typeof message === 'string' ? message.replace(/\s+/g, ' ').slice(0, 300) : '';
+    const data = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+    const details = (Array.isArray(data.errors) ? data.errors : []).map(e => typeof e === 'string' ? e : e?.message).filter(m => typeof m === 'string' && m);
+    const message = [data.message, details.join('; ')].filter(m => typeof m === 'string' && m).join(': ');
+    return message.replace(/\s+/g, ' ').slice(0, 300);
   } catch { return ''; } finally { await response.body?.cancel().catch(() => {}); }
 }
 export async function getJson(url, options) { return JSON.parse((await request(url, options)).bytes.toString('utf8')); }

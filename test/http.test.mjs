@@ -65,3 +65,12 @@ test('rate limits are told apart from other refusals, also when wrapped', async 
   assert.equal(isRateLimited(await failure(403, { 'X-RateLimit-Remaining': '4000' }, JSON.stringify({ message: 'Resource not accessible by integration' }))), false);
   for (const status of [401, 404, 500, 503]) assert.equal(isRateLimited(await failure(status)), false);
 });
+
+test('a GitHub validation failure names its reasons', async () => {
+  const failure = body => request('https://api.github.com/repos/example/docs/pulls', { attempts: 1, fetchImpl: async () => new Response(JSON.stringify(body), { status: 422 }) }).then(() => assert.fail('expected a rejection'), error => error.message);
+  assert.equal(await failure({ message: 'Validation Failed', errors: [{ resource: 'PullRequest', code: 'custom', message: 'A pull request already exists for example:codex/knowledge-sync.' }] }),
+    'HTTP 422: https://api.github.com/repos/example/docs/pulls (Validation Failed: A pull request already exists for example:codex/knowledge-sync.)');
+  assert.equal(await failure({ message: 'Validation Failed', errors: [{ resource: 'Issue', code: 'missing_field', field: 'title' }, 'Head sha is invalid'] }),
+    'HTTP 422: https://api.github.com/repos/example/docs/pulls (Validation Failed: Head sha is invalid)');
+  assert.equal(await failure({ message: 'Not Found' }), 'HTTP 422: https://api.github.com/repos/example/docs/pulls (Not Found)');
+});

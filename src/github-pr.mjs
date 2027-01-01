@@ -46,10 +46,18 @@ export async function proposeChanges({ repository, branch, title, body, changes,
       await post(`/repos/${repository}/git/refs/heads/${branch}`, { sha: commit.sha, force: true }, 'PATCH');
     } else await post(`/repos/${repository}/git/refs`, { ref: `refs/heads/${branch}`, sha: commit.sha });
   }
-  const prs = await call(`/repos/${repository}/pulls?state=open&head=${encodeURIComponent(repository.split('/')[0] + ':' + branch)}`);
-  const pr = prs[0]
-    ? await post(`/repos/${repository}/pulls/${prs[0].number}`, { title, body }, 'PATCH')
-    : await post(`/repos/${repository}/pulls`, { title, body, head: branch, base: repo.default_branch });
+  const openPr = async () => (await call(`/repos/${repository}/pulls?state=open&head=${encodeURIComponent(repository.split('/')[0] + ':' + branch)}`))[0];
+  const open = await openPr();
+  let pr;
+  if (open) pr = await post(`/repos/${repository}/pulls/${open.number}`, { title, body }, 'PATCH');
+  else {
+    try { pr = await post(`/repos/${repository}/pulls`, { title, body, head: branch, base: repo.default_branch }); } catch (error) {
+      // A create request can fail in transit after GitHub has opened the PR,
+      // and the retry is then refused as a duplicate. Use the PR it opened.
+      pr = await openPr();
+      if (!pr) throw error;
+    }
+  }
   return { changed: true, url: pr.html_url };
 }
 

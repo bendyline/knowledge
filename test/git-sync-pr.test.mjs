@@ -67,6 +67,28 @@ test('proposal refuses a changed base or a human branch tip before writing', asy
   await assert.rejects(proposeChanges({ ...args, api: api('base') }), /human commit/);
 });
 
+test('a PR opened by a create request that failed in transit is used, not reported as a failure', async () => {
+  const pr = { number: 24, html_url: 'https://example.test/pr/24' };
+  const api = ({ opened }) => {
+    let created = false;
+    return async (path, { method = 'GET' } = {}) => {
+      if (path.endsWith('/knowledge')) return { default_branch: 'main' };
+      if (path.endsWith('/main')) return { object: { sha: 'base' } };
+      if (path.endsWith(`/git/ref/heads/${encodeURIComponent(branch)}`)) throw Object.assign(new Error('HTTP 404'), { status: 404 });
+      if (path.includes('/pulls?state=open&head=example%3Acodex%2Fknowledge-sync')) return created ? [pr] : [];
+      if (path.endsWith('/pulls') && method === 'POST') {
+        // GitHub opened the PR, but the response was lost and the retry refused.
+        created = opened;
+        throw Object.assign(new Error('HTTP 422: https://api.github.com/repos/example/knowledge/pulls (Validation Failed: A pull request already exists)'), { status: 422 });
+      }
+      assert.fail(`unexpected API request ${method} ${path}`);
+    };
+  };
+  const args = { repository: 'example/knowledge', branch, title: 'Catalog refresh', body: 'Refresh', changes: [{ path: 'docs/a.md' }], baseSha: 'base', writeBranch: async () => true };
+  assert.deepEqual(await proposeChanges({ ...args, api: api({ opened: true }) }), { changed: true, url: pr.html_url });
+  await assert.rejects(proposeChanges({ ...args, api: api({ opened: false }) }), /HTTP 422/);
+});
+
 test('a credentialed push does not trace its HTTP traffic', () => {
   // Nothing listens on this port; a traced Git still logs the attempt.
   const stderr = env => spawnSync('git', ['ls-remote', 'http://127.0.0.1:1/example.git'], { env: { ...env, NO_PROXY: '*', GIT_TERMINAL_PROMPT: '0' }, encoding: 'utf8' }).stderr;
