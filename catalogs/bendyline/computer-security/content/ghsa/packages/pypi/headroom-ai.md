@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the PyPI package headroom-ai: 1 advis
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-h46j-26q3-rggf](../../2026/10/GHSA-h46j-26q3-rggf.md) (CVE-2026-71416) | HIGH | Headroom vulnerable to Cross-Site WebSocket Hijacking (CSWSH) | introduced 0, fixed 0.35.0 | 0.35.0 | 2026-10-02 |
+| [GHSA-h46j-26q3-rggf](https://github.com/advisories/GHSA-h46j-26q3-rggf) (CVE-2026-71416) | HIGH | Headroom vulnerable to Cross-Site WebSocket Hijacking (CSWSH) | introduced 0, fixed 0.35.0 | 0.35.0 | 2026-10-02 |

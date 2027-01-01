@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package figlet: 1 advisory (1
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-62ch-8vmq-8xm7](../../2026/10/GHSA-62ch-8vmq-8xm7.md) (CVE-2026-96780) | HIGH | figlet is vulnerable to denial of service via unbounded loop when whitespaceBreak is used with a small width | introduced 0, fixed 1.11.3 | 1.11.3 | 2026-10-02 |
+| [GHSA-62ch-8vmq-8xm7](https://github.com/advisories/GHSA-62ch-8vmq-8xm7) (CVE-2026-96780) | HIGH | figlet is vulnerable to denial of service via unbounded loop when whitespaceBreak is used with a small width | introduced 0, fixed 1.11.3 | 1.11.3 | 2026-10-02 |

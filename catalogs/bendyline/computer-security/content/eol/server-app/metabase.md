@@ -35,8 +35,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0.66 | 2026-12-01 |  | 2027-03-01 | 0.66.4.2 | 2026-12-30 | <https://github.com/metabase/metabase/releases/tag/v0.66.4.2> |
-| 0.65 | 2026-10-12 |  | 2027-02-01 | 0.65.12.3 | 2026-12-23 | <https://github.com/metabase/metabase/releases/tag/v0.65.12.3> |
+| 0.66 | 2026-12-01 |  | 2027-03-01 | 0.66.4.4 | 2026-12-31 | <https://github.com/metabase/metabase/releases/tag/v0.66.4.4> |
+| 0.65 | 2026-10-12 |  | 2027-02-01 | 0.65.13.1 | 2026-12-31 | <https://github.com/metabase/metabase/releases/tag/v0.65.13.1> |
 | 0.64 | 2026-09-16 | Yes | 2027-12-01 | 0.64.15 | 2026-12-29 | <https://github.com/metabase/metabase/releases/tag/v0.64.15> |
 | 0.63 | 2026-07-07 |  | 2026-11-01 | 0.63.23 | 2026-12-14 | <https://github.com/metabase/metabase/releases/tag/v0.63.23> |
 | 0.62 | 2026-06-01 |  | 2026-09-01 | 0.62.20 | 2026-12-14 | <https://github.com/metabase/metabase/releases/tag/v0.62.20> |

@@ -20,5 +20,5 @@ Security advisories reviewed by GitHub for the npm package @a2ui/web_core: 2 adv
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-72qq-p3r5-f7wq](../../2026/10/GHSA-72qq-p3r5-f7wq.md) (CVE-2026-10032) | CRITICAL | @a2ui/web_core: \`openUrl\` permits \`javascript:\` URI execution via agent-supplied button actions | introduced 0.9.0, fixed 0.10.2 | 0.10.2 | 2026-10-02 |
+| [GHSA-72qq-p3r5-f7wq](https://github.com/advisories/GHSA-72qq-p3r5-f7wq) (CVE-2026-10032) | CRITICAL | @a2ui/web_core: \`openUrl\` permits \`javascript:\` URI execution via agent-supplied button actions | introduced 0.9.0, fixed 0.10.2 | 0.10.2 | 2026-10-02 |
 | [GHSA-w72q-x6w3-7rj3](https://github.com/advisories/GHSA-w72q-x6w3-7rj3) (withdrawn) | MODERATE | Duplicate Advisory: @a2ui/web_core: \`openUrl\` permits \`javascript:\` URI execution via agent-supplied button actions | introduced 0.9.0 |  | 2026-08-04 |

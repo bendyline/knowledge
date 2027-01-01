@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sourceType": "security",
   "sourceConfigDigest": "7441e38fc07f3e84c7da36d5023d0d6e0d2c2f4a05f7db80d154d3b3fd9596a4",
-  "contentDigest": "6ad5cd184b3e7270deac752ba467e036005f65be9dac0bd8c1a3230394373005",
-  "legalDigest": "ea5b58685e79fa6bfda40084452858bbfa2d73df9fa47245d1af74f3db858d00",
-  "revision": "kev=cisagov/kev-data@8480c62a1851ed79b5f76a8ea4180f740f279553 vulnrichment=cisagov/vulnrichment@eebc976f1b41a0eb00c75ccaecbf253e0c08cb73 ghsa=github/advisory-database@144db0863774dcf095764f16af61d2a5ecd56dcc malicious=ossf/malicious-packages@da3cf06d8c96dab4d0c21f1b44aad161e77d0074 codeql=github/codeql@6ac21f7c2c54f5b6a5202c13180d6503446c1a01 cwe=CWE-CAPEC/CWE-Content-Development-Repository@8d2b1d86663b63c0d03326d4eaca22fed5e29a07 owasp-cheat-sheets=OWASP/CheatSheetSeries@0be0d90458d2123686a0087c728c71474ba30a7e owasp-llm-top-10=OWASP/www-project-top-10-for-large-language-model-applications@99f4395589bdbd120ae961f9cd179e79d7f9b27f openssf-guides=ossf/wg-best-practices-os-developers@43f443af0ce43212ea37ce9b365060bc498def5a misp=MISP/misp-galaxy@0be33fb0f4acc57edb768aa34d3042e8fdb109de eol=endoflife-date/endoflife.date@e4c7339547639d62a22d51e43531804494c71d36",
+  "contentDigest": "67688dbed69f865b8f3728562056a29a43c47086a7ea18d6a0677fdb3eae9093",
+  "legalDigest": "fdf600d42d4cfa7a1ddf06edc62d290af07c70cd08e2e43db38fc2b6d28ecffc",
+  "revision": "kev=cisagov/kev-data@8480c62a1851ed79b5f76a8ea4180f740f279553 vulnrichment=cisagov/vulnrichment@1f5fb7ff8e870b492e422d4b3767bfee91005c3e ghsa=github/advisory-database@f6ace20a00f7688f2cd3276cdb602e8616313502 malicious=ossf/malicious-packages@6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8 codeql=github/codeql@6ac21f7c2c54f5b6a5202c13180d6503446c1a01 cwe=CWE-CAPEC/CWE-Content-Development-Repository@8d2b1d86663b63c0d03326d4eaca22fed5e29a07 owasp-cheat-sheets=OWASP/CheatSheetSeries@eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab owasp-llm-top-10=OWASP/www-project-top-10-for-large-language-model-applications@99f4395589bdbd120ae961f9cd179e79d7f9b27f openssf-guides=ossf/wg-best-practices-os-developers@43f443af0ce43212ea37ce9b365060bc498def5a misp=MISP/misp-galaxy@9224a59c126ae51db5fa80bc28b8c4f46d813d85 eol=endoflife-date/endoflife.date@e83da459bbfc297da153965f61c44789d5e3addf",
   "files": [
     {
       "path": "codeql/_topic.yaml",
@@ -16388,10 +16388,10 @@
     },
     {
       "path": "eol/app/commvault.md",
-      "sha256": "7e34ff05695d3eb8178b50966a6f10a64f87082c6307b1b3c395d10069f4d927",
-      "sourceSha256": "0afdbf1df343e088f4a5e38fd4ec9a0e696faa4cd4a0c2bdf020c78cd644ed43",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e4c7339547639d62a22d51e43531804494c71d36/products/commvault.md",
-      "sourceRevision": "e4c7339547639d62a22d51e43531804494c71d36",
+      "sha256": "801e26a36e0baab87b363fe7b2cf0bfd13c7deb5244a210185407d4fc3bd9047",
+      "sourceSha256": "26893e1370e94615b1d54b9cf8a7ca0f53c43ea0ea6de6daa6e863c15c056b81",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/commvault.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 68 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -16568,10 +16568,10 @@
     },
     {
       "path": "eol/app/jreleaser.md",
-      "sha256": "91297e0150525a19799834da3c163261987c6436895452294e17d195b5d5cf98",
-      "sourceSha256": "67367c26cebce90aa188b01363edf43b4d6a38a535bdb47c4234f20ae01ac6a8",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/2770fbdd2ef5ec84ae3bbbc462223675a8b66f21/products/jreleaser.md",
-      "sourceRevision": "2770fbdd2ef5ec84ae3bbbc462223675a8b66f21",
+      "sha256": "39a6077f473e82f04c31e70668b4d9bb01e063a56b52114f7a58a4abc69cab7d",
+      "sourceSha256": "7dc3555f96a66781ffbbbc17f15a5ae550aba3aa58c9454b65e5595cd5ac0bc2",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/jreleaser.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 35 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -16698,10 +16698,10 @@
     },
     {
       "path": "eol/app/pnpm.md",
-      "sha256": "de2532d7bef645c8f1ebce2c8185a96499df8bf9331d7f6d4c7c96aef83e7457",
-      "sourceSha256": "44f9ee1ec06ad3714d8f5d5297814c5a1637a9c264101cc0777e92916ed29d98",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e4c7339547639d62a22d51e43531804494c71d36/products/pnpm.md",
-      "sourceRevision": "e4c7339547639d62a22d51e43531804494c71d36",
+      "sha256": "2f51c462b3df3af45804cbc9617a5710170417533673cd128731c0247cf09df2",
+      "sourceSha256": "5557e4a21587859603dceb74fca887200df9a9a677f11ffc7460640cd7f9d905",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/pnpm.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 63 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -16718,10 +16718,10 @@
     },
     {
       "path": "eol/app/renovate.md",
-      "sha256": "3f69eb4b1354b91bdfc3c868d2ee4492d8f7ff1788cd591c3798632dfd7fa1ae",
-      "sourceSha256": "c670f455e253764865e0db60153cb592aaaaaa2e2d514c743278d48b06c4bb9f",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e4c7339547639d62a22d51e43531804494c71d36/products/renovate.md",
-      "sourceRevision": "e4c7339547639d62a22d51e43531804494c71d36",
+      "sha256": "0db43e37eaaacc1e262c9af7fa5dc937d21548f042b616c1d7d119976475fb39",
+      "sourceSha256": "383f7b2420c63b5f87ad72abcda28c5382b0e084fe8d0b217c664839ad4efdf3",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/renovate.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 47 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -16808,10 +16808,10 @@
     },
     {
       "path": "eol/app/weechat.md",
-      "sha256": "09ea713857fafe9fd4a7e8b1fee1d4966eefd35c645903f003e734fd50349e54",
-      "sourceSha256": "bd4f5a0e40b3fe15d81b6af29dc459a0cc44cfa51bd1b846a8e4be12a676823a",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e4c7339547639d62a22d51e43531804494c71d36/products/weechat.md",
-      "sourceRevision": "e4c7339547639d62a22d51e43531804494c71d36",
+      "sha256": "5a17180d7863d0f6db7e5dbcd8b23bf25da602807214ae7a94e47932d4f7dc6a",
+      "sourceSha256": "8a36630958b353f75d9019aead55d2a4f4a3270b58c1140b76a1a8fa21ffab62",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/weechat.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 117 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -16898,10 +16898,10 @@
     },
     {
       "path": "eol/database/clickhouse.md",
-      "sha256": "5e0ec6f99f23a969e7863d6d950c92508c0fffc0fa4226ad253f00c98e947f4b",
-      "sourceSha256": "cc6761aac033a4bf0724cabb41b432ebedcd477134a4f40c21c2ee375890038c",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e4c7339547639d62a22d51e43531804494c71d36/products/clickhouse.md",
-      "sourceRevision": "e4c7339547639d62a22d51e43531804494c71d36",
+      "sha256": "37a7242642978460378daa45ab1359e1d124097cc369d71d02894335c3d580cb",
+      "sourceSha256": "39cbe9beab8af7328a828eb1bdba4c459dbe8c39de3b46dc7649367698b0c2a7",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/clickhouse.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 138 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -17358,10 +17358,10 @@
     },
     {
       "path": "eol/framework/adonisjs.md",
-      "sha256": "986b985fc1cac218665a7165148b6e07b08f1aa10747c15de9bbe4656d4f0b3f",
-      "sourceSha256": "798788542029c2b32daa580b1d9fea7b8f088925173a1677ec7df9df0c5b46e7",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/2770fbdd2ef5ec84ae3bbbc462223675a8b66f21/products/adonisjs.md",
-      "sourceRevision": "2770fbdd2ef5ec84ae3bbbc462223675a8b66f21",
+      "sha256": "2d61940fafb923b05eddda48153cbef6e73bcce3df10aee45806e9ae47adc979",
+      "sourceSha256": "6bdfbe77f80f14adffb422c088349b39a3d528ed95c33d356ac8287fa479824c",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/adonisjs.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 27 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -17558,10 +17558,10 @@
     },
     {
       "path": "eol/framework/electron.md",
-      "sha256": "a99209baa756921d77c900cc7ebc336752cc483af54b73ad5d31b84d5ffb2749",
-      "sourceSha256": "3c948c6b757cde1b4fa16c6f88c0c9a746045f795f8bbce12119fa0faf50bdc9",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e4c7339547639d62a22d51e43531804494c71d36/products/electron.md",
-      "sourceRevision": "e4c7339547639d62a22d51e43531804494c71d36",
+      "sha256": "e048b71727e65b44441b9dd098a5fffd5c8c3a320a353144c76f5e850a01165f",
+      "sourceSha256": "d26decd05541f1296d654d2ec27f451a021e4ffed5fccf5216d2621ea715813a",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/electron.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 338 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -18638,10 +18638,10 @@
     },
     {
       "path": "eol/os/ibm-aix.md",
-      "sha256": "c218e8501bdd95ad9ff73c2c3acc4bbec76738077adb6ab98c2fe3764941e1e9",
-      "sourceSha256": "9398fb10336f89a0980c5fec645fec4aa948a6711b420d5af4049871e2fe5c1e",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/2770fbdd2ef5ec84ae3bbbc462223675a8b66f21/products/ibm-aix.md",
-      "sourceRevision": "2770fbdd2ef5ec84ae3bbbc462223675a8b66f21",
+      "sha256": "58c8db30ba4f2127b87397edaf3642f4d648aac859816911a77f5e45a5f2be85",
+      "sourceSha256": "df983f16f17eb0d0cfc1b16c8efda07a6bc3e42b94cf6d4294bcc9cc9ff09134",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/ibm-aix.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 103 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -20198,10 +20198,10 @@
     },
     {
       "path": "eol/server-app/metabase.md",
-      "sha256": "6d8ae5a493d57c0d041e53211ec34106f8483b61254fc31be812951d599c58b4",
-      "sourceSha256": "87b7794be5932b931a46dfc382d3cd41a9ad0d15f1f1fbe01aa0ada259cd2d5f",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e4c7339547639d62a22d51e43531804494c71d36/products/metabase.md",
-      "sourceRevision": "e4c7339547639d62a22d51e43531804494c71d36",
+      "sha256": "d1c82b3e33ef4e2441f8dad6bfed817dcce508015e646a509fced219dcbe253a",
+      "sourceSha256": "2439daaad6b8923ccf0cf8293c4dea421d168606e7f79054708b025b87ce5e92",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/metabase.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 319 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -20568,10 +20568,10 @@
     },
     {
       "path": "eol/server-app/rocket-chat.md",
-      "sha256": "910d186c823c9279045ea5b6adff3e3bdfe6c0c9f624345da4e3a32e7dcdd77f",
-      "sourceSha256": "0b0ac18bb908c0c8cac7c449be103477de3492989af17b9fbf51a47306a119c1",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e4c7339547639d62a22d51e43531804494c71d36/products/rocket-chat.md",
-      "sourceRevision": "e4c7339547639d62a22d51e43531804494c71d36",
+      "sha256": "7d866c9abf0c28a484c439c43025da3d87dc591bbea3540b4492584f53d44819",
+      "sourceSha256": "86a69aec1877af4bb13f194fe1b1246bf0741883a75d55901b80ca3100394c3d",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/rocket-chat.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 517 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -21138,10 +21138,10 @@
     },
     {
       "path": "eol/service/google-kubernetes-engine.md",
-      "sha256": "6cd1c57ec14ff4f7b83a2d8db6b9f331dd8bc2ebb7c89417f79e41a6e18b468e",
-      "sourceSha256": "3c48e84bb028c50689c96316158d856512c2f1078e329a73729e77e110b296b8",
-      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e4c7339547639d62a22d51e43531804494c71d36/products/google-kubernetes-engine.md",
-      "sourceRevision": "e4c7339547639d62a22d51e43531804494c71d36",
+      "sha256": "fabbc62a5560369a32609f70ac93cae7abf8934a209e7f70c5cea5e3e8817f00",
+      "sourceSha256": "7e26a3f6ccda57e1033e495ddd690918007690a4004980542a414edca3a0b71c",
+      "sourceUrl": "https://github.com/endoflife-date/endoflife.date/blob/e83da459bbfc297da153965f61c44789d5e3addf/products/google-kubernetes-engine.md",
+      "sourceRevision": "e83da459bbfc297da153965f61c44789d5e3addf",
       "license": "eol",
       "attribution": "Copyright 2020 endoflife.date contributors (https://endoflife.date, https://github.com/endoflife-date/endoflife.date). MIT License; the full upstream notice is kept in LICENSES/upstream. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed endoflife-date=endoflife-date@2; Product front matter rendered to Markdown; all 162 front matter values emitted; release booleans shown as Yes/No and link placeholders filled as on endoflife.date; description Markdown normalized with images omitted and Jekyll tags removed"
@@ -21987,16 +21987,6 @@
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 32 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
-      "path": "ghsa/2026/10/GHSA-4vpg-gwqq-w44c.md",
-      "sha256": "e0f0fe57931b065d1b3bfff02a28975eb40ff18cedf665f1bf1367287c9a832c",
-      "sourceSha256": "dfa125f1f7d8823679415110be782c6051691ac64c0d128dd98cd0a924f86681",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-4vpg-gwqq-w44c/GHSA-4vpg-gwqq-w44c.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 32 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
       "path": "ghsa/2026/10/GHSA-4vqv-7265-gm2w.md",
       "sha256": "b1a298e8c3fc2fd0779ee703f00f51f9cd7e3ebda43382496aaf709584fb32a9",
       "sourceSha256": "b13eddeff15bc427df7d095ea076301367101a086b5a2cdf3dfe36de5b905c38",
@@ -22277,16 +22267,6 @@
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 30 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
-      "path": "ghsa/2026/10/GHSA-5rmq-chc7-m22f.md",
-      "sha256": "9a4323b02145792441fe3874efa7d22d4f21dbfe05044cc9a602103b61a8ff89",
-      "sourceSha256": "75067319053ff9cadcfac0fce25de1231a8fbe9a6c165b42b16af2a4c185432d",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-5rmq-chc7-m22f/GHSA-5rmq-chc7-m22f.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 30 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
       "path": "ghsa/2026/10/GHSA-5v7c-xpfp-p65m.md",
       "sha256": "0529b713f611b92a14c417a94d3e6de6005d92c0bc0f513c2011d0a08db17ba9",
       "sourceSha256": "827a5987b3495fdcb9397e83e7e0cd01101c297f5025b25fd6480de3e6dff871",
@@ -22305,16 +22285,6 @@
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 31 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-5wf9-h793-w73c.md",
-      "sha256": "ec356b547afac01401fef3435309a8b9a2ed5fe584a2e2369a40a2263e28da95",
-      "sourceSha256": "1460bdb1504d980189ebb20187dfa31f92e232beec45192c3229a16fc2fec39c",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-5wf9-h793-w73c/GHSA-5wf9-h793-w73c.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 29 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
       "path": "ghsa/2026/10/GHSA-5wr8-gcqf-gqf3.md",
@@ -22385,16 +22355,6 @@
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 35 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-62ch-8vmq-8xm7.md",
-      "sha256": "acae199381799a697c82b077afa21ed02d5a43fd1a60109b862cf82dcb6b594e",
-      "sourceSha256": "1340aafaec4e6a69bbfcd7a536aa6c73014042227816a996d165a14479758ae5",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-62ch-8vmq-8xm7/GHSA-62ch-8vmq-8xm7.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 29 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
       "path": "ghsa/2026/10/GHSA-62m5-6wh8-28x7.md",
@@ -22781,16 +22741,6 @@
       "sha256": "a28472bfdfa5ccb075bbda34a65fe5ad0a02c99dd1a191d60a51603b3262c663",
       "sourceSha256": "55f2c818c82dfdffb4c66e5f90fb784099b62c78165a7a6f4af7721d1a463623",
       "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-6xp5-7rcx-xfgx/GHSA-6xp5-7rcx-xfgx.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 29 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-72qq-p3r5-f7wq.md",
-      "sha256": "49e83e26fcdf0ad36f6f8329906b8797c2ac04bd3ce30d03ca8be50d2547eeda",
-      "sourceSha256": "cfe2d8c5bc02c93a4f1464c41e4a3bcf229be7081146c321d1798387d9452718",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-72qq-p3r5-f7wq/GHSA-72qq-p3r5-f7wq.json",
       "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
@@ -23207,16 +23157,6 @@
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 29 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
-      "path": "ghsa/2026/10/GHSA-8ffr-xgwf-xj56.md",
-      "sha256": "ac29ca437e76ff15ae298fab58d9bcebb5855cc2b663c98d2aa4151609a67112",
-      "sourceSha256": "5d36b50b329d40744fcb74a9a7b0214ccd434e6b7cde32e98f0220030ebbd6a5",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-8ffr-xgwf-xj56/GHSA-8ffr-xgwf-xj56.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 36 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
       "path": "ghsa/2026/10/GHSA-8fmv-6rg5-5924.md",
       "sha256": "32d2f323061e6dc1ff2e201b6490c46fb1e470bd548547055f67e2d33f80627d",
       "sourceSha256": "0de14b8cbeda1b7c027347327d3b02393823ce6747f688e8e89ddb7665951d66",
@@ -23477,16 +23417,6 @@
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 29 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
-      "path": "ghsa/2026/10/GHSA-9q4r-4842-93vw.md",
-      "sha256": "2b0bdd4b77d24890b8a74491f2c1f76586503bcad0f0ebbd32f36332d4024b0b",
-      "sourceSha256": "08e24ba27f3ec1eb722b047dca14713e7d25c26512fcd6c13ce7ca3e24f7527b",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-9q4r-4842-93vw/GHSA-9q4r-4842-93vw.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 31 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
       "path": "ghsa/2026/10/GHSA-9qmh-m7c6-f92p.md",
       "sha256": "24b06fc9da9bd525486ce798ff9207a9926a4a4b60448c12f31338a55e0ccbe7",
       "sourceSha256": "42ce6cb5a6f9805650bb32e70f0309695aef2498d6a6cc927c0df8a95673504e",
@@ -23741,16 +23671,6 @@
       "sha256": "29a7d5c12b2171ed564e35c43dcb4a559beba61b692c6336f7bd7b111631cf9f",
       "sourceSha256": "e9b1bdbd4bb1d6db95bbd6d71128e9047c1cc66ace4fe7d27c2c5f58168de1e3",
       "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-cggf-277g-3q54/GHSA-cggf-277g-3q54.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 31 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-cjcg-cxmh-9wcr.md",
-      "sha256": "8f97f44b4983cebd2ca66b39e8a4bb7d6cf85546bc63ddcfb238f4ddc60865f7",
-      "sourceSha256": "4c8cb3623ac7be2f9397523375d173bc059e6be2f08cab16cbcfa0da04d7844c",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-cjcg-cxmh-9wcr/GHSA-cjcg-cxmh-9wcr.json",
       "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
@@ -24417,26 +24337,6 @@
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 32 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
-      "path": "ghsa/2026/10/GHSA-gg6r-gp4c-89hp.md",
-      "sha256": "8b435d6b15ff762100d42b8035ed96654a987d4d3992512176b36fd21db1d01e",
-      "sourceSha256": "2f705d44483b5b4569144cc7d9d81f8b08b2ad091377f47596dd270230352808",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-gg6r-gp4c-89hp/GHSA-gg6r-gp4c-89hp.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 31 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-gjj5-9665-rwrc.md",
-      "sha256": "ac594883b2d52b5493f8e1012d8e667edd91053b83430928a63561b88902cab1",
-      "sourceSha256": "f0b8a7714bad199726fa9a05093b3ec4640bef062c7cf440a5ab776f9d6eb07c",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-gjj5-9665-rwrc/GHSA-gjj5-9665-rwrc.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 35 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
       "path": "ghsa/2026/10/GHSA-gjq8-xm47-88rc.md",
       "sha256": "c17c545029b0983e61a82cf920a33d5627d085ac79fe28827f55cde8c33d73a0",
       "sourceSha256": "878af805bd385773453b5ece424a6a440e09100398d034a15d9ef9b5c22469fb",
@@ -24521,16 +24421,6 @@
       "sha256": "7b85f17c1486691a293e038342b1246043d10eaf47ee52b72c378d83f821b60c",
       "sourceSha256": "61d2f7216445f2bbae466d94d5536fcd838d795e2cc5aeacd5354d4e4b142fd3",
       "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-h3rc-j82p-2c3h/GHSA-h3rc-j82p-2c3h.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 32 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-h46j-26q3-rggf.md",
-      "sha256": "8e35a6b47577c6f863e75cd827962751a62943386b8526d4e5a4902934c5f8fd",
-      "sourceSha256": "173c2083476f3ca7e37851e6aca1259fb41858c3908ab6122ed0356f750a1ed1",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-h46j-26q3-rggf/GHSA-h46j-26q3-rggf.json",
       "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
@@ -24915,16 +24805,6 @@
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 33 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-jqmf-mx4f-hfr6.md",
-      "sha256": "0ee531900b1a226d41949514d85c7734a0b578b2cd1abcd4c8d816beab7b83bb",
-      "sourceSha256": "9a033ee882e48ae8199317a46039fc72b321a4a6e533d2fb990eb2665aa96706",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-jqmf-mx4f-hfr6/GHSA-jqmf-mx4f-hfr6.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 31 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
       "path": "ghsa/2026/10/GHSA-jr5w-w6x2-84p9.md",
@@ -25447,16 +25327,6 @@
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 30 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
-      "path": "ghsa/2026/10/GHSA-pp95-gc86-jq6q.md",
-      "sha256": "499a20eebf387508ba5ddc3050c323270dd0e7fd7ebd46067f3e3cb15e0a1f6a",
-      "sourceSha256": "76b8e5b120de2992038d784a13af14cf11b478e7fa94b2c44a2c0924e3a70286",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-pp95-gc86-jq6q/GHSA-pp95-gc86-jq6q.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 30 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
       "path": "ghsa/2026/10/GHSA-ppj6-m59w-vr92.md",
       "sha256": "9fb1ac4bddfe959b783cbfc797e4d3a33911fbbd231e5116ef9a1de95bd62506",
       "sourceSha256": "78854106675d129ad74901ba0cc6dc1c3b62fae09610b02cb238286258c4d32b",
@@ -25525,16 +25395,6 @@
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 32 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-pqxw-g93w-hj9x.md",
-      "sha256": "7dac5790c8da091a0d49a83c84191bffc899c5f5a8b06e91747d14fb3092295a",
-      "sourceSha256": "8a50c571e482cc81d187ba0ff029681a3c0bee359bac0b8b679961a5e38b5720",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-pqxw-g93w-hj9x/GHSA-pqxw-g93w-hj9x.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 31 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
       "path": "ghsa/2026/10/GHSA-pvgv-gcp7-v38g.md",
@@ -26187,16 +26047,6 @@
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 27 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
-      "path": "ghsa/2026/10/GHSA-v2f8-6655-7grj.md",
-      "sha256": "b84c9f2f64767c9b62c3b69a1a08a4a46635f1a33724b89d9bacdbf170926a5d",
-      "sourceSha256": "d746ee1a59b4a9b88c1dbdeeaa2a8fca1d5df696bc88ec454d5197062509838c",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-v2f8-6655-7grj/GHSA-v2f8-6655-7grj.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 31 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
       "path": "ghsa/2026/10/GHSA-v2j5-22fr-j62r.md",
       "sha256": "06b72e84572e977b14e1813380b6c0bafb78e65c899fd61c9e4fbfcad52bda79",
       "sourceSha256": "2906f5d9b3c1d936d9bd331e78b83dff63b4208dcdbb531022b8c96c951b4f08",
@@ -26847,16 +26697,6 @@
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 242 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
-      "path": "ghsa/2026/10/GHSA-x4q3-gcj3-m6cf.md",
-      "sha256": "946601867d248823537d1b9230eddfdd2b3042ec723096e5ec972f4fb72455de",
-      "sourceSha256": "ae166cbbd9582c6d766fe04576d2299fcbd599903fe701dd1d5e7ff2959fd200",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-x4q3-gcj3-m6cf/GHSA-x4q3-gcj3-m6cf.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 27 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
       "path": "ghsa/2026/10/GHSA-x586-xvc8-g7q6.md",
       "sha256": "68b2f5dd5b670b90ccf49da1c70392603c459d52b4b199143685d23e0f829c9c",
       "sourceSha256": "57c275f182cc52ff88663020e39928a39c91503bbe01e89027f52d094c964669",
@@ -26875,26 +26715,6 @@
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 32 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-x8gv-g2g3-65fj.md",
-      "sha256": "d0471ad651ba95a306f5015979c56bdaa39e57a5d504918d5bebad22841f0a9d",
-      "sourceSha256": "e3aff80131daa3738b603cf0c6df20373fee44dd43281a8d4550654064604261",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-x8gv-g2g3-65fj/GHSA-x8gv-g2g3-65fj.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 27 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-x8mw-p69m-v3mx.md",
-      "sha256": "ed929398bed31234605cefcf45f14000a9b2172c2e29e5429e05a5d8fd0010da",
-      "sourceSha256": "2db32a05494c963d8c169a4e6104c52ebae0ec768d7eccca5145c935f8aed1a7",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-x8mw-p69m-v3mx/GHSA-x8mw-p69m-v3mx.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 31 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
     },
     {
       "path": "ghsa/2026/10/GHSA-x8rm-f576-gq67.md",
@@ -26951,16 +26771,6 @@
       "sha256": "447906e7e118d0b89c5c5e435d67b598018da4e201396150085ce9f9c5ef770e",
       "sourceSha256": "d893ef3d31903eb2acf57f85084fce2107535454525768171219660b271a684c",
       "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-xgv3-crq2-6f69/GHSA-xgv3-crq2-6f69.json",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
-      "license": "ghsa",
-      "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
-      "transformation": "security-feed github-advisories=github-advisories@2; OSV advisory rendered to Markdown; all 32 source values emitted; details Markdown normalized with images omitted and headings demoted two levels; other text literal, escaped, and verified"
-    },
-    {
-      "path": "ghsa/2026/10/GHSA-xjh9-v7x6-24jw.md",
-      "sha256": "fa9ec863b9d3de6841ce45292aa7b57714ec8990e0f3f1bfa7845048d4e9c46a",
-      "sourceSha256": "d294b1fe4293dab89f56d14d3e57a15d4302ed14ff84a0626b0e706d74399af9",
-      "sourceUrl": "https://github.com/github/advisory-database/blob/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed/2026/10/GHSA-xjh9-v7x6-24jw/GHSA-xjh9-v7x6-24jw.json",
       "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
@@ -38518,10 +38328,10 @@
     },
     {
       "path": "ghsa/packages/crates-io/aws-smithy-json.md",
-      "sha256": "a8422c4481cdb95c96fbab458de1e44de62ca05af1688aa4419f3fbd96d710d5",
-      "sourceSha256": "4df1e4972ce658369b801651817ff013ac9cb47d23ecc08038336b207a4f9fb0",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
+      "sha256": "52e4af8ac13276806564dad5c1003a2389845210afaf7b04099d942ec67cfe41",
+      "sourceSha256": "11b3fbdc9a76eee6a994c51a62466c3cc9b82011311b4ed91b5adfaf272d8e59",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -43308,10 +43118,10 @@
     },
     {
       "path": "ghsa/packages/crates-io/praxis-proxy.md",
-      "sha256": "f6e967545d370a98e63fbc9c57c169b30675cc1e3769d255084a23bd12e2dfb2",
-      "sourceSha256": "ea3b5f17c6f2a32787d949bf997376a119c09cb93a4b0b810e4c0b13a9ec98a6",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
+      "sha256": "659836bfb66fff019d51ee6c8bf876f9ce005243634f192c98aca3461a9ebf38",
+      "sourceSha256": "0b4682fb742572f4c4c9104970e80e7472d484bc0daf28323de1e344326bb108",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -47358,10 +47168,10 @@
     },
     {
       "path": "ghsa/packages/go/gitea.com-gitea-runner.md",
-      "sha256": "383f55249780a9178ea69fb65ef0d2298430babe1dadd8dc48096be9885f361d",
-      "sourceSha256": "7c5842547df751fe5fe7cb832229b183d4377f20704d87f746bb01c973268ecb",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
+      "sha256": "56ddde3b12e2f03787dbcd3a86feb3cf2ece76e131b6980e3d8c1d27e13ea6db",
+      "sourceSha256": "3fb7f124d90b8a573be62529011af7a53a2068d40cbc4e081eda09b8b83a0891",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -59708,10 +59518,10 @@
     },
     {
       "path": "ghsa/packages/go/github.com-siyuan-note-siyuan-kernel.md",
-      "sha256": "9ba51337196447048ff28b3e663b1c0d875f56b9b0361a76ef8fe72a62c73d60",
-      "sourceSha256": "b930c5020e69602c2c936f2cae8f68525e917e22629e1c05365b8ca35ea2b0a8",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/144db0863774dcf095764f16af61d2a5ecd56dcc/advisories/github-reviewed",
-      "sourceRevision": "144db0863774dcf095764f16af61d2a5ecd56dcc",
+      "sha256": "8ab4fe8b6a10df19166419c7fa3aab29934dd2868cac03bb72939e8ed4ac958d",
+      "sourceSha256": "6f910260538caf75004d979246b38776704554bc6f3f27ef2162b60fc060c8a9",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -61118,10 +60928,10 @@
     },
     {
       "path": "ghsa/packages/go/github.com-xtls-xray-core.md",
-      "sha256": "b7822f6a0c05568cee3ea7822caec0e2a3618f6bcc5c081ed151241a4527ebce",
-      "sourceSha256": "6d7fa9b4d9eeaaeefbf4982328989dd9a49fdb925ddf8e54762c69649d3a3540",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
+      "sha256": "575ade44771d50a941258119a2516da3fa23119ac982d31ea62be6dd6e55e113",
+      "sourceSha256": "2965a0187c4a735c6350b352ddba5267c088317e22b534862b65043c98d97f02",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -97308,10 +97118,10 @@
     },
     {
       "path": "ghsa/packages/npm/a2ui-web_core.md",
-      "sha256": "9739b2efcc330b24274b5a1ee5c8e6b24f98ea67bd259d15a07b0136c9a008cf",
-      "sourceSha256": "7ef755128ed50d12d4116673dda7db7f0ca93e8b3ff7025b911470cc1075870f",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
+      "sha256": "336afe497b5f9f2b941daa23117c4f56877ab30d640fb9213aa17cdf8c44f575",
+      "sourceSha256": "de6192e5591de96489c8392969aa1cebaa7d43f22b8da5e4f9bd8f8a7542050d",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -108738,10 +108548,10 @@
     },
     {
       "path": "ghsa/packages/npm/fastify-busboy.md",
-      "sha256": "c600a6c214037b1700a14b7494da38d43c1c4735de1201c5765dcc7ab579e884",
-      "sourceSha256": "48697fb6da943ecbfedecca6e711e7611de2f36103c44fa4ca99b1553507bf80",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
+      "sha256": "e3d7657b89bfb135d6d624417a2e46437943ad14721b254e46adf748410db1c5",
+      "sourceSha256": "9ddfac67e3155745e066b36258ff59f81e3d836d8c1ef3ca59dd49c7f669b57b",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -109148,10 +108958,10 @@
     },
     {
       "path": "ghsa/packages/npm/figlet.md",
-      "sha256": "91905b2c96708484ba219ea7b365200d7976ac18fcc45f44a026492b5c033931",
-      "sourceSha256": "48bdbe2838d09784d594e3ee34fb29c974391cdf6d013c8dca86af685955b34d",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
+      "sha256": "a955439e73df95d48a196ada8705485a093592f76331a0abf72ea409efc74367",
+      "sourceSha256": "6b6b99294cb275d01775b25acc71d2379b2f4d8bdc57d59a183b17242e3e55cb",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -124788,10 +124598,10 @@
     },
     {
       "path": "ghsa/packages/npm/probe-image-size.md",
-      "sha256": "10989b6d279d80ac00c48a8c53c3df9929dfdb839505ca99a1319563e16cd0aa",
-      "sourceSha256": "72634e6fd6afe50c4bb48011120e11dec917a5c11d2ba58ff3c811456c56f57b",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/144db0863774dcf095764f16af61d2a5ecd56dcc/advisories/github-reviewed",
-      "sourceRevision": "144db0863774dcf095764f16af61d2a5ecd56dcc",
+      "sha256": "91b48c6f110ea2170056c6ce999f72bbe00509ff1523000e54a033b6432c2209",
+      "sourceSha256": "54d0853de7846e6cf1ed03c0dc720b479023a18f866c8ab3839844edfa198d31",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -132688,10 +132498,10 @@
     },
     {
       "path": "ghsa/packages/npm/trigger.dev.md",
-      "sha256": "defb707b148f755e2056719cd185dc0e7b6243a256d7852120ddb6c6976149db",
-      "sourceSha256": "c6e8fe09b06931ed4cf0576baa9b09750a936e427657a305537767e26749ec06",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/144db0863774dcf095764f16af61d2a5ecd56dcc/advisories/github-reviewed",
-      "sourceRevision": "144db0863774dcf095764f16af61d2a5ecd56dcc",
+      "sha256": "4b226f8773293c78a2f09e7367a23870bc950da21b9ebae98416d42439995eab",
+      "sourceSha256": "fc7005d474d54ba974bbd44b0615c528374d8bb9b596fe4629836998ec89ed6f",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -160538,10 +160348,10 @@
     },
     {
       "path": "ghsa/packages/pypi/headroom-ai.md",
-      "sha256": "ed8fc5185a2a5606b679f81d0e6e4e6968c1f7b26041972c9187a3c00b1475d7",
-      "sourceSha256": "e55797d13f0728128874a8474bd6c534c12b37a0cb67ad0a96a22cffaa50e98f",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
+      "sha256": "611e2af95589a52291a0f7539fab6a01d503246cba780aeca9e23ef23ac329e0",
+      "sourceSha256": "a027b265ceb945e2ba7115cc88272c60f28c1b82b343eb1e1d86598d6b360cab",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -170478,10 +170288,10 @@
     },
     {
       "path": "ghsa/packages/pypi/vibe-trading-ai.md",
-      "sha256": "3e2b4cc9baba15cdbdb0e6e8cd11932841ffacbdcea0bde71caec5d844dcb98d",
-      "sourceSha256": "2973181e32f7e00d0aac3195d9908a6d782cd8800a2dccb1ef7c16da15a388e1",
-      "sourceUrl": "https://github.com/github/advisory-database/tree/271555397f200a7f7088b1a5527dcd84ad69cb56/advisories/github-reviewed",
-      "sourceRevision": "271555397f200a7f7088b1a5527dcd84ad69cb56",
+      "sha256": "80e4ef21e1a38fb0bb4dd6e74bf700d24963c4b8648ae3d34931817835688e83",
+      "sourceSha256": "3bc10cb546b404b29e1bc158844db563e74e25112c80af05421f5f3ffc87197c",
+      "sourceUrl": "https://github.com/github/advisory-database/tree/f6ace20a00f7688f2cd3276cdb602e8616313502/advisories/github-reviewed",
+      "sourceRevision": "f6ace20a00f7688f2cd3276cdb602e8616313502",
       "license": "ghsa",
       "attribution": "GitHub Advisory Database (https://github.com/github/advisory-database), GitHub, Inc. and contributors, licensed CC BY 4.0. Adapted by Bendyline: OSV JSON rendered to Markdown, advisory details normalized with images omitted, and advisories indexed by package. Not endorsed by GitHub.",
       "transformation": "security-feed github-advisories=github-advisories@2; Advisory index for one package built from the GitHub-reviewed advisories that affect it: ID, CVE aliases, severity, summary, affected ranges, fixed versions, and publication date; text escaped and verified"
@@ -195147,16 +194957,6 @@
       "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; Folder for crates.io malicious-package records"
     },
     {
-      "path": "malicious/go/MAL-2026-21125.md",
-      "sha256": "66cb95dfc3d0ef7ca61d61aa2e092b5aebb03adf3cbc0869881defbbe6036548",
-      "sourceSha256": "15c8680aa36a6990439e4e1f1a5879406faece3df6d104f5d8433e27c9d97a33",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/go/entiergo.org/merkletree-basic/MAL-2026-21125.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 33 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
       "path": "malicious/go/MAL-2026-21820.md",
       "sha256": "c3169be10a0845591761e021493ffd547d10ae5988d313eb78cb7afffff2cebd",
       "sourceSha256": "597e80403700ea205047e6aa01ed84e9f3a35d3b7c3f7f3c5805de5c4dc2c49f",
@@ -195405,466 +195205,6 @@
       "license": "malicious",
       "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
       "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 53 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20895.md",
-      "sha256": "fa36b4e6d2a4013f9ca2432f493b0d4d8306b8717766a853ed7a5413e13a6182",
-      "sourceSha256": "730e3518fb0c6c37128f6dbfb675b839d2af363537c8cd429c15ad7a46645667",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/algochat-ai/MAL-2026-20895.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 21 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20899.md",
-      "sha256": "d7b88f81e28460accc31ddba90edcf0609eec1201a083b37f1da71e72f326099",
-      "sourceSha256": "b9bc46ebd7cef5a3975371674b69d58fc614373c951d71a3695fb8e737cc7f69",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/da3cf06d8c96dab4d0c21f1b44aad161e77d0074/osv/malicious/npm/tailwind-animationbasic/MAL-2026-20899.json",
-      "sourceRevision": "da3cf06d8c96dab4d0c21f1b44aad161e77d0074",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 49 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20900.md",
-      "sha256": "2917fa7a441f2dd24380513dbbe520d480b350422b1252bf0aea601152216a8b",
-      "sourceSha256": "0b6a065a8eb47efa2b58b76783b2c24a50ab513f1fa54b15b60d03450c8d7d38",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/1xb7dh/MAL-2026-20900.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20901.md",
-      "sha256": "c04cd8f246bea156bece07c664ead8c55d51098abf51eb8903b2a23129f5ebbf",
-      "sourceSha256": "019e3579a79a2838f24f2e03d5317422429fe0ee77e0859f36864e332c684d1b",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/2ejka1/MAL-2026-20901.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20902.md",
-      "sha256": "c59f60c03bcff259b973f065a0b84fa6201a04cbf36ced3eaba02666ec2f69ba",
-      "sourceSha256": "da136618c11568de124fbf885530bbf63b8019ed8967178f99170abbae15803a",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/2suoxz/MAL-2026-20902.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20903.md",
-      "sha256": "3f9770044874c3f617ac6c6bb5cf2ca430d64782539750b8b595f806c8c49168",
-      "sourceSha256": "43507ff93e35fa88531988e4c7737d3db91e06f3985392c761e6f6f01a09783d",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/5bimqm/MAL-2026-20903.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20904.md",
-      "sha256": "499cbac7e0b8958a9a01bcdf2c81b8d16a49c77969e23e1684fd36c849b0dbf9",
-      "sourceSha256": "04b81c59f32cd2486ce2cd728b4a9d7b5b6924e0d67029ef6c282eeb4db4a26b",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/91umeb/MAL-2026-20904.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20905.md",
-      "sha256": "f7fdc2c7ee96c4a0035a6e2781dfaa073791d14e922fdd25a8ee2225b72a7c3d",
-      "sourceSha256": "80bbe7064a78ab6413a938df5124ba825756b9d4fac5bbb6c3da0d033ee9b679",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/9it3iv/MAL-2026-20905.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20906.md",
-      "sha256": "1f2906ab8c6ee68bcf559703d2ac25bca6756634f1dfd46d1d226634517a948d",
-      "sourceSha256": "619b6b2dd46262bba8d256b4342024870bb026ffcd47e9b7916ec13bab21dfa9",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/9s08wx/MAL-2026-20906.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20907.md",
-      "sha256": "4c56a7fd2f1858dd076da3ebbd1dd674a211cf321e2a0aa56c68ba13aeadbc93",
-      "sourceSha256": "56e519f57ec110e6d1821bb15d567d142dbd0a8fc1762bd367a0c2c71bbde582",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/9w0l5w/MAL-2026-20907.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20908.md",
-      "sha256": "c495317fba64494cf871a67e59bfca20102366c8317b216665891736bca21e79",
-      "sourceSha256": "e88c7c7b96e759dc05475aab35c54f04eb51a8f2b5b34c368d6db91b0773584d",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/code-resour-ces-new-always-on-edge-h-a-c-k-gen-erat-or-cgbitu/MAL-2026-20908.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20909.md",
-      "sha256": "562d638beecdce92af35248975092b4c68b6b35690255e2d244e4174e6b5d6e2",
-      "sourceSha256": "429d45e7dab84fbe8740e2bed73b8543248340425f6582c91b81c56f8646d36f",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/code-resour-ces-new-basketball-arena-h-a-c-k-gen-erat-or-3fd2ph/MAL-2026-20909.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20910.md",
-      "sha256": "012894ae1aa58c3a18059ff8b12a436c78c29f123f3993af40216102bf8ed6d3",
-      "sourceSha256": "83dea9c83d35dac8605a6f8368366a31946785fab514859b743d5ba2d9ab8cce",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/code-resour-ces-new-blockman-go-h-a-c-k-gen-erat-or-99r8lo/MAL-2026-20910.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20911.md",
-      "sha256": "8c3482b8b7bb4c960c57fd7c7a195119638e98e77840a96e063d200befe07b36",
-      "sourceSha256": "2e93c81d568c8f12431d1f4fba71f9c5bde48a67a3fb26dd619d01a6f34cdb96",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/dvnk7z/MAL-2026-20911.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20912.md",
-      "sha256": "c1db46ee33b00f427063e024198b58796f270bde89cb61ac18a216077de8f5d9",
-      "sourceSha256": "c27e4d55a96414eae66c7dfd3d6514eb43a80fcd941663a53584aa4dd18da4cb",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/e9ogvb/MAL-2026-20912.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20913.md",
-      "sha256": "9a1b589249365573b70c9342a83c3987f8d3c906da64ed84d35c7a69d2c3b55c",
-      "sourceSha256": "a6f0c792af35954b4a4fc8cf1dc8379189ac13c1c960a44c30a535277645446a",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/enxd00/MAL-2026-20913.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20914.md",
-      "sha256": "642e5c5c03b53ad37858bae13aabf8bf8619916e5540f0f526daf7701af23e28",
-      "sourceSha256": "da033319f277bc4dbfaf299fd2e5a40cda4aa15366c11c2c7aae09c20e815084",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/gene-rator-updated-lifesum-food-diary-h-a-c-k-gen-erat-or-6dd2v8/MAL-2026-20914.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20915.md",
-      "sha256": "095b71106573ff6bb7be6613a05255b4ca492225b1eb7839d04ab2a58073ff70",
-      "sourceSha256": "f50bbbc26451f22b975cce0aa12fe83be7838a36f5b90c024a2d1154ea007126",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/gene-rator-updated-omlet-arcade-h-a-c-k-gen-erat-or-7t121y/MAL-2026-20915.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20916.md",
-      "sha256": "4c976bf75786cf9f4a57fb89d1a6f44117a912b47df2b54bf63f8d12f327ae7c",
-      "sourceSha256": "076a5249786948a3d36e993ddc5636231fa17e5efb2fe71f4e98832514ced217",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/get-new-update-face-magic-h-a-c-k-gen-erat-or-ajia4f/MAL-2026-20916.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20917.md",
-      "sha256": "0f3cc522aeb6c1000e0a67c90280049d17d42f594983599b33636484206155a3",
-      "sourceSha256": "4b441ac73e96005b133b837e4938261a07da7cbe57c2506f432cb4a2539f0375",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/icbi50/MAL-2026-20917.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20918.md",
-      "sha256": "cf5e24a43b593ca285423d7ec4cfb34b7c88974596e762b1ecca66ef7886f204",
-      "sourceSha256": "6220af48c9abcc7fd2ef6868f79b718e53cfd4e979b7aa5ebb8a5a0afb9c790b",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/jg95ql/MAL-2026-20918.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20919.md",
-      "sha256": "cd63621d9afffb95e34e96816c4ed7cf78744fb788284be6be23eb15a5088027",
-      "sourceSha256": "2c8c14e8960139912dfbb70e649331c63bd4631e450dfb942b674345855ac938",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/latest-update-kwgt-kustom-pro-h-a-c-k-gen-erat-or-hly8oz/MAL-2026-20919.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20920.md",
-      "sha256": "50b57d9f87c1772de5385ef71d09868ed673ad749f477f3eb1818b5d524d70e8",
-      "sourceSha256": "bb7877d6fc9e5286c1576f86ac405844039d08d1ec49471f5d5a71c19a366af8",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/latest-update-lets-vpn-premium-h-a-c-k-gen-erat-or-7slz15/MAL-2026-20920.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20921.md",
-      "sha256": "866136f2ad7ae21acb83c5a04b4977a60ab91331b2de18985c7c0a6d6235c6c8",
-      "sourceSha256": "e2eae386933f5c99f20273924904ec984322c80929c97d78211db48201096d54",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/more-resour-ces-gen-house-of-sin-h-a-c-k-gen-erat-or-47qeeg/MAL-2026-20921.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20922.md",
-      "sha256": "c8bf996162bdb0a45d6ccd0171a5532b9ca34e12f3c7bb4d1a95d9624da4b562",
-      "sourceSha256": "f56dafc07885e81eaf99f6ce21014655daeca8148bb6aba9380d419c9649c7d1",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/munnvc/MAL-2026-20922.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20923.md",
-      "sha256": "68e1bc2059d2fa5bd3152be7bc2f845707c3401bc8f5e29663bd651db8124b66",
-      "sourceSha256": "5c55f14be90333e9caffccd8215308040e83c88203c81880447a05aec4cf0f14",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/new-code-unlim-ited-turbo-vpn-pro-f-r-e-e-h-a-c-k-gen-erat-or-8gvzwm/MAL-2026-20923.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20924.md",
-      "sha256": "e3236cd35df917490cbaaab3fe20f9719c47cd29ae1b7185f90c5d23b5b7e428",
-      "sourceSha256": "056b9379b6794c4bffe124b354e93e4ef699166438057ea9c66aafc9b23455bc",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/nx0a73/MAL-2026-20924.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20925.md",
-      "sha256": "0a43ad3b59eadc406099f62875e089ab80b83826f6490e52f8d6e256b4bf317d",
-      "sourceSha256": "0b5bbaf71da5e07b36467f7a40a629f9bfab9d861a97c2fd18e1646e20eff069",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/okboou/MAL-2026-20925.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20926.md",
-      "sha256": "265c9f8a4b443943b33a4546aa2fff8c952bbb91b013427ee13f73ada280de6f",
-      "sourceSha256": "44ad0246031248ac4789c5f8810e47e633ea238134fb499750d00bf044c1c39d",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/pathso/MAL-2026-20926.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20927.md",
-      "sha256": "516a6e825cb88f255c654fc2ba9b9fa9db78e3579d4d42633e12068485a55ff3",
-      "sourceSha256": "5500d28abae4b98b05480ad86536e8448b2de8f5003cd77b642a3a2f0d042317",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/pvh49t/MAL-2026-20927.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20928.md",
-      "sha256": "448856f44b10d0d094fcbf2928a8a23ad261071d0d2be4a461db7e3c17734214",
-      "sourceSha256": "801174b09af6dc18928562c0172aeaf11b02453fd7267723f44954271be2e1aa",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/qr5dio/MAL-2026-20928.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20929.md",
-      "sha256": "534825ca25f260f6cf9afe31af0745c68b22f696461be9bf0bec9aff93cb5de4",
-      "sourceSha256": "380e9d55f857bfaa8079fdb243c1a17237a9d2e9425ffa4d085080b2f16d18f4",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/real-gen-erator-ark-survival-evolved-h-a-c-k-gen-erat-or-kf9bib/MAL-2026-20929.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20930.md",
-      "sha256": "b3c51b0a54d4683f0981e168aca02e1e1b274c689838962ba346840ce20e98ff",
-      "sourceSha256": "207cbde647bd9617fcd74d0f7383047f6a75a4966d4848c45f5b1e6a3b803563",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/rv0p04/MAL-2026-20930.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20931.md",
-      "sha256": "bc8912d567cbafcbaa1a8809c00fde11dbfe5f74beebb82123b563360fc488d1",
-      "sourceSha256": "90bae0bbcc73d336e0eb8412fb4e3a6d5d338a51d939b1d5f1e47cc2397fe4b1",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/sjc28u/MAL-2026-20931.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20932.md",
-      "sha256": "93e143218d31ad5e1706846d5527ec9fef9b65d82802ef5625481018a5148685",
-      "sourceSha256": "62a1efad83e8d0b7376e81abd76a5ac470c5e7321f8ade276fabbf68784814dc",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/updated-gen-co-ins-camscanner-pro-h-a-c-k-gen-erat-or-o5ieoz/MAL-2026-20932.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20933.md",
-      "sha256": "3f553060e83600bb9697c476e38487ab4d069108b4807de7dcfdc46c5bc388cb",
-      "sourceSha256": "7d60b5a480f92e04d7db39a4a45e5166c086f8d42725ef803813122685d9ee43",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/updated-gen-co-ins-meetme-h-a-c-k-gen-erat-or-gbf4bm/MAL-2026-20933.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20934.md",
-      "sha256": "8c2583898f1e40d293444e6cbbffaa12882e5c417d535f13f972e8f7c2729650",
-      "sourceSha256": "9692e5e320301a05c5a051d665c1d86e93c6e89ae0e4b89a8b85ad22c621c8f0",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/updated-gen-erator-ott-navigator-iptv-h-a-c-k-gen-erat-or-aggjfz/MAL-2026-20934.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20935.md",
-      "sha256": "ddb69eda6ee055c41fa041dea584a8ddee77d4765acc2d4e5714e76296c307f7",
-      "sourceSha256": "6166d08a0e20723b4e57c4884935cae92138c0c5149f9aeea2b43f447262ba95",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/updated-gen-erator-shadow-brides-h-a-c-k-gen-erat-or-wr1gf9/MAL-2026-20935.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20936.md",
-      "sha256": "0eeb16b88aaaf127c37dd1ebc543a523fec6d6236f33eb2cbcb34cae44a722eb",
-      "sourceSha256": "ac1846136ea767354e0586cbdcd4b0ce4112d118898593368ab949f50b8c7656",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/updated-today-gen-cyber-fighters-h-a-c-k-gen-erat-or-zxhk7d/MAL-2026-20936.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20937.md",
-      "sha256": "e7aadc8d88c6cdafbe093b7a2d164506908286d789aebe8c9f28b8a4261e91cf",
-      "sourceSha256": "a219ed0f9aa67ec5d48e06ef2c1a2b0f474cc307004501c02612e2de44a18469",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/vdv6jg/MAL-2026-20937.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20938.md",
-      "sha256": "e9e46cde3002200395abcb4b7f6d83dc26c02e98f4d758535b98447268aa59b7",
-      "sourceSha256": "6f44c245ab690973fc4dc1589e3403ffcb790c65eb55611eb791e3eec750dee0",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/vqhblf/MAL-2026-20938.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20939.md",
-      "sha256": "6ad9fb44705cbad5f6eae0b8ca9a40747a398cb49c4849f61d4a52e1c4629adc",
-      "sourceSha256": "7e76830df8b197c6bef7cd70b626311fa45d5bd2cc7904118ef20daf8290493f",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/wgt37j/MAL-2026-20939.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20940.md",
-      "sha256": "1d4fc995fdf9aa1d7b0e4c0ab3a67c991820f1dcc9e09a1cc7a52edd94fca714",
-      "sourceSha256": "366c1cbee3c9eca3fab8b5da85a23f49511e4c303bca701eb3b53eebca74d7ba",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/working-today--gt-a-vice-city-h-a-c-k-gen-erat-or-k3fp76/MAL-2026-20940.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20941.md",
-      "sha256": "33f9455bd6219c8f8c3cce6e32d472146ff46be6ee317c859341ffd58af5cd07",
-      "sourceSha256": "9875a57d3bb852bc471a1ed1aeaf8f5dc9fc669e72323b41171e7f46d1bf7470",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/xbii14/MAL-2026-20941.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20942.md",
-      "sha256": "bf0c381baacc50dbe47108842e07d5ba84f888c58bec8ec37f2067dd792d1e75",
-      "sourceSha256": "260c795a3289465712bc0d99d388f230032cc27510712e0c110c9dcf7b94b447",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/xbtbdg/MAL-2026-20942.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-20943.md",
-      "sha256": "2d2dbedc25d51ec8e2616ae5aa031937a27a00316158d14d0cc431a7b4be3ede",
-      "sourceSha256": "32c835c99ab7ccaf6a382e84356acc53ea969d4a37a0068567ff67041400f698",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a/osv/malicious/npm/%40go-gost/mcp-linux-arm64/MAL-2026-20943.json",
-      "sourceRevision": "0cdbe5cf74763f3ccf2cfaa391be3fedc2cd083a",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 21 source values emitted or shown equivalent; details Markdown normalized"
     },
     {
       "path": "malicious/npm/MAL-2026-20959.md",
@@ -196247,16 +195587,6 @@
       "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
     },
     {
-      "path": "malicious/npm/MAL-2026-20997.md",
-      "sha256": "7049859a45f49c79dc792ccaac659cae578b0b0385514ceb3ce26da63f14203d",
-      "sourceSha256": "03be54e36664d1d7bfd6e84b6fe98a5ff4e5464c87cadd02212bb1591a15c25d",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/4ec7f0ba971c63f9e3f6f548d359a87a2b1063eb/osv/malicious/npm/%40vsxid/furina-baileys/MAL-2026-20997.json",
-      "sourceRevision": "4ec7f0ba971c63f9e3f6f548d359a87a2b1063eb",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 60 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
       "path": "malicious/npm/MAL-2026-20998.md",
       "sha256": "b10057df81cb88c830cb1d71c8dde90385d10b21952801a595d54cbaf76e3444",
       "sourceSha256": "4c7ec75786cc944b5ee089e886a458b6dee345cca767cd7183e1432608205568",
@@ -196555,16 +195885,6 @@
       "license": "malicious",
       "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
       "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-21044.md",
-      "sha256": "46801beff8118230fc22b1eaa8c7b2f5b2d45747958044a2c6aa3a05d149c08e",
-      "sourceSha256": "992def766524f3c2576d488d61dce0c38953bd18a37d6741ee96fbcc91a9c6b7",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/4ec7f0ba971c63f9e3f6f548d359a87a2b1063eb/osv/malicious/npm/qadeerxtechxbaileys/MAL-2026-21044.json",
-      "sourceRevision": "4ec7f0ba971c63f9e3f6f548d359a87a2b1063eb",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 82 source values emitted or shown equivalent; details Markdown normalized"
     },
     {
       "path": "malicious/npm/MAL-2026-21045.md",
@@ -197337,16 +196657,6 @@
       "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 45 source values emitted or shown equivalent; details Markdown normalized"
     },
     {
-      "path": "malicious/npm/MAL-2026-21126.md",
-      "sha256": "deff5aab5f330c2509ed91802632a702af12e7ee4cc6302fcaf7259dda926ad8",
-      "sourceSha256": "f2ec65f364cfb49e5eacf0378aece711c5a602607485b49b35ee0fcc3daced58",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/4ec7f0ba971c63f9e3f6f548d359a87a2b1063eb/osv/malicious/npm/kaspacore-lib/MAL-2026-21126.json",
-      "sourceRevision": "4ec7f0ba971c63f9e3f6f548d359a87a2b1063eb",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 61 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
       "path": "malicious/npm/MAL-2026-21127.md",
       "sha256": "9b92e4b83614ee4f70e7ed1eff857a5bdda25c63e62a9a2576ea61d086eb263e",
       "sourceSha256": "7216ed83d967b87fec23fa310c0edbe1314a7bf14883d02807d291ad516ec168",
@@ -197635,16 +196945,6 @@
       "license": "malicious",
       "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
       "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 66 source values emitted or shown equivalent; details Markdown normalized"
-    },
-    {
-      "path": "malicious/npm/MAL-2026-21176.md",
-      "sha256": "2fe94cd80983fe6db685a4c13cdffabe0c8a6cbb2684cd6b0e7ed5e673730734",
-      "sourceSha256": "aa6b36b1a0028cb65458c8ae1234da32b6d2f912c9cc247ecb0f30f4ea049299",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/da3cf06d8c96dab4d0c21f1b44aad161e77d0074/osv/malicious/npm/%40raletea/baileys/MAL-2026-21176.json",
-      "sourceRevision": "da3cf06d8c96dab4d0c21f1b44aad161e77d0074",
-      "license": "malicious",
-      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 77 source values emitted or shown equivalent; details Markdown normalized"
     },
     {
       "path": "malicious/npm/MAL-2026-21177.md",
@@ -206628,13 +205928,13 @@
     },
     {
       "path": "malicious/npm/MAL-2026-22214.md",
-      "sha256": "bb55696f1272b7f1acb65a913292c54e4107cac58e6d9c8451c53566f30a03a7",
-      "sourceSha256": "398d183a1d54a640c233f262687167f4cbfe565b3b8c9d2df7e9f4b4c76b36b4",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/da3cf06d8c96dab4d0c21f1b44aad161e77d0074/osv/malicious/npm/%40cynb666/taffy-ver/MAL-2026-22214.json",
-      "sourceRevision": "da3cf06d8c96dab4d0c21f1b44aad161e77d0074",
+      "sha256": "4e38b4234c4d8cc0d3cca84de27546825c02eb0813dd3e62352af269d4683a85",
+      "sourceSha256": "1a952f7e59b1bc04b531e7b48f287db7f20720e26318a817bead07db708f29cf",
+      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8/osv/malicious/npm/%40cynb666/taffy-ver/MAL-2026-22214.json",
+      "sourceRevision": "6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8",
       "license": "malicious",
       "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 38 source values emitted or shown equivalent; details Markdown normalized"
+      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 52 source values emitted or shown equivalent; details Markdown normalized"
     },
     {
       "path": "malicious/npm/MAL-2026-22215.md",
@@ -208668,13 +207968,13 @@
     },
     {
       "path": "malicious/npm/MAL-2026-22481.md",
-      "sha256": "ebfad324881a73a59c07c1ca1106e37d416ab2feb8c2736f2b0953d01acd875b",
-      "sourceSha256": "728fd6463e41938cfd398520eb8b416af82ef53cef03e8fd6301a14e1fce2c10",
-      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/da3cf06d8c96dab4d0c21f1b44aad161e77d0074/osv/malicious/npm/%40rosyn/whats/MAL-2026-22481.json",
-      "sourceRevision": "da3cf06d8c96dab4d0c21f1b44aad161e77d0074",
+      "sha256": "224b671c8581231127338df15b9f5578995d983b8842b85941ac14033ed01d28",
+      "sourceSha256": "fa81a77392b8f679b58325e804da57eacba7b1abdc8d4db67e6283bad3f61a16",
+      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8/osv/malicious/npm/%40rosyn/whats/MAL-2026-22481.json",
+      "sourceRevision": "6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8",
       "license": "malicious",
       "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
-      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 30 source values emitted or shown equivalent; details Markdown normalized"
+      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 40 source values emitted or shown equivalent; details Markdown normalized"
     },
     {
       "path": "malicious/npm/MAL-2026-22482.md",
@@ -208975,6 +208275,46 @@
       "license": "malicious",
       "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
       "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 27 source values emitted or shown equivalent; details Markdown normalized"
+    },
+    {
+      "path": "malicious/npm/MAL-2027-1.md",
+      "sha256": "45fe56825c06f8f8db59a8c9a8f1386daf81b4ac7fc2438205fb9e5fd9fde51e",
+      "sourceSha256": "724d9b53e336ebf668eec4c48294739ac9e093a85dd4892a872732ce96d5ec37",
+      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8/osv/malicious/npm/ssrce-pkgpub-probe-cec9d9/MAL-2027-1.json",
+      "sourceRevision": "6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8",
+      "license": "malicious",
+      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
+      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 27 source values emitted or shown equivalent; details Markdown normalized"
+    },
+    {
+      "path": "malicious/npm/MAL-2027-2.md",
+      "sha256": "6f0cd62a96c0ebfef9ba1b8d9b324a99e983a0a41afb348a6ca50be10647bf76",
+      "sourceSha256": "6180e3b464ec016649a9c731e987a6484a5f33fb35ecdc10d7fed06321e1831f",
+      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8/osv/malicious/npm/vite-plugin-asset-stamp/MAL-2027-2.json",
+      "sourceRevision": "6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8",
+      "license": "malicious",
+      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
+      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 40 source values emitted or shown equivalent; details Markdown normalized"
+    },
+    {
+      "path": "malicious/npm/MAL-2027-4.md",
+      "sha256": "55ed366b5af8d246eb49fd42b1c42a9e37e94c040d205b6d582f1d811af43aa8",
+      "sourceSha256": "b798cb6b6dc1507ca0d9eb987d568a8a9d4a5dc843d5986c66da2300ca8a88d5",
+      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8/osv/malicious/npm/%40kestiro/cli-linux-arm64/MAL-2027-4.json",
+      "sourceRevision": "6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8",
+      "license": "malicious",
+      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
+      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 21 source values emitted or shown equivalent; details Markdown normalized"
+    },
+    {
+      "path": "malicious/npm/MAL-2027-5.md",
+      "sha256": "f154bedb44fcad5f928f0dc944902964d1cd315c7952e3973167eb3b796fa21d",
+      "sourceSha256": "83787ff722b0dc50147e3adeff1a8e0e8c48769315771ff0bbe2f4ef352be1fe",
+      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8/osv/malicious/npm/chatly-sdk/MAL-2027-5.json",
+      "sourceRevision": "6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8",
+      "license": "malicious",
+      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
+      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 21 source values emitted or shown equivalent; details Markdown normalized"
     },
     {
       "path": "malicious/npm/_topic.yaml",
@@ -211087,6 +210427,16 @@
       "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 23 source values emitted or shown equivalent; details Markdown normalized"
     },
     {
+      "path": "malicious/pypi/MAL-2027-3.md",
+      "sha256": "d93c84f57bf8497fa27296708cfdf9207ac72aa0e8f9d8fe96324f17ce1422b6",
+      "sourceSha256": "5ac8853895e7abb4223c195a4115e4b869dd6e16df75d3333dc2842d568c98cc",
+      "sourceUrl": "https://github.com/ossf/malicious-packages/blob/6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8/osv/malicious/pypi/nb-micromamba-kernels/MAL-2027-3.json",
+      "sourceRevision": "6dd637ccd20e5c425b189bf30d038ff2fc3e6ee8",
+      "license": "malicious",
+      "attribution": "OpenSSF malicious-packages (https://github.com/ossf/malicious-packages), Open Source Security Foundation and contributors, Apache License 2.0. Records rendered to Markdown by Bendyline; indicator URLs shown as code, not links.",
+      "transformation": "security-feed ossf-malicious-packages=ossf-malicious-packages@1; OSV malicious-package record rendered to Markdown from the commit-pinned repository archive; all 41 source values emitted or shown equivalent; details Markdown normalized"
+    },
+    {
       "path": "malicious/pypi/_topic.yaml",
       "sha256": "a641c40067a8409b458054473ccf7219912833dbb1dbeea1f4bc0203fdcbe3a1",
       "sourceSha256": "a641c40067a8409b458054473ccf7219912833dbb1dbeea1f4bc0203fdcbe3a1",
@@ -212668,10 +212018,10 @@
     },
     {
       "path": "misp/threat-actor/bronze-vapor.md",
-      "sha256": "85cd1cad922dc337cc5532b1ee4be77332004ddf7b89a2875f79b9f130e35810",
-      "sourceSha256": "2cee9fe04ef9b3e9c0a07183c60b18d36121f622ab1efcc7bd33a8769e0ea3ba",
-      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0/clusters/threat-actor.json",
-      "sourceRevision": "5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0",
+      "sha256": "6ebca41f1e3960b320f86c4a0a8a1c39de103c970bf2646119c01ef1c0395c20",
+      "sourceSha256": "03e9c20bfa7836a5d4eaa90b1ae0fcda42facc7823c244fe71ab06d673cac072",
+      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters/threat-actor.json",
+      "sourceRevision": "9224a59c126ae51db5fa80bc28b8c4f46d813d85",
       "license": "misp",
       "attribution": "MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed misp-galaxy=misp-galaxy@1; One cluster value rendered to Markdown; all 9 source values emitted; related entries in this cluster linked locally; literal text escaped and verified; line-edge whitespace normalized; source checksum is of the value's JSON"
@@ -212938,10 +212288,10 @@
     },
     {
       "path": "misp/threat-actor/circus-spider.md",
-      "sha256": "68b4b154ee707ce124516df59c885426a6be96afb99d0327a71066b00e8d08fe",
-      "sourceSha256": "8d21834ff8c41b9c37c9fcd919407d29e40416a34245e02d58e6f9d1358e4417",
-      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0/clusters/threat-actor.json",
-      "sourceRevision": "5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0",
+      "sha256": "1c86525bae4238d1eefda89a2cc6c260300e25cbfe62ce90733eafadcb0fd5e5",
+      "sourceSha256": "b99f4d1e3a9cbca4eba817e9fffdb6279cc03c2da71205ac8abd09a33db556b0",
+      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters/threat-actor.json",
+      "sourceRevision": "9224a59c126ae51db5fa80bc28b8c4f46d813d85",
       "license": "misp",
       "attribution": "MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed misp-galaxy=misp-galaxy@1; One cluster value rendered to Markdown; all 8 source values emitted; related entries in this cluster linked locally; literal text escaped and verified; line-edge whitespace normalized; source checksum is of the value's JSON"
@@ -214008,10 +213358,10 @@
     },
     {
       "path": "misp/threat-actor/earth-baxia.md",
-      "sha256": "30764c5db6ebffe03159f3cc5cf00e935e2b0ff26013460d3b1eeb41097d28ff",
-      "sourceSha256": "eb663f4d4a2d8f890d852af6bd93104ac7e3e1a07b18ec2fca03d6182a1ea93c",
-      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0/clusters/threat-actor.json",
-      "sourceRevision": "5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0",
+      "sha256": "3934842bae173ee3e2580677f91e0aad8a8f51a20db017e1f35f561ab745eb26",
+      "sourceSha256": "6dc306c1a20f8464f834853d92b1a59ceb0ba8a91cee0dcddb1c1d6750dab5d0",
+      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters/threat-actor.json",
+      "sourceRevision": "9224a59c126ae51db5fa80bc28b8c4f46d813d85",
       "license": "misp",
       "attribution": "MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed misp-galaxy=misp-galaxy@1; One cluster value rendered to Markdown; all 10 source values emitted; related entries in this cluster linked locally; literal text escaped and verified; line-edge whitespace normalized; source checksum is of the value's JSON"
@@ -214258,10 +213608,10 @@
     },
     {
       "path": "misp/threat-actor/evil-corp.md",
-      "sha256": "bb4c36fe1b9a51fd4314792fedce047e5df98b665b799c6ea4c1725933dfc07e",
-      "sourceSha256": "bf27bdaaf1b3d1903ff7a3fcb0f37dd1dc46dac51d919512c82e4d9e613e371b",
-      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0/clusters/threat-actor.json",
-      "sourceRevision": "5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0",
+      "sha256": "9393df1c6303e81f3925007d5c180e0964399171051265e125bf26083b81242f",
+      "sourceSha256": "698988d484df5a0460c03b646281c08940152cb8cb8b7cef33f36d80a8589a60",
+      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters/threat-actor.json",
+      "sourceRevision": "9224a59c126ae51db5fa80bc28b8c4f46d813d85",
       "license": "misp",
       "attribution": "MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed misp-galaxy=misp-galaxy@1; One cluster value rendered to Markdown; all 11 source values emitted; related entries in this cluster linked locally; literal text escaped and verified; line-edge whitespace normalized; source checksum is of the value's JSON"
@@ -214348,10 +213698,10 @@
     },
     {
       "path": "misp/threat-actor/exotic-lily.md",
-      "sha256": "549f9f539d30faf0338563d8a85ef641e18330df02688f64f520a43f05f2648c",
-      "sourceSha256": "b21f443840a384b1a0d546c91b8e5179b18ed0fd89e365b8c3b6a5cb7cae9a87",
-      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0/clusters/threat-actor.json",
-      "sourceRevision": "5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0",
+      "sha256": "231e6310e92ba05c8a719dc0b7a4d67f566465355059d327d1c60268f7f45a3e",
+      "sourceSha256": "0d39d62f0008ff38f41c6bc0331c7aec927346a84906ad04602416295a7deb58",
+      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters/threat-actor.json",
+      "sourceRevision": "9224a59c126ae51db5fa80bc28b8c4f46d813d85",
       "license": "misp",
       "attribution": "MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed misp-galaxy=misp-galaxy@1; One cluster value rendered to Markdown; all 8 source values emitted; related entries in this cluster linked locally; literal text escaped and verified; line-edge whitespace normalized; source checksum is of the value's JSON"
@@ -216838,10 +216188,10 @@
     },
     {
       "path": "misp/threat-actor/mallard-spider.md",
-      "sha256": "c0051edc83b1e77104e9d7cd26435d9c5fd3a3168b6c021f44bb3b91313876f3",
-      "sourceSha256": "b6b7041726bdd3218470ca646a88b6341f8cfe489e3ddc5cf64fed389442153d",
-      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0/clusters/threat-actor.json",
-      "sourceRevision": "5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0",
+      "sha256": "47fd301c5f595a23fb63e7929a00234fcd4acac40e8161f82bffd01d9e9ec193",
+      "sourceSha256": "c2ba9f1e313b9e748f3e29449d2fcd012b63543cdec5d0ca7f3dd3a633e3db37",
+      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters/threat-actor.json",
+      "sourceRevision": "9224a59c126ae51db5fa80bc28b8c4f46d813d85",
       "license": "misp",
       "attribution": "MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed misp-galaxy=misp-galaxy@1; One cluster value rendered to Markdown; all 9 source values emitted; related entries in this cluster linked locally; literal text escaped and verified; line-edge whitespace normalized; source checksum is of the value's JSON"
@@ -217258,10 +216608,10 @@
     },
     {
       "path": "misp/threat-actor/nb65.md",
-      "sha256": "cc3982a1e637f197df713d2eb7f293200909befc1169d93f16e1ee1a1885f6e3",
-      "sourceSha256": "b4040bb25bb048b4d2e672ee75a878a6ee84a499573845fba238c6826d75878b",
-      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0/clusters/threat-actor.json",
-      "sourceRevision": "5dd66ef55f407bfc87c3cc1b67a16e1f5094d5c0",
+      "sha256": "6ab9c789979e7900a7a667ad3cdb882ca451d497371e5607bb64a2303a1a87a2",
+      "sourceSha256": "fea70bfb19039db3933da6f6f4b086a41b88fde34a2e2bd259290e1580bfae89",
+      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters/threat-actor.json",
+      "sourceRevision": "9224a59c126ae51db5fa80bc28b8c4f46d813d85",
       "license": "misp",
       "attribution": "MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed misp-galaxy=misp-galaxy@1; One cluster value rendered to Markdown; all 9 source values emitted; related entries in this cluster linked locally; literal text escaped and verified; line-edge whitespace normalized; source checksum is of the value's JSON"
@@ -217718,10 +217068,10 @@
     },
     {
       "path": "misp/threat-actor/overview.md",
-      "sha256": "a77308c8e395c0418111919d75574594c139a2a97717cb58fec8542186ac666e",
-      "sourceSha256": "422e39652d64ab040756571b5fab4b42d0548babf385aa2f11e85ac5f84e4e10",
-      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/0be33fb0f4acc57edb768aa34d3042e8fdb109de/clusters/threat-actor.json",
-      "sourceRevision": "0be33fb0f4acc57edb768aa34d3042e8fdb109de",
+      "sha256": "48a85045c5111f732e38d5eb350b6055357ede1b083aca17a9f0dd5d87bc5972",
+      "sourceSha256": "6b8b851a19952272eee89a68bb6b3130b3ad7fcb41a9f15be44a9ad8f804977b",
+      "sourceUrl": "https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters/threat-actor.json",
+      "sourceRevision": "9224a59c126ae51db5fa80bc28b8c4f46d813d85",
       "license": "misp",
       "attribution": "MISP Project and contributors, MISP galaxy (https://github.com/MISP/misp-galaxy), used under the CC0 1.0 option of its CC0 or BSD 2-Clause dual license. Rendered to Markdown by Bendyline.",
       "transformation": "security-feed misp-galaxy=misp-galaxy@1; Cluster metadata rendered to Markdown; all values emitted; literal text escaped and verified"
@@ -224418,10 +223768,10 @@
     },
     {
       "path": "owasp-cheat-sheets/Abuse_Case_Cheat_Sheet.md",
-      "sha256": "323392acfec2c023a4ad28629fa0262ad193bddc8001f86a84fec427d0d0feb5",
+      "sha256": "1157bdbbd1d20213e3b0ad3ee7ea4cc752052c8dbd5db4c8b161c35cabe70603",
       "sourceSha256": "7acb0abc4ec9062782870aa5e2ef2be9b2e0317026aa1aa610d37c47ebbfce1b",
-      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/0be0d90458d2123686a0087c728c71474ba30a7e/cheatsheets/Abuse_Case_Cheat_Sheet.md",
-      "sourceRevision": "0be0d90458d2123686a0087c728c71474ba30a7e",
+      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab/cheatsheets/Abuse_Case_Cheat_Sheet.md",
+      "sourceRevision": "eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab",
       "license": "owasp-cheat-sheets",
       "attribution": "OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.",
       "transformation": "security-feed github-markdown=github-markdown@2; Markdown normalized; images omitted with alt text kept; links between selected documents rewritten and other relative links pointed at the pinned source; Jekyll tags removed"
@@ -224748,10 +224098,10 @@
     },
     {
       "path": "owasp-cheat-sheets/Deserialization_Cheat_Sheet.md",
-      "sha256": "f37cd5fed2f721de5c2f3ca64448044df90155eecf7fc0efc5fc0c96af20c955",
+      "sha256": "3400b75a6c7046ef1184ad4f4ff95ad72f823e6329d5d071abe803a06970baf7",
       "sourceSha256": "d78dd598cfd577b38240d9086d5491eb6eba9a690fc8dc2aade47013fe39b5ce",
-      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/0be0d90458d2123686a0087c728c71474ba30a7e/cheatsheets/Deserialization_Cheat_Sheet.md",
-      "sourceRevision": "0be0d90458d2123686a0087c728c71474ba30a7e",
+      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab/cheatsheets/Deserialization_Cheat_Sheet.md",
+      "sourceRevision": "eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab",
       "license": "owasp-cheat-sheets",
       "attribution": "OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.",
       "transformation": "security-feed github-markdown=github-markdown@2; Markdown normalized; images omitted with alt text kept; links between selected documents rewritten and other relative links pointed at the pinned source; Jekyll tags removed"
@@ -224778,10 +224128,10 @@
     },
     {
       "path": "owasp-cheat-sheets/Docker_Security_Cheat_Sheet.md",
-      "sha256": "49af19390e5c3d8b2c6c0e5902e310850b1e4934a78fa627b58452d8baa99331",
-      "sourceSha256": "49af19390e5c3d8b2c6c0e5902e310850b1e4934a78fa627b58452d8baa99331",
-      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/0be0d90458d2123686a0087c728c71474ba30a7e/cheatsheets/Docker_Security_Cheat_Sheet.md",
-      "sourceRevision": "0be0d90458d2123686a0087c728c71474ba30a7e",
+      "sha256": "a51b839e808ead4d72d529e754895931707a687f708f864b8786e1f329e5aec7",
+      "sourceSha256": "a51b839e808ead4d72d529e754895931707a687f708f864b8786e1f329e5aec7",
+      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab/cheatsheets/Docker_Security_Cheat_Sheet.md",
+      "sourceRevision": "eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab",
       "license": "owasp-cheat-sheets",
       "attribution": "OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.",
       "transformation": "security-feed github-markdown=github-markdown@2; Markdown normalized; images omitted with alt text kept; links between selected documents rewritten and other relative links pointed at the pinned source; Jekyll tags removed"
@@ -224888,10 +224238,10 @@
     },
     {
       "path": "owasp-cheat-sheets/HTTP_Headers_Cheat_Sheet.md",
-      "sha256": "14f7eeed3072d7aaa68072f7b21c4a80dd69222681e24702c0056f6cb7bfa80b",
-      "sourceSha256": "14f7eeed3072d7aaa68072f7b21c4a80dd69222681e24702c0056f6cb7bfa80b",
-      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/b21ad045cb12db58263b577b65c0ea9beb7d6527/cheatsheets/HTTP_Headers_Cheat_Sheet.md",
-      "sourceRevision": "b21ad045cb12db58263b577b65c0ea9beb7d6527",
+      "sha256": "d587bd8266dbe5c10f57d005f690d4474a7085b64b766f2fa0570f37ee527b7e",
+      "sourceSha256": "d587bd8266dbe5c10f57d005f690d4474a7085b64b766f2fa0570f37ee527b7e",
+      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab/cheatsheets/HTTP_Headers_Cheat_Sheet.md",
+      "sourceRevision": "eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab",
       "license": "owasp-cheat-sheets",
       "attribution": "OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.",
       "transformation": "security-feed github-markdown=github-markdown@2; Markdown normalized; images omitted with alt text kept; links between selected documents rewritten and other relative links pointed at the pinned source; Jekyll tags removed"
@@ -225368,10 +224718,10 @@
     },
     {
       "path": "owasp-cheat-sheets/REST_Security_Cheat_Sheet.md",
-      "sha256": "015e8155f58b7af13741979322788e5fd19d77c6a32f79a73f31919c061a0bc7",
+      "sha256": "89158e08f8a637efdc5b58993c48ed139ea630ed5a81230596f8df05a857cdf2",
       "sourceSha256": "ee8e60bf3168437511cd484385001b7a58d3149c44156736c8ebb8a920b8c742",
-      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/0be0d90458d2123686a0087c728c71474ba30a7e/cheatsheets/REST_Security_Cheat_Sheet.md",
-      "sourceRevision": "0be0d90458d2123686a0087c728c71474ba30a7e",
+      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab/cheatsheets/REST_Security_Cheat_Sheet.md",
+      "sourceRevision": "eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab",
       "license": "owasp-cheat-sheets",
       "attribution": "OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.",
       "transformation": "security-feed github-markdown=github-markdown@2; Markdown normalized; images omitted with alt text kept; links between selected documents rewritten and other relative links pointed at the pinned source; Jekyll tags removed"
@@ -225518,10 +224868,10 @@
     },
     {
       "path": "owasp-cheat-sheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md",
-      "sha256": "e9727eacc9581cb74376d2552201ffd80c5159f199bdd909b0cdf77f21c17893",
+      "sha256": "281ca9d14731038b4588aa683de68645ba1aeea7b3b94619390a3d1db6d24ddc",
       "sourceSha256": "17da04a63fd13a3df99fa7d61bb0b25c887ccaad12315e05317a49e5e4fd1bc8",
-      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/0be0d90458d2123686a0087c728c71474ba30a7e/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md",
-      "sourceRevision": "0be0d90458d2123686a0087c728c71474ba30a7e",
+      "sourceUrl": "https://github.com/OWASP/CheatSheetSeries/blob/eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md",
+      "sourceRevision": "eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab",
       "license": "owasp-cheat-sheets",
       "attribution": "OWASP Cheat Sheet Series (https://cheatsheetseries.owasp.org, https://github.com/OWASP/CheatSheetSeries), the OWASP Foundation and contributors, licensed CC BY-SA 4.0. Adapted by Bendyline: Markdown normalized, images omitted, links rewritten; adaptations are shared under CC BY-SA 4.0. Not endorsed by OWASP.",
       "transformation": "security-feed github-markdown=github-markdown@2; Markdown normalized; images omitted with alt text kept; links between selected documents rewritten and other relative links pointed at the pinned source; Jekyll tags removed"
@@ -242278,10 +241628,10 @@
     },
     {
       "path": "vulnrichment/2026/CVE-2026-105519.md",
-      "sha256": "b35db173a246009b25941ec011c2b5ad8978195a5ea85afea66af5367a68f6a5",
-      "sourceSha256": "d1cb23fc37cb05b34f9765a583f1ecdb23eb19e1b592491aea7e2ac253018da6",
-      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/eebc976f1b41a0eb00c75ccaecbf253e0c08cb73/2026/105xxx/CVE-2026-105519.json",
-      "sourceRevision": "eebc976f1b41a0eb00c75ccaecbf253e0c08cb73",
+      "sha256": "55817a3373ddfcd8c270d6209e6491f67fd86beabd26b6174547d29c53db25c2",
+      "sourceSha256": "98c252d92f590c6eccb86b3b6bf05ebbda47ab0953b40215e2f0ccbe92c28396",
+      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/1f5fb7ff8e870b492e422d4b3767bfee91005c3e/2026/105xxx/CVE-2026-105519.json",
+      "sourceRevision": "1f5fb7ff8e870b492e422d4b3767bfee91005c3e",
       "license": "vulnrichment",
       "attribution": "Cybersecurity and Infrastructure Security Agency (CISA), Vulnrichment (https://github.com/cisagov/vulnrichment), CVE records with CISA ADP enrichment. CC0 1.0; credit is voluntary. Rendered to Markdown by Bendyline. Not endorsed by CISA or DHS.",
       "transformation": "security-feed cisa-vulnrichment=cisa-vulnrichment@1; CVE JSON 5 record rendered to Markdown; all 625 source values emitted or shown equivalent (6 equivalences: English language tags, CWE type labels, SSVC/KEV type labels, and HTML copies of displayed text with their links kept); literal text escaped and verified; line-edge whitespace normalized"
@@ -242818,10 +242168,10 @@
     },
     {
       "path": "vulnrichment/2026/CVE-2026-139934.md",
-      "sha256": "3e729717049ae33ae391e7b73ec29cfcf62324b0ded7016fee0c1f222d306662",
-      "sourceSha256": "cb8b000b5b758935b05e51faf998a2cb12723566328ba60431637951bab42190",
-      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/eebc976f1b41a0eb00c75ccaecbf253e0c08cb73/2026/139xxx/CVE-2026-139934.json",
-      "sourceRevision": "eebc976f1b41a0eb00c75ccaecbf253e0c08cb73",
+      "sha256": "a03f6671d542ffe5a6a4e0228a9d3d9afce546db71b0149f4262677e763b1994",
+      "sourceSha256": "8c774610ef43468936b21309824994ff3a89bef64122735de379b3ed74dd3805",
+      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/1f5fb7ff8e870b492e422d4b3767bfee91005c3e/2026/139xxx/CVE-2026-139934.json",
+      "sourceRevision": "1f5fb7ff8e870b492e422d4b3767bfee91005c3e",
       "license": "vulnrichment",
       "attribution": "Cybersecurity and Infrastructure Security Agency (CISA), Vulnrichment (https://github.com/cisagov/vulnrichment), CVE records with CISA ADP enrichment. CC0 1.0; credit is voluntary. Rendered to Markdown by Bendyline. Not endorsed by CISA or DHS.",
       "transformation": "security-feed cisa-vulnrichment=cisa-vulnrichment@1; CVE JSON 5 record rendered to Markdown; all 57 source values emitted or shown equivalent (6 equivalences: English language tags, CWE type labels, SSVC/KEV type labels, and HTML copies of displayed text with their links kept); literal text escaped and verified; line-edge whitespace normalized"
@@ -242908,20 +242258,20 @@
     },
     {
       "path": "vulnrichment/2026/CVE-2026-145693.md",
-      "sha256": "72a13a806d205ddf7cebbfc68424bef16af72af517f5a0df3dad4999cd35da38",
-      "sourceSha256": "57bf77f0c3df8842ee2c074773cc74b42e5f34b3bacfc9554f3ed070ead2fe03",
-      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/eebc976f1b41a0eb00c75ccaecbf253e0c08cb73/2026/145xxx/CVE-2026-145693.json",
-      "sourceRevision": "eebc976f1b41a0eb00c75ccaecbf253e0c08cb73",
+      "sha256": "9e1c3690f9ddd928d2fef0c9069de71507d367af4389a94e510bd91bfc3d0661",
+      "sourceSha256": "158d360ae77274c16e6b021ad9c1e76cbc134f7995c573e72e48f51baa806065",
+      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/1f5fb7ff8e870b492e422d4b3767bfee91005c3e/2026/145xxx/CVE-2026-145693.json",
+      "sourceRevision": "1f5fb7ff8e870b492e422d4b3767bfee91005c3e",
       "license": "vulnrichment",
       "attribution": "Cybersecurity and Infrastructure Security Agency (CISA), Vulnrichment (https://github.com/cisagov/vulnrichment), CVE records with CISA ADP enrichment. CC0 1.0; credit is voluntary. Rendered to Markdown by Bendyline. Not endorsed by CISA or DHS.",
       "transformation": "security-feed cisa-vulnrichment=cisa-vulnrichment@1; CVE JSON 5 record rendered to Markdown; all 61 source values emitted or shown equivalent (7 equivalences: English language tags, CWE type labels, SSVC/KEV type labels, and HTML copies of displayed text with their links kept); literal text escaped and verified; line-edge whitespace normalized"
     },
     {
       "path": "vulnrichment/2026/CVE-2026-145705.md",
-      "sha256": "7bca6963b0cce40e23740e804b8453d83c5b55697497695f86b7ef50ae0f1936",
-      "sourceSha256": "3071c228bd3c61bef6bdd5bdc4df09f097a3b0474f5bffcc0aa784eb8d743c0c",
-      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/eebc976f1b41a0eb00c75ccaecbf253e0c08cb73/2026/145xxx/CVE-2026-145705.json",
-      "sourceRevision": "eebc976f1b41a0eb00c75ccaecbf253e0c08cb73",
+      "sha256": "35e7461313c90e0eba0ca537e0fa19d2378a6209590d71a1b3c0004baec80afe",
+      "sourceSha256": "18f6c10c8b99fea79dad7a3551d93e5fc60569c610c783e2ef4f8488c058d871",
+      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/1f5fb7ff8e870b492e422d4b3767bfee91005c3e/2026/145xxx/CVE-2026-145705.json",
+      "sourceRevision": "1f5fb7ff8e870b492e422d4b3767bfee91005c3e",
       "license": "vulnrichment",
       "attribution": "Cybersecurity and Infrastructure Security Agency (CISA), Vulnrichment (https://github.com/cisagov/vulnrichment), CVE records with CISA ADP enrichment. CC0 1.0; credit is voluntary. Rendered to Markdown by Bendyline. Not endorsed by CISA or DHS.",
       "transformation": "security-feed cisa-vulnrichment=cisa-vulnrichment@1; CVE JSON 5 record rendered to Markdown; all 604 source values emitted or shown equivalent (6 equivalences: English language tags, CWE type labels, SSVC/KEV type labels, and HTML copies of displayed text with their links kept); literal text escaped and verified; line-edge whitespace normalized"
@@ -243178,10 +242528,10 @@
     },
     {
       "path": "vulnrichment/2026/CVE-2026-160777.md",
-      "sha256": "09de09654a539775aa43f8ab7fabde1e983197656d8c0bbd9ce9da64ce52243b",
-      "sourceSha256": "c5ca40f6dfca304e889e6fbbb8047c2b3c0b0c7a24ceadebeaa212259408eb5e",
-      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/eebc976f1b41a0eb00c75ccaecbf253e0c08cb73/2026/160xxx/CVE-2026-160777.json",
-      "sourceRevision": "eebc976f1b41a0eb00c75ccaecbf253e0c08cb73",
+      "sha256": "ac1ee1229771bcc52565cc30987afb6c922a3d98123f49bece9dae68355d18f2",
+      "sourceSha256": "e4e956d801b2bbffe2aa473526045880e04d614071899723ea07f0a14cbbee17",
+      "sourceUrl": "https://github.com/cisagov/vulnrichment/blob/1f5fb7ff8e870b492e422d4b3767bfee91005c3e/2026/160xxx/CVE-2026-160777.json",
+      "sourceRevision": "1f5fb7ff8e870b492e422d4b3767bfee91005c3e",
       "license": "vulnrichment",
       "attribution": "Cybersecurity and Infrastructure Security Agency (CISA), Vulnrichment (https://github.com/cisagov/vulnrichment), CVE records with CISA ADP enrichment. CC0 1.0; credit is voluntary. Rendered to Markdown by Bendyline. Not endorsed by CISA or DHS.",
       "transformation": "security-feed cisa-vulnrichment=cisa-vulnrichment@1; CVE JSON 5 record rendered to Markdown; all 103 source values emitted or shown equivalent (6 equivalences: English language tags, CWE type labels, SSVC/KEV type labels, and HTML copies of displayed text with their links kept); literal text escaped and verified; line-edge whitespace normalized"

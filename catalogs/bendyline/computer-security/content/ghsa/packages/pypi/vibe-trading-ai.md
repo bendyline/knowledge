@@ -20,6 +20,6 @@ Security advisories reviewed by GitHub for the PyPI package vibe-trading-ai: 3 a
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-v2f8-6655-7grj](../../2026/10/GHSA-v2f8-6655-7grj.md) | CRITICAL | Vibe-Trading FastAPI endpoints permit unauthenticated access, file upload, and an RCE chain | introduced 0.1.0, fixed 0.1.7 | 0.1.7 | 2026-10-02 |
-| [GHSA-5rmq-chc7-m22f](../../2026/10/GHSA-5rmq-chc7-m22f.md) | HIGH | Vibe-Trading file-read tools expose arbitrary server-readable files | introduced 0.1.0, fixed 0.1.7 | 0.1.7 | 2026-10-02 |
-| [GHSA-jqmf-mx4f-hfr6](../../2026/10/GHSA-jqmf-mx4f-hfr6.md) | CRITICAL | Vibe-Trading LLM-callable tools permit command execution, code injection, and SSRF | introduced 0.1.0, fixed 0.1.7 | 0.1.7 | 2026-10-02 |
+| [GHSA-v2f8-6655-7grj](https://github.com/advisories/GHSA-v2f8-6655-7grj) | CRITICAL | Vibe-Trading FastAPI endpoints permit unauthenticated access, file upload, and an RCE chain | introduced 0.1.0, fixed 0.1.7 | 0.1.7 | 2026-10-02 |
+| [GHSA-5rmq-chc7-m22f](https://github.com/advisories/GHSA-5rmq-chc7-m22f) | HIGH | Vibe-Trading file-read tools expose arbitrary server-readable files | introduced 0.1.0, fixed 0.1.7 | 0.1.7 | 2026-10-02 |
+| [GHSA-jqmf-mx4f-hfr6](https://github.com/advisories/GHSA-jqmf-mx4f-hfr6) | CRITICAL | Vibe-Trading LLM-callable tools permit command execution, code injection, and SSRF | introduced 0.1.0, fixed 0.1.7 | 0.1.7 | 2026-10-02 |

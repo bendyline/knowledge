@@ -26,7 +26,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 7 | 2026-02-25 | No | 7.7.2 | 2026-11-30 | <https://github.com/adonisjs/core/releases/tag/v7.7.2> |
+| 7 | 2026-02-25 | No | 7.7.3 | 2026-12-30 | <https://github.com/adonisjs/core/releases/tag/v7.7.3> |
 | 6 | 2023-02-20 | No | 6.20.0 | 2026-02-05 | <https://github.com/adonisjs/core/releases/tag/v6.20.0> |
 | 5 | 2020-10-11 | 2023-02-20 | 5.9.0 | 2022-11-22 | <https://github.com/adonisjs/core/releases/tag/v5.9.0> |
 

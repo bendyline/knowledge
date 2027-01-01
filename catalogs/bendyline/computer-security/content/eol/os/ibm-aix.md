@@ -24,7 +24,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of Service Pack Support (\<abbr title="End of Service Pack Support"\>EoSPS\</abbr\>) | Latest version | Latest release date | Changelog | staleReleaseThresholdDays | outOfOrder |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7.3.5 | 2026-12-04 | 2029-12-31 | 7.3.5 | 2026-12-04 |  |  |  |
+| 7.3.5 | 2026-12-04 | 2029-12-31 | 7.3.5 | 2026-12-31 |  |  |  |
 | 7.3.4 | 2025-12-06 | 2028-12-31 | 7.3.4 | 2025-12-31 |  |  |  |
 | 7.3.3 | 2024-12-06 | 2027-12-31 | 7.3.3 | 2024-12-31 |  |  |  |
 | 7.3.2 | 2023-11-30 | 2026-11-30 | 7.3.2 | 2023-11-30 |  |  |  |

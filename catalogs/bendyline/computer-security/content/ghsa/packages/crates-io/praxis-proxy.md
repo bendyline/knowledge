@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the crates.io package praxis-proxy: 1
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-cjcg-cxmh-9wcr](../../2026/10/GHSA-cjcg-cxmh-9wcr.md) | HIGH | Praxis affected by HTTP/2 Bomb | introduced 0, fixed 0.5.2 | 0.5.2 | 2026-10-02 |
+| [GHSA-cjcg-cxmh-9wcr](https://github.com/advisories/GHSA-cjcg-cxmh-9wcr) | HIGH | Praxis affected by HTTP/2 Bomb | introduced 0, fixed 0.5.2 | 0.5.2 | 2026-10-02 |

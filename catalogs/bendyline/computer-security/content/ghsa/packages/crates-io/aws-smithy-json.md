@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the crates.io package aws-smithy-json
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-8ffr-xgwf-xj56](../../2026/10/GHSA-8ffr-xgwf-xj56.md) (CVE-2026-18140) | HIGH | aws-smithy-json: Uncontrolled recursion in the aws-smithy-json unknown-key skip path allows unauthenticated remote denial of service in smithy-rs generated servers | introduced 0, fixed 0.62.7 | 0.62.7 | 2026-10-02 |
+| [GHSA-8ffr-xgwf-xj56](https://github.com/advisories/GHSA-8ffr-xgwf-xj56) (CVE-2026-18140) | HIGH | aws-smithy-json: Uncontrolled recursion in the aws-smithy-json unknown-key skip path allows unauthenticated remote denial of service in smithy-rs generated servers | introduced 0, fixed 0.62.7 | 0.62.7 | 2026-10-02 |

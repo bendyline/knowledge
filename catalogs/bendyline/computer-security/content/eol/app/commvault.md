@@ -37,7 +37,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Label | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11.45 |  | 2026-12-15 |  | 2027-12-15 | 11.45.13 | 2026-12-15 | <https://documentation.commvault.com/11.45/software/maintenance_releases_in_11_45.html> |
-| 11.46 |  | 2026-07-15 |  | No | 11.46.40 | 2026-10-15 | <https://documentation.commvault.com/11.46/software/innovation_update_release_in_11_46.html> |
+| 11.46 |  | 2026-07-15 |  | No | 11.46.60 | 2026-12-31 | <https://documentation.commvault.com/11.46/software/innovation_update_release_in_11_46.html> |
 | 11.44 |  | 2026-06-15 | Yes | 2028-12-15 | 11.44.37 | 2026-12-01 | <https://documentation.commvault.com/11.44/software/maintenance_release_in_11_44.html> |
 | 11.42 |  | 2025-07-14 |  | 2028-06-15 | 11.42.122 | 2026-06-15 | <https://documentation.commvault.com/11.42/software/list_of_update_releases_in_11_42.html> |
 | 11.40 |  | 2025-06-15 | Yes | 2027-12-15 | 11.40.88 | 2026-12-01 | <https://documentation.commvault.com/11.40/software/list_of_maintenance_releases_in_11_40.html> |
