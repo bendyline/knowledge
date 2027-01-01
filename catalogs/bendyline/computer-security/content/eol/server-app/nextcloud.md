@@ -97,6 +97,7 @@ Changelog link template: `https://nextcloud.com/changelog/#latest__RELEASE_CYCLE
 
 ### Identifiers
 
+- **purl**: `pkg:github/nextcloud/server`
 - **cpe**: `cpe:2.3:a:nextcloud:nextcloud_server`
 
 ### Auto

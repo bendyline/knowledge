@@ -29,9 +29,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 5.0 | 2026-09-16 | No | No | 5.0.14 | 2026-12-11 | <https://github.com/api-platform/core/releases/tag/v5.0.14> |
-| 4.4 | 2026-09-16 | 2026-09-16 | No | 4.4.12 | 2026-12-14 | <https://github.com/api-platform/core/releases/tag/v4.4.12> |
-| 4.3 | 2026-03-13 | 2026-09-16 | No | 4.3.23 | 2026-12-11 | <https://github.com/api-platform/core/releases/tag/v4.3.23> |
+| 5.1 | 2026-12-19 | No | No | 5.1.1 | 2026-12-28 | <https://github.com/api-platform/core/releases/tag/v5.1.1> |
+| 5.0 | 2026-09-16 | 2026-12-19 | No | 5.0.16 | 2026-12-28 | <https://github.com/api-platform/core/releases/tag/v5.0.16> |
+| 4.4 | 2026-09-16 | 2026-09-16 | No | 4.4.13 | 2026-12-28 | <https://github.com/api-platform/core/releases/tag/v4.4.13> |
+| 4.3 | 2026-03-13 | 2026-09-16 | 2026-12-19 | 4.3.24 | 2026-12-29 | <https://github.com/api-platform/core/releases/tag/v4.3.24> |
 | 4.2 | 2025-09-18 | 2026-03-13 | 2026-09-16 | 4.2.26 | 2026-06-13 | <https://github.com/api-platform/core/releases/tag/v4.2.26> |
 | 4.1 | 2025-02-28 | 2025-09-18 | 2026-03-13 | 4.1.30 | 2026-06-13 | <https://github.com/api-platform/core/releases/tag/v4.1.30> |
 | 4.0 | 2024-09-18 | 2025-02-28 | 2025-09-18 | 4.0.22 | 2025-04-03 | <https://github.com/api-platform/core/releases/tag/v4.0.22> |

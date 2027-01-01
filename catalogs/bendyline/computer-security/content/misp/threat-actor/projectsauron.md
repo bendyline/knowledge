@@ -63,7 +63,7 @@ ProjectSauron is the name for a top level modular cyber-espionage platform, desi
 ## References
 
 - <https://securelist.com/analysis/publications/75533/faq-the-projectsauron-apt/>
-- <https://www.cfr.org/interactive/cyber-operations/project-sauron>
+- <https://www.cfr.org/cyber-operations/project-sauron>
 - <https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=ce2df4da-afe9-4a24-b28c-0fb3ba671d95&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments>
 - <https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/07190154/The-ProjectSauron-APT_research_KL.pdf>
 - <https://attack.mitre.org/groups/G0041/>

@@ -61,6 +61,6 @@ With deception and false flags increasingly being employed by threat actors, att
 
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/operation-parliament>
+- <https://www.cfr.org/cyber-operations/operation-parliament>
 - <https://securelist.com/operation-parliament-who-is-doing-what/85237/>
 - <https://blog.talosintelligence.com/2018/02/targeted-attacks-in-middle-east.html>

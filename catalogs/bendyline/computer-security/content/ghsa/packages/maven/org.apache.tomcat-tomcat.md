@@ -9,20 +9,24 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.apache.tomcat:tomcat"
-  advisories: 462
-  critical: 34
+  advisories: 471
+  critical: 43
   moderate: 268
   high: 123
   low: 37
-  latest: "2026-08-26"
+  latest: "2026-11-20"
 ---
 
 # org.apache.tomcat\:tomcat
 
-Security advisories reviewed by GitHub for the Maven package org.apache.tomcat\:tomcat: 462 advisories (34 critical, 123 high, 268 moderate, 37 low), most recently published 2026-08-26. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.tomcat%3Atomcat>.
+Security advisories reviewed by GitHub for the Maven package org.apache.tomcat\:tomcat: 471 advisories (43 critical, 123 high, 268 moderate, 37 low), most recently published 2026-11-20. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.tomcat%3Atomcat>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-hjgg-fgrg-v37h](../../2026/11/GHSA-hjgg-fgrg-v37h.md) (CVE-2026-118028) | CRITICAL | Apache Tomcat - RewriteValve \[F\]/\[G\]/\[R\] rule matches do not stop processing | introduced 11.0.0-M18, fixed 11.0.29 | 11.0.29 | 2026-11-20 |
+| [GHSA-hjgg-fgrg-v37h](../../2026/11/GHSA-hjgg-fgrg-v37h.md) (CVE-2026-118028) | CRITICAL | Apache Tomcat - RewriteValve \[F\]/\[G\]/\[R\] rule matches do not stop processing | introduced 10.1.20, fixed 10.1.62 | 10.1.62 | 2026-11-20 |
+| [GHSA-hjgg-fgrg-v37h](../../2026/11/GHSA-hjgg-fgrg-v37h.md) (CVE-2026-118028) | CRITICAL | Apache Tomcat - RewriteValve \[F\]/\[G\]/\[R\] rule matches do not stop processing | introduced 9.0.87, fixed 9.0.124 | 9.0.124 | 2026-11-20 |
+| [GHSA-hjgg-fgrg-v37h](../../2026/11/GHSA-hjgg-fgrg-v37h.md) (CVE-2026-118028) | CRITICAL | Apache Tomcat - RewriteValve \[F\]/\[G\]/\[R\] rule matches do not stop processing | versions 8.5.100 |  | 2026-11-20 |
 | [GHSA-9xv2-5v5q-p794](https://github.com/advisories/GHSA-9xv2-5v5q-p794) (CVE-2026-65905) | CRITICAL | Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability | introduced 11.0.0-M1, fixed 11.0.25 | 11.0.25 | 2026-08-26 |
 | [GHSA-9xv2-5v5q-p794](https://github.com/advisories/GHSA-9xv2-5v5q-p794) (CVE-2026-65905) | CRITICAL | Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability | introduced 10.1.0-M1, fixed 10.1.58 | 10.1.58 | 2026-08-26 |
 | [GHSA-9xv2-5v5q-p794](https://github.com/advisories/GHSA-9xv2-5v5q-p794) (CVE-2026-65905) | CRITICAL | Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability | introduced 9.0.0.M1, fixed 9.0.121 | 9.0.121 | 2026-08-26 |
@@ -38,6 +42,11 @@ Security advisories reviewed by GitHub for the Maven package org.apache.tomcat\:
 | [GHSA-h3x4-894j-xpx5](https://github.com/advisories/GHSA-h3x4-894j-xpx5) (CVE-2026-68525) | CRITICAL | Apache Tomcat's FORM authentication process has an Incorrect Authorization vulnerability | introduced 9.0.0-M1, fixed 9.0.121 | 9.0.121 | 2026-08-26 |
 | [GHSA-h3x4-894j-xpx5](https://github.com/advisories/GHSA-h3x4-894j-xpx5) (CVE-2026-68525) | CRITICAL | Apache Tomcat's FORM authentication process has an Incorrect Authorization vulnerability | introduced 8.5.0, last_affected 8.5.100 |  | 2026-08-26 |
 | [GHSA-h3x4-894j-xpx5](https://github.com/advisories/GHSA-h3x4-894j-xpx5) (CVE-2026-68525) | CRITICAL | Apache Tomcat's FORM authentication process has an Incorrect Authorization vulnerability | introduced 7.0.0, last_affected 7.0.109 |  | 2026-08-26 |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 11.0.0-M1, fixed 11.0.24 | 11.0.24 | 2026-07-14 |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 10.1.0-M1, fixed 10.1.57 | 10.1.57 | 2026-07-14 |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 9.0.13, fixed 9.0.120 | 9.0.120 | 2026-07-14 |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 8.5.38, last_affected 8.5.100 |  | 2026-07-14 |
+| [GHSA-cwxf-7cw2-7r32](https://github.com/advisories/GHSA-cwxf-7cw2-7r32) (CVE-2026-59084) | CRITICAL | Apache Tomcat Has an Insufficient Technical Documentation Vulnerability | introduced 7.0.100, last_affected 7.0.109 |  | 2026-07-14 |
 | [GHSA-5v3h-fjv2-54fg](https://github.com/advisories/GHSA-5v3h-fjv2-54fg) (CVE-2026-55956) | MODERATE | Apache Tomcat has an Improper Authorization vulnerability | introduced 11.0.0-M1, fixed 11.0.23 | 11.0.23 | 2026-06-29 |
 | [GHSA-5v3h-fjv2-54fg](https://github.com/advisories/GHSA-5v3h-fjv2-54fg) (CVE-2026-55956) | MODERATE | Apache Tomcat has an Improper Authorization vulnerability | introduced 10.1.0-M1, fixed 10.1.56 | 10.1.56 | 2026-06-29 |
 | [GHSA-5v3h-fjv2-54fg](https://github.com/advisories/GHSA-5v3h-fjv2-54fg) (CVE-2026-55956) | MODERATE | Apache Tomcat has an Improper Authorization vulnerability | introduced 9.0.0.M1, fixed 9.0.119 | 9.0.119 | 2026-06-29 |

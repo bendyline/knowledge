@@ -31,6 +31,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | End of life | Changelog | sparkVersion | pythonVersion | javaVersion |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 6.1 |  | 2026-11-29 | No | <https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/> | 4.1.3 | 3.14 | 17 |
 | 6.0 |  | 2026-08-21 | No | <https://aws.amazon.com/about-aws/whats-new/2026/08/aws-glue-6-0-price-reduction-iceberg-v3/> | 4.1.1 | 3.13 | 17 |
 | 5.1 |  | 2025-11-26 | No | <https://aws.amazon.com/about-aws/whats-new/2025/11/aws-glue-5-1/> | 3.5.6 | 3.11 | 17 |
 | 5.0 |  | 2024-12-03 | No | <https://aws.amazon.com/about-aws/whats-new/2024/12/aws-glue-5-0/> | 3.5.4 | 3.11 | 17 |

@@ -43,8 +43,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 29 | 2026-05-11 | No | 2029-05-11 | 29.2 | 2026-12-09 | <https://github.com/erlang/otp/releases/tag/OTP-29.2> |
-| 28 | 2025-05-20 | 2026-05-11 | 2028-05-20 | 28.5.0.10 | 2026-12-08 | <https://github.com/erlang/otp/releases/tag/OTP-28.5.0.10> |
+| 29 | 2026-05-11 | No | 2029-05-11 | 29.2.1 | 2026-12-18 | <https://github.com/erlang/otp/releases/tag/OTP-29.2.1> |
+| 28 | 2025-05-20 | 2026-05-11 | 2028-05-20 | 28.5.0.11 | 2026-12-18 | <https://github.com/erlang/otp/releases/tag/OTP-28.5.0.11> |
 | 27 | 2024-05-17 | 2025-05-20 | 2027-05-20 | 27.3.4.21 | 2026-12-08 | <https://github.com/erlang/otp/releases/tag/OTP-27.3.4.21> |
 | 26 | 2023-05-15 | 2024-05-17 | 2026-05-26 | 26.2.5.21 | 2026-05-26 | <https://github.com/erlang/otp/releases/tag/OTP-26.2.5.21> |
 | 25 | 2022-05-17 | 2023-05-15 | 2025-05-17 | 25.3.2.21 | 2025-05-08 | <https://github.com/erlang/otp/releases/tag/OTP-25.3.2.21> |
@@ -74,6 +74,7 @@ Changelog link template: `https://github.com/erlang/otp/releases/tag/OTP-__LATES
 
 ### Identifiers
 
+- **purl**: `pkg:github/erlang/otp`
 - **repology**: erlang
 - **cpe**: `cpe:2.3:a:erlang:erlang\/otp`
 

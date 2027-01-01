@@ -16,8 +16,13 @@ AzzaSec is a hacktivist group that originated in Italy. Known for their pro-Pale
 | Field | Value |
 | --- | --- |
 | Country | IT |
+| ransomlook-reference | <https://www.ransomlook.io/group/azzasec> |
 | UUID | 7d067b1a-89df-46ff-a2fc-d688da721236 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 645b0a7c-9520-5a56-a6ec-2dbc580c2e9a (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

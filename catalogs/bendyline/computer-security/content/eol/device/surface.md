@@ -28,6 +28,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | End of Servicing Date | Changelog |
 | --- | --- | --- | --- | --- |
+| rtx-spark-dev-box | Surface RTX Spark Dev Box | 2026-11-24 | 2032-11-24 | <https://support.microsoft.com/en-us/surface/models/surface-rtx-spark-dev-box-features> |
 | laptop-ultra | Surface Laptop Ultra | 2026-10-16 | 2032-10-16 | <https://support.microsoft.com/en-us/surface/models/surface-laptop-ultra-features> |
 | pro-12-inch-2nd-edition-snapdragon | Surface Pro 12-inch 2nd Edition (Snapdragon) | 2026-10-13 | 2032-10-13 | <https://support.microsoft.com/en-us/surface/models/surface-pro-12-inch-2nd-edition-features> |
 | laptop-13-inch-2nd-edition-snapdragon | Surface Laptop 13-inch 2nd Edition (Snapdragon) | 2026-10-13 | 2032-10-13 | <https://support.microsoft.com/en-us/surface/models/surface-laptop-13-inch-2nd-edition-features> |

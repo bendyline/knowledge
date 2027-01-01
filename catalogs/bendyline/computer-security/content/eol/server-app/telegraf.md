@@ -25,8 +25,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
+| 1.41 | 2026-12-14 | No | 1.41.0 | 2026-12-14 | <https://github.com/influxdata/telegraf/releases/tag/v1.41.0> |
 | 1.40 | 2026-09-07 | No | 1.40.4 | 2026-11-23 | <https://github.com/influxdata/telegraf/releases/tag/v1.40.4> |
-| 1.39 | 2026-06-08 | No | 1.39.3 | 2026-08-10 | <https://github.com/influxdata/telegraf/releases/tag/v1.39.3> |
+| 1.39 | 2026-06-08 | 2026-12-14 | 1.39.3 | 2026-08-10 | <https://github.com/influxdata/telegraf/releases/tag/v1.39.3> |
 | 1.38 | 2026-03-09 | 2026-09-07 | 1.38.4 | 2026-05-11 | <https://github.com/influxdata/telegraf/releases/tag/v1.38.4> |
 | 1.37 | 2025-12-08 | 2026-06-08 | 1.37.3 | 2026-02-23 | <https://github.com/influxdata/telegraf/releases/tag/v1.37.3> |
 | 1.36 | 2025-09-08 | 2026-03-09 | 1.36.4 | 2025-11-17 | <https://github.com/influxdata/telegraf/releases/tag/v1.36.4> |
@@ -85,4 +86,5 @@ Changelog link template: `https://github.com/influxdata/telegraf/releases/tag/v_
 
 ### Identifiers
 
+- **purl**: `pkg:github/influxdata/telegraf`
 - **repology**: telegraf

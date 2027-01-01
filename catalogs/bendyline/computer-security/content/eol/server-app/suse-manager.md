@@ -39,8 +39,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | General Support | \<abbr title="Long Term Support"\>LTS\</abbr\> | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5.2 | 2026-07-14 |  | 2029-07-31 |  | 5.2.1 | 2026-10-08 | <https://www.suse.com/releasenotes/x86_64/multi-linux-manager/5.2> |
-| 5.1 | 2025-07-31 |  | 2027-07-31 |  | 5.1.5 | 2026-08-24 | <https://www.suse.com/releasenotes/x86_64/multi-linux-manager/5.1> |
+| 5.2 | 2026-07-14 |  | 2029-07-31 |  | 5.2.2 | 2026-11-25 | <https://www.suse.com/releasenotes/x86_64/multi-linux-manager/5.2> |
+| 5.1 | 2025-07-31 |  | 2027-07-31 |  | 5.1.6 | 2026-11-25 | <https://www.suse.com/releasenotes/x86_64/multi-linux-manager/5.1> |
 | 5.0 | 2024-07-16 |  | 2026-06-30 |  | 5.0.8 | 2026-05-01 | <https://www.suse.com/releasenotes/x86_64/SUSE-MANAGER/5.0/> |
 | 4.3 | 2022-06-20 | Yes | 2025-06-30 | 2026-07-31 | 4.3.19 | 2026-07-01 | <https://www.suse.com/releasenotes/x86_64/SUSE-MANAGER/4.3/> |
 | 4.2 | 2021-06-21 |  | 2023-10-31 |  | 4.2.14 | 2023-08-29 | <https://www.suse.com/releasenotes/x86_64/SUSE-MANAGER/4.2/> |

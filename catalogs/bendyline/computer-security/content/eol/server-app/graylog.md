@@ -80,6 +80,7 @@ Changelog link template: `https://go2docs.graylog.org/current/changelogs/changel
 
 ### Identifiers
 
+- **purl**: `pkg:github/graylog2/graylog2-server`
 - **repology**: graylog
 - **cpe**: `cpe:/a:graylog:graylog`
 - **cpe**: `cpe:2.3:a:graylog:graylog`

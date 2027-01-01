@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Maven package eu.copernik\:copern
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-xm28-xvqc-gxxg](../../2026/10/GHSA-xm28-xvqc-gxxg.md) (CVE-2026-61586) | HIGH | Copernik XML Factory (stock JDK provider) has Improper restriction of XInclude resource resolution | introduced 0, fixed 0.1.2 | 0.1.2 | 2026-10-02 |
+| [GHSA-xm28-xvqc-gxxg](https://github.com/advisories/GHSA-xm28-xvqc-gxxg) (CVE-2026-61586) | HIGH | Copernik XML Factory (stock JDK provider) has Improper restriction of XInclude resource resolution | introduced 0, fixed 0.1.2 | 0.1.2 | 2026-10-02 |

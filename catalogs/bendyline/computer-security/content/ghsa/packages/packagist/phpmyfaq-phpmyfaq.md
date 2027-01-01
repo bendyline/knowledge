@@ -23,9 +23,9 @@ Security advisories reviewed by GitHub for the Packagist package phpmyfaq/phpmyf
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-rw77-vq4g-x3hp](../../2026/09/GHSA-rw77-vq4g-x3hp.md) (CVE-2026-56738) | HIGH | phpMyFAQ has SQL Injection in \`StopWords:\:add()\` — Unescaped Stop Word Insertion | introduced 0, fixed 4.1.6 | 4.1.6 | 2026-09-24 |
-| [GHSA-8gpw-xvpf-hvx5](../../2026/09/GHSA-8gpw-xvpf-hvx5.md) (CVE-2026-56737) | HIGH | phpMyFAQ's two-factor authentication login bypasses the password factor | introduced 3.2.0, fixed 4.1.6 | 4.1.6 | 2026-09-24 |
-| [GHSA-pgwp-vc7q-cvj3](../../2026/09/GHSA-pgwp-vc7q-cvj3.md) (CVE-2026-56736) | HIGH | phpMyFAQ has Stored XSS in Admin FAQ Editor via HTML Entity Bypass in Frontend FAQ Submission | introduced 0, fixed 4.2.0-alpha | 4.2.0-alpha | 2026-09-24 |
+| [GHSA-rw77-vq4g-x3hp](https://github.com/advisories/GHSA-rw77-vq4g-x3hp) (CVE-2026-56738) | HIGH | phpMyFAQ has SQL Injection in \`StopWords:\:add()\` — Unescaped Stop Word Insertion | introduced 0, fixed 4.1.6 | 4.1.6 | 2026-09-24 |
+| [GHSA-8gpw-xvpf-hvx5](https://github.com/advisories/GHSA-8gpw-xvpf-hvx5) (CVE-2026-56737) | HIGH | phpMyFAQ's two-factor authentication login bypasses the password factor | introduced 3.2.0, fixed 4.1.6 | 4.1.6 | 2026-09-24 |
+| [GHSA-pgwp-vc7q-cvj3](https://github.com/advisories/GHSA-pgwp-vc7q-cvj3) (CVE-2026-56736) | HIGH | phpMyFAQ has Stored XSS in Admin FAQ Editor via HTML Entity Bypass in Frontend FAQ Submission | introduced 0, fixed 4.2.0-alpha | 4.2.0-alpha | 2026-09-24 |
 | [GHSA-pg62-f8g4-4wqh](https://github.com/advisories/GHSA-pg62-f8g4-4wqh) | HIGH | phpMyFAQ privilege escalation: GroupController:\:updatePermissions lets a GROUP_EDIT admin grant rights they do not hold | introduced 0, fixed 4.1.5 | 4.1.5 | 2026-08-25 |
 | [GHSA-mf8r-wm2w-f8c5](https://github.com/advisories/GHSA-mf8r-wm2w-f8c5) | MODERATE | phpMyFAQ public FAQ APIs expose inactive FAQ content | introduced 4.1.0, fixed 4.1.5 | 4.1.5 | 2026-08-25 |
 | [GHSA-88g4-74f3-63x9](https://github.com/advisories/GHSA-88g4-74f3-63x9) | MODERATE | phpMyFAQ has Potential Authenticated Path Traversal in PDF Export | introduced 4.0.0-alpha, fixed 4.1.5 | 4.1.5 | 2026-08-25 |

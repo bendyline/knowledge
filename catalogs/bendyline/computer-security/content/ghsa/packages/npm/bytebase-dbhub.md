@@ -22,5 +22,5 @@ Security advisories reviewed by GitHub for the npm package @bytebase/dbhub: 3 ad
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-j656-3hf2-fvjc](https://github.com/advisories/GHSA-j656-3hf2-fvjc) | MODERATE | DBHub: MySQL and MariaDB comment interpretation bypasses read-only SQL validation | introduced 0, fixed 0.22.6 | 0.22.6 | 2026-11-02 |
-| [GHSA-mwwr-p57h-56pf](../../2026/09/GHSA-mwwr-p57h-56pf.md) (CVE-2026-61788) | HIGH | @bytebase/dbhub's read-only mode does not prevent database writes | introduced 0, fixed 0.22.6 | 0.22.6 | 2026-09-24 |
-| [GHSA-fm8p-53ww-hf6w](../../2026/09/GHSA-fm8p-53ww-hf6w.md) (CVE-2026-61742) | CRITICAL | DBHub HTTP transport DNS rebinding allows unauthenticated browser-origin SQL execution | introduced 0, fixed 0.22.5 | 0.22.5 | 2026-09-24 |
+| [GHSA-mwwr-p57h-56pf](https://github.com/advisories/GHSA-mwwr-p57h-56pf) (CVE-2026-61788) | HIGH | @bytebase/dbhub's read-only mode does not prevent database writes | introduced 0, fixed 0.22.6 | 0.22.6 | 2026-09-24 |
+| [GHSA-fm8p-53ww-hf6w](https://github.com/advisories/GHSA-fm8p-53ww-hf6w) (CVE-2026-61742) | CRITICAL | DBHub HTTP transport DNS rebinding allows unauthenticated browser-origin SQL execution | introduced 0, fixed 0.22.5 | 0.22.5 | 2026-09-24 |

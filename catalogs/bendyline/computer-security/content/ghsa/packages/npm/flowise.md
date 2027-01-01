@@ -8,22 +8,22 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "flowise"
-  advisories: 125
+  advisories: 126
   critical: 37
   high: 64
-  moderate: 24
+  moderate: 25
   latest: "2026-10-07"
 ---
 
 # flowise
 
-Security advisories reviewed by GitHub for the npm package flowise: 125 advisories (37 critical, 64 high, 24 moderate), most recently published 2026-10-07. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=flowise>.
+Security advisories reviewed by GitHub for the npm package flowise: 126 advisories (37 critical, 64 high, 25 moderate), most recently published 2026-10-07. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=flowise>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-w7x8-q2gp-5cgg](../../2026/10/GHSA-w7x8-q2gp-5cgg.md) (CVE-2026-73487) | CRITICAL | Flowise Prompt Injection to RCE and SSRF via CSV/Airtable Agent Python Validator Bypass | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-10-07 |
 | [GHSA-9gvv-qjj3-2p6g](../../2026/10/GHSA-9gvv-qjj3-2p6g.md) (CVE-2026-73483) | CRITICAL | Flowise NodeVM sandbox escape via puppeteer allowlist - authenticated RCE and arbitrary file read via Chromium | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-10-07 |
-| [GHSA-mgrx-3hqw-485h](../../2026/09/GHSA-mgrx-3hqw-485h.md) (withdrawn) | CRITICAL | Duplicate Advisory: INVITED users auto-promoted via SSO email match (invite-token bypass) | introduced 0, last_affected 3.1.4 |  | 2026-09-26 |
+| [GHSA-mgrx-3hqw-485h](https://github.com/advisories/GHSA-mgrx-3hqw-485h) (withdrawn) | CRITICAL | Duplicate Advisory: INVITED users auto-promoted via SSO email match (invite-token bypass) | introduced 0, last_affected 3.1.4 |  | 2026-09-26 |
 | [GHSA-6j9g-8fxc-25hq](https://github.com/advisories/GHSA-6j9g-8fxc-25hq) (withdrawn) | CRITICAL | Duplicate Advisory: Flowise contains an unauthenticated sandbox escape | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-08-13 |
 | [GHSA-qgvm-j2hm-6m38](https://github.com/advisories/GHSA-qgvm-j2hm-6m38) (CVE-2026-70478) | CRITICAL | Flowise: Unauthenticated OAuth2 token refresh endpoint returns access tokens — enables token theft for any connected service | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-08-04 |
 | [GHSA-5xvg-pmgg-3mxr](https://github.com/advisories/GHSA-5xvg-pmgg-3mxr) (CVE-2026-70477) | CRITICAL | Flowise: CSV Agent Prompt Injection Remote Code Execution Vulnerability | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-08-04 |
@@ -51,6 +51,7 @@ Security advisories reviewed by GitHub for the npm package flowise: 125 advisori
 | [GHSA-g32j-mmxr-gfq5](https://github.com/advisories/GHSA-g32j-mmxr-gfq5) (CVE-2026-69251) | CRITICAL | Flowise RCE via TypeORM DataSource | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-08-04 |
 | [GHSA-r745-8hwv-h473](https://github.com/advisories/GHSA-r745-8hwv-h473) (CVE-2026-69250) | HIGH | Flowise: Unauthenticated OAuth2 Refresh Enables Non-Blind SSRF and Secret Exfiltration | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-08-04 |
 | [GHSA-2364-jh4q-m9vm](https://github.com/advisories/GHSA-2364-jh4q-m9vm) | MODERATE | Flowise: IDOR vulnerability exists at the GET /api/v1/organization/customer-default-source endpoint | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-08-04 |
+| [GHSA-g8g5-48h4-5r8h](https://github.com/advisories/GHSA-g8g5-48h4-5r8h) (withdrawn) | MODERATE | Duplicate Advisory: Flowise has path traversal in vector store \`basePath' | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-07-08 |
 | [GHSA-c3hj-m5hq-59xw](https://github.com/advisories/GHSA-c3hj-m5hq-59xw) (withdrawn) | CRITICAL | Duplicate Advisory : Flowise allows arbitrary file write to RCE | introduced 0, last_affected 2.2.7 |  | 2026-06-26 |
 | [GHSA-q2xp-j85q-883h](https://github.com/advisories/GHSA-q2xp-j85q-883h) (withdrawn) | CRITICAL | Duplicate Advisory: Flowise has unsandboxed remote code execution via Custom MCP | introduced 2.2.7-patch.1, fixed 3.0.6 | 3.0.6 | 2026-06-26 |
 | [GHSA-w5r9-j49j-2m55](https://github.com/advisories/GHSA-w5r9-j49j-2m55) (withdrawn) | CRITICAL | Duplicate Advisory : Flowise has arbitrary file access due to missing chat flow id validation | introduced 2.2.8, fixed 3.0.6 | 3.0.6 | 2026-06-26 |
@@ -95,7 +96,7 @@ Security advisories reviewed by GitHub for the npm package flowise: 125 advisori
 | [GHSA-f228-chmx-v6j6](https://github.com/advisories/GHSA-f228-chmx-v6j6) (CVE-2026-41138) | HIGH | Flowise: Remote code execution vulnerability in AirtableAgent.ts caused by lack of input verification when using \`Pandas\`. | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
 | [GHSA-9hrv-gvrv-6gf2](https://github.com/advisories/GHSA-9hrv-gvrv-6gf2) (CVE-2026-56275) | MODERATE | Flowise Execute Flow function has an SSRF vulnerability | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
 | [GHSA-qqvm-66q4-vf5c](https://github.com/advisories/GHSA-qqvm-66q4-vf5c) (CVE-2026-43995) | MODERATE | Flowise: SSRF Protection Bypass via Direct node-fetch / axios Usage (Patch Enforcement Failure) | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
-| [GHSA-w6v6-49gh-mc9w](https://github.com/advisories/GHSA-w6v6-49gh-mc9w) | MODERATE | Flowise: Path Traversal in Vector Store basePath | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
+| [GHSA-w6v6-49gh-mc9w](https://github.com/advisories/GHSA-w6v6-49gh-mc9w) (CVE-2026-56273) | MODERATE | Flowise: Path Traversal in Vector Store basePath | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
 | [GHSA-m7mq-85xj-9x33](https://github.com/advisories/GHSA-m7mq-85xj-9x33) (CVE-2026-56269) | MODERATE | Flowise: Weak Default Token Hash Secret | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
 | [GHSA-2qqc-p94c-hxwh](https://github.com/advisories/GHSA-2qqc-p94c-hxwh) | MODERATE | Flowise: Weak Default Express Session Secret | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
 | [GHSA-cc4f-hjpj-g9p8](https://github.com/advisories/GHSA-cc4f-hjpj-g9p8) | MODERATE | Flowise: Weak Default JWT Secrets | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |

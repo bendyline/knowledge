@@ -8,8 +8,8 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "n8n"
-  advisories: 369
-  moderate: 167
+  advisories: 371
+  moderate: 169
   high: 148
   critical: 54
   latest: "2026-09-10"
@@ -17,7 +17,7 @@ ghsaPackage:
 
 # n8n
 
-Security advisories reviewed by GitHub for the npm package n8n: 369 advisories (54 critical, 148 high, 167 moderate), most recently published 2026-09-10. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=n8n>.
+Security advisories reviewed by GitHub for the npm package n8n: 371 advisories (54 critical, 148 high, 169 moderate), most recently published 2026-09-10. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=n8n>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
@@ -183,6 +183,8 @@ Security advisories reviewed by GitHub for the npm package n8n: 369 advisories (
 | [GHSA-2vww-6p9h-5g8j](https://github.com/advisories/GHSA-2vww-6p9h-5g8j) (withdrawn) | MODERATE | Duplicate Advisory: Authenticated Users Can Exhaust Temporary Disk Storage via Data-Table File Uploads | introduced 0 |  | 2026-07-10 |
 | [GHSA-2qp2-6frj-p9pq](https://github.com/advisories/GHSA-2qp2-6frj-p9pq) (withdrawn) | MODERATE | Duplicate Advisory: MySQL v1 Node executeQuery Operation Allows SQL Injection via Unparameterized Expression Interpolation | introduced 0 |  | 2026-07-08 |
 | [GHSA-gqcv-rfj6-r29g](https://github.com/advisories/GHSA-gqcv-rfj6-r29g) (withdrawn) | MODERATE | Duplicate Advisory: Improper Authorization Allows Authenticated Users to Assign Workflows to Folders in Other Projects | introduced 0 |  | 2026-07-08 |
+| [GHSA-wgjf-2hg5-2533](https://github.com/advisories/GHSA-wgjf-2hg5-2533) (withdrawn) | MODERATE | Duplicate Advisory: n8n has Webhook Forgery on Zendesk Trigger Node | introduced 0, fixed 1.123.18 | 1.123.18 | 2026-07-08 |
+| [GHSA-wgjf-2hg5-2533](https://github.com/advisories/GHSA-wgjf-2hg5-2533) (withdrawn) | MODERATE | Duplicate Advisory: n8n has Webhook Forgery on Zendesk Trigger Node | introduced 2.0.0, fixed 2.6.2 | 2.6.2 | 2026-07-08 |
 | [GHSA-664h-gpgq-h6xx](https://github.com/advisories/GHSA-664h-gpgq-h6xx) | MODERATE | n8n: Wrong OAuth Scope on Evaluation Test Runs Endpoints | introduced 0, fixed 1.123.55 | 1.123.55 | 2026-06-17 |
 | [GHSA-664h-gpgq-h6xx](https://github.com/advisories/GHSA-664h-gpgq-h6xx) | MODERATE | n8n: Wrong OAuth Scope on Evaluation Test Runs Endpoints | introduced 2.26.0, fixed 2.26.2 | 2.26.2 | 2026-06-17 |
 | [GHSA-664h-gpgq-h6xx](https://github.com/advisories/GHSA-664h-gpgq-h6xx) | MODERATE | n8n: Wrong OAuth Scope on Evaluation Test Runs Endpoints | introduced 2.0.0-rc.0, fixed 2.25.7 | 2.25.7 | 2026-06-17 |
@@ -317,8 +319,8 @@ Security advisories reviewed by GitHub for the npm package n8n: 369 advisories (
 | [GHSA-xvh5-5qg4-x9qp](https://github.com/advisories/GHSA-xvh5-5qg4-x9qp) (CVE-2026-27496) | HIGH | n8n has In-Process Memory Disclosure in its Task Runner | introduced 0, fixed 1.123.22 | 1.123.22 | 2026-03-25 |
 | [GHSA-xvh5-5qg4-x9qp](https://github.com/advisories/GHSA-xvh5-5qg4-x9qp) (CVE-2026-27496) | HIGH | n8n has In-Process Memory Disclosure in its Task Runner | introduced 2.10.0, fixed 2.10.1 | 2.10.1 | 2026-03-25 |
 | [GHSA-xvh5-5qg4-x9qp](https://github.com/advisories/GHSA-xvh5-5qg4-x9qp) (CVE-2026-27496) | HIGH | n8n has In-Process Memory Disclosure in its Task Runner | introduced 2.0.0-rc.0, fixed 2.9.3 | 2.9.3 | 2026-03-25 |
-| [GHSA-38c7-23hj-2wgq](https://github.com/advisories/GHSA-38c7-23hj-2wgq) | MODERATE | n8n has Webhook Forgery on Zendesk Trigger Node | introduced 0, fixed 1.123.18 | 1.123.18 | 2026-02-26 |
-| [GHSA-38c7-23hj-2wgq](https://github.com/advisories/GHSA-38c7-23hj-2wgq) | MODERATE | n8n has Webhook Forgery on Zendesk Trigger Node | introduced 2.0.0, fixed 2.6.2 | 2.6.2 | 2026-02-26 |
+| [GHSA-38c7-23hj-2wgq](https://github.com/advisories/GHSA-38c7-23hj-2wgq) (CVE-2026-56360) | MODERATE | n8n has Webhook Forgery on Zendesk Trigger Node | introduced 0, fixed 1.123.18 | 1.123.18 | 2026-02-26 |
+| [GHSA-38c7-23hj-2wgq](https://github.com/advisories/GHSA-38c7-23hj-2wgq) (CVE-2026-56360) | MODERATE | n8n has Webhook Forgery on Zendesk Trigger Node | introduced 2.0.0, fixed 2.6.2 | 2.6.2 | 2026-02-26 |
 | [GHSA-fvfv-ppw4-7h2w](https://github.com/advisories/GHSA-fvfv-ppw4-7h2w) | MODERATE | n8n has a Guardrail Node Bypass | introduced 0, fixed 2.10.0 | 2.10.0 | 2026-02-26 |
 | [GHSA-jh8h-6c9q-7gmw](https://github.com/advisories/GHSA-jh8h-6c9q-7gmw) | MODERATE | n8n has an Authentication Bypass in its Chat Trigger Node | introduced 0, fixed 1.123.22 | 1.123.22 | 2026-02-26 |
 | [GHSA-jh8h-6c9q-7gmw](https://github.com/advisories/GHSA-jh8h-6c9q-7gmw) | MODERATE | n8n has an Authentication Bypass in its Chat Trigger Node | introduced 2.0.0, fixed 2.9.3 | 2.9.3 | 2026-02-26 |

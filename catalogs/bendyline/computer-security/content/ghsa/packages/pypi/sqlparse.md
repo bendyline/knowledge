@@ -8,18 +8,20 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "sqlparse"
-  advisories: 10
-  moderate: 4
-  high: 6
-  latest: "2026-09-01"
+  advisories: 12
+  moderate: 5
+  high: 7
+  latest: "2026-12-22"
 ---
 
 # sqlparse
 
-Security advisories reviewed by GitHub for the PyPI package sqlparse: 10 advisories (6 high, 4 moderate), most recently published 2026-09-01. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=sqlparse>.
+Security advisories reviewed by GitHub for the PyPI package sqlparse: 12 advisories (7 high, 5 moderate), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=sqlparse>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-xmww-55xg-h3vc](https://github.com/advisories/GHSA-xmww-55xg-h3vc) (CVE-2026-112307) | MODERATE | sqlparse: Generated PHP snippets allow code injection through unescaped \`\$\` interpolation | introduced 0, fixed 0.6.1 | 0.6.1 | 2026-12-22 |
+| [GHSA-457h-p88w-wq8p](../../2026/10/GHSA-457h-p88w-wq8p.md) (withdrawn) | HIGH | Duplicate Advisory: Generated PHP snippets allow code injection through unescaped \$ interpolation | introduced 0 |  | 2026-10-19 |
 | [GHSA-cfqr-cjx5-5jcm](https://github.com/advisories/GHSA-cfqr-cjx5-5jcm) (CVE-2026-84305) | MODERATE | sqlparse: Reindentation of tuple lists causes near-cap quadratic CPU consumption | introduced 0, fixed 0.6.0 | 0.6.0 | 2026-09-01 |
 | [GHSA-prg7-hcfm-mfcr](https://github.com/advisories/GHSA-prg7-hcfm-mfcr) (CVE-2026-59893) | HIGH | sqlparse: Inefficient Regex Handling of Dollar-Quoted SQL Literals Leads to ReDoS (Denial of Service) | introduced 0, fixed 0.6.0 | 0.6.0 | 2026-08-17 |
 | [GHSA-pwgv-4x5q-6m9f](https://github.com/advisories/GHSA-pwgv-4x5q-6m9f) (CVE-2026-54284) | HIGH | sqlparse: TokenList.\_\_init\_\_ materializes O(subtree) value per group, causing CPU DoS before depth/token caps trigger | introduced 0, fixed 0.6.0 | 0.6.0 | 2026-08-17 |

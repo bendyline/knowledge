@@ -55,6 +55,8 @@ Changelog link template: `https://solr.apache.org/docs/{{'__LATEST__'|replace:'.
 
 ### Identifiers
 
+- **purl**: `pkg:github/apache/lucene-solr`
+- **purl**: `pkg:github/apache/solr`
 - **repology**: solr
 - **cpe**: `cpe:/a:apache:solr`
 - **cpe**: `cpe:2.3:a:apache:solr`

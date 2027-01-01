@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Go package github.com/ixofoundati
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-w3rp-4cm2-4wgc](../../2026/09/GHSA-w3rp-4cm2-4wgc.md) (CVE-2026-61604) | CRITICAL | ixo Blockchain x/bonds DID-resolved payer drain + x/entity ICA authorization bypass | introduced 0, fixed 8.0.0 | 8.0.0 | 2026-09-24 |
+| [GHSA-w3rp-4cm2-4wgc](https://github.com/advisories/GHSA-w3rp-4cm2-4wgc) (CVE-2026-61604) | CRITICAL | ixo Blockchain x/bonds DID-resolved payer drain + x/entity ICA authorization bypass | introduced 0, fixed 8.0.0 | 8.0.0 | 2026-09-24 |

@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the Go package github.com/frain-dev/c
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-p5vg-v7mj-f6q4](../../2026/09/GHSA-p5vg-v7mj-f6q4.md) (CVE-2026-81505) | HIGH | Convoy: Cross-Tenant Source IDOR Leaks Plaintext Message Broker Credentials | introduced 0, fixed 0.9.3-0.20260724092134-1cc67cd16fb1 | 0.9.3-0.20260724092134-1cc67cd16fb1 | 2026-09-18 |
+| [GHSA-p5vg-v7mj-f6q4](https://github.com/advisories/GHSA-p5vg-v7mj-f6q4) (CVE-2026-81505) | HIGH | Convoy: Cross-Tenant Source IDOR Leaks Plaintext Message Broker Credentials | introduced 0, fixed 0.9.3-0.20260724092134-1cc67cd16fb1 | 0.9.3-0.20260724092134-1cc67cd16fb1 | 2026-09-18 |

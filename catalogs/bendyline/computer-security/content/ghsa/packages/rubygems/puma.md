@@ -8,20 +8,25 @@ aliases:
 ghsaPackage:
   ecosystem: "RubyGems"
   name: "puma"
-  advisories: 28
-  high: 10
-  moderate: 12
+  advisories: 33
+  moderate: 15
+  high: 12
   critical: 4
   low: 2
-  latest: "2026-06-09"
+  latest: "2026-12-31"
 ---
 
 # puma
 
-Security advisories reviewed by GitHub for the RubyGems package puma: 28 advisories (4 critical, 10 high, 12 moderate, 2 low), most recently published 2026-06-09. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=RubyGems&q=puma>.
+Security advisories reviewed by GitHub for the RubyGems package puma: 33 advisories (4 critical, 12 high, 15 moderate, 2 low), most recently published 2026-12-31. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=RubyGems&q=puma>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-4v6q-hvv7-49h9](https://github.com/advisories/GHSA-4v6q-hvv7-49h9) (CVE-2026-162783) | MODERATE | Puma: Memory exhaustion with SSL connections | introduced 0, fixed 7.2.3 | 7.2.3 | 2026-12-31 |
+| [GHSA-4v6q-hvv7-49h9](https://github.com/advisories/GHSA-4v6q-hvv7-49h9) (CVE-2026-162783) | MODERATE | Puma: Memory exhaustion with SSL connections | introduced 8.0.0, fixed 8.0.4 | 8.0.4 | 2026-12-31 |
+| [GHSA-4v6q-hvv7-49h9](https://github.com/advisories/GHSA-4v6q-hvv7-49h9) (CVE-2026-162783) | MODERATE | Puma: Memory exhaustion with SSL connections | introduced 8.1.0, fixed 8.1.2 | 8.1.2 | 2026-12-31 |
+| [GHSA-86xc-wrr9-xmmq](../../2026/12/GHSA-86xc-wrr9-xmmq.md) (CVE-2026-162796) | HIGH | Puma: pumactl does not verify the TLS identity of SSL control servers | introduced 4.3.0, fixed 7.2.2 | 7.2.2 | 2026-12-31 |
+| [GHSA-86xc-wrr9-xmmq](../../2026/12/GHSA-86xc-wrr9-xmmq.md) (CVE-2026-162796) | HIGH | Puma: pumactl does not verify the TLS identity of SSL control servers | introduced 8.0.0, fixed 8.0.3 | 8.0.3 | 2026-12-31 |
 | [GHSA-2vqw-3mp8-cgmx](https://github.com/advisories/GHSA-2vqw-3mp8-cgmx) (CVE-2026-47737) | HIGH | Puma PROXY Protocol v1 Accepts Repeated Protocol Headers on Persistent Connections | introduced 8.0.0, fixed 8.0.2 | 8.0.2 | 2026-06-09 |
 | [GHSA-2vqw-3mp8-cgmx](https://github.com/advisories/GHSA-2vqw-3mp8-cgmx) (CVE-2026-47737) | HIGH | Puma PROXY Protocol v1 Accepts Repeated Protocol Headers on Persistent Connections | introduced 5.5.0, fixed 7.2.1 | 7.2.1 | 2026-06-09 |
 | [GHSA-qpgp-93vx-g8v8](https://github.com/advisories/GHSA-qpgp-93vx-g8v8) (CVE-2026-47736) | HIGH | Puma PROXY Protocol v1 Parser Allows Remote Memory Exhaustion | introduced 8.0.0, fixed 8.0.2 | 8.0.2 | 2026-06-08 |

@@ -8,19 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "pypdf"
-  advisories: 69
-  high: 20
+  advisories: 71
+  high: 22
   moderate: 45
   low: 4
-  latest: "2026-10-30"
+  latest: "2026-12-22"
 ---
 
 # pypdf
 
-Security advisories reviewed by GitHub for the PyPI package pypdf: 69 advisories (20 high, 45 moderate, 4 low), most recently published 2026-10-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=pypdf>.
+Security advisories reviewed by GitHub for the PyPI package pypdf: 71 advisories (22 high, 45 moderate, 4 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=pypdf>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-vxwm-8m4v-3m2w](../../2026/12/GHSA-vxwm-8m4v-3m2w.md) (CVE-2026-150312) | HIGH | pypdf allows excessive memory use through crafted CMap entries | introduced 0, fixed 7.2.0 | 7.2.0 | 2026-12-22 |
+| [GHSA-3mrm-rpjc-6xv3](../../2026/12/GHSA-3mrm-rpjc-6xv3.md) (withdrawn) | HIGH | Duplicate Advisory: pypdf allows excessive memory use through crafted CMap entries | introduced 0 |  | 2026-12-11 |
 | [GHSA-5849-834g-hvw5](../../2026/10/GHSA-5849-834g-hvw5.md) (CVE-2026-119203) | HIGH | pypdf has possible infinite loop when hitting EOF in standard xref table during trailer search | introduced 0, fixed 6.21.4 | 6.21.4 | 2026-10-30 |
 | [GHSA-cggf-277g-3q54](../../2026/10/GHSA-cggf-277g-3q54.md) (CVE-2026-119204) | HIGH | pypdf has possible large memory usage when parsing page tree | introduced 0, fixed 6.21.4 | 6.21.4 | 2026-10-30 |
 | [GHSA-mfr5-77xh-9j7h](../../2026/10/GHSA-mfr5-77xh-9j7h.md) (CVE-2026-119205) | HIGH | pypdf has possible infinite loop when cloning dictionaries | introduced 0, fixed 6.21.4 | 6.21.4 | 2026-10-30 |
@@ -39,14 +41,14 @@ Security advisories reviewed by GitHub for the PyPI package pypdf: 69 advisories
 | [GHSA-9mx8-4j7g-633p](https://github.com/advisories/GHSA-9mx8-4j7g-633p) (CVE-2026-113793) | MODERATE | pypdf: Possible infinite loop when removing tree items | introduced 0, fixed 6.20.1 | 6.20.1 | 2026-10-21 |
 | [GHSA-39mj-jf6j-2qj3](https://github.com/advisories/GHSA-39mj-jf6j-2qj3) (CVE-2026-113794) | MODERATE | pypdf: Possible infinite loop when hitting EOF in standard xref table | introduced 0, fixed 6.20.0 | 6.20.0 | 2026-10-21 |
 | [GHSA-7mh2-4gg2-979f](https://github.com/advisories/GHSA-7mh2-4gg2-979f) (CVE-2026-113795) | MODERATE | pypdf: Possible large memory usage for streams with multiple filters | introduced 0, fixed 6.20.0 | 6.20.0 | 2026-10-21 |
-| [GHSA-v247-6f48-mgcj](../../2026/10/GHSA-v247-6f48-mgcj.md) (CVE-2026-102999) | HIGH | pypdf: Possible long runtimes with large amount of embedded files | introduced 0, fixed 6.19.0 | 6.19.0 | 2026-10-01 |
-| [GHSA-php9-fj8v-98fj](../../2026/10/GHSA-php9-fj8v-98fj.md) (CVE-2026-102998) | HIGH | pypdf: Possible long runtimes when generating appearance streams | introduced 0, fixed 6.19.0 | 6.19.0 | 2026-10-01 |
-| [GHSA-w23x-9jrw-r45c](../../2026/10/GHSA-w23x-9jrw-r45c.md) (CVE-2026-103000) | HIGH | pypdf: Possible large memory usage when retrieving alphabetical page labels | introduced 0, fixed 6.19.0 | 6.19.0 | 2026-10-01 |
-| [GHSA-jw7q-gvrg-4vj3](../../2026/10/GHSA-jw7q-gvrg-4vj3.md) (CVE-2026-102997) | HIGH | pypdf: Possible long runtimes for partially malformed FlateDecode streams (Follow-up) | introduced 0, fixed 6.18.1 | 6.18.1 | 2026-10-01 |
-| [GHSA-g9cg-prrw-2r8q](../../2026/10/GHSA-g9cg-prrw-2r8q.md) (CVE-2026-102996) | HIGH | pypdf: Possible large memory usage when parsing font data | introduced 0, fixed 6.18.1 | 6.18.1 | 2026-10-01 |
-| [GHSA-fp3h-c4fm-7vvf](../../2026/10/GHSA-fp3h-c4fm-7vvf.md) (CVE-2026-102995) | HIGH | pypdf: Possible large memory usage for large /ToUnicode streams (Follow-up 2) | introduced 0, fixed 6.18.1 | 6.18.1 | 2026-10-01 |
-| [GHSA-5jq2-8x83-x246](../../2026/10/GHSA-5jq2-8x83-x246.md) (CVE-2026-102994) | HIGH | pypdf: Possible long runtimes/large memory usage when parsing indirect objects | introduced 0, fixed 6.18.0 | 6.18.0 | 2026-10-01 |
-| [GHSA-qv6h-rv94-w285](../../2026/10/GHSA-qv6h-rv94-w285.md) (CVE-2026-102993) | HIGH | pypdf: Possible large memory usage when retrieving Roman page labels | introduced 0, fixed 6.17.0 | 6.17.0 | 2026-10-01 |
+| [GHSA-v247-6f48-mgcj](https://github.com/advisories/GHSA-v247-6f48-mgcj) (CVE-2026-102999) | HIGH | pypdf: Possible long runtimes with large amount of embedded files | introduced 0, fixed 6.19.0 | 6.19.0 | 2026-10-01 |
+| [GHSA-php9-fj8v-98fj](https://github.com/advisories/GHSA-php9-fj8v-98fj) (CVE-2026-102998) | HIGH | pypdf: Possible long runtimes when generating appearance streams | introduced 0, fixed 6.19.0 | 6.19.0 | 2026-10-01 |
+| [GHSA-w23x-9jrw-r45c](https://github.com/advisories/GHSA-w23x-9jrw-r45c) (CVE-2026-103000) | HIGH | pypdf: Possible large memory usage when retrieving alphabetical page labels | introduced 0, fixed 6.19.0 | 6.19.0 | 2026-10-01 |
+| [GHSA-jw7q-gvrg-4vj3](https://github.com/advisories/GHSA-jw7q-gvrg-4vj3) (CVE-2026-102997) | HIGH | pypdf: Possible long runtimes for partially malformed FlateDecode streams (Follow-up) | introduced 0, fixed 6.18.1 | 6.18.1 | 2026-10-01 |
+| [GHSA-g9cg-prrw-2r8q](https://github.com/advisories/GHSA-g9cg-prrw-2r8q) (CVE-2026-102996) | HIGH | pypdf: Possible large memory usage when parsing font data | introduced 0, fixed 6.18.1 | 6.18.1 | 2026-10-01 |
+| [GHSA-fp3h-c4fm-7vvf](https://github.com/advisories/GHSA-fp3h-c4fm-7vvf) (CVE-2026-102995) | HIGH | pypdf: Possible large memory usage for large /ToUnicode streams (Follow-up 2) | introduced 0, fixed 6.18.1 | 6.18.1 | 2026-10-01 |
+| [GHSA-5jq2-8x83-x246](https://github.com/advisories/GHSA-5jq2-8x83-x246) (CVE-2026-102994) | HIGH | pypdf: Possible long runtimes/large memory usage when parsing indirect objects | introduced 0, fixed 6.18.0 | 6.18.0 | 2026-10-01 |
+| [GHSA-qv6h-rv94-w285](https://github.com/advisories/GHSA-qv6h-rv94-w285) (CVE-2026-102993) | HIGH | pypdf: Possible large memory usage when retrieving Roman page labels | introduced 0, fixed 6.17.0 | 6.17.0 | 2026-10-01 |
 | [GHSA-fc8x-2rww-xw9m](https://github.com/advisories/GHSA-fc8x-2rww-xw9m) (CVE-2026-82398) | MODERATE | pypdf: Inefficient handling of non-whitespace inputs in read_until_whitespace | introduced 0, fixed 6.15.0 | 6.15.0 | 2026-09-02 |
 | [GHSA-23w6-3w8w-8484](https://github.com/advisories/GHSA-23w6-3w8w-8484) (CVE-2026-84310) | MODERATE | pypdf: Possible long runtimes/large memory usage when retrieving outlines | introduced 0, fixed 6.16.1 | 6.16.1 | 2026-09-01 |
 | [GHSA-763m-79hh-57f2](https://github.com/advisories/GHSA-763m-79hh-57f2) (CVE-2026-84311) | MODERATE | pypdf: Possible long runtimes/large memory usage when extracting XForm objects | introduced 0, fixed 6.16.1 | 6.16.1 | 2026-09-01 |

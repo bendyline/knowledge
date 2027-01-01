@@ -40,12 +40,12 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
 | 9.6 | 2026-12-07 | No | 9.6.0 | 2026-12-07 | <https://www.elastic.co/docs/release-notes/logstash#logstash-9.6.0-release-notes> |
-| 9.5 | 2026-08-04 | No | 9.5.8 | 2026-12-15 | <https://www.elastic.co/docs/release-notes/logstash#logstash-9.5.8-release-notes> |
+| 9.5 | 2026-08-04 | No | 9.5.9 | 2026-12-22 | <https://www.elastic.co/docs/release-notes/logstash#logstash-9.5.9-release-notes> |
 | 9.4 | 2026-05-05 | 2026-12-07 | 9.4.10 | 2026-11-23 | <https://www.elastic.co/docs/release-notes/logstash#logstash-9.4.10-release-notes> |
 | 9.3 | 2026-02-03 | 2026-08-04 | 9.3.8 | 2026-07-21 | <https://www.elastic.co/docs/release-notes/logstash#logstash-9.3.8-release-notes> |
 | 9.2 | 2025-10-23 | 2026-05-05 | 9.2.8 | 2026-04-08 | <https://www.elastic.co/docs/release-notes/logstash#logstash-9.2.8-release-notes> |
 | 9.1 | 2025-07-29 | 2026-02-03 | 9.1.10 | 2026-01-13 | <https://www.elastic.co/docs/release-notes/logstash#logstash-9.1.10-release-notes> |
-| 8.19 | 2025-07-29 | 2027-07-15 | 8.19.26 | 2026-11-23 |  |
+| 8.19 | 2025-07-29 | 2027-07-15 | 8.19.27 | 2026-12-22 |  |
 | 8.18 | 2025-04-15 | 2025-10-21 | 8.18.8 | 2025-10-06 |  |
 | 9.0 | 2025-04-15 | 2025-10-23 | 9.0.8 | 2025-10-06 | <https://www.elastic.co/docs/release-notes/logstash#logstash-9.0.8-release-notes> |
 | 8.17 | 2024-12-12 | 2025-08-12 | 8.17.10 | 2025-08-12 | <https://www.elastic.co/guide/en/logstash/8.17/logstash-8-17-10.html> |
@@ -71,6 +71,7 @@ Changelog link template: `https://www.elastic.co/docs/release-notes/logstash#log
 
 ### Identifiers
 
+- **purl**: `pkg:github/elastic/logstash`
 - **repology**: logstash
 - **cpe**: `cpe:/a:elastic:logstash`
 - **cpe**: `cpe:2.3:a:elastic:logstash`

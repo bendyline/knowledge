@@ -6,13 +6,13 @@ The number of threads that can simultaneously run within a `ThreadPoolExecutor` 
 
 > [!NOTE]
 > Prerequisite to understand this page:
-> [Intro to multiprocessing and multithreading](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/Intro_to_multiprocessing_and_multithreading/readme.md)
+> [Intro to multiprocessing and multithreading](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/Intro_to_multiprocessing_and_multithreading/readme.md)
 
 ## Non-Compliant Code Example (Interdependent Subtasks)
 
 The `noncompliant01.py` code example shows how a thread-starvation deadlock could happen when one task depends on the results of other, nested tasks. The `ReportTableGenerator` class creates a table out of the input data by building each row concurrently. The client can call the `generate_string_table()` method by providing a list of String arguments. Each argument is parsed in a separate thread that executes the inner method `_create_table_row()`. Creation of the row may consist of multiple steps, such as reformatting the string, which could be performed in separate sub-threads. The `_reformat_string()` method is submitted within `_create_table_row()` and uses the same executor. Before the row is built, all of the building threads must return the results.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0026/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0026/noncompliant01.py):*
 
 ```py
 """ Non-compliant Code Example """
@@ -64,7 +64,7 @@ The problem arises when the number of concurrently built rows exceeds the number
 
 The `compliant01.py` code example illustrates how interdependent tasks could be removed. In order to avoid thread-starvation deadlocks, one task should not submit nested tasks to the same thread pool and then wait for their results.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0026/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0026/compliant01.py):*
 
 ```py
 """ Compliant Code Example """
@@ -116,7 +116,7 @@ Now, the `_create_table_row()` method is executed in a separate thread but does 
 This code example introduces the idea of *fork-join* parallelism. Here, each task can spawn a number of parallel subtasks. The concept of *fork-join* parallelism has been described with code examples in Java [Gafter, 2006].
 The BankingService class allows to concurrently validate the cards of all of the registered clients. Each level of granularity is represented by a separate method. First, the `for_each_client()` method is called to fetch the data of all of the clients. Then, in order to check the clients' accounts, each call of the `for_each_client()` method spawns several threads that run the  method. The for_each_account() method creates several threads for the `for_each_card()` method and finally, the `for_each_card()` method creates several threads for the `check_card_validity()` method. Overall, we have 4 layers of tasks, among which the 3 highest ones `(for_each_client(), for_each_account(), and for_each_card())` can "fork" a number of subtasks depending on the value of the `number_of_times` variable. If each thread waits for its sub-threads to finish while sharing the same `ThreadPoolExecutor`, they may cause a thread-starvation deadlock.
 
-*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0026/noncompliant02.py):*
+*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0026/noncompliant02.py):*
 
 ```py
 """ Non-compliant Code Example """
@@ -170,7 +170,7 @@ For the sake of the example, let's assume we have 5 clients, with 5 accounts and
 
 Python, as opposed to Java, does not provide `CallerRunsPolicy`, which was suggested as a solution in [Gafter, 2006]. CallerRunsPolicy is a rejection policy used in Java's ThreadPoolExecutor to handle situations when the thread pool is saturated. It is possible to recreate that functionality by manually keeping a count of currently executed tasks.
 
-*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0026/compliant02.py):*
+*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0026/compliant02.py):*
 
 ```py
 """ Compliant Code Example """

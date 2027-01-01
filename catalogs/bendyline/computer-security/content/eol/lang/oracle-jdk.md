@@ -51,26 +51,26 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Premier Support | Extended Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 27 | 2026-09-15 |  | 2027-03-31 |  | 27.0.1.0.3 | 2026-10-24 | <https://www.oracle.com/java/technologies/javase/27all-relnotes.html> |
+| 27 | 2026-09-15 |  | 2027-03-31 |  | 27.0.1.1 | 2026-11-17 | <https://www.oracle.com/java/technologies/javase/27all-relnotes.html> |
 | 26 | 2026-03-17 |  | 2026-09-18 |  | 26.0.2.1 | 2026-08-18 | <https://www.oracle.com/java/technologies/javase/26all-relnotes.html> |
-| 25 | 2025-09-16 | Yes | 2030-09-30 | 2033-09-30 | 25.0.5.0.3 | 2026-10-24 | <https://www.oracle.com/java/technologies/javase/25all-relnotes.html> |
+| 25 | 2025-09-16 | Yes | 2030-09-30 | 2033-09-30 | 25.0.5.1 | 2026-11-17 | <https://www.oracle.com/java/technologies/javase/25all-relnotes.html> |
 | 24 | 2025-03-18 |  | 2025-09-16 |  | 24.0.2 | 2025-07-15 | <https://www.oracle.com/java/technologies/javase/24all-relnotes.html> |
 | 23 | 2024-09-17 |  | 2025-03-18 |  | 23.0.2 | 2025-01-21 | <https://www.oracle.com/java/technologies/javase/23all-relnotes.html> |
 | 22 | 2024-03-19 |  | 2024-09-17 |  | 22.0.2 | 2024-07-16 |  |
-| 21 | 2023-09-19 | Yes | 2028-09-30 | 2031-09-30 | 21.0.13.0.3 | 2026-10-24 |  |
+| 21 | 2023-09-19 | Yes | 2028-09-30 | 2031-09-30 | 21.0.13.1 | 2026-11-17 |  |
 | 20 | 2023-03-21 |  | 2023-09-19 |  | 20.0.2 | 2023-07-18 |  |
 | 19 | 2022-09-20 |  | 2023-03-21 |  | 19.0.2 | 2023-01-17 |  |
 | 18 | 2022-03-22 |  | 2022-09-20 |  | 18.0.2.1 | 2022-08-18 |  |
-| 17 | 2021-09-14 | Yes | 2026-09-30 | 2029-09-30 | 17.0.21.0.3 | 2026-10-24 |  |
+| 17 | 2021-09-14 | Yes | 2026-09-30 | 2029-09-30 | 17.0.21.1 | 2026-11-17 |  |
 | 16 | 2021-03-16 |  | 2021-09-14 |  | 16.0.2 | 2021-07-20 |  |
 | 15 | 2020-09-15 |  | 2021-03-16 |  | 15.0.2 | 2021-01-19 |  |
 | 14 | 2020-03-17 |  | 2020-09-16 |  | 14.0.2 | 2020-07-14 |  |
 | 13 | 2019-09-17 |  | 2020-03-17 |  | 13.0.2 | 2020-01-14 |  |
 | 12 | 2019-03-19 |  | 2019-09-17 |  | 12.0.2 | 2019-07-16 |  |
-| 11 | 2018-09-25 | Yes | 2023-09-30 | 2032-01-31 | 11.0.33.0.3 | 2026-10-24 |  |
+| 11 | 2018-09-25 | Yes | 2023-09-30 | 2032-01-31 | 11.0.33.1 | 2026-11-17 |  |
 | 10 | 2018-03-20 |  | 2018-09-25 |  | 10.0.2 | 2018-07-17 |  |
 | 9 | 2017-09-21 |  | 2018-03-20 |  | 9.0.4 | 2018-01-16 |  |
-| 8 | 2014-03-18 | Yes | 2022-03-31 | 2030-12-31 | 8u511b33 | 2026-10-24 |  |
+| 8 | 2014-03-18 | Yes | 2022-03-31 | 2030-12-31 | 8u513 | 2026-11-17 |  |
 | 7 | 2011-07-11 | Yes | 2019-07-31 | 2022-07-19 | 7u351 | 2022-07-19 | <https://www.oracle.com/java/technologies/javase/7-support-relnotes.html#R170_351> |
 | 6 | 2006-12-12 |  | 2018-12-31 |  | 6u211 | 2018-10-16 | <https://www.oracle.com/java/technologies/javase/6u211-relnotes.html> |
 | 5 | 2004-09-30 |  | 2009-10-30 |  | 5.0u85 | 2015-04-14 | <https://www.oracle.com/java/technologies/javase/advancedv5-support-relnotes.html> |

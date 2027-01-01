@@ -79,18 +79,18 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | galaxy-f56-5g | Galaxy F56 5G | 2025-05-14 | 2031-05-14 | 2031-05-14 | <https://doc.samsungmobile.com/SM-E566B/INS/doc.html> |
 | galaxy-xcover7-pro | Galaxy XCover7 Pro | 2025-05-07 | 2029-05-07 | 2030-05-07 | <https://doc.samsungmobile.com/SM-G766B/EUX/doc.html> |
 | galaxy-m56-5g | Galaxy M56 5G | 2025-04-17 | 2031-04-17 | 2031-04-17 | <https://news.samsung.com/in/samsung-launches-galaxy-m56-5g-segments-slimmest-smartphone-in-india> |
-| galaxy-a56-5g | Galaxy A56 5G | 2025-03-28 | 2031-03-28 | 2031-03-28 | <https://doc.samsungmobile.com/SM-A5660/TGY/doc.html> |
+| galaxy-a56-5g | Galaxy A56 5G | 2025-03-28 | 2031-03-28 | 2032-03-31 | <https://doc.samsungmobile.com/SM-A5660/TGY/doc.html> |
 | galaxy-a36-5g | Galaxy A36 5G | 2025-03-28 | 2031-03-28 | 2031-03-28 | <https://doc.samsungmobile.com/SM-A366E/CHT/doc.html> |
 | galaxy-a26-5g | Galaxy A26 5G | 2025-03-28 | 2031-03-28 | 2031-03-28 | <https://doc.samsungmobile.com/SM-A266B/NPB/doc.html> |
 | galaxy-f16-5g | Galaxy F16 5G | 2025-03-13 | 2031-03-13 | 2031-03-13 | <https://doc.samsungmobile.com/SM-E166P/INS/doc.html> |
 | galaxy-m16-5g | Galaxy M16 5G | 2025-02-27 | 2031-02-27 | 2031-02-27 | <https://doc.samsungmobile.com/SM-M166P/INS/doc.html> |
 | galaxy-m06-5g | Galaxy M06 5G | 2025-02-27 | 2029-02-27 | 2029-02-27 | <https://doc.samsungmobile.com/SM-M166P/INS/doc.html> |
-| galaxy-a06-5g | Galaxy A06 5G | 2025-02-19 | 2031-02-19 | 2031-02-19 | <https://doc.samsungmobile.com/SM-A065M/TCE/doc.html> |
+| galaxy-a06-5g | Galaxy A06 5G | 2025-02-19 | 2029-02-19 | 2030-03-31 | <https://doc.samsungmobile.com/SM-A065M/TCE/doc.html> |
 | galaxy-f06-5g | Galaxy F06 5G | 2025-02-12 | 2029-02-12 | 2029-02-12 | <https://doc.samsungmobile.com/SM-E066B/INS/doc.html> |
 | galaxy-s25-ultra | Galaxy S25 Ultra | 2025-02-03 | 2032-02-03 | 2032-02-03 | <https://doc.samsungmobile.com/SM-S938B/INS/doc.html> |
 | galaxy-s25+ | Galaxy S25+ | 2025-02-03 | 2032-02-03 | 2032-02-03 | <https://doc.samsungmobile.com/SM-S936B/INS/doc.html> |
 | galaxy-s25 | Galaxy S25 | 2025-02-03 | 2032-02-03 | 2032-02-03 | <https://doc.samsungmobile.com/SM-S931B/INS/doc.html> |
-| galaxy-a16 | Galaxy A16 | 2024-11-20 | 2030-11-20 | 2030-11-20 | <https://doc.samsungmobile.com/SM-A165F/XFA/doc.html> |
+| galaxy-a16 | Galaxy A16 | 2024-11-20 | 2030-11-20 | 2031-08-31 | <https://doc.samsungmobile.com/SM-A165F/XFA/doc.html> |
 | w25-flip | W25 Flip | 2024-11-06 | No | No | <https://doc.samsungmobile.com/SM-W7025/CHC/doc.html> |
 | w25 | W25 | 2024-11-06 | No | No | <https://doc.samsungmobile.com/SM-W9025/CHC/doc.html> |
 | galaxy-a16-5g | Galaxy A16 5G | 2024-10-25 | 2030-10-25 | 2030-10-25 | <https://doc.samsungmobile.com/SM-A166B/EUX/doc.html> |

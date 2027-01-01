@@ -24,7 +24,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | LTS support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2 | 2021-06-21 | No | No | 2.36.0 | 2026-11-26 | <https://github.com/quasarframework/quasar/releases/tag/quasar-v2.36.0> |
+| 2 | 2021-06-21 | No | No | 2.37.0 | 2026-12-22 | <https://github.com/quasarframework/quasar/releases/tag/quasar-v2.37.0> |
 | 1 | 2019-03-07 | 2021-04-01 | 2023-06-30 | 1.22.10 | 2023-05-05 | <https://github.com/quasarframework/quasar/releases/tag/quasar-v1.22.10> |
 
 Changelog link template: `https://github.com/quasarframework/quasar/releases/tag/quasar-v__LATEST__`

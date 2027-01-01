@@ -15,8 +15,13 @@ The Gentlemen is a ransomware group that employs a dual-extortion strategy, encr
 | Field | Value |
 | --- | --- |
 | Name attributed by | The Gentlemen:3ac8f6fc-9c04-4ebd-bda2-788cc02fe4ed |
+| ransomlook-reference | <https://www.ransomlook.io/group/the%20gentlemen> |
 | UUID | 1c047671-227b-466f-9929-37df40abd485 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: fafe7e51-a0bb-57e4-ae61-1bd83907fc28 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

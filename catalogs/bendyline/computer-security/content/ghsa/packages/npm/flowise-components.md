@@ -8,16 +8,16 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "flowise-components"
-  advisories: 32
+  advisories: 33
   critical: 17
   high: 12
-  moderate: 3
+  moderate: 4
   latest: "2026-10-07"
 ---
 
 # flowise-components
 
-Security advisories reviewed by GitHub for the npm package flowise-components: 32 advisories (17 critical, 12 high, 3 moderate), most recently published 2026-10-07. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=flowise-components>.
+Security advisories reviewed by GitHub for the npm package flowise-components: 33 advisories (17 critical, 12 high, 4 moderate), most recently published 2026-10-07. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=flowise-components>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ Security advisories reviewed by GitHub for the npm package flowise-components: 3
 | [GHSA-3769-jgqc-cxm7](https://github.com/advisories/GHSA-3769-jgqc-cxm7) (CVE-2026-69254) | CRITICAL | Flowise: RCE via NodeVM Sandbox Escape in executeJavaScriptCode() nodeVMOptions Override | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-08-04 |
 | [GHSA-wg86-r78f-74mp](https://github.com/advisories/GHSA-wg86-r78f-74mp) (CVE-2026-69253) | CRITICAL | Flowise Sandbox Escape to RCE | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-08-04 |
 | [GHSA-g32j-mmxr-gfq5](https://github.com/advisories/GHSA-g32j-mmxr-gfq5) (CVE-2026-69251) | CRITICAL | Flowise RCE via TypeORM DataSource | introduced 0, fixed 3.1.3 | 3.1.3 | 2026-08-04 |
+| [GHSA-g8g5-48h4-5r8h](https://github.com/advisories/GHSA-g8g5-48h4-5r8h) (withdrawn) | MODERATE | Duplicate Advisory: Flowise has path traversal in vector store \`basePath' | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-07-08 |
 | [GHSA-m99r-2hxc-cp3q](https://github.com/advisories/GHSA-m99r-2hxc-cp3q) | HIGH | Flowise has an MCP Security Bypass that Enables RCE | introduced 0, fixed 3.1.2 | 3.1.2 | 2026-05-14 |
 | [GHSA-3hjv-c53m-58jj](https://github.com/advisories/GHSA-3hjv-c53m-58jj) (CVE-2026-41264) | CRITICAL | Flowise: CSV Agent Prompt Injection Remote Code Execution Vulnerability | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-21 |
 | [GHSA-v38x-c887-992f](https://github.com/advisories/GHSA-v38x-c887-992f) (CVE-2026-41265) | CRITICAL | Flowise: Airtable_Agent Code Injection Remote Code Execution Vulnerability | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-18 |
@@ -47,7 +48,7 @@ Security advisories reviewed by GitHub for the npm package flowise-components: 3
 | [GHSA-f228-chmx-v6j6](https://github.com/advisories/GHSA-f228-chmx-v6j6) (CVE-2026-41138) | HIGH | Flowise: Remote code execution vulnerability in AirtableAgent.ts caused by lack of input verification when using \`Pandas\`. | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
 | [GHSA-9hrv-gvrv-6gf2](https://github.com/advisories/GHSA-9hrv-gvrv-6gf2) (CVE-2026-56275) | MODERATE | Flowise Execute Flow function has an SSRF vulnerability | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
 | [GHSA-qqvm-66q4-vf5c](https://github.com/advisories/GHSA-qqvm-66q4-vf5c) (CVE-2026-43995) | MODERATE | Flowise: SSRF Protection Bypass via Direct node-fetch / axios Usage (Patch Enforcement Failure) | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
-| [GHSA-w6v6-49gh-mc9w](https://github.com/advisories/GHSA-w6v6-49gh-mc9w) | MODERATE | Flowise: Path Traversal in Vector Store basePath | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
+| [GHSA-w6v6-49gh-mc9w](https://github.com/advisories/GHSA-w6v6-49gh-mc9w) (CVE-2026-56273) | MODERATE | Flowise: Path Traversal in Vector Store basePath | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
 | [GHSA-c9gw-hvqq-f33r](https://github.com/advisories/GHSA-c9gw-hvqq-f33r) (CVE-2026-40933) | CRITICAL | Flowise: Authenticated RCE Via MCP Adapters | introduced 0, fixed 3.1.0 | 3.1.0 | 2026-04-16 |
 | [GHSA-fvcw-9w9r-pxc7](https://github.com/advisories/GHSA-fvcw-9w9r-pxc7) (CVE-2026-31829) | HIGH | Flowise affected by Server-Side Request Forgery (SSRF) in HTTP Node Leading to Internal Network Access | introduced 0, fixed 3.0.13 | 3.0.13 | 2026-03-11 |
 | [GHSA-j44m-5v8f-gc9c](https://github.com/advisories/GHSA-j44m-5v8f-gc9c) | HIGH | Flowise is vulnerable to arbitrary file exposure through its ReadFileTool | introduced 0, fixed 3.0.8 | 3.0.8 | 2025-10-10 |

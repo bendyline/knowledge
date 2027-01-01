@@ -73,5 +73,5 @@ Not surprisingly, embassies and diplomatic missions in the region, foreign intel
 ## References
 
 - <http://www.crowdstrike.com/blog/whois-anchor-panda/>
-- <https://www.cfr.org/interactive/cyber-operations/anchor-panda>
+- <https://www.cfr.org/cyber-operations/anchor-panda>
 - <https://www.mandiant.com/resources/insights/apt-groups>

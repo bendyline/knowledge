@@ -82,4 +82,4 @@ Changelog link template: `https://docs.jfrog.com/releases/docs/artifactory-self-
 ### Auto
 
 - **methods**:
-  - version_table: <https://docs.jfrog.com/releases/docs/artifactory-end-of-life>; name_column: Version; **regex**: `^(?P<version>\d+\.\d+\.\d+)$`; **template**: `{{version}}`; date_column: Release Date
+  - version_table: <https://docs.jfrog.com/releases/docs/artifactory-end-of-life>; **disabled**: true; name_column: Version; **regex**: `^(?P<version>\d+\.\d+\.\d+)$`; **template**: `{{version}}`; date_column: Release Date

@@ -97,6 +97,7 @@ Changelog link template: `https://mariadb.com/docs/release-notes/community-serve
 - **purl**: `pkg:rpm/redhat/mariadb-server`
 - **purl**: `pkg:rpm/centos/mariadb-server`
 - **purl**: `pkg:rpm/opensuse/mariadb`
+- **purl**: `pkg:github/mariadb/server`
 - **cpe**: `cpe:2.3:a:mariadb:mariadb`
 
 ### Auto

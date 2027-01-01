@@ -44,7 +44,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | macos-13 | macOS 13 | 2023-04-24 | 2025-09-19 | 2025-12-04 | <https://github.com/actions/runner-images/blob/c7e4bb37d17f5b535294d7abf8a523e2c8767d7e/images/macos/macos-13-Readme.md> |  |
 | ubuntu-22.04 | Ubuntu 22.04 | 2022-08-09 | 2026-09-17 | 2027-04-17 | <https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2204-Readme.md> |  |
 | macos-12 | macOS 12 | 2022-06-13 | 2024-10-07 | 2024-12-03 | <https://github.com/actions/runner-images/blob/bd90e1a113d6ff9984c00e6db6405d03baead9e8/images/macos/macos-12-Readme.md> |  |
-| windows-2022 | Windows Server 2022 | 2021-11-16 | No | No | <https://github.com/actions/runner-images/blob/main/images/windows/Windows2022-Readme.md> | 1825 |
+| windows-2022 | Windows Server 2022 | 2021-11-16 | No | No | <https://github.com/actions/runner-images/blob/main/images/windows/Windows2022-Readme.md> | 2190 |
 | ubuntu-20.04 | Ubuntu 20.04 | 2020-06-02 | 2025-01-15 | 2025-04-15 | <https://github.com/actions/runner-images/blob/e82adb8a25d915d5a4598ced53814bdacac218cc/images/ubuntu/Ubuntu2004-Readme.md> |  |
 
 ## Product details

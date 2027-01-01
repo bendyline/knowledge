@@ -73,7 +73,7 @@ A group of China-based attackers, who conducted a number of spear phishing attac
 ## References
 
 - <http://www.crowdstrike.com/blog/whois-numbered-panda/>
-- <https://www.cfr.org/interactive/cyber-operations/apt-12>
+- <https://www.cfr.org/cyber-operations/apt-12>
 - <https://www.fireeye.com/blog/threat-research/2014/09/darwins-favorite-apt-group-2.html>
 - <https://www.secureworks.com/research/threat-profiles/bronze-globe>
 - <https://www.mandiant.com/resources/insights/apt-groups>

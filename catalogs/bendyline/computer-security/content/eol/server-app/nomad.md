@@ -14,14 +14,10 @@ eol:
 > [Hashicorp Nomad](https://developer.hashicorp.com/nomad) is a simple and flexible workload orchestrator to
 > deploy and manage containers and non-containerized applications across on-prem and clouds at scale.
 
-Generally Available (GA) releases of active products are supported for up to two (2) years. Eligible
-code-fixes and hot-fixes are provided via a new minor release (Z) on top of the latest "major
-release" branch, for up to two (2) releases from the most current major release.
-
-A major release is identified by a change in the first (X) or second (Y) digit in the following
-versioning nomenclature: `Version X.Y.Z.`
-
-Hashicorp uses the same support period and EoL Policy for all its products.
+Starting with 2.0, [Nomad Community Edition](https://developer.hashicorp.com/nomad/docs/ce-license-support)
+receives important security and bug-fix backports during a two-year base support period. The April
+version starts the support period. The October modification and monthly fixes share that lifecycle.
+Enterprise customers can purchase additional support after the base period ends.
 
 ## Release cycles
 
@@ -29,7 +25,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2026-10-27 |  | No | 2.1.1 | 2026-10-29 | <https://github.com/hashicorp/nomad/blob/v2.1.1/CHANGELOG.md> |
+| 2.1 | 2026-10-27 |  | 2028-04-30 | 2.1.1 | 2026-10-29 | <https://github.com/hashicorp/nomad/blob/v2.1.1/CHANGELOG.md> |
 | 2.0 | 2026-04-21 |  | 2028-04-30 | 2.0.7 | 2026-09-17 | <https://github.com/hashicorp/nomad/blob/v2.0.7/CHANGELOG.md> |
 | 1.11 | 2025-11-11 |  | 2026-10-31 | 1.11.3 | 2026-03-11 | <https://github.com/hashicorp/nomad/blob/v1.11.3/CHANGELOG.md> |
 | 1.10 | 2025-04-09 | Yes | 2027-04-30 | 1.10.5 | 2025-09-09 | <https://github.com/hashicorp/nomad/blob/v1.10.5/CHANGELOG.md> |
@@ -59,6 +55,7 @@ Changelog link template: `https://github.com/hashicorp/nomad/blob/v__LATEST__/CH
 
 ### Identifiers
 
+- **purl**: `pkg:github/hashicorp/nomad`
 - **repology**: nomad-scheduler
 - **cpe**: `cpe:/a:hashicorp:nomad`
 - **cpe**: `cpe:2.3:a:hashicorp:nomad`

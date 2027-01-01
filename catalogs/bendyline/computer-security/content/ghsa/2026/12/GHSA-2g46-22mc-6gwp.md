@@ -9,7 +9,7 @@ ghsa:
   id: "GHSA-2g46-22mc-6gwp"
   severity: "HIGH"
   published: "2026-12-01T17:53:12Z"
-  modified: "2026-12-01T17:53:12Z"
+  modified: "2026-12-22T16:21:12Z"
   ecosystems:
     - "npm"
   packages:
@@ -28,7 +28,7 @@ ghsa:
 | CVSS_V3 | `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N` |
 | Weaknesses | [CWE-347](https://cwe.mitre.org/data/definitions/347.html) |
 | Published | 2026-12-01T17:53:12Z |
-| Modified | 2026-12-01T17:53:12Z |
+| Modified | 2026-12-22T16:21:12Z |
 | Reviewed by GitHub | 2026-12-01T17:53:12Z |
 | Published by NVD | null |
 | GitHub reviewed | true |
@@ -103,4 +103,5 @@ Applications that verify RSASSA-PKCS1-v1_5 signatures with node-forge: `publicKe
 - PACKAGE: <https://github.com/digitalbazaar/forge>
 - WEB: <https://github.com/digitalbazaar/forge/blob/v1.4.0/lib/asn1.js>
 - WEB: <https://github.com/digitalbazaar/forge/blob/v1.4.0/lib/rsa.js>
+- WEB: <https://github.com/digitalbazaar/forge/releases/tag/v1.4.1>
 - WEB: <https://www.vulncheck.com/advisories/node-forge-through-1.4.0-rsa-pkcs-1-1.5-signature-forgery-via-nested-digestalgorithm-padding>

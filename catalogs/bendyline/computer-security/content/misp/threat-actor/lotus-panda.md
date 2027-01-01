@@ -78,12 +78,13 @@ Lotus Blossom is a threat group that has targeted government and military organi
 
 - similar: 88b7dbc2-32d3-4e31-af2f-3fc24e1582d7 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: [Raspberry Typhoon](raspberry-typhoon.md) (37f012df-54d8-4b3d-a288-af47240430ea) — `estimative-language:likelihood-probability="likely"`
+- overlaps: [Thrip](thrip.md) (98be4300-a9ef-11e8-9a95-bb9221083cfc) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
 - <https://securelist.com/blog/research/70726/the-spring-dragon-apt/>
 - <https://securelist.com/spring-dragon-updated-activity/79067/>
-- <https://www.cfr.org/interactive/cyber-operations/lotus-blossom>
+- <https://www.cfr.org/cyber-operations/lotus-blossom>
 - <https://unit42.paloaltonetworks.com/operation-lotus-blossom/>
 - <https://www.accenture.com/t00010101T000000Z__w__/gb-en/_acnmedia/PDF-46/Accenture-Security-Elise-Threat-Analysis.pdf>
 - <https://unit42.paloaltonetworks.com/attack-on-french-diplomat-linked-to-operation-lotus-blossom/>

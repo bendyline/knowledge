@@ -51,7 +51,7 @@ VICEROY TIGER is an adversary with a nexus to India that has historically target
 - <https://ti.360.net/blog/articles/latest-activity-of-apt-c-35/>
 - <https://www.netscout.com/blog/asert/donot-team-leverages-new-modular-malware-framework-south-asia>
 - <https://ti.360.net/blog/articles/donot-group-is-targeting-pakistani-businessman-working-in-china-en/>
-- <https://www.crowdstrike.com/blog/viceroy-tiger-delivers-new-zero-day-exploit/index.html>
+- <https://www.crowdstrike.com/en-us/blog/viceroy-tiger-delivers-new-zero-day-exploit/>
 - <https://unit42.paloaltonetworks.com/updated-backconfig-malware-targeting-government-and-military-organizations/>
 - <https://unit42.paloaltonetworks.com/threat-assessment-hangover-threat-group/>
 - <https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2020CrowdStrikeGlobalThreatReport.pdf>

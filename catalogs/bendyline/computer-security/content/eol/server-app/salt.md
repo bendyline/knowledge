@@ -32,7 +32,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | CVE & Critical Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3008 | 2026-05-27 | Yes | 2027-06-30 | 2028-06-30 | 3008.6 | 2026-10-26 | <https://docs.saltproject.io/en/3008/topics/releases/3008.6.html> |
+| 3008 | 2026-05-27 | Yes | 2027-06-30 | 2028-06-30 | 3008.7 | 2026-12-21 | <https://docs.saltproject.io/en/3008/topics/releases/3008.7.html> |
 | 3007 | 2024-03-06 |  | 2026-06-30 | 2026-07-31 | 3007.18 | 2026-12-01 | <https://github.com/saltstack/salt/blob/3007.x/CHANGELOG.md> |
 | 3006 | 2023-04-18 | Yes | 2026-07-31 | 2027-06-30 | 3006.31 | 2026-12-01 | <https://docs.saltproject.io/en/3006/topics/releases/3006.31.html> |
 | 3005 | 2022-08-22 |  | 2023-08-25 | 2024-02-25 | 3005.5 | 2024-01-24 | <https://docs.saltproject.io/en/latest/topics/releases/3005.5.html> |
@@ -89,4 +89,5 @@ Changelog link template: `https://docs.saltproject.io/en/__RELEASE_CYCLE__/topic
 - **repology**: salt
 - **purl**: `pkg:oci/docker-salt-master?repository_url=ghcr.io/cdalvaro`
 - **purl**: `pkg:docker/saltstack/salt`
+- **purl**: `pkg:github/saltstack/salt`
 - **cpe**: `cpe:2.3:a:saltstack:salt`

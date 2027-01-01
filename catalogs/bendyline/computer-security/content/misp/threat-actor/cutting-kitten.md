@@ -45,5 +45,5 @@ One of the threat actors responsible for the denial of service attacks against U
 
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/itsecteam>
+- <https://web.archive.org/web/20250704002538/https://www.cfr.org/cyber-operations/itsecteam>
 - <https://www.justice.gov/usao-sdny/file/835061/download>

@@ -57,6 +57,7 @@ Changelog link template: `https://github.com/roundcube/roundcubemail/releases/ta
 
 ### Identifiers
 
+- **purl**: `pkg:github/roundcube/roundcubemail`
 - **repology**: roundcube
 - **cpe**: `cpe:2.3:a:roundcube:webmail`
 

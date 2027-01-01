@@ -8,20 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "PyPI"
   name: "apache-airflow"
-  advisories: 150
-  moderate: 85
+  advisories: 151
+  moderate: 86
   high: 46
   critical: 13
   low: 6
-  latest: "2026-08-12"
+  latest: "2026-11-09"
 ---
 
 # apache-airflow
 
-Security advisories reviewed by GitHub for the PyPI package apache-airflow: 150 advisories (13 critical, 46 high, 85 moderate, 6 low), most recently published 2026-08-12. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=apache-airflow>.
+Security advisories reviewed by GitHub for the PyPI package apache-airflow: 151 advisories (13 critical, 46 high, 86 moderate, 6 low), most recently published 2026-11-09. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=PyPI&q=apache-airflow>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-59x3-x3hh-x23q](https://github.com/advisories/GHSA-59x3-x3hh-x23q) (CVE-2026-107474) | MODERATE | Apache Airflow connections API exposes Apprise configuration credentials | introduced 2.4.0, fixed 3.4.0 | 3.4.0 | 2026-11-09 |
 | [GHSA-5247-m8w9-2v4m](https://github.com/advisories/GHSA-5247-m8w9-2v4m) (CVE-2026-68971) | MODERATE | Apache Airflow missing team context permits cross-team Dag actions and XCom reads | introduced 0, fixed 3.3.1 | 3.3.1 | 2026-08-12 |
 | [GHSA-cjv4-7hp2-2x9h](https://github.com/advisories/GHSA-cjv4-7hp2-2x9h) (CVE-2026-68969) | MODERATE | Apache Airflow bulk endpoints log Variable and Connection secrets in cleartext | introduced 0, fixed 3.3.1 | 3.3.1 | 2026-08-12 |
 | [GHSA-f3c2-j7g8-vpp8](https://github.com/advisories/GHSA-f3c2-j7g8-vpp8) (CVE-2026-68970) | MODERATE | Apache Airflow Task SDK fails to mask list-shaped JSON Variables | introduced 0, fixed 3.3.1 | 3.3.1 | 2026-08-12 |

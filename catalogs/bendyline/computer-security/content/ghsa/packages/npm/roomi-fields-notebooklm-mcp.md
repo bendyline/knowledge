@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package @roomi-fields/noteboo
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-jjhp-8crj-mppq](../../2026/09/GHSA-jjhp-8crj-mppq.md) (CVE-2026-61647) | HIGH | @roomi-fields/notebooklm-mcp has a path traversal in vault.batch tool that allows arbitrary file write outside intended vault directory | introduced 1.6.0, fixed 2.0.3 | 2.0.3 | 2026-09-22 |
+| [GHSA-jjhp-8crj-mppq](https://github.com/advisories/GHSA-jjhp-8crj-mppq) (CVE-2026-61647) | HIGH | @roomi-fields/notebooklm-mcp has a path traversal in vault.batch tool that allows arbitrary file write outside intended vault directory | introduced 1.6.0, fixed 2.0.3 | 2.0.3 | 2026-09-22 |

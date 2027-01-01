@@ -72,6 +72,8 @@ Changelog link template: `https://github.com/shopware/shopware/releases/tag/v__L
 
 ### Identifiers
 
+- **purl**: `pkg:github/shopware/shopware`
+- **purl**: `pkg:github/shopware5/shopware`
 - **cpe**: `cpe:/a:shopware:shopware`
 - **cpe**: `cpe:2.3:a:shopware:shopware`
 

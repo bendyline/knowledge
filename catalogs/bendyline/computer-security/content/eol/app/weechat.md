@@ -57,6 +57,7 @@ Changelog link template: `https://github.com/weechat/weechat/releases/tag/v__LAT
 
 ### Identifiers
 
+- **purl**: `pkg:github/weechat/weechat`
 - **repology**: weechat
 - **cpe**: `cpe:/a:weechat:weechat`
 - **cpe**: `cpe:2.3:a:weechat:weechat`

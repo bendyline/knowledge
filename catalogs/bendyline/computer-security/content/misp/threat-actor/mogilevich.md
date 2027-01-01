@@ -14,8 +14,13 @@ Mogilevich is a ransomware group known for claiming to breach organizations like
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/mogilevich> |
 | UUID | 95634994-9604-4fe6-9462-f472c2d82271 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 323fb0b1-b27d-5bd7-aaa0-ab31df49f3b7 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

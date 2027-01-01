@@ -37,7 +37,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 2.2 | 2018-08-07 | 2020-02-24 | 2.2.0 | 2018-08-07 | <https://docs.couchdb.org/en/stable/whatsnew/2.2.html> |
 | 2.1 | 2017-08-04 | 2018-12-05 | 2.1.2 | 2018-07-11 | <https://docs.couchdb.org/en/stable/whatsnew/2.1.html> |
 | 2.0 | 2016-09-19 | 2018-08-07 | 2.0.0 | 2016-09-20 | <https://docs.couchdb.org/en/stable/whatsnew/2.0.html> |
-| 1 | 2010-07-09 | 2018-08-07 | 1.7.2 | 2018-07-10 | <https://docs.couchdb.org/en/stable/whatsnew/1.html> |
+| 1 | 2010-07-09 | 2018-08-07 | 1.7.2 | 2018-07-10 | <https://docs.couchdb.org/en/stable/whatsnew/1.7.html> |
 
 Changelog link template: `https://docs.couchdb.org/en/stable/whatsnew/__RELEASE_CYCLE__.html`
 

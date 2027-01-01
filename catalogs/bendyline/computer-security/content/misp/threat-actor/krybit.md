@@ -14,8 +14,13 @@ Krybit is a ransomware group that operates as a ransomware-as-a-service provider
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/krybit> |
 | UUID | d73792c0-97d3-4aff-8e34-96bf335bf54b |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: df0c10ac-63b4-5361-b661-e4c250c6bce9 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

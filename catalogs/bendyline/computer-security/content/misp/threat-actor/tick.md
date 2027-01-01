@@ -78,6 +78,7 @@ Tick is a cyber espionage group with likely Chinese origins that has been active
 ## Related
 
 - similar: 93f52415-0fe4-4d3d-896c-fc9b8e88ab90 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- similar: [TempTick](temptick.md) (3f3ff6de-a6a7-11e8-92b4-3743eb1c7762) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
@@ -86,7 +87,7 @@ Tick is a cyber espionage group with likely Chinese origins that has been active
 - <https://www.secureworks.jp/resources/rp-bronze-butler>
 - <https://researchcenter.paloaltonetworks.com/2017/07/unit42-tick-group-continues-attacks/>
 - <http://blog.jpcert.or.jp/2017/08/detecting-datper-malware-from-proxy-logs.html>
-- <https://www.cfr.org/interactive/cyber-operations/bronze-butler>
+- <https://www.cfr.org/cyber-operations/bronze-butler>
 - <https://www.secureworks.com/research/bronze-butler-targets-japanese-businesses>
 - <https://blog.trendmicro.com/trendlabs-security-intelligence/redbaldknight-bronze-butler-daserf-backdoor-now-using-steganography/>
 - <https://attack.mitre.org/groups/G0060/>

@@ -32,9 +32,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Codename | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 21 | Umbrella | 2026-10-28 | 2028-06-01 | 21.2.0 | 2026-10-26 | <https://github.com/ceph/ceph/releases/tag/v21.2.0> |
-| 20 | Tentacle | 2025-11-18 | 2027-06-01 | 20.2.5 | 2026-10-27 | <https://github.com/ceph/ceph/releases/tag/v20.2.5> |
-| 19 | Squid | 2024-09-26 | 2026-12-02 | 19.2.7 | 2026-10-08 | <https://github.com/ceph/ceph/releases/tag/v19.2.7> |
+| 21 | Umbrella | 2026-10-28 | 2028-06-01 | 21.2.2 | 2026-12-17 | <https://github.com/ceph/ceph/releases/tag/v21.2.2> |
+| 20 | Tentacle | 2025-11-18 | 2027-06-01 | 20.2.6 | 2026-12-18 | <https://github.com/ceph/ceph/releases/tag/v20.2.6> |
+| 19 | Squid | 2024-09-26 | 2026-12-02 | 19.2.9 | 2026-12-23 | <https://github.com/ceph/ceph/releases/tag/v19.2.9> |
 | 18 | Reef | 2023-08-07 | 2026-03-20 | 18.2.8 | 2026-03-11 | <https://github.com/ceph/ceph/releases/tag/v18.2.8> |
 | 17 | Quincy | 2022-04-19 | 2025-01-13 | 17.2.9 | 2025-05-20 | <https://github.com/ceph/ceph/releases/tag/v17.2.9> |
 | 16 | Pacific | 2021-03-31 | 2024-03-04 | 16.2.15 | 2024-02-26 | <https://github.com/ceph/ceph/releases/tag/v16.2.15> |

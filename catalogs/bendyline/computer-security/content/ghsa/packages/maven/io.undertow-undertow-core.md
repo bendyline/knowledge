@@ -9,19 +9,28 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "io.undertow:undertow-core"
-  advisories: 79
-  high: 43
+  advisories: 88
+  high: 52
   moderate: 29
   critical: 7
-  latest: "2026-03-27"
+  latest: "2026-08-27"
 ---
 
 # io.undertow\:undertow-core
 
-Security advisories reviewed by GitHub for the Maven package io.undertow\:undertow-core: 79 advisories (7 critical, 43 high, 29 moderate), most recently published 2026-03-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=io.undertow%3Aundertow-core>.
+Security advisories reviewed by GitHub for the Maven package io.undertow\:undertow-core: 88 advisories (7 critical, 52 high, 29 moderate), most recently published 2026-08-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=io.undertow%3Aundertow-core>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-28vh-mg6p-gxg7](https://github.com/advisories/GHSA-28vh-mg6p-gxg7) (CVE-2026-5680) | HIGH | Undertow denial of service via WebSocket permessage-deflate buffer growth | introduced 0, fixed 2.2.41.Final | 2.2.41.Final | 2026-08-27 |
+| [GHSA-28vh-mg6p-gxg7](https://github.com/advisories/GHSA-28vh-mg6p-gxg7) (CVE-2026-5680) | HIGH | Undertow denial of service via WebSocket permessage-deflate buffer growth | introduced 2.3.0.Alpha1, fixed 2.3.27.Final | 2.3.27.Final | 2026-08-27 |
+| [GHSA-28vh-mg6p-gxg7](https://github.com/advisories/GHSA-28vh-mg6p-gxg7) (CVE-2026-5680) | HIGH | Undertow denial of service via WebSocket permessage-deflate buffer growth | introduced 2.4.0.Alpha1, fixed 2.4.3.Final | 2.4.3.Final | 2026-08-27 |
+| [GHSA-fhmg-q5fc-2m8v](https://github.com/advisories/GHSA-fhmg-q5fc-2m8v) (CVE-2026-15561) | HIGH | Undertow denial of service via unbounded HTTP/1.1 chunked-transfer decoding | introduced 0, fixed 2.2.41.Final | 2.2.41.Final | 2026-08-11 |
+| [GHSA-fhmg-q5fc-2m8v](https://github.com/advisories/GHSA-fhmg-q5fc-2m8v) (CVE-2026-15561) | HIGH | Undertow denial of service via unbounded HTTP/1.1 chunked-transfer decoding | introduced 2.3.0.Alpha1, fixed 2.3.27.Final | 2.3.27.Final | 2026-08-11 |
+| [GHSA-fhmg-q5fc-2m8v](https://github.com/advisories/GHSA-fhmg-q5fc-2m8v) (CVE-2026-15561) | HIGH | Undertow denial of service via unbounded HTTP/1.1 chunked-transfer decoding | introduced 2.4.0.Alpha1, fixed 2.4.3.Final | 2.4.3.Final | 2026-08-11 |
+| [GHSA-f478-cwfc-jqh3](https://github.com/advisories/GHSA-f478-cwfc-jqh3) (CVE-2026-15554) | HIGH | Undertow AJP authentication bypass via forged certificate attributes | introduced 0, fixed 2.2.41.Final | 2.2.41.Final | 2026-08-11 |
+| [GHSA-f478-cwfc-jqh3](https://github.com/advisories/GHSA-f478-cwfc-jqh3) (CVE-2026-15554) | HIGH | Undertow AJP authentication bypass via forged certificate attributes | introduced 2.3.0.Alpha1, fixed 2.3.27.Final | 2.3.27.Final | 2026-08-11 |
+| [GHSA-f478-cwfc-jqh3](https://github.com/advisories/GHSA-f478-cwfc-jqh3) (CVE-2026-15554) | HIGH | Undertow AJP authentication bypass via forged certificate attributes | introduced 2.4.0.Alpha1, fixed 2.4.3.Final | 2.4.3.Final | 2026-08-11 |
 | [GHSA-3gv6-g396-9v4r](https://github.com/advisories/GHSA-3gv6-g396-9v4r) (CVE-2026-28367) | HIGH | Undertow is Vulnerable to HTTP Request/Response Smuggling | introduced 2.3.0.Final, fixed 2.3.25.Final | 2.3.25.Final | 2026-03-27 |
 | [GHSA-3gv6-g396-9v4r](https://github.com/advisories/GHSA-3gv6-g396-9v4r) (CVE-2026-28367) | HIGH | Undertow is Vulnerable to HTTP Request/Response Smuggling | introduced 0, fixed 2.2.40.Final | 2.2.40.Final | 2026-03-27 |
 | [GHSA-8v4x-mgvp-p658](https://github.com/advisories/GHSA-8v4x-mgvp-p658) (CVE-2026-28368) | HIGH | Undertow is Vulnerable to HTTP Request/Response Smuggling | introduced 0, fixed 2.2.40.Final | 2.2.40.Final | 2026-03-27 |

@@ -173,6 +173,7 @@ Since 2009, HIDDEN COBRA actors have leveraged their capabilities to target and 
 - similar: 3a32c54d-d86a-55de-b16a-d9a08a5cf49b (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: [TraderTraitor](tradertraitor.md) (825abfd9-7238-4438-a9e7-c08791f4df4e) — `estimative-language:likelihood-probability="likely"`
 - similar: [STARDUST CHOLLIMA](stardust-chollima.md) (d8e1762a-0063-48c2-9ea1-8d176d14b70f) — `estimative-language:likelihood-probability="likely"`
+- overlaps: 00f67a77-86a4-4adf-be26-1a54fc713340 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
@@ -185,9 +186,9 @@ Since 2009, HIDDEN COBRA actors have leveraged their capabilities to target and 
 - <https://www.us-cert.gov/HIDDEN-COBRA-North-Korean-Malicious-Cyber-Activity>
 - <https://www.mcafee.com/enterprise/en-us/assets/white-papers/wp-dissecting-operation-troy.pdf>
 - <https://www.bleepingcomputer.com/news/security/north-korean-hackers-are-up-to-no-good-again/>
-- <https://www.cfr.org/interactive/cyber-operations/lazarus-group>
-- <https://www.cfr.org/interactive/cyber-operations/operation-ghostsecret>
-- <https://www.cfr.org/interactive/cyber-operations/compromise-cryptocurrency-exchanges-south-korea>
+- <https://www.cfr.org/cyber-operations/lazarus-group>
+- <https://www.cfr.org/cyber-operations/operation-ghostsecret>
+- <https://www.cfr.org/cyber-operations/compromise-of-cryptocurrency-exchanges-in-south-korea>
 - <https://www.bleepingcomputer.com/news/security/lazarus-group-deploys-its-first-mac-malware-in-cryptocurrency-exchange-hack/>
 - <https://content.fireeye.com/apt/rpt-apt38>
 - <https://blog.malwarebytes.com/threat-analysis/2019/03/the-advanced-persistent-threat-files-lazarus-group/>
@@ -230,7 +231,7 @@ Since 2009, HIDDEN COBRA actors have leveraged their capabilities to target and 
 - <https://www.welivesecurity.com/2020/11/16/lazarus-supply-chain-attack-south-korea/>
 - <https://dragos.com/adversaries.html>
 - <https://dragos.com/media/2017-Review-Industrial-Control-System-Threats.pdf>
-- <https://www.cfr.org/interactive/cyber-operations/covellite>
+- <https://www.cfr.org/cyber-operations/covellite>
 - <https://www.hvs-consulting.de/lazarus-report/>
 - <https://github.com/hvs-consulting/ioc_signatures/tree/main/Lazarus_APT37>
 - <https://blogs.jpcert.or.jp/en/2021/01/Lazarus_tools.html>

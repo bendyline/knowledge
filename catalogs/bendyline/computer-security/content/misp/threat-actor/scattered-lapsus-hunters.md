@@ -15,6 +15,7 @@ Launched in August 2025, the Scattered LAPSUS\$ Hunters collective has rapidly e
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/scattered%20lapsus%24%20hunters> |
 | UUID | c216b83d-f298-438c-be47-0506ec773d8f |
 | Galaxy cluster | threat-actor |
 
@@ -26,6 +27,10 @@ Launched in August 2025, the Scattered LAPSUS\$ Hunters collective has rapidly e
 
 - Scattered Lapsus Hunters\:e9491d3b-2174-47d6-8a15-ecec552d16ae
 - Scattered Lapsus\$ Hunters\:e9491d3b-2174-47d6-8a15-ecec552d16ae
+
+## Related
+
+- related-to: f18a87a4-55f0-599d-a286-97e47cdc64a1 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

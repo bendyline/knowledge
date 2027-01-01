@@ -52,6 +52,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 ### Identifiers
 
+- **purl**: `pkg:github/vdukhovni/postfix`
 - **repology**: postfix
 - **cpe**: `cpe:/a:postfix:postfix`
 - **cpe**: `cpe:2.3:a:postfix:postfix`

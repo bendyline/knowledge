@@ -8,20 +8,22 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "sanitize-html"
-  advisories: 17
-  moderate: 14
-  low: 1
+  advisories: 19
+  moderate: 15
+  low: 2
   critical: 1
   high: 1
-  latest: "2026-10-21"
+  latest: "2026-12-22"
 ---
 
 # sanitize-html
 
-Security advisories reviewed by GitHub for the npm package sanitize-html: 17 advisories (1 critical, 1 high, 14 moderate, 1 low), most recently published 2026-10-21. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=sanitize-html>.
+Security advisories reviewed by GitHub for the npm package sanitize-html: 19 advisories (1 critical, 1 high, 15 moderate, 2 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=sanitize-html>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-8g6g-w2rq-xcmc](https://github.com/advisories/GHSA-8g6g-w2rq-xcmc) (CVE-2026-145156) | MODERATE | sanitize-html: SMIL attributeName extra-colon bypass (e.g. "xlink\:href\:x") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 | introduced 0, fixed 2.18.2 | 2.18.2 | 2026-12-22 |
+| [GHSA-cq98-hmj7-924x](https://github.com/advisories/GHSA-cq98-hmj7-924x) (withdrawn) | LOW | Duplicate Advisory: SMIL attributeName extra-colon bypass (e.g. "xlink\:href\:x") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948 | introduced 0 |  | 2026-12-04 |
 | [GHSA-c9rx-x947-fp3h](https://github.com/advisories/GHSA-c9rx-x947-fp3h) (CVE-2026-113650) | MODERATE | ApostropheCMS sanitize-html: unbounded recursion when re-sanitizing the fallback of a discarded iframe (stack overflow, nestingLimit not enforced) | introduced 2.18.0, fixed 2.18.1 | 2.18.1 | 2026-10-21 |
 | [GHSA-374f-7chj-9948](https://github.com/advisories/GHSA-374f-7chj-9948) (CVE-2026-113657) | LOW | ApostropheCMS sanitize-html: SMIL animation namespace-prefix bypass allows javascript: URI injection (XSS) | introduced 2.17.7, fixed 2.18.0 | 2.18.0 | 2026-10-20 |
 | [GHSA-cv27-6wvh-8x7j](https://github.com/advisories/GHSA-cv27-6wvh-8x7j) (CVE-2026-113661) | MODERATE | ApostropheCMS: Incomplete CVE-2026-53606: \`meta http-equiv=refresh\` \`content\` still ships \`javascript:\` / \`data:\` URLs | introduced 0, fixed 2.18.0 | 2.18.0 | 2026-10-20 |

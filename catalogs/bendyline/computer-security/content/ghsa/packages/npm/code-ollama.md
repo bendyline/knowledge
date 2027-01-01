@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package code-ollama: 1 adviso
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-456v-xq2p-r4cj](../../2026/09/GHSA-456v-xq2p-r4cj.md) | HIGH | code-ollama: \`grep_search\` Command Injection via Unescaped \`\$()\` Shell Substitution (CWE-78) | introduced 0, fixed 0.36.1 | 0.36.1 | 2026-09-28 |
+| [GHSA-456v-xq2p-r4cj](https://github.com/advisories/GHSA-456v-xq2p-r4cj) | HIGH | code-ollama: \`grep_search\` Command Injection via Unescaped \`\$()\` Shell Substitution (CWE-78) | introduced 0, fixed 0.36.1 | 0.36.1 | 2026-09-28 |

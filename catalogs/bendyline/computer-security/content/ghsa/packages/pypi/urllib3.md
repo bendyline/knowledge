@@ -22,8 +22,8 @@ Security advisories reviewed by GitHub for the PyPI package urllib3: 25 advisori
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-gh4c-6fx4-qh6g](https://github.com/advisories/GHSA-gh4c-6fx4-qh6g) (CVE-2026-97688) | MODERATE | urllib3: Chunked Deflate streaming can enter an infinite loop | introduced 2.6.2, fixed 2.8.0 | 2.8.0 | 2026-09-30 |
-| [GHSA-vxq7-64xx-v4gw](../../2026/09/GHSA-vxq7-64xx-v4gw.md) (CVE-2026-97689) | HIGH | urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory | introduced 1.10.3, fixed 2.8.0 | 2.8.0 | 2026-09-30 |
-| [GHSA-8988-9cw3-xx77](../../2026/09/GHSA-8988-9cw3-xx77.md) (CVE-2026-97687) | HIGH | urllib3: HTTPS proxy TLS configuration may be ignored or overridden | introduced 1.26.0, fixed 2.8.0 | 2.8.0 | 2026-09-30 |
+| [GHSA-vxq7-64xx-v4gw](https://github.com/advisories/GHSA-vxq7-64xx-v4gw) (CVE-2026-97689) | HIGH | urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory | introduced 1.10.3, fixed 2.8.0 | 2.8.0 | 2026-09-30 |
+| [GHSA-8988-9cw3-xx77](https://github.com/advisories/GHSA-8988-9cw3-xx77) (CVE-2026-97687) | HIGH | urllib3: HTTPS proxy TLS configuration may be ignored or overridden | introduced 1.26.0, fixed 2.8.0 | 2.8.0 | 2026-09-30 |
 | [GHSA-mf9v-mfxr-j63j](https://github.com/advisories/GHSA-mf9v-mfxr-j63j) (CVE-2026-44432) | HIGH | urllib3: Decompression-bomb safeguards bypassed in parts of the streaming API | introduced 2.6.0, fixed 2.7.0 | 2.7.0 | 2026-05-11 |
 | [GHSA-qccp-gfcp-xxvc](https://github.com/advisories/GHSA-qccp-gfcp-xxvc) (CVE-2026-44431) | HIGH | urllib3: Sensitive headers forwarded across origins in proxied low-level redirects | introduced 1.23, fixed 2.7.0 | 2.7.0 | 2026-05-11 |
 | [GHSA-38jv-5279-wg99](https://github.com/advisories/GHSA-38jv-5279-wg99) (CVE-2026-21441) | HIGH | Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API) | introduced 1.22, fixed 2.6.3 | 2.6.3 | 2026-01-07 |

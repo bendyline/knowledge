@@ -22,7 +22,7 @@ Security advisories reviewed by GitHub for the Packagist package league/commonma
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-97jj-33gv-5xf9](https://github.com/advisories/GHSA-97jj-33gv-5xf9) | MODERATE | league/commonmark: DisallowedRawHtml bypassed when a disallowed tag name ends the raw-HTML literal | introduced 1.3.0, fixed 2.10.2 | 2.10.2 | 2026-09-30 |
-| [GHSA-3q6v-r5mr-hxv8](../../2026/09/GHSA-3q6v-r5mr-hxv8.md) | HIGH | league/commonmark: Quadratic-time denial of service in the GitHub Flavored Markdown Table extension block-start scan | introduced 2.0.0, fixed 2.10.2 | 2.10.2 | 2026-09-30 |
+| [GHSA-3q6v-r5mr-hxv8](https://github.com/advisories/GHSA-3q6v-r5mr-hxv8) | HIGH | league/commonmark: Quadratic-time denial of service in the GitHub Flavored Markdown Table extension block-start scan | introduced 2.0.0, fixed 2.10.2 | 2.10.2 | 2026-09-30 |
 | [GHSA-8rr7-cvq3-gmfh](https://github.com/advisories/GHSA-8rr7-cvq3-gmfh) | HIGH | league/commonmark: Denial of service via distinctly-named attributes in the Attributes extension | introduced 1.5.0, fixed 2.10.0 | 2.10.0 | 2026-09-01 |
 | [GHSA-jjv6-8j6v-6j52](https://github.com/advisories/GHSA-jjv6-8j6v-6j52) | HIGH | league/commonmark: Denial of service in the SmartPunct and Attributes extensions | introduced 1.5.0, fixed 2.9.1 | 2.9.1 | 2026-09-01 |
 | [GHSA-f8fg-pg57-v4j8](https://github.com/advisories/GHSA-f8fg-pg57-v4j8) | HIGH | league/commonmark XSS: \`on\*\` event-handler filter in \`AttributesExtension\` bypassed with a U+000C form feed | introduced 2.7.0, fixed 2.9.1 | 2.9.1 | 2026-09-01 |

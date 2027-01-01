@@ -8,19 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "js-yaml"
-  advisories: 17
+  advisories: 19
+  high: 10
   moderate: 8
-  high: 8
   critical: 1
-  latest: "2026-09-29"
+  latest: "2026-12-30"
 ---
 
 # js-yaml
 
-Security advisories reviewed by GitHub for the npm package js-yaml: 17 advisories (1 critical, 8 high, 8 moderate), most recently published 2026-09-29. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=js-yaml>.
+Security advisories reviewed by GitHub for the npm package js-yaml: 19 advisories (1 critical, 10 high, 8 moderate), most recently published 2026-12-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=js-yaml>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-2xrw-5p2q-h55j](../../2026/12/GHSA-2xrw-5p2q-h55j.md) (CVE-2026-162278) | HIGH | js-yaml: Uncontrolled Resource Consumption | introduced 3.0.0, fixed 3.15.3 | 3.15.3 | 2026-12-30 |
+| [GHSA-2xrw-5p2q-h55j](../../2026/12/GHSA-2xrw-5p2q-h55j.md) (CVE-2026-162278) | HIGH | js-yaml: Uncontrolled Resource Consumption | introduced 4.0.0, fixed 4.3.3 | 4.3.3 | 2026-12-30 |
 | [GHSA-r3ph-w7gj-g6xm](https://github.com/advisories/GHSA-r3ph-w7gj-g6xm) | MODERATE | js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources | introduced 5.0.0, fixed 5.4.1 | 5.4.1 | 2026-09-29 |
 | [GHSA-2883-xcg3-v3hh](https://github.com/advisories/GHSA-2883-xcg3-v3hh) (CVE-2026-84375) | HIGH | js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources | introduced 4.0.0, fixed 4.3.2 | 4.3.2 | 2026-09-08 |
 | [GHSA-2883-xcg3-v3hh](https://github.com/advisories/GHSA-2883-xcg3-v3hh) (CVE-2026-84375) | HIGH | js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources | introduced 3.0.0, fixed 3.15.2 | 3.15.2 | 2026-09-08 |

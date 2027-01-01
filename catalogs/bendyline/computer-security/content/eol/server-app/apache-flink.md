@@ -25,6 +25,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | recommendedJavaVersion | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2.4 | 2026-12-20 |  | No | 2.4.0 | 2026-12-20 | 17 | <https://nightlies.apache.org/flink/flink-docs-release-2.4/release-notes/flink-2.4/> |
 | 2.3 | 2026-06-25 |  | No | 2.3.1 | 2026-12-01 | 17 | <https://nightlies.apache.org/flink/flink-docs-release-2.3/release-notes/flink-2.3/> |
 | 2.2 | 2025-12-04 |  | No | 2.2.2 | 2026-12-09 | 17 | <https://nightlies.apache.org/flink/flink-docs-release-2.2/release-notes/flink-2.2/> |
 | 2.1 | 2025-07-29 |  | No | 2.1.3 | 2026-06-11 | 17 | <https://nightlies.apache.org/flink/flink-docs-release-2.1/release-notes/flink-2.1/> |

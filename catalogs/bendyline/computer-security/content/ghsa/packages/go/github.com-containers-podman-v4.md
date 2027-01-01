@@ -24,7 +24,7 @@ Security advisories reviewed by GitHub for the Go package github.com/containers/
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-2cvf-wqm6-wr9g](../../2026/10/GHSA-2cvf-wqm6-wr9g.md) (CVE-2026-94603) | CRITICAL | Podman: The \`podman run\` command can be instructed to disable almost all sandboxing by image annotation | introduced 4.4.0, fixed 5.8.8 | 5.8.8 | 2026-10-15 |
-| [GHSA-4hq8-gpf5-8p68](../../2026/09/GHSA-4hq8-gpf5-8p68.md) (CVE-2026-57231) | HIGH | Podman: Malformed Image can trick podman run into leaking host environment variables into the container | introduced 0, last_affected 4.9.5 |  | 2026-09-24 |
+| [GHSA-4hq8-gpf5-8p68](https://github.com/advisories/GHSA-4hq8-gpf5-8p68) (CVE-2026-57231) | HIGH | Podman: Malformed Image can trick podman run into leaking host environment variables into the container | introduced 0, last_affected 4.9.5 |  | 2026-09-24 |
 | [GHSA-q6r4-3wmg-fwcq](https://github.com/advisories/GHSA-q6r4-3wmg-fwcq) (CVE-2026-55686) | MODERATE | Podman: WORKDIR symlink traversal vulnerability | introduced 0, last_affected 4.9.5 |  | 2026-06-18 |
 | [GHSA-hc8w-h2mf-hp59](https://github.com/advisories/GHSA-hc8w-h2mf-hp59) (CVE-2026-33414) | MODERATE | PowerShell Command Injection in Podman HyperV Machine | introduced 4.8.0, last_affected 4.9.5 |  | 2026-04-14 |
 | [GHSA-wp3j-xq48-xpjw](https://github.com/advisories/GHSA-wp3j-xq48-xpjw) (CVE-2025-9566) | HIGH | podman kube play symlink traversal vulnerability | introduced 0, last_affected 4.9.5 |  | 2025-09-04 |

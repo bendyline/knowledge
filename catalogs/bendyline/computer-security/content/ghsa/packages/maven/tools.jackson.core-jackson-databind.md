@@ -21,14 +21,14 @@ Security advisories reviewed by GitHub for the Maven package tools.jackson.core\
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-cxp5-3px4-pw24](../../2026/09/GHSA-cxp5-3px4-pw24.md) (CVE-2026-91777) | HIGH | jackson-databind quadratic forward-reference completion | introduced 3.0.0, fixed 3.1.7 | 3.1.7 | 2026-09-30 |
-| [GHSA-cxp5-3px4-pw24](../../2026/09/GHSA-cxp5-3px4-pw24.md) (CVE-2026-91777) | HIGH | jackson-databind quadratic forward-reference completion | introduced 3.2.0, fixed 3.2.3 | 3.2.3 | 2026-09-30 |
-| [GHSA-wv8q-qhhj-9h54](../../2026/09/GHSA-wv8q-qhhj-9h54.md) (CVE-2026-91776) | HIGH | jackson-databind retains every unknown raw type ID | introduced 3.0.0, fixed 3.1.7 | 3.1.7 | 2026-09-30 |
-| [GHSA-wv8q-qhhj-9h54](../../2026/09/GHSA-wv8q-qhhj-9h54.md) (CVE-2026-91776) | HIGH | jackson-databind retains every unknown raw type ID | introduced 3.2.0, fixed 3.2.3 | 3.2.3 | 2026-09-30 |
+| [GHSA-cxp5-3px4-pw24](https://github.com/advisories/GHSA-cxp5-3px4-pw24) (CVE-2026-91777) | HIGH | jackson-databind quadratic forward-reference completion | introduced 3.0.0, fixed 3.1.7 | 3.1.7 | 2026-09-30 |
+| [GHSA-cxp5-3px4-pw24](https://github.com/advisories/GHSA-cxp5-3px4-pw24) (CVE-2026-91777) | HIGH | jackson-databind quadratic forward-reference completion | introduced 3.2.0, fixed 3.2.3 | 3.2.3 | 2026-09-30 |
+| [GHSA-wv8q-qhhj-9h54](https://github.com/advisories/GHSA-wv8q-qhhj-9h54) (CVE-2026-91776) | HIGH | jackson-databind retains every unknown raw type ID | introduced 3.0.0, fixed 3.1.7 | 3.1.7 | 2026-09-30 |
+| [GHSA-wv8q-qhhj-9h54](https://github.com/advisories/GHSA-wv8q-qhhj-9h54) (CVE-2026-91776) | HIGH | jackson-databind retains every unknown raw type ID | introduced 3.2.0, fixed 3.2.3 | 3.2.3 | 2026-09-30 |
 | [GHSA-gx83-3vf8-gh7j](https://github.com/advisories/GHSA-gx83-3vf8-gh7j) (CVE-2026-83557) | MODERATE | jackson-databind: Comparable missing from DefaultBaseTypeLimitingValidator's unsafe base types (incomplete PolymorphicTypeValidator denylist) | introduced 3.0.0, fixed 3.1.6 | 3.1.6 | 2026-09-28 |
 | [GHSA-gx83-3vf8-gh7j](https://github.com/advisories/GHSA-gx83-3vf8-gh7j) (CVE-2026-83557) | MODERATE | jackson-databind: Comparable missing from DefaultBaseTypeLimitingValidator's unsafe base types (incomplete PolymorphicTypeValidator denylist) | introduced 3.2.0, fixed 3.2.2 | 3.2.2 | 2026-09-28 |
-| [GHSA-q4xh-88c3-wmh7](../../2026/09/GHSA-q4xh-88c3-wmh7.md) (CVE-2026-68497) | HIGH | jackson-databind: Duration XMLGregorianCalendar Unbounded Number Parse DoS | introduced 3.2.0, fixed 3.2.2 | 3.2.2 | 2026-09-28 |
-| [GHSA-q4xh-88c3-wmh7](../../2026/09/GHSA-q4xh-88c3-wmh7.md) (CVE-2026-68497) | HIGH | jackson-databind: Duration XMLGregorianCalendar Unbounded Number Parse DoS | introduced 3.0.0, fixed 3.1.6 | 3.1.6 | 2026-09-28 |
+| [GHSA-q4xh-88c3-wmh7](https://github.com/advisories/GHSA-q4xh-88c3-wmh7) (CVE-2026-68497) | HIGH | jackson-databind: Duration XMLGregorianCalendar Unbounded Number Parse DoS | introduced 3.2.0, fixed 3.2.2 | 3.2.2 | 2026-09-28 |
+| [GHSA-q4xh-88c3-wmh7](https://github.com/advisories/GHSA-q4xh-88c3-wmh7) (CVE-2026-68497) | HIGH | jackson-databind: Duration XMLGregorianCalendar Unbounded Number Parse DoS | introduced 3.0.0, fixed 3.1.6 | 3.1.6 | 2026-09-28 |
 | [GHSA-wjgm-6hv5-3cvf](https://github.com/advisories/GHSA-wjgm-6hv5-3cvf) (CVE-2026-19032) | MODERATE | jackson-databind: Path Deserialization Missing Scheme Allowlist for FileSystemProvider Resolution | introduced 3.0.0, fixed 3.1.6 | 3.1.6 | 2026-09-28 |
 | [GHSA-wjgm-6hv5-3cvf](https://github.com/advisories/GHSA-wjgm-6hv5-3cvf) (CVE-2026-19032) | MODERATE | jackson-databind: Path Deserialization Missing Scheme Allowlist for FileSystemProvider Resolution | introduced 3.2.0, fixed 3.2.2 | 3.2.2 | 2026-09-28 |
 | [GHSA-vvgp-rfg2-7rr6](https://github.com/advisories/GHSA-vvgp-rfg2-7rr6) (CVE-2026-77310) | MODERATE | jackson-databind: Incomplete fix for CVE-2026-54514: eager DNS resolution (SSRF) still present in InetAddress deserialization | introduced 3.0.0, fixed 3.1.5 | 3.1.5 | 2026-09-28 |

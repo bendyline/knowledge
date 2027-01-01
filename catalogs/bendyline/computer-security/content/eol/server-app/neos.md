@@ -65,6 +65,7 @@ Changelog link template: `https://neos.readthedocs.io/en/__RELEASE_CYCLE__/Appen
 ### Identifiers
 
 - **purl**: `pkg:composer/neos/neos`
+- **purl**: `pkg:github/neos/neos`
 - **cpe**: `cpe:2.3:a:neos:neos_cms`
 
 ### Auto

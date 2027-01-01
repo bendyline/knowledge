@@ -47,6 +47,7 @@ Changelog link template: `https://github.com/duckdb/duckdb/releases/tag/v__LATES
 
 ### Identifiers
 
+- **purl**: `pkg:github/duckdb/duckdb`
 - **repology**: duckdb
 - **cpe**: `cpe:2.3:a:duckdb:duckdb`
 

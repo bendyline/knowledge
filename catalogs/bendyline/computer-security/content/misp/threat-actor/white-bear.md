@@ -41,7 +41,13 @@ From February to September 2016, WhiteBear activity was narrowly focused on emba
 - Government
 - Private sector
 
+## Related
+
+- linked-to: [Turla](turla.md) (fa80877c-f509-4daf-8b62-20aba1635f68) — `estimative-language:likelihood-probability="likely"`
+- similar: 7a19ecb1-3c65-4de3-a230-993516aed6a6 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+
 ## References
 
 - <https://securelist.com/introducing-whitebear/81638/>
-- <https://www.cfr.org/interactive/cyber-operations/whitebear>
+- <https://www.cfr.org/cyber-operations/whitebear>
+- <https://attack.mitre.org/groups/G0010/>

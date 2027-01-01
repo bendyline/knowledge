@@ -57,6 +57,7 @@ Changelog link template: `https://docs.cfengine.com/docs/__RELEASE_CYCLE__/relea
 
 - **repology**: cfengine
 - **purl**: `pkg:brew/cfengine`
+- **purl**: `pkg:github/cfengine/core`
 - **cpe**: `cpe:2.3:a:gnu:cfengine`
 - **cpe**: `cpe:/a:gnu:cfengine`
 

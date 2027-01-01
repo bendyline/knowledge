@@ -64,6 +64,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 - **versionCommand**: java -version
 - **releasePolicyLink**: <https://sapmachine.io/docs/maintenance-and-support>
 
+### Identifiers
+
+- **purl**: `pkg:github/sap/sapmachine`
+
 ### Auto
 
 - **methods**:

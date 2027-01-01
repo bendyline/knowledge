@@ -23,7 +23,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2 | 2021-12-01 | No | No | 2.279.0 | 2026-12-11 | <https://github.com/aws/aws-cdk/releases/tag/v2.279.0> |
+| 2 | 2021-12-01 | No | No | 2.280.1 | 2026-12-30 | <https://github.com/aws/aws-cdk/releases/tag/v2.280.1> |
 
 Changelog link template: `https://github.com/aws/aws-cdk/releases/tag/v__LATEST__`
 

@@ -15,8 +15,13 @@ This group started operating during the first quarter of 2022. They published sa
 | Field | Value |
 | --- | --- |
 | Target categories (CFR) | Private sector |
+| ransomlook-reference | <https://www.ransomlook.io/group/ransomhouse> |
 | UUID | 4d522fad-452c-46be-94ea-5803aec9b709 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 00a6fc79-8a29-417b-a298-adc8e17d8aba (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

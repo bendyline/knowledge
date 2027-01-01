@@ -20,11 +20,11 @@ Security advisories reviewed by GitHub for the Hex package plug: 22 advisories (
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-j43x-5hjq-rgxf](../../2026/09/GHSA-j43x-5hjq-rgxf.md) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.15.0, fixed 1.15.5 | 1.15.5 | 2026-09-23 |
-| [GHSA-j43x-5hjq-rgxf](../../2026/09/GHSA-j43x-5hjq-rgxf.md) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.16.0, fixed 1.16.4 | 1.16.4 | 2026-09-23 |
-| [GHSA-j43x-5hjq-rgxf](../../2026/09/GHSA-j43x-5hjq-rgxf.md) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.17.0, fixed 1.17.2 | 1.17.2 | 2026-09-23 |
-| [GHSA-j43x-5hjq-rgxf](../../2026/09/GHSA-j43x-5hjq-rgxf.md) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.18.0, fixed 1.18.3 | 1.18.3 | 2026-09-23 |
-| [GHSA-j43x-5hjq-rgxf](../../2026/09/GHSA-j43x-5hjq-rgxf.md) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.19.0, fixed 1.19.3 | 1.19.3 | 2026-09-23 |
+| [GHSA-j43x-5hjq-rgxf](https://github.com/advisories/GHSA-j43x-5hjq-rgxf) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.15.0, fixed 1.15.5 | 1.15.5 | 2026-09-23 |
+| [GHSA-j43x-5hjq-rgxf](https://github.com/advisories/GHSA-j43x-5hjq-rgxf) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.16.0, fixed 1.16.4 | 1.16.4 | 2026-09-23 |
+| [GHSA-j43x-5hjq-rgxf](https://github.com/advisories/GHSA-j43x-5hjq-rgxf) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.17.0, fixed 1.17.2 | 1.17.2 | 2026-09-23 |
+| [GHSA-j43x-5hjq-rgxf](https://github.com/advisories/GHSA-j43x-5hjq-rgxf) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.18.0, fixed 1.18.3 | 1.18.3 | 2026-09-23 |
+| [GHSA-j43x-5hjq-rgxf](https://github.com/advisories/GHSA-j43x-5hjq-rgxf) (CVE-2026-54892) | HIGH | Plug: quadratic-time decoding of nested query/body parameters enables denial of service | introduced 1.19.0, fixed 1.19.3 | 1.19.3 | 2026-09-23 |
 | [GHSA-468c-vq7p-gh64](https://github.com/advisories/GHSA-468c-vq7p-gh64) (CVE-2026-8468) | HIGH | Plug: Unbounded buffer accumulation in multipart header parsing causes denial of service | introduced 1.4.0, fixed 1.15.4 | 1.15.4 | 2026-05-20 |
 | [GHSA-468c-vq7p-gh64](https://github.com/advisories/GHSA-468c-vq7p-gh64) (CVE-2026-8468) | HIGH | Plug: Unbounded buffer accumulation in multipart header parsing causes denial of service | introduced 1.16.0, fixed 1.16.3 | 1.16.3 | 2026-05-20 |
 | [GHSA-468c-vq7p-gh64](https://github.com/advisories/GHSA-468c-vq7p-gh64) (CVE-2026-8468) | HIGH | Plug: Unbounded buffer accumulation in multipart header parsing causes denial of service | introduced 1.17.0, fixed 1.17.1 | 1.17.1 | 2026-05-20 |

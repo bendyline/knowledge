@@ -51,7 +51,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | Active support | LTS support | Latest version | Latest release date | supportedLinux | supportedFreeBSD | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.4 | 2025-12-18 | No | No | 2.4.5 | 2026-12-03 | 4.18 - 6.18 | 14, 15, 16 | <https://github.com/openzfs/zfs/releases/tag/zfs-2.4.5> |
-| 2.3 | 2024-10-17 | 2025-12-18 | No | 2.3.9 | 2026-08-21 | 4.18 - 6.15 | 13.3+, 14.0+ | <https://github.com/openzfs/zfs/releases/tag/zfs-2.3.9> |
+| 2.3 | 2024-10-17 | 2025-12-18 | No | 2.3.10 | 2026-12-23 | 4.18 - 6.15 | 13.3+, 14.0+ | <https://github.com/openzfs/zfs/releases/tag/zfs-2.3.10> |
 | 2.2 | 2023-07-27 | 2025-01-13 | No | 2.2.12 | 2026-12-01 | 4.18 - 6.15 | 13.3+, 14.0+ | <https://github.com/openzfs/zfs/releases/tag/zfs-2.2.12> |
 | 2.1 | 2021-04-19 | 2023-10-12 | 2025-01-13 | 2.1.16 | 2024-12-06 | 3.10 - 6.7 | 12.2+ | <https://github.com/openzfs/zfs/releases/tag/zfs-2.1.16> |
 | 2.0 | 2020-11-30 | 2021-07-02 | 2021-12-23 | 2.0.7 | 2021-12-23 | 3.10 - 5.15 | 12.2+ | <https://github.com/openzfs/zfs/releases/tag/zfs-2.0.7> |
@@ -81,6 +81,7 @@ Changelog link template: `https://github.com/openzfs/zfs/releases/tag/zfs-__LATE
 
 ### Identifiers
 
+- **purl**: `pkg:github/openzfs/zfs`
 - **repology**: openzfs
 - **cpe**: `cpe:/a:openzfs:openzfs`
 - **cpe**: `cpe:2.3:a:openzfs:openzfs`

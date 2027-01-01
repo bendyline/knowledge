@@ -53,6 +53,7 @@ Changelog link template: `https://docs.dependencytrack.org/changelog/`
 
 ### Identifiers
 
+- **purl**: `pkg:github/dependencytrack/dependency-track`
 - **repology**: dependency-track
 - **cpe**: `cpe:/a:owasp:dependency-track`
 - **cpe**: `cpe:2.3:a:owasp:dependency-track`

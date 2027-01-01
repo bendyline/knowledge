@@ -19,8 +19,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 2026-08-26 | No | 12.29.0 | 2026-12-10 | <https://github.com/pnpm/pnpm/releases/tag/v12.29.0> |
-| 11 | 2026-04-28 | 2027-04-30 | 11.29.1 | 2026-12-10 | <https://github.com/pnpm/pnpm/releases/tag/v11.29.1> |
+| 12 | 2026-08-26 | No | 12.31.0 | 2026-12-25 | <https://github.com/pnpm/pnpm/releases/tag/v12.31.0> |
+| 11 | 2026-04-28 | 2027-04-30 | 11.29.2 | 2026-12-30 | <https://github.com/pnpm/pnpm/releases/tag/v11.29.2> |
 | 10 | 2025-01-07 | 2027-04-30 | 10.34.10 | 2026-12-10 | <https://github.com/pnpm/pnpm/releases/tag/v10.34.10> |
 | 9 | 2024-04-16 | 2026-04-30 | 9.15.9 | 2025-03-10 | <https://github.com/pnpm/pnpm/releases/tag/v9.15.9> |
 | 8 | 2023-03-27 | 2025-04-30 | 8.15.9 | 2024-07-17 | <https://github.com/pnpm/pnpm/releases/tag/v8.15.9> |

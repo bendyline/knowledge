@@ -26,7 +26,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2025-12-04 | No | 1.1 | 2026-05-28 | <https://www.proxmox.com/en/about/company-details/press-releases/proxmox-datacenter-manager-1-1> |
+| 1 | 2025-12-04 | No | 1.2 | 2026-12-02 | <https://www.proxmox.com/en/about/company-details/press-releases/proxmox-datacenter-manager-1-2> |
 | 0 | 2024-12-19 | 2025-12-04 | 0.1 | 2024-12-19 | <https://www.proxmox.com/en/about/company-details/press-releases/proxmox-datacenter-manager-alpha> |
 
 Changelog link template: `https://pdm.proxmox.com/docs/roadmap.html#release-history`

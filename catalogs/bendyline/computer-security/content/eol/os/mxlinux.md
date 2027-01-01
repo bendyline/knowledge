@@ -35,7 +35,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Codename | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 25 | Infinity | 2025-11-09 | 2028-08-31 | 2030-06-30 | 25.3 | 2026-09-20 | <https://mxlinux.org/blog/mx-25-infinity-isos-now-available/> |
+| 25 | Infinity | 2025-11-09 | 2028-08-31 | 2030-06-30 | 25.4 | 2026-12-24 | <https://mxlinux.org/blog/mx-25-infinity-isos-now-available/> |
 | 23 | Libretto | 2023-07-31 | 2026-06-10 | 2028-06-10 | 23.6 | 2025-04-14 | <https://mxlinux.org/blog/mx-23-libretto-now-available/> |
 | 21 | Wildflower | 2021-10-21 | 2024-06-30 | 2026-06-30 | 21.3 | 2023-01-15 | <https://mxlinux.org/blog/mx-21-3-wildflower-released/> |
 | 19 | Patito Feo | 2019-10-22 | 2022-09-10 | 2024-06-30 | 19.4 | 2021-04-01 | <https://mxlinux.org/blog/mx-19-4-now-available/> |

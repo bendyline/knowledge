@@ -32,7 +32,7 @@ Greenbug was discovered targeting a range of organizations in the Middle East in
 ## Related
 
 - similar: [CHRYSENE](chrysene.md) (a0082cfa-32e2-42b8-92d8-5c7a7409dcf1) — `estimative-language:likelihood-probability="likely"`
-- similar: b96e02f1-4037-463f-b158-5a964352f8d9 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- similar: 4ca1929c-7d64-4aab-b849-badbfc0c760d (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 

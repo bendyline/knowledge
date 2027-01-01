@@ -14,8 +14,13 @@ ExfilSquad is an emerging data-extortion group that surfaced on July 26, 2026, o
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/exfilsquad> |
 | UUID | ccf8ceb7-a926-4a29-b045-fb99f24025ba |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 158e98cb-837e-5551-85aa-a3c37cddfd27 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

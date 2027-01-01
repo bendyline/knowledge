@@ -21,6 +21,6 @@ Security advisories reviewed by GitHub for the PyPI package anyio: 3 advisories 
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-3w57-8xmc-8v26](../../2026/09/GHSA-3w57-8xmc-8v26.md) (CVE-2026-63349) | HIGH | AnyIO run_process/open_process ignores extra_groups and can retain parent supplementary groups | introduced 4.14.0, fixed 4.14.2 | 4.14.2 | 2026-09-18 |
-| [GHSA-82r6-8w77-94w6](../../2026/09/GHSA-82r6-8w77-94w6.md) (CVE-2026-63374) | CRITICAL | AnyIO: TLSStream IDNA 2003 host name encoding enables potential TLS certificate spoofing | introduced 0, fixed 4.14.2 | 4.14.2 | 2026-09-18 |
+| [GHSA-3w57-8xmc-8v26](https://github.com/advisories/GHSA-3w57-8xmc-8v26) (CVE-2026-63349) | HIGH | AnyIO run_process/open_process ignores extra_groups and can retain parent supplementary groups | introduced 4.14.0, fixed 4.14.2 | 4.14.2 | 2026-09-18 |
+| [GHSA-82r6-8w77-94w6](https://github.com/advisories/GHSA-82r6-8w77-94w6) (CVE-2026-63374) | CRITICAL | AnyIO: TLSStream IDNA 2003 host name encoding enables potential TLS certificate spoofing | introduced 0, fixed 4.14.2 | 4.14.2 | 2026-09-18 |
 | [GHSA-5p39-cfhj-2xmp](https://github.com/advisories/GHSA-5p39-cfhj-2xmp) (CVE-2026-64847) | MODERATE | AnyIO process-pool workers can block indefinitely on undrained stderr | introduced 0, fixed 4.14.2 | 4.14.2 | 2026-09-18 |

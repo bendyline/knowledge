@@ -9,19 +9,20 @@ aliases:
 ghsaPackage:
   ecosystem: "Go"
   name: "helm.sh/helm/v3"
-  advisories: 25
-  moderate: 15
+  advisories: 26
+  moderate: 16
   high: 5
   low: 5
-  latest: "2026-04-10"
+  latest: "2026-07-17"
 ---
 
 # helm.sh/helm/v3
 
-Security advisories reviewed by GitHub for the Go package helm.sh/helm/v3: 25 advisories (5 high, 15 moderate, 5 low), most recently published 2026-04-10. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=helm.sh%2Fhelm%2Fv3>.
+Security advisories reviewed by GitHub for the Go package helm.sh/helm/v3: 26 advisories (5 high, 16 moderate, 5 low), most recently published 2026-07-17. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=helm.sh%2Fhelm%2Fv3>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-5gjx-96wq-c8r2](https://github.com/advisories/GHSA-5gjx-96wq-c8r2) (CVE-2026-63308) | MODERATE | Helm Files.Lines can fail chart rendering when a chart file is empty | introduced 3.13.0-rc.1, fixed 3.21.4 | 3.21.4 | 2026-07-17 |
 | [GHSA-hr2v-4r36-88hr](https://github.com/advisories/GHSA-hr2v-4r36-88hr) (CVE-2026-35206) | MODERATE | Helm Chart extraction output directory collapse via \`Chart.yaml\` name dot-segment | introduced 0, fixed 3.20.2 | 3.20.2 | 2026-04-10 |
 | [GHSA-f9f8-9pmf-xv68](https://github.com/advisories/GHSA-f9f8-9pmf-xv68) (CVE-2025-55198) | MODERATE | Helm May Panic Due To Incorrect YAML Content | introduced 0, fixed 3.18.5 | 3.18.5 | 2025-08-14 |
 | [GHSA-9h84-qmv7-982p](https://github.com/advisories/GHSA-9h84-qmv7-982p) (CVE-2025-55199) | MODERATE | Helm Charts with Specific JSON Schema Values Can Cause Memory Exhaustion | introduced 0, fixed 3.18.5 | 3.18.5 | 2025-08-14 |

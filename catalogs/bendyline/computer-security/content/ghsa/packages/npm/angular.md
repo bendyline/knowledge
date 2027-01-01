@@ -8,19 +8,21 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "angular"
-  advisories: 15
-  high: 3
+  advisories: 17
+  high: 5
   low: 3
   moderate: 9
-  latest: "2026-06-24"
+  latest: "2026-12-21"
 ---
 
 # angular
 
-Security advisories reviewed by GitHub for the npm package angular: 15 advisories (3 high, 9 moderate, 3 low), most recently published 2026-06-24. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=angular>.
+Security advisories reviewed by GitHub for the npm package angular: 17 advisories (5 high, 9 moderate, 3 low), most recently published 2026-12-21. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=angular>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-pcmw-cx88-24f9](../../2026/12/GHSA-pcmw-cx88-24f9.md) (CVE-2026-155758) | HIGH | AngularJS: XSS via '\<area\>' link URL sanitization bypass | introduced 1.1.3, last_affected 1.1.8 |  | 2026-12-21 |
+| [GHSA-pcmw-cx88-24f9](../../2026/12/GHSA-pcmw-cx88-24f9.md) (CVE-2026-155758) | HIGH | AngularJS: XSS via '\<area\>' link URL sanitization bypass | introduced 1.0.5, last_affected 1.0.8 |  | 2026-12-21 |
 | [GHSA-7x27-g8rg-x87w](https://github.com/advisories/GHSA-7x27-g8rg-x87w) (CVE-2026-11998) | HIGH | Angular's deprecated package has a Cross-Site Scripting issue | introduced 1.2.0-rc.3, last_affected 1.8.3 |  | 2026-06-24 |
 | [GHSA-j58c-ww9w-pwp5](https://github.com/advisories/GHSA-j58c-ww9w-pwp5) (CVE-2025-0716) | LOW | AngularJS improperly sanitizes SVG elements | introduced 0, last_affected 1.8.3 |  | 2025-04-29 |
 | [GHSA-m9gf-397r-hwpg](https://github.com/advisories/GHSA-m9gf-397r-hwpg) (CVE-2024-8372) | LOW | AngularJS allows attackers to bypass common image source restrictions | introduced 1.3.0-rc.4, last_affected 1.8.3 |  | 2024-09-09 |

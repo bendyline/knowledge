@@ -14,8 +14,13 @@ Sinobi is a financially motivated ransomware group that employs data theft and e
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/sinobi> |
 | UUID | 8e156f06-5e7b-404b-aeab-25f94fa2ba9e |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 2a80eeca-bbb8-5b09-bebd-8d791d0f73c3 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

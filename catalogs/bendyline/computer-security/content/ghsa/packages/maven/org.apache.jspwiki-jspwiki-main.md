@@ -9,19 +9,24 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.apache.jspwiki:jspwiki-main"
-  advisories: 18
-  moderate: 15
-  high: 2
-  critical: 1
-  latest: "2025-07-31"
+  advisories: 23
+  critical: 2
+  high: 5
+  moderate: 16
+  latest: "2026-07-30"
 ---
 
 # org.apache.jspwiki\:jspwiki-main
 
-Security advisories reviewed by GitHub for the Maven package org.apache.jspwiki\:jspwiki-main: 18 advisories (1 critical, 2 high, 15 moderate), most recently published 2025-07-31. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.jspwiki%3Ajspwiki-main>.
+Security advisories reviewed by GitHub for the Maven package org.apache.jspwiki\:jspwiki-main: 23 advisories (2 critical, 5 high, 16 moderate), most recently published 2026-07-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.jspwiki%3Ajspwiki-main>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-3qxc-7g4v-3gm9](https://github.com/advisories/GHSA-3qxc-7g4v-3gm9) (CVE-2026-28812) | CRITICAL | Apache JSPWiki: UserManager lack of checks allows impersonation | introduced 0, fixed 2.12.4 | 2.12.4 | 2026-07-30 |
+| [GHSA-59wm-6vhj-9fgr](https://github.com/advisories/GHSA-59wm-6vhj-9fgr) (CVE-2026-28813) | HIGH | Apache JSPWiki is vulnerable to JSON Hijacking, which leads to CSRF vulnerabilities | introduced 0, fixed 2.12.4 | 2.12.4 | 2026-07-30 |
+| [GHSA-9c4x-gmwm-cj68](https://github.com/advisories/GHSA-9c4x-gmwm-cj68) (CVE-2026-28814) | HIGH | Apache JSPWiki has Arbitrary Wiki Markup rendering due to lack of authentication | introduced 0, fixed 2.12.4 | 2.12.4 | 2026-07-30 |
+| [GHSA-g956-w8r6-2m72](https://github.com/advisories/GHSA-g956-w8r6-2m72) (CVE-2026-48910) | MODERATE | Apache JSPWiki is vulnerable to Cross-site Scripting | introduced 0, fixed 2.12.4 | 2.12.4 | 2026-07-30 |
+| [GHSA-4xg4-cv39-wq7w](https://github.com/advisories/GHSA-4xg4-cv39-wq7w) (CVE-2026-28811) | HIGH | Apache JSPWiki has Debug Messages Revealing Unnecessary Information | introduced 0, fixed 2.12.4 | 2.12.4 | 2026-07-30 |
 | [GHSA-72ww-4rcw-mc62](https://github.com/advisories/GHSA-72ww-4rcw-mc62) (CVE-2025-24854) | MODERATE | Apache JSPWiki Cross-Site Scripting (XSS) Vulnerability in the Image Plugin | introduced 0, fixed 2.12.3 | 2.12.3 | 2025-07-31 |
 | [GHSA-rrff-chj9-w4c7](https://github.com/advisories/GHSA-rrff-chj9-w4c7) (CVE-2025-24853) | MODERATE | Apache JSPWiki Cross-Site Scripting (XSS) Vulnerability via Header Link Rendering | introduced 0, fixed 2.12.3 | 2.12.3 | 2025-07-31 |
 | [GHSA-36gf-vpj2-j42w](https://github.com/advisories/GHSA-36gf-vpj2-j42w) (CVE-2024-27136) | MODERATE | Cross site scripting in Apache JSPWiki | introduced 0, fixed 2.12.2 | 2.12.2 | 2024-06-24 |

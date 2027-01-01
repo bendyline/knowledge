@@ -8,19 +8,20 @@ aliases:
 ghsaPackage:
   ecosystem: "NuGet"
   name: "Scriban.Signed"
-  advisories: 14
+  advisories: 15
+  high: 9
   moderate: 5
-  high: 8
   critical: 1
-  latest: "2026-06-26"
+  latest: "2026-07-06"
 ---
 
 # Scriban.Signed
 
-Security advisories reviewed by GitHub for the NuGet package Scriban.Signed: 14 advisories (1 critical, 8 high, 5 moderate), most recently published 2026-06-26. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=NuGet&q=Scriban.Signed>.
+Security advisories reviewed by GitHub for the NuGet package Scriban.Signed: 15 advisories (1 critical, 9 high, 5 moderate), most recently published 2026-07-06. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=NuGet&q=Scriban.Signed>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-7jvp-hj45-2f2m](https://github.com/advisories/GHSA-7jvp-hj45-2f2m) | HIGH | Scriban: Template Writes to Arbitrary CLR Properties via \`TypedObjectAccessor\` (Mass Assignment + \`private\` / \`init\` / \`internal\` Setter Bypass) | introduced 0, fixed 7.2.2 | 7.2.2 | 2026-07-06 |
 | [GHSA-6q7j-xr26-3h2c](https://github.com/advisories/GHSA-6q7j-xr26-3h2c) | MODERATE | Scriban: ExpressionDepthLimit guard is non-enforcing — parser-recursion DoS in 6.6.0–7.2.0 (incomplete fix for GHSA-wgh7-7m3c-fx25 / GHSA-p6q4-fgr8-vx4p) | introduced 6.6.0, fixed 7.2.1 | 7.2.1 | 2026-06-26 |
 | [GHSA-q6rr-fm2g-g5x8](https://github.com/advisories/GHSA-q6rr-fm2g-g5x8) | MODERATE | Scriban: array \* int (ScriptArray\<T\>.TryEvaluate) bypasses LoopLimit — incomplete fix for GHSA-c875-h985-hvrc, missed sibling of GHSA-24c8-4792-22hx | introduced 3.0.0, fixed 7.2.1 | 7.2.1 | 2026-06-26 |
 | [GHSA-24c8-4792-22hx](https://github.com/advisories/GHSA-24c8-4792-22hx) | HIGH | Scriban: array.insert_at index parameter DoS bypasses LoopLimit and LimitToString | introduced 0, fixed 7.2.0 | 7.2.0 | 2026-05-19 |

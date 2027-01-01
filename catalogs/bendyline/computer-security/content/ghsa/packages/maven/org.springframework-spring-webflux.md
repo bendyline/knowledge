@@ -9,20 +9,26 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.springframework:spring-webflux"
-  advisories: 69
+  advisories: 75
+  high: 19
   critical: 10
   moderate: 38
-  high: 13
   low: 8
   latest: "2026-08-27"
 ---
 
 # org.springframework\:spring-webflux
 
-Security advisories reviewed by GitHub for the Maven package org.springframework\:spring-webflux: 69 advisories (10 critical, 13 high, 38 moderate, 8 low), most recently published 2026-08-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework%3Aspring-webflux>.
+Security advisories reviewed by GitHub for the Maven package org.springframework\:spring-webflux: 75 advisories (10 critical, 19 high, 38 moderate, 8 low), most recently published 2026-08-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework%3Aspring-webflux>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-vw3r-pj6g-mjg8](https://github.com/advisories/GHSA-vw3r-pj6g-mjg8) (CVE-2026-47893) | HIGH | Spring WebFlux WebSocket handshake exceptions may expose request headers | introduced 7.0.0, fixed 7.0.9 | 7.0.9 | 2026-08-27 |
+| [GHSA-vw3r-pj6g-mjg8](https://github.com/advisories/GHSA-vw3r-pj6g-mjg8) (CVE-2026-47893) | HIGH | Spring WebFlux WebSocket handshake exceptions may expose request headers | introduced 6.2.0, last_affected 6.2.19 |  | 2026-08-27 |
+| [GHSA-vw3r-pj6g-mjg8](https://github.com/advisories/GHSA-vw3r-pj6g-mjg8) (CVE-2026-47893) | HIGH | Spring WebFlux WebSocket handshake exceptions may expose request headers | introduced 6.1.0, last_affected 6.1.21 |  | 2026-08-27 |
+| [GHSA-vw3r-pj6g-mjg8](https://github.com/advisories/GHSA-vw3r-pj6g-mjg8) (CVE-2026-47893) | HIGH | Spring WebFlux WebSocket handshake exceptions may expose request headers | introduced 6.0.0, last_affected 6.0.23 |  | 2026-08-27 |
+| [GHSA-vw3r-pj6g-mjg8](https://github.com/advisories/GHSA-vw3r-pj6g-mjg8) (CVE-2026-47893) | HIGH | Spring WebFlux WebSocket handshake exceptions may expose request headers | introduced 5.3.0, last_affected 5.3.39 |  | 2026-08-27 |
+| [GHSA-vw3r-pj6g-mjg8](https://github.com/advisories/GHSA-vw3r-pj6g-mjg8) (CVE-2026-47893) | HIGH | Spring WebFlux WebSocket handshake exceptions may expose request headers | introduced 0, last_affected 5.2.25.RELEASE |  | 2026-08-27 |
 | [GHSA-9qf2-26p9-2q2q](https://github.com/advisories/GHSA-9qf2-26p9-2q2q) (CVE-2026-47892) | CRITICAL | Spring Framework Header Predicate Bypass in WebFlux Functional Endpoints | introduced 5.2.5.RELEASE, last_affected 5.2.25.RELEASE |  | 2026-08-27 |
 | [GHSA-9qf2-26p9-2q2q](https://github.com/advisories/GHSA-9qf2-26p9-2q2q) (CVE-2026-47892) | CRITICAL | Spring Framework Header Predicate Bypass in WebFlux Functional Endpoints | introduced 5.3.0, last_affected 5.3.49 |  | 2026-08-27 |
 | [GHSA-9qf2-26p9-2q2q](https://github.com/advisories/GHSA-9qf2-26p9-2q2q) (CVE-2026-47892) | CRITICAL | Spring Framework Header Predicate Bypass in WebFlux Functional Endpoints | introduced 6.0.0, last_affected 6.0.30 |  | 2026-08-27 |

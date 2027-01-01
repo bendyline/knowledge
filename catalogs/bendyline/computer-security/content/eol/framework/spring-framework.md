@@ -33,8 +33,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | OSS support | Commercial Support | Latest version | Latest release date | Changelog | supportedJavaVersions | supportedJakartaEEVersions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7.1 | 2026-11-30 |  | 2027-12-31 | 2028-12-31 | 7.1.0 | 2026-11-19 | <https://github.com/spring-projects/spring-framework/releases/tag/v7.1.0> | 17 - 27 | 11 - 12 |
-| 7.0 | 2025-11-30 |  | 2027-07-31 | 2028-07-31 | 7.0.11 | 2026-11-19 | <https://github.com/spring-projects/spring-framework/releases/tag/v7.0.11> | 17 - 25 | 11 - 12 |
+| 7.1 | 2026-11-30 |  | 2027-12-31 | 2028-12-31 | 7.1.1 | 2026-12-17 | <https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1> | 17 - 27 | 11 - 12 |
+| 7.0 | 2025-11-30 |  | 2027-07-31 | 2028-07-31 | 7.0.12 | 2026-12-17 | <https://github.com/spring-projects/spring-framework/releases/tag/v7.0.12> | 17 - 25 | 11 - 12 |
 | 6.2 | 2024-11-30 |  | 2026-06-30 | 2032-06-30 | 6.2.19 | 2026-06-08 | <https://github.com/spring-projects/spring-framework/releases/tag/v6.2.19> | 17 - 25 | 9 - 10 |
 | 6.1 | 2023-11-30 |  | 2025-06-30 | 2032-06-30 | 6.1.21 | 2025-06-12 | <https://github.com/spring-projects/spring-framework/releases/tag/v6.1.21> | 17 - 23 | 9 - 10 |
 | 6.0 | 2022-11-30 |  | 2024-06-30 | 2032-06-30 | 6.0.23 | 2024-08-14 | <https://github.com/spring-projects/spring-framework/releases/tag/v6.0.23> | 17 - 21 | 9 - 10 |

@@ -70,6 +70,7 @@ Changelog link template: `https://docs.docker.com/engine/release-notes/{% assign
 
 ### Identifiers
 
+- **purl**: `pkg:github/moby/moby`
 - **repology**: docker-ce
 - **repology**: docker-containers
 - **repology**: moby

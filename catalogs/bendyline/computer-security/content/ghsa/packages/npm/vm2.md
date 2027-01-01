@@ -8,20 +8,22 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "vm2"
-  advisories: 108
-  critical: 71
+  advisories: 112
+  critical: 75
   high: 19
   moderate: 16
   low: 2
-  latest: "2026-10-07"
+  latest: "2026-12-22"
 ---
 
 # vm2
 
-Security advisories reviewed by GitHub for the npm package vm2: 108 advisories (71 critical, 19 high, 16 moderate, 2 low), most recently published 2026-10-07. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=vm2>.
+Security advisories reviewed by GitHub for the npm package vm2: 112 advisories (75 critical, 19 high, 16 moderate, 2 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=vm2>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-6454-5x88-m6jw](../../2026/12/GHSA-6454-5x88-m6jw.md) (CVE-2026-93606) | CRITICAL | vm2 host Promise species handling allows sandbox escape | introduced 0, fixed 3.12.1 | 3.12.1 | 2026-12-22 |
+| [GHSA-j89j-5m6r-cr2q](../../2026/12/GHSA-j89j-5m6r-cr2q.md) (CVE-2026-93603) | CRITICAL | vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function | introduced 0, fixed 3.12.1 | 3.12.1 | 2026-12-22 |
 | [GHSA-pq68-rvw4-xp4r](../../2026/10/GHSA-pq68-rvw4-xp4r.md) (CVE-2026-93605) | CRITICAL | vm2 contains a sandbox escape vulnerability | introduced 0, fixed 3.12.1 | 3.12.1 | 2026-10-07 |
 | [GHSA-5h3f-q97h-ccvc](../../2026/10/GHSA-5h3f-q97h-ccvc.md) (CVE-2026-100721) | CRITICAL | vm2: NodeVM custom resolution bypasses external path boundaries | introduced 0, fixed 3.12.2 | 3.12.2 | 2026-10-05 |
 | [GHSA-2v2p-6j97-cjg9](../../2026/10/GHSA-2v2p-6j97-cjg9.md) (CVE-2026-100722) | HIGH | vm2: Host Promise rejection from an exposed constructor can terminate the vm2 host process | introduced 0, fixed 3.12.2 | 3.12.2 | 2026-10-05 |
@@ -38,24 +40,26 @@ Security advisories reviewed by GitHub for the npm package vm2: 108 advisories (
 | [GHSA-fcqc-726x-5wfc](../../2026/10/GHSA-fcqc-726x-5wfc.md) (CVE-2026-92947) | CRITICAL | vm2: Sandboxed code can read and write host-realm memory via Node's shared Buffer pool | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-05 |
 | [GHSA-wjwh-qqvp-g4p4](../../2026/10/GHSA-wjwh-qqvp-g4p4.md) (CVE-2026-92956) | CRITICAL | vm2 sandbox escape via WebAssembly.compileStreaming Promise species bypass | introduced 3.10.1, fixed 3.11.7 | 3.11.7 | 2026-10-05 |
 | [GHSA-jf8q-945g-9q4c](https://github.com/advisories/GHSA-jf8q-945g-9q4c) (CVE-2026-92952) | MODERATE | vm2: Incomplete nodejs.\* symbol filtering lets sandbox override host WebStream state checks | introduced 3.11.4, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-qhwx-74w5-xhxq](../../2026/10/GHSA-qhwx-74w5-xhxq.md) (CVE-2026-92948) | CRITICAL | vm2: NodeVM builtin allowlist bypass via node\:test.run() execArgv allows sandbox escape | introduced 3.9.6, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-jxxv-8r27-vm4p](../../2026/10/GHSA-jxxv-8r27-vm4p.md) (CVE-2026-92950) | HIGH | vm2 CLI provides no sandbox isolation - host-realm require() is reachable from sandboxed scripts | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-h85j-hv3c-qfgq](../../2026/10/GHSA-h85j-hv3c-qfgq.md) (CVE-2026-92940) | CRITICAL | vm2 exposes host HTTPS credentials and TLS traffic through globalAgent | introduced 3.11.3, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-c48m-32m9-vx93](../../2026/10/GHSA-c48m-32m9-vx93.md) (CVE-2026-92951) | CRITICAL | vm2 Custom Module Resolver Can Bypass the External Package Allowlist by Loading a Colliding Host Package | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-6rh5-qq4q-97xh](../../2026/10/GHSA-6rh5-qq4q-97xh.md) (CVE-2026-92958) | HIGH | vm2: NodeVM builtin denylist bypass via fs/promises despite -fs, allowing host filesystem writes | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-8686-vhfx-7r3j](../../2026/10/GHSA-8686-vhfx-7r3j.md) (CVE-2026-92957) | CRITICAL | vm2: NodeVM node:-prefixed negative builtin deny bypass exposes child_process | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-qhwx-74w5-xhxq](https://github.com/advisories/GHSA-qhwx-74w5-xhxq) (CVE-2026-92948) | CRITICAL | vm2: NodeVM builtin allowlist bypass via node\:test.run() execArgv allows sandbox escape | introduced 3.9.6, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-jxxv-8r27-vm4p](https://github.com/advisories/GHSA-jxxv-8r27-vm4p) (CVE-2026-92950) | HIGH | vm2 CLI provides no sandbox isolation - host-realm require() is reachable from sandboxed scripts | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-h85j-hv3c-qfgq](https://github.com/advisories/GHSA-h85j-hv3c-qfgq) (CVE-2026-92940) | CRITICAL | vm2 exposes host HTTPS credentials and TLS traffic through globalAgent | introduced 3.11.3, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-c48m-32m9-vx93](https://github.com/advisories/GHSA-c48m-32m9-vx93) (CVE-2026-92951) | CRITICAL | vm2 Custom Module Resolver Can Bypass the External Package Allowlist by Loading a Colliding Host Package | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-6rh5-qq4q-97xh](https://github.com/advisories/GHSA-6rh5-qq4q-97xh) (CVE-2026-92958) | HIGH | vm2: NodeVM builtin denylist bypass via fs/promises despite -fs, allowing host filesystem writes | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-8686-vhfx-7r3j](https://github.com/advisories/GHSA-8686-vhfx-7r3j) (CVE-2026-92957) | CRITICAL | vm2: NodeVM node:-prefixed negative builtin deny bypass exposes child_process | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
 | [GHSA-633r-hq9m-c4ff](https://github.com/advisories/GHSA-633r-hq9m-c4ff) (CVE-2026-92949) | MODERATE | vm2: vm.freeze()/vm.readonly() bypass via accessor descriptor | introduced 3.9.6, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-8hr7-r645-pc6w](../../2026/10/GHSA-8hr7-r645-pc6w.md) (CVE-2026-92935) | CRITICAL | vm2: NodeVM nesting guard accepts array-shaped require and permits host RCE | introduced 3.11.4, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-647f-g98j-qq25](../../2026/10/GHSA-647f-g98j-qq25.md) (CVE-2026-92937) | CRITICAL | vm2: GHSA-m283-3h24-438v fix bypass leads to host RCE via call/apply indirection | introduced 3.11.6, fixed 3.11.7; versions 3.11.6 | 3.11.7 | 2026-10-01 |
-| [GHSA-6w8r-xxw2-g3hx](../../2026/10/GHSA-6w8r-xxw2-g3hx.md) (CVE-2026-92938) | CRITICAL | vm2 allows a sandboxed plugin to execute native code through \`node\:sqlite\` | introduced 3.11.3, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-46pr-c5wc-xffx](../../2026/10/GHSA-46pr-c5wc-xffx.md) (CVE-2026-92939) | CRITICAL | vm2 crypto builtin loads attacker native code through setEngine | introduced 3.11.3, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-27g9-p43v-cw3v](../../2026/10/GHSA-27g9-p43v-cw3v.md) (CVE-2026-92944) | CRITICAL | vm2 sandbox escape on Node.js 26 through a stale PromiseThenLookupChain protector | introduced 3.10.2, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
-| [GHSA-98xx-8mx4-x7cm](../../2026/10/GHSA-98xx-8mx4-x7cm.md) (CVE-2026-92941) | CRITICAL | vm2 NodeVM can replace the host process TLS trust store | introduced 3.11.3, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-8hr7-r645-pc6w](https://github.com/advisories/GHSA-8hr7-r645-pc6w) (CVE-2026-92935) | CRITICAL | vm2: NodeVM nesting guard accepts array-shaped require and permits host RCE | introduced 3.11.4, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-647f-g98j-qq25](https://github.com/advisories/GHSA-647f-g98j-qq25) (CVE-2026-92937) | CRITICAL | vm2: GHSA-m283-3h24-438v fix bypass leads to host RCE via call/apply indirection | introduced 3.11.6, fixed 3.11.7; versions 3.11.6 | 3.11.7 | 2026-10-01 |
+| [GHSA-6w8r-xxw2-g3hx](https://github.com/advisories/GHSA-6w8r-xxw2-g3hx) (CVE-2026-92938) | CRITICAL | vm2 allows a sandboxed plugin to execute native code through \`node\:sqlite\` | introduced 3.11.3, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-46pr-c5wc-xffx](https://github.com/advisories/GHSA-46pr-c5wc-xffx) (CVE-2026-92939) | CRITICAL | vm2 crypto builtin loads attacker native code through setEngine | introduced 3.11.3, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-27g9-p43v-cw3v](https://github.com/advisories/GHSA-27g9-p43v-cw3v) (CVE-2026-92944) | CRITICAL | vm2 sandbox escape on Node.js 26 through a stale PromiseThenLookupChain protector | introduced 3.10.2, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
+| [GHSA-98xx-8mx4-x7cm](https://github.com/advisories/GHSA-98xx-8mx4-x7cm) (CVE-2026-92941) | CRITICAL | vm2 NodeVM can replace the host process TLS trust store | introduced 3.11.3, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
 | [GHSA-7q3f-wx44-378m](https://github.com/advisories/GHSA-7q3f-wx44-378m) (CVE-2026-92945) | MODERATE | vm2: External module allowlist uses a raw prefix test, so a prefix-sharing sibling package is treated as allowlisted | introduced 0, fixed 3.11.7 | 3.11.7 | 2026-10-01 |
 | [GHSA-43rv-jrfh-9mrr](https://github.com/advisories/GHSA-43rv-jrfh-9mrr) (withdrawn) | MODERATE | Duplicate Advisory: vm2: NodeVM zlib Buffers expose pooled host memory across the VM boundary | introduced 0, fixed 3.12.2 | 3.12.2 | 2026-09-27 |
-| [GHSA-7rr2-8fr3-fjqx](../../2026/09/GHSA-7rr2-8fr3-fjqx.md) (withdrawn) | HIGH | Duplicate Advisory: vm2: Host Promise rejection from an exposed constructor can terminate the vm2 host process | introduced 0, fixed 3.12.2 | 3.12.2 | 2026-09-27 |
-| [GHSA-c9wr-qm7p-p6vc](../../2026/09/GHSA-c9wr-qm7p-p6vc.md) (withdrawn) | CRITICAL | Duplicate Advisory: vm2: NodeVM custom resolution bypasses external path boundaries | introduced 0, fixed 3.12.2 | 3.12.2 | 2026-09-27 |
-| [GHSA-9hxx-m5g2-2q3h](../../2026/09/GHSA-9hxx-m5g2-2q3h.md) (withdrawn) | CRITICAL | Duplicate Advisory: vm2 contains a sandbox escape vulnerability | introduced 0, fixed 3.12.1 | 3.12.1 | 2026-09-18 |
+| [GHSA-7rr2-8fr3-fjqx](https://github.com/advisories/GHSA-7rr2-8fr3-fjqx) (withdrawn) | HIGH | Duplicate Advisory: vm2: Host Promise rejection from an exposed constructor can terminate the vm2 host process | introduced 0, fixed 3.12.2 | 3.12.2 | 2026-09-27 |
+| [GHSA-c9wr-qm7p-p6vc](https://github.com/advisories/GHSA-c9wr-qm7p-p6vc) (withdrawn) | CRITICAL | Duplicate Advisory: vm2: NodeVM custom resolution bypasses external path boundaries | introduced 0, fixed 3.12.2 | 3.12.2 | 2026-09-27 |
+| [GHSA-9hxx-m5g2-2q3h](https://github.com/advisories/GHSA-9hxx-m5g2-2q3h) (withdrawn) | CRITICAL | Duplicate Advisory: vm2 contains a sandbox escape vulnerability | introduced 0, fixed 3.12.1 | 3.12.1 | 2026-09-18 |
+| [GHSA-q84h-7qfg-c6j8](https://github.com/advisories/GHSA-q84h-7qfg-c6j8) (withdrawn) | CRITICAL | Duplicate Advisory: vm2 host Promise species handling allows sandbox escape | introduced 0 |  | 2026-09-18 |
+| [GHSA-2mqq-5j76-f3c6](https://github.com/advisories/GHSA-2mqq-5j76-f3c6) (withdrawn) | CRITICAL | Duplicate Advisory: vm2 sandbox escape through a nullish receiver on exposed non-strict host functions | introduced 0 |  | 2026-09-18 |
 | [GHSA-28q4-xrqh-9479](https://github.com/advisories/GHSA-28q4-xrqh-9479) (withdrawn) | CRITICAL | Duplicate Advisory: vm2: NodeVM node:-prefixed negative builtin deny bypass exposes child_process | introduced 0, last_affected 3.11.6 |  | 2026-09-17 |
 | [GHSA-538q-xxpg-6h4r](https://github.com/advisories/GHSA-538q-xxpg-6h4r) (withdrawn) | CRITICAL | Duplicate Advisory: vm2 sandbox escape via WebAssembly.compileStreaming Promise species bypass | introduced 3.10.1, last_affected 3.11.6 |  | 2026-09-17 |
 | [GHSA-5v7w-95g5-pj6q](https://github.com/advisories/GHSA-5v7w-95g5-pj6q) (withdrawn) | CRITICAL | Duplicate Advisory: Default VM can mutate host TypedArray and ArrayBuffer intrinsics after the host-prototype pollution fix | introduced 3.11.0, last_affected 3.11.7 |  | 2026-09-17 |

@@ -20,8 +20,8 @@ Security advisories reviewed by GitHub for the npm package @nestjs/platform-fast
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-9c5c-9qcx-q35q](../../2026/09/GHSA-9c5c-9qcx-q35q.md) | HIGH | @nestjs/platform-fastify: Path-scoped middleware bypass via absolute-form request targets | introduced 0, fixed 11.2.4 | 11.2.4 | 2026-09-30 |
-| [GHSA-9c5c-9qcx-q35q](../../2026/09/GHSA-9c5c-9qcx-q35q.md) | HIGH | @nestjs/platform-fastify: Path-scoped middleware bypass via absolute-form request targets | introduced 12.0.0, fixed 12.0.2 | 12.0.2 | 2026-09-30 |
+| [GHSA-9c5c-9qcx-q35q](https://github.com/advisories/GHSA-9c5c-9qcx-q35q) | HIGH | @nestjs/platform-fastify: Path-scoped middleware bypass via absolute-form request targets | introduced 0, fixed 11.2.4 | 11.2.4 | 2026-09-30 |
+| [GHSA-9c5c-9qcx-q35q](https://github.com/advisories/GHSA-9c5c-9qcx-q35q) | HIGH | @nestjs/platform-fastify: Path-scoped middleware bypass via absolute-form request targets | introduced 12.0.0, fixed 12.0.2 | 12.0.2 | 2026-09-30 |
 | [GHSA-6v32-fjc9-9qf6](https://github.com/advisories/GHSA-6v32-fjc9-9qf6) (CVE-2026-54281) | HIGH | Nest: Middleware Bypass on Fastify via Trailing Slash | introduced 0, fixed 11.1.24 | 11.1.24 | 2026-06-15 |
 | [GHSA-wf42-42fg-fg84](https://github.com/advisories/GHSA-wf42-42fg-fg84) (CVE-2026-33011) | HIGH | Nest Fastify HEAD Request Middleware Bypass | introduced 0, fixed 11.1.16 | 11.1.16 | 2026-03-17 |
 | [GHSA-r4wm-x892-vjmx](https://github.com/advisories/GHSA-r4wm-x892-vjmx) (CVE-2026-2293) | HIGH | Nest has a Fastify URL Encoding Middleware Bypass | introduced 0, fixed 11.1.14 | 11.1.14 | 2026-03-02 |

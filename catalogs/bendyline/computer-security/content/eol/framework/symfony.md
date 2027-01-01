@@ -32,10 +32,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 8.2 | 2026-11-28 |  | 2027-07-31 | 2027-07-31 | 8.2.2 | 2026-12-16 |  |
-| 8.1 | 2026-05-29 |  | 2027-01-31 | 2027-01-31 | 8.1.15 | 2026-12-16 |  |
+| 8.2 | 2026-11-28 |  | 2027-07-31 | 2027-07-31 | 8.2.3 | 2026-12-30 |  |
+| 8.1 | 2026-05-29 |  | 2027-01-31 | 2027-01-31 | 8.1.16 | 2026-12-30 |  |
 | 8.0 | 2025-11-27 |  | 2026-07-31 | 2026-07-31 | 8.0.16 | 2026-07-29 |  |
-| 7.4 | 2025-11-27 | Yes | 2028-11-30 | 2029-11-30 | 7.4.27 | 2026-12-16 |  |
+| 7.4 | 2025-11-27 | Yes | 2028-11-30 | 2029-11-30 | 7.4.28 | 2026-12-30 |  |
 | 7.3 | 2025-05-29 |  | 2026-01-31 | 2026-01-31 | 7.3.11 | 2026-01-28 |  |
 | 7.2 | 2024-11-29 |  | 2025-07-31 | 2025-07-31 | 7.2.9 | 2025-07-31 |  |
 | 7.1 | 2024-05-31 |  | 2025-01-31 | 2025-01-31 | 7.1.11 | 2025-01-29 |  |
@@ -79,6 +79,7 @@ Changelog link template: `https://symfony.com/blog/symfony-{{'__LATEST__'|replac
 
 ### Identifiers
 
+- **purl**: `pkg:github/symfony/symfony`
 - **repology**: `php:symfony`
 - **cpe**: `cpe:/a:sensiolabs:symfony`
 - **cpe**: `cpe:2.3:a:sensiolabs:symfony`

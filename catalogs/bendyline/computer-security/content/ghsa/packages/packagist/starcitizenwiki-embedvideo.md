@@ -20,7 +20,7 @@ Security advisories reviewed by GitHub for the Packagist package starcitizenwiki
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-v65j-hff3-753c](../../2026/09/GHSA-v65j-hff3-753c.md) (CVE-2026-57440) | HIGH | Mediawiki EmbedVideo Extension has stored XSS via malformed src url with \$wgEmbedVideoRequireConsent disabled | introduced 0, fixed 4.1.0 | 4.1.0 | 2026-09-25 |
+| [GHSA-v65j-hff3-753c](https://github.com/advisories/GHSA-v65j-hff3-753c) (CVE-2026-57440) | HIGH | Mediawiki EmbedVideo Extension has stored XSS via malformed src url with \$wgEmbedVideoRequireConsent disabled | introduced 0, fixed 4.1.0 | 4.1.0 | 2026-09-25 |
 | [GHSA-5c7p-g73q-rpg5](https://github.com/advisories/GHSA-5c7p-g73q-rpg5) (CVE-2026-55692) | HIGH | StarCitizenWiki Extension Embed Video: Stored XSS via malformed src url with \$wgEmbedVideoRequireConsent enabled | introduced 0, fixed 4.1.0 | 4.1.0 | 2026-06-19 |
 | [GHSA-7h5p-637f-jfr7](https://github.com/advisories/GHSA-7h5p-637f-jfr7) (CVE-2026-55691) | HIGH | StarCitizenWiki Extension Embed Video: Stored XSS via unsanitized class passed to template | introduced 0, fixed 4.1.0 | 4.1.0 | 2026-06-19 |
 | [GHSA-c29q-5xm7-5p62](https://github.com/advisories/GHSA-c29q-5xm7-5p62) (CVE-2026-55690) | HIGH | StarCitizenWiki Extension Embed Video: Stored XSS via unsanitized service name in exception text | introduced 0, fixed 4.1.0 | 4.1.0 | 2026-06-19 |

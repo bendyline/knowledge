@@ -83,7 +83,7 @@ Our analysis reveals that APT33 is a capable group that has carried out cyber es
 - <https://www.secureworks.com/research/threat-profiles/cobalt-trinity>
 - <https://attack.mitre.org/groups/G0064/>
 - <https://threatconnect.com/blog/research-roundup-activity-on-previously-identified-apt33-domains/>
-- <https://www.cfr.org/interactive/cyber-operations/apt-33>
+- <https://www.cfr.org/cyber-operations/apt-33>
 - <https://dragos.com/media/2017-Review-Industrial-Control-System-Threats.pdf>
 - <https://dragos.com/adversaries.html>
 - <https://www.microsoft.com/en-us/security/blog/2023/09/14/peach-sandstorm-password-spray-campaigns-enable-intelligence-collection-at-high-value-targets/>

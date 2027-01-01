@@ -59,6 +59,7 @@ Changelog link template: `https://github.com/Cisco-Talos/clamav/releases/tag/cla
 
 ### Identifiers
 
+- **purl**: `pkg:github/cisco-talos/clamav`
 - **repology**: clamav
 - **cpe**: `cpe:2.3:a:clamav:clamav`
 - **cpe**: `cpe:/a:clamav:clamav`

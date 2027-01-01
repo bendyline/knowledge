@@ -29,7 +29,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of general support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 2.15 | 2026-04-23 | No | 2.15.7 | 2026-11-18 | <https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v2.15.7> |
+| 2.16 | 2026-12-15 | No | 2.16.0 | 2026-12-15 | <https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v2.16.0> |
+| 2.15 | 2026-04-23 | No | 2.15.8 | 2026-12-15 | <https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v2.15.8> |
 | 2.14 | 2026-01-20 | No | 2.14.4 | 2026-11-18 | <https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v2.14.4> |
 | 2.10 | 2024-01-17 | 2025-01-31 | 2.10.2 | 2024-04-18 | <https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v2.10.2> |
 | 2.9 | 2023-09-15 | 2024-09-30 | 2.9.1 | 2023-11-28 | <https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v2.9.1> |

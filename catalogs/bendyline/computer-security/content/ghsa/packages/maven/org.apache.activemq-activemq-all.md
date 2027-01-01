@@ -9,18 +9,20 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.apache.activemq:activemq-all"
-  advisories: 34
+  advisories: 36
+  moderate: 12
   high: 24
-  moderate: 10
-  latest: "2026-06-30"
+  latest: "2026-07-28"
 ---
 
 # org.apache.activemq\:activemq-all
 
-Security advisories reviewed by GitHub for the Maven package org.apache.activemq\:activemq-all: 34 advisories (24 high, 10 moderate), most recently published 2026-06-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.activemq%3Aactivemq-all>.
+Security advisories reviewed by GitHub for the Maven package org.apache.activemq\:activemq-all: 36 advisories (24 high, 12 moderate), most recently published 2026-07-28. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.activemq%3Aactivemq-all>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-xmcq-x3wj-p8v6](https://github.com/advisories/GHSA-xmcq-x3wj-p8v6) (CVE-2026-61487) | MODERATE | Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ have an Improper Authorization vulnerability | introduced 0, fixed 5.19.9 | 5.19.9 | 2026-07-28 |
+| [GHSA-xmcq-x3wj-p8v6](https://github.com/advisories/GHSA-xmcq-x3wj-p8v6) (CVE-2026-61487) | MODERATE | Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ have an Improper Authorization vulnerability | introduced 6.0.0, fixed 6.2.8 | 6.2.8 | 2026-07-28 |
 | [GHSA-7259-vf48-52q3](https://github.com/advisories/GHSA-7259-vf48-52q3) (CVE-2026-50734) | HIGH | Apache ActiveMQ Client, Apache ActiveMQ, Apache ActiveMQ All has a Memory Allocation with Excessive Size Value vulnerability | introduced 0, fixed 5.19.8 | 5.19.8 | 2026-06-30 |
 | [GHSA-7259-vf48-52q3](https://github.com/advisories/GHSA-7259-vf48-52q3) (CVE-2026-50734) | HIGH | Apache ActiveMQ Client, Apache ActiveMQ, Apache ActiveMQ All has a Memory Allocation with Excessive Size Value vulnerability | introduced 6.0.0, fixed 6.2.7 | 6.2.7 | 2026-06-30 |
 | [GHSA-9qj4-v6r6-3wmx](https://github.com/advisories/GHSA-9qj4-v6r6-3wmx) (CVE-2026-50750) | HIGH | Apache ActiveMQ Broker, Apache ActiveMQ, Apache ActiveMQ All have a Denial of Service via Out of Memory vulnerability | introduced 5.19.7, fixed 5.19.8; versions 5.19.7 | 5.19.8 | 2026-06-30 |

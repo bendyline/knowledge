@@ -151,7 +151,7 @@ The Sofacy Group (also known as APT28, Pawn Storm, Fancy Bear and Sednit) is a c
 - <https://en.wikipedia.org/wiki/Sofacy_Group>
 - <https://www.bbc.com/news/technology-37590375>
 - <https://www.bbc.co.uk/news/technology-45257081>
-- <https://www.cfr.org/interactive/cyber-operations/apt-28>
+- <https://www.cfr.org/cyber-operations/apt-28>
 - <https://www.apnews.com/4d174e45ef5843a0ba82e804f080988f>
 - <https://www.voanews.com/a/iaaf-hack-fancy-bears/3793874.html>
 - <https://securelist.com/a-slice-of-2017-sofacy-activity/83930/>

@@ -20,4 +20,4 @@ Security advisories reviewed by GitHub for the SwiftURL package github.com/squar
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-86wm-r4c5-2rc9](../../2026/09/GHSA-86wm-r4c5-2rc9.md) (CVE-2026-61695) | HIGH | Wire Swift runtime: negative LENGTH_DELIMITED length in skipGroup() crashes any protobuf-decoding service | introduced 0, fixed 6.4.1 | 6.4.1 | 2026-09-23 |
+| [GHSA-86wm-r4c5-2rc9](https://github.com/advisories/GHSA-86wm-r4c5-2rc9) (CVE-2026-61695) | HIGH | Wire Swift runtime: negative LENGTH_DELIMITED length in skipGroup() crashes any protobuf-decoding service | introduced 0, fixed 6.4.1 | 6.4.1 | 2026-09-23 |

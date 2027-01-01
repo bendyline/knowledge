@@ -9,19 +9,78 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "com.vaadin:flow-server"
-  advisories: 39
+  advisories: 98
+  high: 31
+  low: 40
   moderate: 27
-  low: 10
-  high: 2
-  latest: "2026-03-10"
+  latest: "2026-12-22"
 ---
 
 # com.vaadin\:flow-server
 
-Security advisories reviewed by GitHub for the Maven package com.vaadin\:flow-server: 39 advisories (2 high, 27 moderate, 10 low), most recently published 2026-03-10. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=com.vaadin%3Aflow-server>.
+Security advisories reviewed by GitHub for the Maven package com.vaadin\:flow-server: 98 advisories (31 high, 27 moderate, 40 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=com.vaadin%3Aflow-server>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 1.0.18, last_affected 1.0.23 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 2.8.6, last_affected 2.8.11 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 2.9.0, last_affected 2.9.12 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 2.10.0, last_affected 2.10.6 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 2.11.0, last_affected 2.11.5 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 2.12.0, last_affected 2.12.3 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 2.13.0, fixed 2.13.11 | 2.13.11 | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 9.1.0, last_affected 9.1.10 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 9.2.0, last_affected 9.2.3 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 23.3.5, last_affected 23.3.31 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 23.4.0, last_affected 23.4.2 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 23.5.0, last_affected 23.5.13 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 23.6.0, fixed 23.6.19 | 23.6.19 | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.0.0, last_affected 24.0.17 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.1.0, last_affected 24.1.22 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.2.0, last_affected 24.2.13 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.3.0, last_affected 24.3.22 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.4.0, fixed 24.4.24 | 24.4.24 | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.5.0, last_affected 24.5.17 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.6.0, last_affected 24.6.14 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.7.0, fixed 24.7.23 | 24.7.23 | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.8.0, last_affected 24.8.16 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.9.0, fixed 24.9.34 | 24.9.34 | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 24.10.0, fixed 24.10.20 | 24.10.20 | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 25.0.0, last_affected 25.0.15 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 25.1.0, last_affected 25.1.19 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 25.2.0, last_affected 25.2.17 |  | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 25.3.0, fixed 25.3.11 | 25.3.11 | 2026-12-22 |
+| [GHSA-g2p2-75pc-2pm6](../../2026/12/GHSA-g2p2-75pc-2pm6.md) (CVE-2026-149638) | HIGH | Vaadin Flow does not enforce configured upload limits on non-multipart requests | introduced 25.4.0-alpha1, fixed 25.4.0-rc5 | 25.4.0-rc5 | 2026-12-22 |
+| [GHSA-q4r3-45q2-2846](https://github.com/advisories/GHSA-q4r3-45q2-2846) (CVE-2026-149639) | LOW | Vaadin Flow allows forged JavaScript parameter types and cross-site scripting | introduced 25.0.0, last_affected 25.0.15 |  | 2026-12-22 |
+| [GHSA-q4r3-45q2-2846](https://github.com/advisories/GHSA-q4r3-45q2-2846) (CVE-2026-149639) | LOW | Vaadin Flow allows forged JavaScript parameter types and cross-site scripting | introduced 25.1.0, last_affected 25.1.19 |  | 2026-12-22 |
+| [GHSA-q4r3-45q2-2846](https://github.com/advisories/GHSA-q4r3-45q2-2846) (CVE-2026-149639) | LOW | Vaadin Flow allows forged JavaScript parameter types and cross-site scripting | introduced 25.2.0, last_affected 25.2.17 |  | 2026-12-22 |
+| [GHSA-q4r3-45q2-2846](https://github.com/advisories/GHSA-q4r3-45q2-2846) (CVE-2026-149639) | LOW | Vaadin Flow allows forged JavaScript parameter types and cross-site scripting | introduced 25.3.0, fixed 25.3.11 | 25.3.11 | 2026-12-22 |
+| [GHSA-q4r3-45q2-2846](https://github.com/advisories/GHSA-q4r3-45q2-2846) (CVE-2026-149639) | LOW | Vaadin Flow allows forged JavaScript parameter types and cross-site scripting | introduced 25.4.0-alpha1, fixed 25.4.0-rc5 | 25.4.0-rc5 | 2026-12-22 |
+| [GHSA-hcrc-q55c-m29x](https://github.com/advisories/GHSA-hcrc-q55c-m29x) (CVE-2026-120326) | LOW | Vaadin Flow allows Content-Disposition parameter injection through download filenames | introduced 24.9.0, fixed 24.9.31 | 24.9.31 | 2026-12-22 |
+| [GHSA-hcrc-q55c-m29x](https://github.com/advisories/GHSA-hcrc-q55c-m29x) (CVE-2026-120326) | LOW | Vaadin Flow allows Content-Disposition parameter injection through download filenames | introduced 24.10.0, fixed 24.10.17 | 24.10.17 | 2026-12-22 |
+| [GHSA-hcrc-q55c-m29x](https://github.com/advisories/GHSA-hcrc-q55c-m29x) (CVE-2026-120326) | LOW | Vaadin Flow allows Content-Disposition parameter injection through download filenames | introduced 25.2.0, fixed 25.2.16 | 25.2.16 | 2026-12-22 |
+| [GHSA-hcrc-q55c-m29x](https://github.com/advisories/GHSA-hcrc-q55c-m29x) (CVE-2026-120326) | LOW | Vaadin Flow allows Content-Disposition parameter injection through download filenames | introduced 25.3.0, fixed 25.3.6 | 25.3.6 | 2026-12-22 |
+| [GHSA-hcrc-q55c-m29x](https://github.com/advisories/GHSA-hcrc-q55c-m29x) (CVE-2026-120326) | LOW | Vaadin Flow allows Content-Disposition parameter injection through download filenames | introduced 24.8.0, last_affected 24.8.16 |  | 2026-12-22 |
+| [GHSA-hcrc-q55c-m29x](https://github.com/advisories/GHSA-hcrc-q55c-m29x) (CVE-2026-120326) | LOW | Vaadin Flow allows Content-Disposition parameter injection through download filenames | introduced 25.0.0, last_affected 25.0.15 |  | 2026-12-22 |
+| [GHSA-hcrc-q55c-m29x](https://github.com/advisories/GHSA-hcrc-q55c-m29x) (CVE-2026-120326) | LOW | Vaadin Flow allows Content-Disposition parameter injection through download filenames | introduced 25.1.0, last_affected 25.1.19 |  | 2026-12-22 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 2.13.0, fixed 2.13.8 | 2.13.8 | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 23.6.0, fixed 23.6.16 | 23.6.16 | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 24.4.0, fixed 24.4.19 | 24.4.19 | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 24.5.0, last_affected 24.5.17 |  | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 24.6.0, last_affected 24.6.14 |  | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 24.7.0, fixed 24.7.16 | 24.7.16 | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 24.8.0, last_affected 24.8.16 |  | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 24.9.0, fixed 24.9.29 | 24.9.29 | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 24.10.0, fixed 24.10.15 | 24.10.15 | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 25.0.0, last_affected 25.0.15 |  | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 25.1.0, fixed 25.1.19 | 25.1.19 | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 25.2.0, fixed 25.2.13 | 25.2.13 | 2026-12-18 |
+| [GHSA-gw7g-m6j7-48mw](https://github.com/advisories/GHSA-gw7g-m6j7-48mw) (CVE-2026-110737) | LOW | Vaadin Flow push endpoint permits cross-origin reads | introduced 25.3.0, fixed 25.3.4 | 25.3.4 | 2026-12-18 |
+| [GHSA-8jrh-7jg8-fvmv](https://github.com/advisories/GHSA-8jrh-7jg8-fvmv) (CVE-2026-2741) | LOW | Vaadin: Specially crafted ZIP archives can escape the intended extraction directory | introduced 2.2.0, fixed 2.13.1 | 2.13.1 | 2026-03-10 |
+| [GHSA-8jrh-7jg8-fvmv](https://github.com/advisories/GHSA-8jrh-7jg8-fvmv) (CVE-2026-2741) | LOW | Vaadin: Specially crafted ZIP archives can escape the intended extraction directory | introduced 3.0.0, fixed 23.6.8 | 23.6.8 | 2026-03-10 |
+| [GHSA-8jrh-7jg8-fvmv](https://github.com/advisories/GHSA-8jrh-7jg8-fvmv) (CVE-2026-2741) | LOW | Vaadin: Specially crafted ZIP archives can escape the intended extraction directory | introduced 24.0.0, fixed 24.4.22 | 24.4.22 | 2026-03-10 |
+| [GHSA-8jrh-7jg8-fvmv](https://github.com/advisories/GHSA-8jrh-7jg8-fvmv) (CVE-2026-2741) | LOW | Vaadin: Specially crafted ZIP archives can escape the intended extraction directory | introduced 24.5.0, fixed 24.7.19 | 24.7.19 | 2026-03-10 |
+| [GHSA-8jrh-7jg8-fvmv](https://github.com/advisories/GHSA-8jrh-7jg8-fvmv) (CVE-2026-2741) | LOW | Vaadin: Specially crafted ZIP archives can escape the intended extraction directory | introduced 24.8.0, fixed 24.9.10 | 24.9.10 | 2026-03-10 |
 | [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 0, fixed 2.13.1 | 2.13.1 | 2026-03-10 |
 | [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 3.0.0, fixed 23.6.8 | 23.6.8 | 2026-03-10 |
 | [GHSA-rjgh-wgc7-m37j](https://github.com/advisories/GHSA-rjgh-wgc7-m37j) (CVE-2026-2742) | MODERATE | Vaadin Vulnerable to Authentication Bypass When Accessing the /VAADIN Endpoint Without a Trailing Slash | introduced 24.0.0, fixed 24.4.18 | 24.4.18 | 2026-03-10 |

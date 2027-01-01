@@ -72,6 +72,7 @@ Changelog link template: `https://github.com/apache/apisix/releases/tag/__LATEST
 
 ### Identifiers
 
+- **purl**: `pkg:github/apache/apisix`
 - **cpe**: `cpe:2.3:a:apache:apisix`
 
 ### Auto

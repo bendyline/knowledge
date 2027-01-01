@@ -56,12 +56,13 @@ FireEye has identified APT35 operations dating back to 2014. APT35, also known a
 
 - similar: f9d6633a-55e6-4adc-9263-6ae080421a13 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: 400cd1b8-52b7-5a5c-984f-9b4af35ea231 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- overlaps: [Charming Kitten](charming-kitten.md) (f98bac6b-12fd-4cad-be84-c84666932232) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
 - <https://www.fireeye.com/content/dam/collateral/en/mtrends-2018.pdf>
 - <https://attack.mitre.org/groups/G0059/>
-- <https://www.cfr.org/interactive/cyber-operations/magic-hound>
+- <https://www.cfr.org/cyber-operations/magic-hound>
 - <https://unit42.paloaltonetworks.com/unit42-magic-hound-campaign-attacks-saudi-targets/>
 - <https://securityaffairs.co/wordpress/56348/intelligence/magic-hound-campaign.html>
 - <https://www.cfr.org/cyber-operations/apt-35>

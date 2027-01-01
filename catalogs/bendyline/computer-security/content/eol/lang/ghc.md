@@ -76,7 +76,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | LTS | Further releases planned | Recommended for use | Latest version | Latest release date | Changelog | staleReleaseThresholdDays |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 9.14 | 2025-12-19 | Yes | No | No | 9.14.2 | 2026-12-01 | <https://downloads.haskell.org/ghc/9.14.2/docs/users_guide/9.14.2-notes.html> |  |
-| 9.12 | 2024-11-15 |  | No | No | 9.12.4 | 2026-03-27 | <https://downloads.haskell.org/ghc/9.12.4/docs/users_guide/9.12.4-notes.html> |  |
+| 9.12 | 2024-11-15 |  | Yes | No | 9.12.5 | 2026-12-13 | <https://downloads.haskell.org/ghc/9.12.5/docs/users_guide/9.12.5-notes.html> |  |
 | 9.10 | 2024-05-10 |  | No | No | 9.10.3 | 2025-09-11 | <https://downloads.haskell.org/ghc/9.10.3/docs/users_guide/9.10.3-notes.html> | 730 |
 | 9.8 | 2023-10-09 |  | Yes | No | 9.8.4 | 2024-12-02 | <https://downloads.haskell.org/ghc/9.8.4/docs/users_guide/9.8.4-notes.html> | 7300 |
 | 9.6 | 2023-03-10 |  | Yes | No | 9.6.7 | 2025-03-24 | <https://downloads.haskell.org/ghc/9.6.7/docs/users_guide/9.6.7-notes.html> | 7300 |

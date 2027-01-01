@@ -14,8 +14,13 @@ Funksec is a newly identified extortion group that has claimed 11 victims across
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/funksec> |
 | UUID | 052519d2-1a4f-49d1-abe6-baffce51fedb |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 132896fc-2758-5384-9bdf-925a7f53c5ff (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

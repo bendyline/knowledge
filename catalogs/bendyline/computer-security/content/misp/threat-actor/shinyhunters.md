@@ -15,8 +15,13 @@ ShinyHunters is a cybercriminal group of unknown origin that is motivated by fin
 | Field | Value |
 | --- | --- |
 | Name attributed by | ShinyHunters:1c141c9b-ec78-4f86-a8ea-b02944fa5492 |
+| ransomlook-reference | <https://www.ransomlook.io/group/shinyhunters> |
 | UUID | d4fd0a30-15d4-4dfd-bf98-beff5fe34c33 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: ea3f99ec-76ad-5c71-950d-9324e3d48811 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

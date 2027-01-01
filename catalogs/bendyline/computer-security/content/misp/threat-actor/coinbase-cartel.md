@@ -15,8 +15,13 @@ Coinbase Cartel is a ransomware threat actor that emerged in September 2025, foc
 | Field | Value |
 | --- | --- |
 | Name attributed by | Coinbase Cartel:1c141c9b-ec78-4f86-a8ea-b02944fa5492 |
+| ransomlook-reference | <https://www.ransomlook.io/group/coinbase%20cartel> |
 | UUID | bebcafbd-49ec-442f-9184-260c8c327f89 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 48810674-c918-51d8-a6fc-adf7d3962354 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

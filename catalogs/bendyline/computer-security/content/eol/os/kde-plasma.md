@@ -68,6 +68,7 @@ Changelog link template: `https://kde.org/announcements/plasma/6/__LATEST__/`
 
 ### Identifiers
 
+- **purl**: `pkg:github/kde/plasma-desktop`
 - **cpe**: `cpe:/a:kde:plasma`
 - **cpe**: `cpe:2.3:a:kde:plasma`
 

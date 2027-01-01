@@ -129,4 +129,5 @@ Changelog link template: `https://dev.mysql.com/doc/relnotes/mysql/__RELEASE_CYC
 - **purl**: `pkg:deb/debian/mysql`
 - **purl**: `pkg:winget/Oracle.MySQL`
 - **purl**: `pkg:chocolatey/mysql`
+- **purl**: `pkg:github/mysql/mysql-server`
 - **cpe**: `cpe:2.3:a:oracle:mysql`

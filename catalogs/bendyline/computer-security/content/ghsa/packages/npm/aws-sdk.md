@@ -20,5 +20,5 @@ Security advisories reviewed by GitHub for the npm package aws-sdk: 2 advisories
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-j965-2qgj-vjmq](https://github.com/advisories/GHSA-j965-2qgj-vjmq) | LOW | JavaScript SDK v2 users should add validation to the region parameter value in or migrate to v3 | introduced 2.0.0, last_affected 3.0.0 |  | 2026-01-08 |
+| [GHSA-j965-2qgj-vjmq](https://github.com/advisories/GHSA-j965-2qgj-vjmq) | LOW | AWS SDK for JavaScript v2 users should add validation to the region parameter value in or migrate to v3 | introduced 2.0.0, last_affected 3.0.0 |  | 2026-01-08 |
 | [GHSA-rrc9-gqf8-8rwg](https://github.com/advisories/GHSA-rrc9-gqf8-8rwg) (CVE-2020-28472) | HIGH | Prototype Pollution via file load in aws-sdk and @aws-sdk/shared-ini-file-loader | introduced 0, fixed 2.814.0 | 2.814.0 | 2021-11-16 |

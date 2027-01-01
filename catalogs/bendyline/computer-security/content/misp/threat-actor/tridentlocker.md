@@ -14,8 +14,13 @@ TridentLocker is a ransomware group known for targeting organizations that manag
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/tridentlocker> |
 | UUID | 9efccf75-35c2-4d45-8e54-22cdbe52f0e9 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: a39b6b99-b08e-5277-89bb-8ac364f479bd (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

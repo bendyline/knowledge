@@ -33,11 +33,11 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active Support | Extended Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2.4 | 2026-09-16 |  | 2027-05-15 | 2027-05-16 | 2.4.3 | 2026-12-03 | <https://github.com/containerd/containerd/releases/tag/v2.4.3> |
-| 2.3 | 2026-04-30 | Yes | 2028-04-30 | 2028-04-30 | 2.3.8 | 2026-12-03 | <https://github.com/containerd/containerd/releases/tag/v2.3.8> |
+| 2.4 | 2026-09-16 |  | 2027-05-15 | 2027-05-16 | 2.4.4 | 2026-12-22 | <https://github.com/containerd/containerd/releases/tag/v2.4.4> |
+| 2.3 | 2026-04-30 | Yes | 2028-04-30 | 2028-04-30 | 2.3.9 | 2026-12-22 | <https://github.com/containerd/containerd/releases/tag/v2.3.9> |
 | 2.2 | 2025-11-05 |  | 2026-11-06 | 2026-11-06 | 2.2.10 | 2026-10-13 | <https://github.com/containerd/containerd/releases/tag/v2.2.10> |
 | 2.1 | 2025-05-07 |  | 2026-05-05 | 2026-07-03 | 2.1.9 | 2026-06-18 | <https://github.com/containerd/containerd/releases/tag/v2.1.9> |
-| 2.0 | 2024-11-05 | Yes | 2025-11-07 | 2027-03-01 | 2.0.14 | 2026-10-13 | <https://github.com/containerd/containerd/releases/tag/v2.0.14> |
+| 2.0 | 2024-11-05 | Yes | 2025-11-07 | 2027-03-01 | 2.0.15 | 2026-12-22 | <https://github.com/containerd/containerd/releases/tag/v2.0.15> |
 | 1.7 | 2023-03-10 | Yes | 2025-05-05 | 2026-09-30 | 1.7.36 | 2026-09-24 | <https://github.com/containerd/containerd/releases/tag/v1.7.36> |
 | 1.6 | 2022-02-15 | Yes | 2023-09-10 | 2025-08-23 | 1.6.39 | 2025-07-22 | <https://github.com/containerd/containerd/releases/tag/v1.6.39> |
 | 1.5 | 2021-05-03 |  | 2022-08-15 | 2023-02-28 | 1.5.18 | 2023-02-15 | <https://github.com/containerd/containerd/releases/tag/v1.5.18> |
@@ -63,6 +63,7 @@ Changelog link template: `https://github.com/containerd/containerd/releases/tag/
 
 ### Identifiers
 
+- **purl**: `pkg:github/containerd/containerd`
 - **repology**: containerd
 - **cpe**: `cpe:2.3:a:linuxfoundation:containerd`
 - **cpe**: `cpe:/a:linuxfoundation:containerd`

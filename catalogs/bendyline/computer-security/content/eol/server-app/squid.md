@@ -72,6 +72,8 @@ Changelog link template: `https://github.com/squid-cache/squid/releases/tag/SQUI
 - **purl**: `pkg:rpm/redhat/squid`
 - **purl**: `pkg:rpm/centos/squid`
 - **purl**: `pkg:apk/alpine/squid`
+- **purl**: `pkg:github/squid-cache/squid`
+- **purl**: `pkg:github/squid-cache/squid2`
 - **cpe**: `cpe:2.3:a:squid-cache:squid`
 
 ### Auto

@@ -56,6 +56,6 @@ misp:
 - <https://www.domaintools.com/resources/blog/case-study-hunting-campaign-indicators-on-privacy-protected-attack-infrastr>
 - <http://www.clearskysec.com/copykitten-jpost/>
 - <http://www.clearskysec.com/tulip/>
-- <https://www.cfr.org/interactive/cyber-operations/copykittens>
+- <https://www.cfr.org/cyber-operations/copykittens>
 - <https://www.clearskysec.com/wp-content/uploads/2017/07/Operation_Wilted_Tulip.pdf>
 - <https://attack.mitre.org/groups/G0052/>

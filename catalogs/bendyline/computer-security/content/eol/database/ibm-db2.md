@@ -25,7 +25,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Extended support ends | Changelog | staleReleaseThresholdDays |
 | --- | --- | --- | --- | --- | --- |
-| 12.1 | 2024-11-14 | No | No | <https://www.ibm.com/docs/en/db2/12.1.0> | 730 |
+| 12.1 | 2024-11-14 | No | No | <https://www.ibm.com/docs/en/db2/12.1.0> | 1095 |
 | 11.5 | 2019-06-25 | 2027-04-30 | 2031-04-30 | <https://www.ibm.com/docs/en/db2/11.5.x> |  |
 | 11.1 | 2016-06-15 | 2022-04-30 | 2026-04-30 | <https://www.ibm.com/docs/en/db2/11.1.0> |  |
 | 10.5 | 2013-07-26 | 2020-04-30 | 2025-04-30 | <https://www.ibm.com/docs/en/db2/10.5.0> |  |

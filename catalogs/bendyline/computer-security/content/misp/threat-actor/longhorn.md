@@ -59,6 +59,6 @@ Longhorn has been active since at least 2011. It has used a range of back door T
 
 - <https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=7ca2e331-2209-46a8-9e60-4cb83f9602de&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments>
 - <https://www.bleepingcomputer.com/news/security/longhorn-cyber-espionage-group-is-actually-the-cia/>
-- <https://www.cfr.org/interactive/cyber-operations/longhorn>
+- <https://www.cfr.org/cyber-operations/longhorn>
 - <http://blogs.360.cn/post/APT-C-39_CIA_EN.html>
 - <https://www.secureworks.com/research/threat-profiles/platinum-terminal>

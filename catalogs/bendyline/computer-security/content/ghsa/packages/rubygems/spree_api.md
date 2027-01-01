@@ -20,8 +20,8 @@ Security advisories reviewed by GitHub for the RubyGems package spree_api: 14 ad
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-4825-p4xm-pcf2](../../2026/09/GHSA-4825-p4xm-pcf2.md) (CVE-2026-94462) | HIGH | Spree: Broken Access Control in \`PATCH /api/v3/store/carts/\:id/associate\` (IDOR) | introduced 5.4.0, fixed 5.4.4 | 5.4.4 | 2026-09-22 |
-| [GHSA-4825-p4xm-pcf2](../../2026/09/GHSA-4825-p4xm-pcf2.md) (CVE-2026-94462) | HIGH | Spree: Broken Access Control in \`PATCH /api/v3/store/carts/\:id/associate\` (IDOR) | introduced 5.5.0, fixed 5.5.4 | 5.5.4 | 2026-09-22 |
+| [GHSA-4825-p4xm-pcf2](https://github.com/advisories/GHSA-4825-p4xm-pcf2) (CVE-2026-94462) | HIGH | Spree: Broken Access Control in \`PATCH /api/v3/store/carts/\:id/associate\` (IDOR) | introduced 5.4.0, fixed 5.4.4 | 5.4.4 | 2026-09-22 |
+| [GHSA-4825-p4xm-pcf2](https://github.com/advisories/GHSA-4825-p4xm-pcf2) (CVE-2026-94462) | HIGH | Spree: Broken Access Control in \`PATCH /api/v3/store/carts/\:id/associate\` (IDOR) | introduced 5.5.0, fixed 5.5.4 | 5.5.4 | 2026-09-22 |
 | [GHSA-87fh-rc96-6fr6](https://github.com/advisories/GHSA-87fh-rc96-6fr6) (CVE-2026-25758) | HIGH | Unauthenticated Spree Commerce users can access all guest addresses | introduced 0, fixed 4.10.3 | 4.10.3 | 2026-02-05 |
 | [GHSA-87fh-rc96-6fr6](https://github.com/advisories/GHSA-87fh-rc96-6fr6) (CVE-2026-25758) | HIGH | Unauthenticated Spree Commerce users can access all guest addresses | introduced 5.0.0, fixed 5.0.8 | 5.0.8 | 2026-02-05 |
 | [GHSA-87fh-rc96-6fr6](https://github.com/advisories/GHSA-87fh-rc96-6fr6) (CVE-2026-25758) | HIGH | Unauthenticated Spree Commerce users can access all guest addresses | introduced 5.1.0, fixed 5.1.10 | 5.1.10 | 2026-02-05 |

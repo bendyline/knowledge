@@ -78,6 +78,7 @@ Kaspersky described DarkHotel in a 2014 report as: '... DarkHotel drives its cam
 - similar: b56af6ab-69f8-457a-bf50-c3aefa6dc14a (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: f52ab8b8-71f2-5a88-946f-853dc3441efe (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: 0a4ddab3-a1a6-5372-b11f-5edc25c0e548 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- similar: 9e729a7e-0dd6-4097-95bf-db8d64911383 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
@@ -87,7 +88,7 @@ Kaspersky described DarkHotel in a 2014 report as: '... DarkHotel drives its cam
 - <https://securelist.com/the-darkhotel-apt/66779/>
 - <https://web.archive.org/web/20160104165148/http://drops.wooyun.org/tips/11726>
 - <https://labs.bitdefender.com/wp-content/uploads/downloads/inexsmar-an-unusual-darkhotel-campaign/>
-- <https://www.cfr.org/interactive/cyber-operations/darkhotel>
+- <https://web.archive.org/web/20220903000418/https://www.cfr.org/cyber-operations/darkhotel>
 - <https://www.securityweek.com/darkhotel-apt-uses-new-methods-target-politicians>
 - <https://attack.mitre.org/groups/G0012/>
 - <https://www.secureworks.com/research/threat-profiles/tungsten-bridge>

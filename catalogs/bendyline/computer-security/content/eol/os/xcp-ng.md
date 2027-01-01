@@ -50,6 +50,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 - /xcpng
 
+### Identifiers
+
+- **purl**: `pkg:github/xcp-ng/xcp-ng-release`
+
 ### Auto
 
 - **methods**:

@@ -51,6 +51,7 @@ Changelog link template: `https://github.com/dovecot/core/releases/tag/__LATEST_
 
 ### Identifiers
 
+- **purl**: `pkg:github/dovecot/core`
 - **repology**: dovecot
 - **cpe**: `cpe:2.3:a:dovecot:dovecot`
 

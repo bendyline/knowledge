@@ -17,8 +17,13 @@ Handala is a pro-Palestinian hacktivist group that targets Israeli organizations
 | --- | --- |
 | Country | PS |
 | Name attributed by | Handala:3176f708-da5b-4c41-926b-0a94ebeb0e3b |
+| ransomlook-reference | <https://www.ransomlook.io/group/handala> |
 | UUID | 7b14f285-86e9-47da-be1a-16ce566c428b |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: f7e8b3a4-755e-5328-8cb3-3786d330d95a (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

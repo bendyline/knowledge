@@ -4,7 +4,7 @@ While defensive coding requires enforcing types, it is important to make conscio
 
 The `example01.py` code demonstrates how `int()` behaves differently to `round()`.
 
-[*example01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/example01.py)
+[*example01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/example01.py)
 
 ```py
 """ Code Example """
@@ -31,7 +31,7 @@ The built-in `round()` does not allow to specify the type of rounding in use [[p
 
 In `noncompliant01.py` there is no conscious choice of rounding mode.
 
-[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/noncompliant01.py)
+[*noncompliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/noncompliant01.py)
 
 ```py
 """ Non-compliant Code Example """
@@ -46,7 +46,7 @@ print(round(1.5))  # prints 2
 
 Using the `Decimal` class from the `decimal` module allows more control over rounding by choosing one of the `8` rounding modes [[python decimal 2024]](https://docs.python.org/3/library/decimal.html#rounding-modes).
 
-[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/compliant01.py)
+[*compliant01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/compliant01.py)
 
 ```py
 """ Compliant Code Example """
@@ -62,7 +62,7 @@ The `.quantize(Decimal("1")`, determines the precision to be `integer` and `roun
 
 That `Decimal` can have unexpected results when operated without `Decimal.quantize()` on floating point numbers is demonstrated in `example02.py`.
 
-[*example02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/example02.py)
+[*example02.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/example02.py)
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -116,7 +116,7 @@ One way to implement rounding in your own class is overriding the `__round__` ma
 
 The following example presents the use of `__round__` to implement string truncation. The docstring explains the contract of the rounding operation, clarifying what output should be expected depending on the value of `ncharacters`:
 
-[*example03.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/example03.py)
+[*example03.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/example03.py)
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors

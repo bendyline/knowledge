@@ -22,7 +22,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2024-03-04 | No | 1.19.2 | 2026-10-12 | <https://github.com/gleam-lang/gleam/releases/tag/v1.19.2> |
+| 1 | 2024-03-04 | No | 1.20.0 | 2026-12-30 | <https://github.com/gleam-lang/gleam/releases/tag/v1.20.0> |
 
 Changelog link template: `https://github.com/gleam-lang/gleam/releases/tag/v__LATEST__`
 

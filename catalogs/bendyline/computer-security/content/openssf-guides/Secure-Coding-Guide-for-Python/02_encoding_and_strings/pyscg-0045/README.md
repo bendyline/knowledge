@@ -6,7 +6,7 @@ Encoding changes, such as changing from `UTF-8` to pure `ASCII`, can result in t
 
 The `example01.py` is a crudely simplified version of two methods simulating two completely different systems using different encodings. We are simulating the data at rest and data in transit part in a variable named `floppy`. The write_message and read_message method would be delivered independently in a real world scenario, each with their own encoding.
 
-[*example01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/example01.py)
+[*example01.py:*](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/example01.py)
 
 ```py
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -73,7 +73,7 @@ Reduction of data into a subset is not limited to strings and characters.
 
 The developer should be aware of the text encoding that is used for input data and output data in the program. The code example attempts to use `UTF-16 LE` encoding to read the LOREM `TextIOWrapper` stream which raises a `UnicodeDecodeError` exception as it was created with `UTF-8`.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/noncompliant01.py):*
 
 ```python
 """ Non-compliant Code Example """
@@ -96,7 +96,7 @@ print(f"{len(output.getvalue().decode('utf-16le'))} characters in string")
 
 The correct text encoding, `UTF-8` for the LOREM `TextIOWrapper` stream has been included in the program. Ensure the encoding of data is known and explicitly stated when parsing and creating data.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/compliant01.py):*
 
 ```python
 """ Compliant Code Example """
@@ -124,7 +124,7 @@ Mixed encoding can lead to unexpected results and become a root cause for attack
 
 The `noncompliant02.py` code is trying to process data that contains a byte outside the valid range of UTF-8 encoding, resulting in unexpected behavior.
 
-*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/noncompliant02.py):*
+*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/noncompliant02.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -161,7 +161,7 @@ Python provides a `base64` library that provides easy ways to encode and decode 
 
 In the `compliant02.py` code example, the same error is introduced in the encoded text, however this time, if there is a `UnicodeDecodeError`, we encode the stream using `Base64` and log it for forensic analysis. This results in no loss of data while highlighting an attempted attack with a potentially dangerous payload.
 
-*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/compliant02.py):*
+*[compliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/compliant02.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

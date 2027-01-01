@@ -65,6 +65,7 @@ Changelog link template: `https://www.blender.org/download/releases/{{"__RELEASE
 
 ### Identifiers
 
+- **purl**: `pkg:github/blender/blender`
 - **repology**: blender
 - **cpe**: `cpe:/a:blender:blender`
 - **cpe**: `cpe:2.3:a:blender:blender`

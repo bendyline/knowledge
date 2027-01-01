@@ -61,7 +61,7 @@ Putter Panda were the subject of an extensive report by CrowdStrike, which state
 ## References
 
 - <http://cdn0.vox-cdn.com/assets/4589853/crowdstrike-intelligence-report-putter-panda.original.pdf>
-- <https://www.cfr.org/interactive/cyber-operations/putter-panda>
+- <https://www.cfr.org/cyber-operations/putter-panda>
 - <https://attack.mitre.org/groups/G0024>
 - <https://www.mandiant.com/resources/insights/apt-groups>
 - <https://www.fireeye.com/content/dam/fireeye-www/summit/cds-2019/presentations/cds19-executive-s08-achievement-unlocked.pdf>

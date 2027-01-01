@@ -26,7 +26,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | General availability | Full support | Maintenance support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 6.19 | 2026-05-06 | 2026-11-01 | 2027-11-01 | 6.19.6 | 2026-11-13 | <https://access.redhat.com/documentation/en-us/red_hat_satellite/6.19/html/release_notes/index> |
+| 6.19 | 2026-05-06 | 2026-11-01 | 2027-11-01 | 6.19.7 | 2026-12-17 | <https://access.redhat.com/documentation/en-us/red_hat_satellite/6.19/html/release_notes/index> |
 | 6.18 | 2025-11-04 | 2026-05-06 | 2027-05-01 | 6.18.11 | 2026-11-12 | <https://access.redhat.com/documentation/en-us/red_hat_satellite/6.18/html/release_notes/index> |
 | 6.17 | 2025-05-06 | 2025-11-30 | 2026-11-28 | 6.17.13 | 2026-11-12 | <https://access.redhat.com/documentation/en-us/red_hat_satellite/6.17/html/release_notes/index> |
 | 6.16 | 2024-11-05 | 2025-05-31 | 2026-05-31 | 6.16.10 | 2026-07-01 | <https://access.redhat.com/documentation/en-us/red_hat_satellite/6.16/html/release_notes/index> |

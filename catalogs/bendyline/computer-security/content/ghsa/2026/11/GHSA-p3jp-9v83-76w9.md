@@ -8,7 +8,7 @@ ghsa:
   id: "GHSA-p3jp-9v83-76w9"
   severity: "HIGH"
   published: "2026-11-03T17:33:48Z"
-  modified: "2026-11-03T17:33:51Z"
+  modified: "2026-12-29T23:37:46Z"
   ecosystems:
     - "NuGet"
   packages:
@@ -75,7 +75,7 @@ ghsa:
 | CVSS_V3 | `CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H` |
 | Weaknesses | [CWE-787](https://cwe.mitre.org/data/definitions/787.html) |
 | Published | 2026-11-03T17:33:48Z |
-| Modified | 2026-11-03T17:33:51Z |
+| Modified | 2026-12-29T23:37:46Z |
 | Reviewed by GitHub | 2026-11-03T17:33:48Z |
 | Published by NVD | null |
 | GitHub reviewed | true |
@@ -680,6 +680,7 @@ V1.0 (10/25/2026): Initial advisory.
 - WEB: <https://github.com/dotnet/runtime/pull/136471>
 - WEB: <https://github.com/dotnet/runtime/commit/f3d8b2f230bc7c9899df6eef2d41e2748107cffa>
 - PACKAGE: <https://github.com/dotnet/runtime>
+- ADVISORY: <https://nvd.nist.gov/vuln/detail/cve-2026-111497>
 
 ## Additional data
 

@@ -84,13 +84,14 @@ This threat actor uses phishing techniques to compromise the networks of foreign
 ## Related
 
 - similar: 66571167-13fe-5817-93e0-54ae8f206fdc (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- similar: 6713ab67-e25b-49cc-808d-2b36d4fbc35c (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
 - <https://www.fireeye.com/blog/threat-research/2014/09/forced-to-adapt-xslcmd-backdoor-now-on-os-x.html>
 - <http://arstechnica.com/security/2015/04/elite-cyber-crime-group-strikes-back-after-attack-by-rival-apt-gang/>
 - <https://github.com/nccgroup/Royal_APT>
-- <https://www.cfr.org/interactive/cyber-operations/mirage>
+- <https://www.cfr.org/cyber-operations/mirage>
 - <https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/wp-operation-ke3chang.pdf>
 - <https://unit42.paloaltonetworks.com/operation-ke3chang-resurfaces-with-new-tidepool-malware/>
 - <https://research.nccgroup.com/2018/03/10/apt15-is-alive-and-strong-an-analysis-of-royalcli-and-royaldns/>

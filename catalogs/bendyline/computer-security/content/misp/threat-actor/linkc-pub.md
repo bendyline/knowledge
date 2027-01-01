@@ -15,12 +15,17 @@ Linkc is a newly emerged ransomware group that operates an onion-based data leak
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/linkc> |
 | UUID | 7e3427c0-12d9-4fe4-a98e-0fe43db0ca28 |
 | Galaxy cluster | threat-actor |
 
 ## Also known as
 
 - LinkC
+
+## Related
+
+- related-to: 39d97d49-fe9d-5af3-95f4-b9f3fdf8e60a (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

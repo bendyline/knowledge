@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the PyPI package qti-neon: 1 advisory
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-85rg-p3fr-xc2f](https://github.com/advisories/GHSA-85rg-p3fr-xc2f) (CVE-2026-54609) | HIGH | QTINeon has unauthenticated relay-to-host amplification via unbounded RECONNECT_REQUEST forwarding | versions 1.0.0 |  | 2026-07-28 |
+| [GHSA-85rg-p3fr-xc2f](https://github.com/advisories/GHSA-85rg-p3fr-xc2f) (CVE-2026-54609) | HIGH | QTINeon has unauthenticated relay-to-host amplification via unbounded RECONNECT_REQUEST forwarding | introduced 1.0.0, fixed 1.1.0 | 1.1.0 | 2026-07-28 |

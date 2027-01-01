@@ -74,5 +74,7 @@ Changelog link template: `https://github.com/fluxcd/flux2/releases/tag/v__LATEST
 
 ### Identifiers
 
+- **purl**: `pkg:github/fluxcd/flux2`
+- **purl**: `pkg:github/fluxcd/flux`
 - **repology**: fluxcd
 - **cpe**: `cpe:2.3:a:fluxcd:flux2`

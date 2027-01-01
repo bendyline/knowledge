@@ -24,9 +24,9 @@ Security advisories reviewed by GitHub for the Packagist package snipe/snipe-it:
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-8hq6-r8cw-gqwh](../../2026/12/GHSA-8hq6-r8cw-gqwh.md) (CVE-2026-130175) | HIGH | Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company:\:isCurrentUserHasAccess() | introduced 8.7.0, fixed 8.8.0 | 8.8.0 | 2026-12-12 |
-| [GHSA-396x-xmvh-p563](../../2026/09/GHSA-396x-xmvh-p563.md) (CVE-2026-63498) | HIGH | Snipe-IT: Stored XSS via Inline XML Rendering in the Uploaded Files API | introduced 0, fixed 8.7.0 | 8.7.0 | 2026-09-24 |
-| [GHSA-p9h3-gvpq-5539](../../2026/09/GHSA-p9h3-gvpq-5539.md) (CVE-2026-62368) | HIGH | Snipe-IT: Stored XSS via Custom Field name in asset-list column headers | introduced 0, fixed 8.7.0 | 8.7.0 | 2026-09-24 |
-| [GHSA-hxcx-9h4f-42xx](../../2026/09/GHSA-hxcx-9h4f-42xx.md) (CVE-2026-63493) | HIGH | Snipe-IT: 2FA bypass via the API token flow | introduced 0, fixed 8.7.0 | 8.7.0 | 2026-09-24 |
+| [GHSA-396x-xmvh-p563](https://github.com/advisories/GHSA-396x-xmvh-p563) (CVE-2026-63498) | HIGH | Snipe-IT: Stored XSS via Inline XML Rendering in the Uploaded Files API | introduced 0, fixed 8.7.0 | 8.7.0 | 2026-09-24 |
+| [GHSA-p9h3-gvpq-5539](https://github.com/advisories/GHSA-p9h3-gvpq-5539) (CVE-2026-62368) | HIGH | Snipe-IT: Stored XSS via Custom Field name in asset-list column headers | introduced 0, fixed 8.7.0 | 8.7.0 | 2026-09-24 |
+| [GHSA-hxcx-9h4f-42xx](https://github.com/advisories/GHSA-hxcx-9h4f-42xx) (CVE-2026-63493) | HIGH | Snipe-IT: 2FA bypass via the API token flow | introduced 0, fixed 8.7.0 | 8.7.0 | 2026-09-24 |
 | [GHSA-j5g3-42wp-gqm3](https://github.com/advisories/GHSA-j5g3-42wp-gqm3) (CVE-2026-55843) | HIGH | Snipe-IT has an Improper Privilege Management issue | introduced 0, fixed 8.6.0 | 8.6.0 | 2026-08-28 |
 | [GHSA-575r-357h-fhch](https://github.com/advisories/GHSA-575r-357h-fhch) (CVE-2026-55516) | HIGH | Snipe-IT vulnerable to cross-company asset maintenance re-parenting via API update | introduced 0, fixed 8.6.2 | 8.6.2 | 2026-08-28 |
 | [GHSA-35cr-9hqq-p2mg](https://github.com/advisories/GHSA-35cr-9hqq-p2mg) (CVE-2026-55515) | MODERATE | Snipe-IT: Cross-company deletion of pending checkout acceptances via unscoped report endpoint | introduced 0, fixed 8.6.2 | 8.6.2 | 2026-08-28 |

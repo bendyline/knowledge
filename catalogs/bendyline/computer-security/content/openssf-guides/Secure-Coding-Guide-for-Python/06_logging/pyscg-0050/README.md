@@ -37,7 +37,7 @@ Below are examples of build-in exceptions and sensitive data that can be leaked 
 In the `noncompliant01.py` code class `FileReader` simulates the back-end and `FileReader(["Documents"])` is a service front-end client.
 Typically, a back-end service runs under its own user, such as `httpd` with its home directory set to `/var/www/`, or by using a hard-coded path. The back-end must read a file supplied by the client, but the behavior of its file system has not been considered in this example.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/noncompliant01.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -79,7 +79,7 @@ PermissionError: [Errno 13] Permission denied: 'C:\\Users\\user1\\Documents'
 
 The `noncompliant02.py` code example logs the exception, disables tracelog to hide the source-code file location, and then raises a generic `Exception` to conceal the specific exception type:
 
-*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/noncompliant02.py):*
+*[noncompliant02.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/noncompliant02.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -125,7 +125,7 @@ Exception: Unable to retrieve file C:\Users\user1\Documents
 
 To avoid leaking the filepath, this non-compliant code example throws a `BaseException` exception that does not wrap the `PermissionError` exception:
 
-*[noncompliant03.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/noncompliant03.py):*
+*[noncompliant03.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/noncompliant03.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors
@@ -187,7 +187,7 @@ Details on other best practices are only mentioned as a TODO comment such as:
 
 Useful internal logging must be resilient against brute force attacks currently not covered in `compliant01.py`.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/compliant01.py):*
 
 ```python
 # SPDX-FileCopyrightText: OpenSSF project contributors

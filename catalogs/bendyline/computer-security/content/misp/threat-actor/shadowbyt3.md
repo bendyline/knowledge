@@ -14,8 +14,13 @@ ShadowByt3\$ is a ransomware group known for exfiltrating sensitive data from va
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/shadowbyt3%24> |
 | UUID | be618f7e-e6bf-4dcb-b805-695224885c49 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: f4776664-ba4f-5abd-b9ef-14ac6ef5d4b5 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

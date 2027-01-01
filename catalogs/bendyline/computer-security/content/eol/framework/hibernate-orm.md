@@ -74,6 +74,7 @@ Changelog link template: `https://github.com/hibernate/hibernate-orm/releases/ta
 - **cpe**: `cpe:2.3:a:hibernate:hibernate_orm`
 - **purl**: `pkg:maven/org.hibernate.orm/hibernate-core`
 - **purl**: `pkg:maven/org.hibernate/hibernate-core`
+- **purl**: `pkg:github/hibernate/hibernate-orm`
 
 ### Auto
 

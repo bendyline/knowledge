@@ -40,10 +40,14 @@ Between November 26, 2015, and December 1, 2015, known and suspected China-based
 - `APT16:da5cdcd1-7b15-4371-b7eb-ca32916d2052`
 - `G0023:a1ad5090-2487-46d2-8237-6151a2dd5063`
 
+## Related
+
+- similar: d6e88e18-81e8-4709-82d8-973095da1e70 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+
 ## References
 
 - <https://www.fireeye.com/blog/threat-research/2015/12/the_eps_awakens.html>
-- <https://www.cfr.org/interactive/cyber-operations/apt-16>
+- <https://www.cfr.org/cyber-operations/apt-16>
 - <https://attack.mitre.org/groups/G0023>
 - <https://www.mandiant.com/resources/insights/apt-groups>
 - <https://securelist.com/analysis/publications/74828/cve-2015-2545-overview-of-current-threats/>

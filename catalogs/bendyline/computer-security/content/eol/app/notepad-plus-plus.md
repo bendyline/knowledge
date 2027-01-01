@@ -83,4 +83,5 @@ Changelog link template: `https://notepad-plus-plus.org/downloads/v__LATEST__/`
 
 ### Identifiers
 
+- **purl**: `pkg:github/notepad-plus-plus/notepad-plus-plus`
 - **repology**: notepad%2B%2B

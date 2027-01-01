@@ -25,8 +25,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active Support | Maintenance | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2 | 2023-01-17 | 2026-04-28 | No | 2.28.3 | 2026-12-15 | <https://github.com/GoogleCloudPlatform/cloud-sql-proxy/releases/tag/v2.28.3> |
-| 1 | 2020-01-01 | 2023-08-22 | No | 1.38.8 | 2026-12-15 | <https://github.com/GoogleCloudPlatform/cloud-sql-proxy/releases/tag/v1.38.8> |
+| 2 | 2023-01-17 | 2026-04-28 | No | 2.28.4 | 2026-12-22 | <https://github.com/GoogleCloudPlatform/cloud-sql-proxy/releases/tag/v2.28.4> |
+| 1 | 2020-01-01 | 2023-08-22 | No | 1.38.9 | 2026-12-22 | <https://github.com/GoogleCloudPlatform/cloud-sql-proxy/releases/tag/v1.38.9> |
 
 Changelog link template: `https://github.com/GoogleCloudPlatform/cloud-sql-proxy/releases/tag/v__LATEST__`
 
@@ -45,6 +45,10 @@ Changelog link template: `https://github.com/GoogleCloudPlatform/cloud-sql-proxy
 ### Alternate urls
 
 - /cloud-sql-proxy
+
+### Identifiers
+
+- **purl**: `pkg:github/googlecloudplatform/cloud-sql-proxy`
 
 ### Auto
 

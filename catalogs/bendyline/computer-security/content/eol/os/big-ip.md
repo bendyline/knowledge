@@ -33,7 +33,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of Software Development | End of Technical Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 21.1 | 2026-05-05 | Yes | 2029-05-05 | 2029-05-05 | 21.1.0 | 2026-05-05 |  |
+| 21.1 | 2026-05-05 | Yes | 2029-05-05 | 2029-05-05 | 21.1.1 | 2026-12-24 |  |
 | 21.0 | 2025-11-06 |  | 2026-08-06 | 2026-08-06 | 21.0.0 | 2025-11-06 |  |
 | 17.5 | 2025-02-27 | Yes | 2029-01-01 | 2029-01-01 | 17.5.1 | 2025-06-26 |  |
 | 17.1 | 2023-03-14 | Yes | 2027-03-31 | 2027-03-31 | 17.1.3 | 2025-10-10 |  |

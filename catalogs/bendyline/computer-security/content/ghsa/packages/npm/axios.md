@@ -8,33 +8,37 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "axios"
-  advisories: 97
-  moderate: 54
-  high: 40
+  advisories: 101
+  high: 42
+  moderate: 56
   low: 3
-  latest: "2026-09-30"
+  latest: "2026-12-22"
 ---
 
 # axios
 
-Security advisories reviewed by GitHub for the npm package axios: 97 advisories (40 high, 54 moderate, 3 low), most recently published 2026-09-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=axios>.
+Security advisories reviewed by GitHub for the npm package axios: 101 advisories (42 high, 56 moderate, 3 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=axios>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-6746-99mh-37fc](../../2026/12/GHSA-6746-99mh-37fc.md) (CVE-2026-139876) | HIGH | axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup | introduced 1.7.6, fixed 1.21.0 | 1.21.0 | 2026-12-22 |
+| [GHSA-26pv-57r2-4g6r](https://github.com/advisories/GHSA-26pv-57r2-4g6r) (CVE-2026-144616) | MODERATE | Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL | introduced 0, fixed 0.36.0 | 0.36.0 | 2026-12-04 |
+| [GHSA-26pv-57r2-4g6r](https://github.com/advisories/GHSA-26pv-57r2-4g6r) (CVE-2026-144616) | MODERATE | Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL | introduced 1.0.0, fixed 1.22.0 | 1.22.0 | 2026-12-04 |
+| [GHSA-32c9-gh73-v4mq](../../2026/11/GHSA-32c9-gh73-v4mq.md) (withdrawn) | HIGH | Duplicate Advisory: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup | introduced 1.7.6 |  | 2026-11-30 |
 | [GHSA-j8rh-479h-cp32](https://github.com/advisories/GHSA-j8rh-479h-cp32) (CVE-2026-101904) | MODERATE | Axios: Header Injection via Inherited headers After Minimal Interceptor | introduced 1.0.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
 | [GHSA-4hqw-qxg8-jxx2](https://github.com/advisories/GHSA-4hqw-qxg8-jxx2) (CVE-2026-101900) | MODERATE | Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders | introduced 1.12.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
-| [GHSA-m8m8-qj5v-23w3](../../2026/09/GHSA-m8m8-qj5v-23w3.md) (CVE-2026-101905) | HIGH | Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection | introduced 1.15.2, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
+| [GHSA-m8m8-qj5v-23w3](https://github.com/advisories/GHSA-m8m8-qj5v-23w3) (CVE-2026-101905) | HIGH | Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection | introduced 1.15.2, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
 | [GHSA-44g4-m2mj-wpvx](https://github.com/advisories/GHSA-44g4-m2mj-wpvx) (CVE-2026-101899) | MODERATE | Axios: CIDR-form NO_PROXY entries are ignored, causing proxy exclusion bypass for internal IP ranges | introduced 1.15.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
-| [GHSA-r4gj-5m52-g5wh](../../2026/09/GHSA-r4gj-5m52-g5wh.md) (CVE-2026-101907) | HIGH | Axios: maxRedirects: 0 is not enforced by the fetch adapter, allowing redirect-based SSRF | introduced 1.17.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
+| [GHSA-r4gj-5m52-g5wh](https://github.com/advisories/GHSA-r4gj-5m52-g5wh) (CVE-2026-101907) | HIGH | Axios: maxRedirects: 0 is not enforced by the fetch adapter, allowing redirect-based SSRF | introduced 1.17.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
 | [GHSA-vh66-26gq-q6x8](https://github.com/advisories/GHSA-vh66-26gq-q6x8) (CVE-2026-101908) | MODERATE | Axios: Prototype pollution gadget in fetch adapter can alter outbound requests | introduced 1.7.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
 | [GHSA-9fr6-4gfg-395g](https://github.com/advisories/GHSA-9fr6-4gfg-395g) (CVE-2026-101902) | MODERATE | Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method | introduced 0.27.2, fixed 0.34.0 | 0.34.0 | 2026-09-30 |
 | [GHSA-9fr6-4gfg-395g](https://github.com/advisories/GHSA-9fr6-4gfg-395g) (CVE-2026-101902) | MODERATE | Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method | introduced 1.0.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
-| [GHSA-c29m-xwm3-cm6r](../../2026/09/GHSA-c29m-xwm3-cm6r.md) (CVE-2026-101903) | HIGH | Axios: ReDoS in fromDataURI data: URL parser freezes the Node event loop (DoS) | introduced 1.16.1, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
-| [GHSA-mghh-pgcx-3jjj](../../2026/09/GHSA-mghh-pgcx-3jjj.md) (CVE-2026-101906) | HIGH | Axios: ReDoS (O(N²)) in shouldBypassProxy host normalization, reachable via untrusted redirect Location | introduced 1.15.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
-| [GHSA-x97p-jq2g-jp4f](../../2026/09/GHSA-x97p-jq2g-jp4f.md) (CVE-2026-101909) | HIGH | Axios: Prototype Pollution Gadget in axios toFormData Options | introduced 0.28.0, fixed 0.34.0 | 0.34.0 | 2026-09-30 |
-| [GHSA-x97p-jq2g-jp4f](../../2026/09/GHSA-x97p-jq2g-jp4f.md) (CVE-2026-101909) | HIGH | Axios: Prototype Pollution Gadget in axios toFormData Options | introduced 1.15.1, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
-| [GHSA-3pq3-5fj3-cg6v](../../2026/09/GHSA-3pq3-5fj3-cg6v.md) (CVE-2026-101898) | HIGH | Axios: HTTP/2 adapter bypasses configured DNS lookup and proxy controls | introduced 1.13.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
-| [GHSA-542g-h47m-68v8](../../2026/09/GHSA-542g-h47m-68v8.md) (CVE-2026-101901) | HIGH | Axios: Denial of Service via Unhandled 'error' Event in HTTP/2 ClientHttp2Session Initialization | introduced 1.13.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
+| [GHSA-c29m-xwm3-cm6r](https://github.com/advisories/GHSA-c29m-xwm3-cm6r) (CVE-2026-101903) | HIGH | Axios: ReDoS in fromDataURI data: URL parser freezes the Node event loop (DoS) | introduced 1.16.1, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
+| [GHSA-mghh-pgcx-3jjj](https://github.com/advisories/GHSA-mghh-pgcx-3jjj) (CVE-2026-101906) | HIGH | Axios: ReDoS (O(N²)) in shouldBypassProxy host normalization, reachable via untrusted redirect Location | introduced 1.15.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
+| [GHSA-x97p-jq2g-jp4f](https://github.com/advisories/GHSA-x97p-jq2g-jp4f) (CVE-2026-101909) | HIGH | Axios: Prototype Pollution Gadget in axios toFormData Options | introduced 0.28.0, fixed 0.34.0 | 0.34.0 | 2026-09-30 |
+| [GHSA-x97p-jq2g-jp4f](https://github.com/advisories/GHSA-x97p-jq2g-jp4f) (CVE-2026-101909) | HIGH | Axios: Prototype Pollution Gadget in axios toFormData Options | introduced 1.15.1, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
+| [GHSA-3pq3-5fj3-cg6v](https://github.com/advisories/GHSA-3pq3-5fj3-cg6v) (CVE-2026-101898) | HIGH | Axios: HTTP/2 adapter bypasses configured DNS lookup and proxy controls | introduced 1.13.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
+| [GHSA-542g-h47m-68v8](https://github.com/advisories/GHSA-542g-h47m-68v8) (CVE-2026-101901) | HIGH | Axios: Denial of Service via Unhandled 'error' Event in HTTP/2 ClientHttp2Session Initialization | introduced 1.13.0, fixed 1.20.0 | 1.20.0 | 2026-09-30 |
 | [GHSA-3mcp-22mf-vrw3](https://github.com/advisories/GHSA-3mcp-22mf-vrw3) (withdrawn) | MODERATE | Duplicate Advisory: Axios form serializer maxDepth bypass via \{\} metatoken | introduced 1.15.1 |  | 2026-08-01 |
 | [GHSA-68jp-44vc-2x5h](https://github.com/advisories/GHSA-68jp-44vc-2x5h) (withdrawn) | HIGH | Duplicate Advisory: Axios Node HTTP adapter can use an inherited proxy after interceptor config cloning | introduced 1.15.2 |  | 2026-08-01 |
 | [GHSA-9wx3-p993-35vp](https://github.com/advisories/GHSA-9wx3-p993-35vp) (withdrawn) | MODERATE | Duplicate Advisory: Axios: Nested axios option objects can consume polluted prototype values | introduced 1.0.0 |  | 2026-08-01 |

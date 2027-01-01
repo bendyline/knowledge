@@ -8,22 +8,36 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "openclaw"
-  advisories: 758
-  moderate: 394
-  high: 263
+  advisories: 772
+  high: 274
+  moderate: 397
   low: 75
   critical: 26
-  latest: "2026-10-21"
+  latest: "2026-12-22"
 ---
 
 # openclaw
 
-Security advisories reviewed by GitHub for the npm package openclaw: 758 advisories (26 critical, 263 high, 394 moderate, 75 low), most recently published 2026-10-21. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=openclaw>.
+Security advisories reviewed by GitHub for the npm package openclaw: 772 advisories (26 critical, 274 high, 397 moderate, 75 low), most recently published 2026-12-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=openclaw>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-4pqj-3c56-5fqq](../../2026/12/GHSA-4pqj-3c56-5fqq.md) (CVE-2026-59261) | HIGH | OpenClaw : Workspace dotenv files could override provider credentials | introduced 0, fixed 2026.5.28 | 2026.5.28 | 2026-12-22 |
+| [GHSA-crg9-c62w-j2p5](../../2026/12/GHSA-crg9-c62w-j2p5.md) (CVE-2026-100597) | HIGH | OpenClaw : OpenShell filesystem mutations could race path validation | introduced 0, fixed 2026.7.1 | 2026.7.1 | 2026-12-22 |
+| [GHSA-q9j5-4xr6-xqqw](https://github.com/advisories/GHSA-q9j5-4xr6-xqqw) (CVE-2026-100593) | MODERATE | OpenClaw: Group activation changes could omit owner authorization | introduced 0, fixed 2026.7.1 | 2026.7.1 | 2026-12-22 |
+| [GHSA-8xxh-v4vc-qvm4](../../2026/12/GHSA-8xxh-v4vc-qvm4.md) (CVE-2026-100580) | HIGH | OpenClaw : Cron tool could accept mixed-case command payloads | introduced 0, fixed 2026.7.1 | 2026.7.1 | 2026-12-22 |
+| [GHSA-4wvr-f35r-f8w4](../../2026/12/GHSA-4wvr-f35r-f8w4.md) (CVE-2026-100579) | HIGH | OpenClaw : message.action could trust spoofed requester provenance | introduced 0, fixed 2026.7.1 | 2026.7.1 | 2026-12-22 |
+| [GHSA-72p2-79fg-pvph](https://github.com/advisories/GHSA-72p2-79fg-pvph) (CVE-2026-100574) | MODERATE | OpenClaw: Trusted-host DNS checks could admit unspecified addresses | introduced 0, fixed 2026.8.1 | 2026.8.1 | 2026-12-22 |
+| [GHSA-5mrc-77hj-xjxv](../../2026/12/GHSA-5mrc-77hj-xjxv.md) (CVE-2026-100570) | HIGH | OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup | introduced 2026.3.28, fixed 2026.8.1 | 2026.8.1 | 2026-12-22 |
 | [GHSA-3x84-qq85-fj65](https://github.com/advisories/GHSA-3x84-qq85-fj65) (CVE-2026-62197) | MODERATE | OpenClaw: Browser CDP discovery could accept blocked WebSocket URLs | introduced 0, fixed 2026.6.6 | 2026.6.6 | 2026-10-21 |
+| [GHSA-6c5g-hrqv-57wr](https://github.com/advisories/GHSA-6c5g-hrqv-57wr) (withdrawn) | HIGH | Duplicate Advisory: OpenClaw OpenShell file-system bridge contains TOCTOU races in local mirror operations | introduced 0 |  | 2026-09-26 |
+| [GHSA-hh5c-9248-jvc5](https://github.com/advisories/GHSA-hh5c-9248-jvc5) (withdrawn) | MODERATE | Duplicate Advisory: OpenClaw group activation changes insufficiently restrict privileged policy updates | introduced 0 |  | 2026-09-26 |
+| [GHSA-6462-h5cx-j55p](https://github.com/advisories/GHSA-6462-h5cx-j55p) (withdrawn) | HIGH | Duplicate Advisory\:OpenClaw Gateway message.action requesters could spoof privileged sender identities on some channels | introduced 0 |  | 2026-09-26 |
+| [GHSA-mq3g-mch3-5cqc](https://github.com/advisories/GHSA-mq3g-mch3-5cqc) (withdrawn) | HIGH | Duplicate Advisory: OpenClaw cron tool shell-execution guard can be bypassed with mixed-case payload kinds | introduced 0 |  | 2026-09-26 |
+| [GHSA-97x7-r22f-j42v](https://github.com/advisories/GHSA-97x7-r22f-j42v) (withdrawn) | HIGH | Duplicate Advisory: OpenClaw trusted-host SSRF protection accepts unspecified DNS results | introduced 0 |  | 2026-09-26 |
+| [GHSA-g53g-fv6q-g8f9](https://github.com/advisories/GHSA-g53g-fv6q-g8f9) (withdrawn) | HIGH | Duplicate Advisory: OpenClaw Gmail setup inherits workspace-controlled gcloud Python arguments | introduced 2026.3.28 |  | 2026-09-26 |
 | [GHSA-jw7v-5mp7-ghgm](https://github.com/advisories/GHSA-jw7v-5mp7-ghgm) (withdrawn) | MODERATE | Duplicate Advisory: Browser CDP discovery could accept blocked WebSocket URLs | introduced 0, fixed 2026.6.6 | 2026.6.6 | 2026-07-14 |
+| [GHSA-rwrg-63c8-2784](https://github.com/advisories/GHSA-rwrg-63c8-2784) (withdrawn) | HIGH | Duplicate Advisory: OpenClaw workspace .env loading permits provider credential injection | introduced 0 |  | 2026-07-08 |
 | [GHSA-p73f-w79w-jqr5](https://github.com/advisories/GHSA-p73f-w79w-jqr5) | HIGH | OpenClaw: Native command authorization could skip owner-command enforcement | introduced 0, fixed 2026.5.6 | 2026.5.6 | 2026-07-02 |
 | [GHSA-j472-gf56-x589](https://github.com/advisories/GHSA-j472-gf56-x589) (CVE-2026-53836) | HIGH | OpenClaw: PowerShell encoded-command aliases could miss exec allowlist checks | introduced 0, fixed 2026.5.12 | 2026.5.12 | 2026-07-02 |
 | [GHSA-77q5-rr5v-x43q](https://github.com/advisories/GHSA-77q5-rr5v-x43q) | HIGH | OpenClaw: Trusted retry endpoint checks could match hostname prefixes | introduced 0, fixed 2026.5.7 | 2026.5.7 | 2026-07-02 |

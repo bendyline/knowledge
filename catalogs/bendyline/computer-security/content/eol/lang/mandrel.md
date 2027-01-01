@@ -69,4 +69,5 @@ Changelog link template: `https://github.com/graalvm/mandrel/releases/tag/mandre
 
 ### Identifiers
 
+- **purl**: `pkg:github/graalvm/mandrel`
 - **repology**: mandrel

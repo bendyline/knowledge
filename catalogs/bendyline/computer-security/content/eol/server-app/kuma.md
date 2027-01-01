@@ -56,6 +56,10 @@ Changelog link template: `https://github.com/kumahq/kuma/releases/tag/v__LATEST_
 - **permalink**: /kuma
 - **eolColumn**: Support
 
+### Identifiers
+
+- **purl**: `pkg:github/kumahq/kuma`
+
 ### Auto
 
 - **methods**:

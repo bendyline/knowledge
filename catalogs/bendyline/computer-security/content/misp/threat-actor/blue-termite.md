@@ -39,4 +39,4 @@ Blue Termite is a group of suspected Chinese origin active in Japan.
 ## References
 
 - <https://securelist.com/blog/research/71876/new-activity-of-the-blue-termite-apt/>
-- <https://www.cfr.org/interactive/cyber-operations/blue-termite>
+- <https://www.cfr.org/cyber-operations/blue-termite>

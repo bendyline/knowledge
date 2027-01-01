@@ -67,6 +67,7 @@ Changelog link template: `https://github.com/dbt-labs/dbt/releases/tag/v__LATEST
 
 ### Identifiers
 
+- **purl**: `pkg:github/dbt-labs/dbt-core`
 - **repology**: dbt-core
 
 ### Auto

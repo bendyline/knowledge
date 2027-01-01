@@ -13,9 +13,11 @@ eol:
 
 > [JRuby](https://www.jruby.org/) is a high-performance, stable, fully threaded Java implementation of the Ruby programming language.
 
-JRuby does not publish a formal end-of-life policy.
-In practice, the JRuby team typically focuses maintenance on the most recent major release line,
-with occasional patch releases for the previous line while users migrate.
+JRuby provides a new LTS release every two years, starting in spring 2027. Releases in the
+alternating years are edge or development versions without LTS guarantees.
+
+Release lines that reach end-of-life enter a "soft" EOL: they no longer get regular releases,
+only sponsored and security releases.
 
 Each major JRuby version targets a specific [Ruby MRI language level](https://www.jruby.org/download) documented in the table above.
 
@@ -27,7 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10.1 | 2026-04-21 |  | No | 10.1.3.1 | 2026-12-03 | 21 | 4.0 | <https://github.com/jruby/jruby/releases/tag/10.1.3.1> |
 | 10.0 | 2025-04-14 | Yes | 2028-04-01 | 10.0.8.1 | 2026-12-03 | 21 | 3.4 | <https://github.com/jruby/jruby/releases/tag/10.0.8.1> |
-| 9.4 | 2022-11-23 |  | No | 9.4.16.1 | 2026-12-03 | 8 | 3.1 | <https://github.com/jruby/jruby/releases/tag/9.4.16.1> |
+| 9.4 | 2022-11-23 |  | 2026-04-21 | 9.4.16.1 | 2026-12-03 | 8 | 3.1 | <https://github.com/jruby/jruby/releases/tag/9.4.16.1> |
 | 9.3 | 2021-09-22 |  | 2024-06-26 | 9.3.15.0 | 2024-06-26 | 8 | 2.6 | <https://github.com/jruby/jruby/releases/tag/9.3.15.0> |
 | 9.2 | 2018-05-24 |  | 2022-06-27 | 9.2.21.0 | 2022-06-27 | 8 | 2.5 | <https://github.com/jruby/jruby/releases/tag/9.2.21.0> |
 | 9.1 | 2016-05-02 |  | 2018-04-20 | 9.1.17.0 | 2018-04-20 | 7 | 2.3 | <https://github.com/jruby/jruby/releases/tag/9.1.17.0> |
@@ -42,7 +44,7 @@ Changelog link template: `https://github.com/jruby/jruby/releases/tag/__LATEST__
 - **tags**: java-runtime
 - **permalink**: /jruby
 - **versionCommand**: jruby --version
-- **releasePolicyLink**: <https://www.jruby.org/download>
+- **releasePolicyLink**: <https://www.jruby.org/2026/04/21/jruby-10-1-0-0.html#new-policy-for-eol-and-lts-releases>
 - **eolColumn**: Support
 
 ### Identifiers

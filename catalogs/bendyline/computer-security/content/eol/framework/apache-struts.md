@@ -60,6 +60,7 @@ Changelog link template: `https://cwiki.apache.org/confluence/display/WW/Version
 - **cpe**: `cpe:/a:apache:struts`
 - **cpe**: `cpe:2.3:a:apache:struts`
 - **purl**: `pkg:maven/org.apache.struts/struts2-core`
+- **purl**: `pkg:github/apache/struts`
 
 ### Auto
 

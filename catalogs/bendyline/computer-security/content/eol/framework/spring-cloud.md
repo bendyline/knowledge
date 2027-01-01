@@ -27,8 +27,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Codename | Released | OSS support | Commercial Support | Latest version | Latest release date | supportedSpringBootVersions | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026.0 | Paddington | 2026-11-19 | 2027-12-31 | 2028-12-31 | 2026.0.0 | 2026-11-19 | 4.2.x | <https://github.com/spring-cloud/spring-cloud-release/releases/tag/v2026.0.0> |
-| 2025.1 | Oakwood | 2025-11-24 | 2027-07-31 | 2028-07-31 | 2025.1.5 | 2026-11-19 | 4.0.x | <https://github.com/spring-cloud/spring-cloud-release/releases/tag/v2025.1.5> |
+| 2026.0 | Paddington | 2026-11-19 | 2027-12-31 | 2028-12-31 | 2026.0.1 | 2026-12-17 | 4.2.x | <https://github.com/spring-cloud/spring-cloud-release/releases/tag/v2026.0.1> |
+| 2025.1 | Oakwood | 2025-11-24 | 2027-07-31 | 2028-07-31 | 2025.1.6 | 2026-12-17 | 4.0.x | <https://github.com/spring-cloud/spring-cloud-release/releases/tag/v2025.1.6> |
 | 2025.0 | Northfields | 2025-05-29 | 2026-06-30 | 2032-06-30 | 2025.0.3 | 2026-06-11 | 3.5.x | <https://github.com/spring-cloud/spring-cloud-release/releases/tag/v2025.0.3> |
 | 2024.0 | Moorgate | 2024-12-03 | 2025-12-31 | 2026-12-31 | 2024.0.3 | 2025-12-11 | 3.4.x | <https://github.com/spring-cloud/spring-cloud-release/releases/tag/v2024.0.3> |
 | 2023.0 | Leyton | 2023-12-06 | 2025-06-30 | 2026-06-30 | 2023.0.6 | 2025-06-24 | 3.3.x, 3.2.x | <https://github.com/spring-cloud/spring-cloud-release/releases/tag/v2023.0.6> |

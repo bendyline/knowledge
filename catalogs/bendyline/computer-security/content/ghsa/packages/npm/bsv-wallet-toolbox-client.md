@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package @bsv/wallet-toolbox-c
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-36f9-7rg5-cpf8](../../2026/09/GHSA-36f9-7rg5-cpf8.md) (CVE-2026-56744) | HIGH | \`@bsv/wallet-toolbox\` / \`-client\` / \`-mobile\` don't verify storage-supplied recipient output scripts against caller-requested outputs in createAction | introduced 1.1.47, fixed 2.4.0 | 2.4.0 | 2026-09-24 |
+| [GHSA-36f9-7rg5-cpf8](https://github.com/advisories/GHSA-36f9-7rg5-cpf8) (CVE-2026-56744) | HIGH | \`@bsv/wallet-toolbox\` / \`-client\` / \`-mobile\` don't verify storage-supplied recipient output scripts against caller-requested outputs in createAction | introduced 1.1.47, fixed 2.4.0 | 2.4.0 | 2026-09-24 |

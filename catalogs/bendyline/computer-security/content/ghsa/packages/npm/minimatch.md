@@ -8,19 +8,24 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "minimatch"
-  advisories: 31
-  low: 1
-  moderate: 3
+  advisories: 36
+  moderate: 6
+  low: 3
   high: 27
-  latest: "2026-12-04"
+  latest: "2026-12-31"
 ---
 
 # minimatch
 
-Security advisories reviewed by GitHub for the npm package minimatch: 31 advisories (27 high, 3 moderate, 1 low), most recently published 2026-12-04. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=minimatch>.
+Security advisories reviewed by GitHub for the npm package minimatch: 36 advisories (27 high, 6 moderate, 3 low), most recently published 2026-12-31. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=minimatch>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-69rp-mmxg-f33g](https://github.com/advisories/GHSA-69rp-mmxg-f33g) (CVE-2026-162208) | MODERATE | minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns | introduced 11.0.0, fixed 11.0.23 | 11.0.23 | 2026-12-31 |
+| [GHSA-x3pc-7mcg-p4r2](https://github.com/advisories/GHSA-x3pc-7mcg-p4r2) (CVE-2026-162209) | MODERATE | minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap | introduced 11.0.8, fixed 11.0.14 | 11.0.14 | 2026-12-31 |
+| [GHSA-49wm-jrhm-7jr8](https://github.com/advisories/GHSA-49wm-jrhm-7jr8) (CVE-2026-162211) | LOW | minimatch: Cache poisoning via \`optionsKey()\`: \`JSON.stringify\` maps \`null\`, \`NaN\`, and \`±Infinity\` to the same key for \`maxGlobstarRecursion\` and \`braceExpandMax\` | introduced 11.0.3, fixed 11.0.12 | 11.0.12 | 2026-12-30 |
+| [GHSA-2mvf-44v5-7m6v](https://github.com/advisories/GHSA-2mvf-44v5-7m6v) (CVE-2026-162249) | LOW | minimatch: Cache poisoning through \`defaults()\`: \`optionsKey()\`'s JSON key omits inherited options that \`copyOptions()\` passes to the matcher | introduced 11.0.6, fixed 11.0.11 | 11.0.11 | 2026-12-30 |
+| [GHSA-p9q2-3w37-w9wr](https://github.com/advisories/GHSA-p9q2-3w37-w9wr) (CVE-2026-162207) | MODERATE | minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation | introduced 11.0.0, fixed 11.0.25 | 11.0.25 | 2026-12-30 |
 | [GHSA-3924-r96c-gp9w](https://github.com/advisories/GHSA-3924-r96c-gp9w) (CVE-2026-141514) | LOW | minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache | introduced 11.0.6, fixed 11.0.10 | 11.0.10 | 2026-12-04 |
 | [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4) (CVE-2026-140006) | MODERATE | minimatch: minimatch.escape() output matches more or less than the literal input | introduced 7.4.0, fixed 11.0.8 | 11.0.8 | 2026-12-01 |
 | [GHSA-hqmv-qgp3-jx75](https://github.com/advisories/GHSA-hqmv-qgp3-jx75) (CVE-2026-140007) | MODERATE | minimatch: Global pattern cache retains large expansions, enabling memory exhaustion | introduced 11.0.3, fixed 11.0.8 | 11.0.8 | 2026-12-01 |

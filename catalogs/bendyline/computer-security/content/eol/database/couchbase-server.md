@@ -32,8 +32,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Full Maintenance | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 8.0 | 2025-10-21 | 2028-10-31 | 8.0.4 | 2026-11-01 | <https://docs.couchbase.com/server/8.0/release-notes/relnotes.html> |
-| 7.6 | 2024-03-25 | 2027-03-31 | 7.6.13 | 2026-11-01 | <https://docs.couchbase.com/server/7.6/release-notes/relnotes.html> |
+| 8.0 | 2025-10-21 | 2028-10-31 | 8.0.5 | 2026-12-01 | <https://docs.couchbase.com/server/8.0/release-notes/relnotes.html> |
+| 7.6 | 2024-03-25 | 2027-03-31 | 7.6.14 | 2026-12-01 | <https://docs.couchbase.com/server/7.6/release-notes/relnotes.html> |
 | 7.2 | 2023-06-01 | 2026-07-31 | 7.2.9 | 2026-01-01 | <https://docs.couchbase.com/server/7.2/release-notes/relnotes.html> |
 | 7.1 | 2022-05-10 | 2024-01-31 | 7.1.6 | 2023-11-01 | <https://web.archive.org/web/20251008201114/https://docs.couchbase.com/server/7.1/release-notes/relnotes.html> |
 | 7.0 | 2021-07-29 | 2023-01-31 | 7.0.5 | 2022-12-01 | <https://web.archive.org/web/20250916172610/https://docs.couchbase.com/server/7.0/release-notes/relnotes.html> |

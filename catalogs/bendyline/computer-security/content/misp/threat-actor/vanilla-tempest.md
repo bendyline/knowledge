@@ -18,6 +18,7 @@ Vice Society is a ransomware group that has been active since at least June 2021
 | Field | Value |
 | --- | --- |
 | origin\:DEV-0832 | Microsoft |
+| ransomlook-reference | <https://www.ransomlook.io/group/vicesociety> |
 | UUID | c4132d43-2405-43ca-9940-a6f78e007861 |
 | Galaxy cluster | threat-actor |
 
@@ -36,6 +37,7 @@ Vice Society is a ransomware group that has been active since at least June 2021
 ## Related
 
 - similar: a01da064-988c-5ad3-92c6-9537adb6a5f0 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- related-to: 41979767-bfb8-4633-af1f-3946a599f922 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

@@ -8,13 +8,13 @@ order: 0
 
 The Cybersecurity and Infrastructure Security Agency (CISA) maintains the Known Exploited Vulnerabilities (KEV) catalog. It lists vulnerabilities that have a CVE ID, reliable evidence of active exploitation, and clear remediation guidance. U.S. federal civilian executive branch agencies must remediate listed vulnerabilities by their due dates, and CISA urges every organization to prioritize them.
 
-This snapshot is KEV catalog version 2026.12.16, released 2026-12-16T20:17:57.528Z. It lists 1,850 vulnerabilities, 366 of them with known use in ransomware campaigns. Each vulnerability has its own document, filed by the year CISA added it.
+This snapshot is KEV catalog version 2026.12.31, released 2026-12-31T16:00:17.7836Z. It lists 1,883 vulnerabilities, 366 of them with known use in ransomware campaigns. Each vulnerability has its own document, filed by the year CISA added it.
 
 ## Vulnerabilities added by year
 
 | Year added | Vulnerabilities | Known ransomware use |
 | --- | --- | --- |
-| 2026 | 366 | 30 |
+| 2026 | 399 | 30 |
 | 2025 | 245 | 32 |
 | 2024 | 186 | 44 |
 | 2023 | 187 | 44 |
@@ -23,31 +23,31 @@ This snapshot is KEV catalog version 2026.12.16, released 2026-12-16T20:17:57.52
 
 ## Latest additions
 
-- [CVE-2026-145705](2026/CVE-2026-145705.md): Microsoft Windows Out-of-bounds Read Vulnerability (added 2026-12-16)
-- [CVE-2026-142383](2026/CVE-2026-142383.md): Fortinet FortiWeb Path Traversal Vulnerability (added 2026-12-16)
-- [CVE-2026-131524](2026/CVE-2026-131524.md): Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability (added 2026-12-16)
-- [CVE-2026-120017](2026/CVE-2026-120017.md): SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (added 2026-12-16)
-- [CVE-2026-86934](2026/CVE-2026-86934.md): Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability (added 2026-12-16)
-- [CVE-2026-58073](2026/CVE-2026-58073.md): Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (added 2026-12-16)
-- [CVE-2026-58072](2026/CVE-2026-58072.md): Veeam Service Provider Console Path Traversal Vulnerability (added 2026-12-16)
-- [CVE-2026-41225](2026/CVE-2026-41225.md): F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability (added 2026-12-16)
-- [CVE-2025-54249](2026/CVE-2025-54249.md): Adobe Experience Manager Server-Side Request Forgery Vulnerability (added 2026-12-16)
-- [CVE-2025-46337](2026/CVE-2025-46337.md): ADOdb SQL Injection Vulnerability (added 2026-12-16)
-- [CVE-2025-29927](2026/CVE-2025-29927.md): Vercel Next.js Improper Authorization Vulnerability (added 2026-12-16)
-- [CVE-2025-4576](2026/CVE-2025-4576.md): Liferay Portal and DXP Cross-Site Scripting Vulnerability (added 2026-12-16)
-- [CVE-2025-4388](2026/CVE-2025-4388.md): Liferay Portal and DXP Cross-Site Scripting Vulnerability (added 2026-12-16)
-- [CVE-2025-4123](2026/CVE-2025-4123.md): Grafana Cross-Site Scripting and Open Redirect Vulnerability (added 2026-12-16)
-- [CVE-2024-38474](2026/CVE-2024-38474.md): Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability (added 2026-12-16)
-- [CVE-2024-37152](2026/CVE-2024-37152.md): Argo Project Argo CD Improper Authentication Vulnerability (added 2026-12-16)
-- [CVE-2024-25608](2026/CVE-2024-25608.md): Liferay Portal and DXP Open Redirect Vulnerability (added 2026-12-16)
-- [CVE-2024-3157](2026/CVE-2024-3157.md): Google Chromium Out-of-Bounds Write Vulnerability (added 2026-12-16)
-- [CVE-2023-45648](2026/CVE-2023-45648.md): Apache Tomcat Improper Input Validation Vulnerability (added 2026-12-16)
-- [CVE-2022-32793](2026/CVE-2022-32793.md): Apple Multiple Products Out-of-Bounds Write Vulnerability (added 2026-12-16)
-- [CVE-2022-26771](2026/CVE-2022-26771.md): Apple Multiple Products Out-of-Bounds Write Vulnerability (added 2026-12-16)
-- [CVE-2022-0342](2026/CVE-2022-0342.md): Zyxel Multiple Firewalls Improper Authentication Vulnerability (added 2026-12-16)
-- [CVE-2026-142119](2026/CVE-2026-142119.md): ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (added 2026-12-15)
-- [CVE-2026-123903](2026/CVE-2026-123903.md): Broadcom VMware vCenter Server Improper Authentication Vulnerability (added 2026-12-15)
-- [CVE-2026-140097](2026/CVE-2026-140097.md): Vite Improper Encoding or Escaping of Output Vulnerability (added 2026-12-11)
+- [CVE-2026-160777](2026/CVE-2026-160777.md): Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (added 2026-12-31)
+- [CVE-2026-160619](2026/CVE-2026-160619.md): PaperCut MF Deserialization of Untrusted Data Vulnerability (added 2026-12-30)
+- [CVE-2026-160618](2026/CVE-2026-160618.md): PaperCut MF External Control of File Name or Path Vulnerability (added 2026-12-30)
+- [CVE-2026-160616](2026/CVE-2026-160616.md): PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability (added 2026-12-30)
+- [CVE-2026-149566](2026/CVE-2026-149566.md): Broadcom VMware vCenter OS Command Injection Vulnerability (added 2026-12-30)
+- [CVE-2026-107105](2026/CVE-2026-107105.md): Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (added 2026-12-30)
+- [CVE-2026-107101](2026/CVE-2026-107101.md): Trellix HX Console Authentication Bypass by Spoofing Vulnerability (added 2026-12-30)
+- [CVE-2026-94182](2026/CVE-2026-94182.md): PaperCut NG/MF Weak Authentication Vulnerability (added 2026-12-30)
+- [CVE-2026-13403](2026/CVE-2026-13403.md): Trellix HX Console Server-Side Request Forgery Vulnerability (added 2026-12-30)
+- [CVE-2026-161211](2026/CVE-2026-161211.md): Validator Nu.Validator Improper Control of Generation of Code Vulnerability (added 2026-12-29)
+- [CVE-2026-149358](2026/CVE-2026-149358.md): CAREL boss Supervisors Use of Weak Credentials Vulnerability (added 2026-12-29)
+- [CVE-2026-52728](2026/CVE-2026-52728.md): pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability (added 2026-12-29)
+- [CVE-2020-15175](2026/CVE-2020-15175.md): Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (added 2026-12-29)
+- [CVE-2026-155261](2026/CVE-2026-155261.md): Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (added 2026-12-28)
+- [CVE-2026-152654](2026/CVE-2026-152654.md): SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (added 2026-12-28)
+- [CVE-2026-139968](2026/CVE-2026-139968.md): Six Apart Movable Type Code Injection Vulnerability (added 2026-12-28)
+- [CVE-2026-156442](2026/CVE-2026-156442.md): Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (added 2026-12-23)
+- [CVE-2026-156441](2026/CVE-2026-156441.md): Quantum CatDV Server Missing Authentication for Critical Function Vulnerability (added 2026-12-23)
+- [CVE-2026-144980](2026/CVE-2026-144980.md): Six Apart Movable Type Observable Discrepancy Vulnerability (added 2026-12-23)
+- [CVE-2026-125615](2026/CVE-2026-125615.md): Six Apart Movable Type OS Command Injection Vulnerability (added 2026-12-23)
+- [CVE-2026-145459](2026/CVE-2026-145459.md): Apple iOS and iPadOS SQL Injection Vulnerability (added 2026-12-22)
+- [CVE-2026-138442](2026/CVE-2026-138442.md): ServiceNow AI Platform Unsafe Reflection Vulnerability (added 2026-12-22)
+- [CVE-2026-155117](2026/CVE-2026-155117.md): Mitel MiCollab Untrusted Search Path Vulnerability (added 2026-12-18)
+- [CVE-2026-155112](2026/CVE-2026-155112.md): Mitel MiCollab OS Command Injection Vulnerability (added 2026-12-18)
+- [CVE-2026-155111](2026/CVE-2026-155111.md): Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability (added 2026-12-18)
 
 ## Most frequently listed vendors and projects
 
@@ -55,7 +55,7 @@ This snapshot is KEV catalog version 2026.12.16, released 2026-12-16T20:17:57.52
 | --- | --- |
 | Microsoft | 396 |
 | Cisco | 106 |
-| Apple | 98 |
+| Apple | 99 |
 | Adobe | 84 |
 | Google | 78 |
 | Oracle | 46 |
@@ -66,8 +66,8 @@ This snapshot is KEV catalog version 2026.12.16, released 2026-12-16T20:17:57.52
 | Citrix | 27 |
 | D-Link | 26 |
 | VMware | 26 |
-| SonicWall | 20 |
-| Synacor | 19 |
+| SonicWall | 21 |
+| Mitel | 20 |
 
 ## Source
 

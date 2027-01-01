@@ -10,7 +10,7 @@ Introduction paragraph, expanding on the introduction sentence...
 
 An `example01.py` code is optional and useful to demonstrate behaviour that does __not__ work well in the compliant or noncompliant code.
 
-_[example01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/templates/example01.py)_
+_[example01.py:](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/templates/example01.py)_
 
 ```py
 """Code Example"""
@@ -28,7 +28,7 @@ Console output...
 
 Introduction to the code example...
 
-_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/templates/noncompliant01.py):_
+_[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/templates/noncompliant01.py):_
 
 ```python
 """Non-compliant Code Example"""
@@ -48,7 +48,7 @@ Short explanation of expected outcome of running the code example, e.g. "The cod
 
 Introduction to the code example...
 
-_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/templates/compliant01.py):_
+_[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/templates/compliant01.py):_
 
 ```python
 """Compliant Code Example"""

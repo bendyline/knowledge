@@ -31,4 +31,4 @@ This threat actor targets the South Korean government, transportation, and energ
 ## References
 
 - <http://news.softpedia.com/news/korean-energy-and-transportation-targets-attacked-by-oniondog-apt-501534.shtml>
-- <https://www.cfr.org/interactive/cyber-operations/onion-dog>
+- <https://web.archive.org/web/20250517054705/https://www.cfr.org/cyber-operations/onion-dog>

@@ -44,6 +44,7 @@ Changelog link template: `https://github.com/backdrop/backdrop/releases/tag/__LA
 
 ### Identifiers
 
+- **purl**: `pkg:github/backdrop/backdrop`
 - **cpe**: `cpe:2.3:a:backdropcms:backdrop_cms`
 
 ### Auto

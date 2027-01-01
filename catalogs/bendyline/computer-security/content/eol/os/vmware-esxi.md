@@ -41,7 +41,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | General Support | Latest version | Latest release date | Changelog | technicalGuidance |
 | --- | --- | --- | --- | --- | --- | --- |
-| 9.1 | 2026-05-12 | 2028-08-12 | 9.1.2.0 | 2026-11-24 | <https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/release-notes/vmware-cloud-foundation-9-1-2-0-release-notes/esx-9-1-2-0-release-notes.html> | 2029-08-12 |
+| 9.1 | 2026-05-12 | 2028-08-12 | 9.1.2.0100 | 2026-12-14 | <https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/release-notes/patch-releases-9-1-2-x/esx-9-1-2-x-release-notes.html> | 2029-08-12 |
 | 9.0 | 2025-06-17 | 2027-09-17 | 9.0.2.0200 | 2026-11-24 | <https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/release-notes/patch-releases-9-0-0-x/vsphere/esx/esx-9-0-2-0200-release-notes.html> | 2028-09-17 |
 | 8.0 | 2022-10-11 | 2027-10-11 | 8.0 Update 3m | 2026-11-19 | <https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-80u3m-release-notes.html> | 2029-10-11 |
 | 7.0 | 2020-04-02 | 2025-10-02 | 7.0 Update 3w | 2025-07-15 | <https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/7-0/release-notes/esxi-update-and-patch-release-notes/vsphere-esxi-70u3w-release-notes.html> | 2027-04-02 |

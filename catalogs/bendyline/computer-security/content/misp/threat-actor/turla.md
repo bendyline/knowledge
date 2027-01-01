@@ -124,13 +124,14 @@ A 2014 Guardian article described Turla as: 'Dubbed the Turla hackers, initial i
 - similar: 7a19ecb1-3c65-4de3-a230-993516aed6a6 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: [APT26](apt26.md) (c097471c-2405-4393-b6d7-afbcb5f0cd11) — `estimative-language:likelihood-probability="likely"`
 - similar: 8d19da8a-d0fa-5194-ad6f-315cc4f36c8b (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- linked-to: [White Bear](white-bear.md) (dc6c6cbc-9dc6-4ace-a2d2-fadefe45cce6) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
 - <https://www.circl.lu/pub/tr-25/>
 - <https://securelist.com/introducing-whitebear/81638/>
 - <https://securelist.com/the-epic-turla-operation/65545/>
-- <https://www.cfr.org/interactive/cyber-operations/turla>
+- <https://www.cfr.org/cyber-operations/turla>
 - <https://www.nytimes.com/2010/08/26/technology/26cyber.html>
 - <https://securelist.com/blog/research/67962/the-penquin-turla-2/>
 - <https://www.kaspersky.com/blog/moonlight-maze-the-lessons/6713/>

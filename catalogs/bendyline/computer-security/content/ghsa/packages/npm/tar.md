@@ -8,19 +8,37 @@ aliases:
 ghsaPackage:
   ecosystem: "npm"
   name: "tar"
-  advisories: 57
-  high: 50
-  moderate: 6
+  advisories: 74
+  low: 5
+  moderate: 16
+  high: 52
   critical: 1
-  latest: "2026-12-07"
+  latest: "2026-12-30"
 ---
 
 # tar
 
-Security advisories reviewed by GitHub for the npm package tar: 57 advisories (1 critical, 50 high, 6 moderate), most recently published 2026-12-07. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=tar>.
+Security advisories reviewed by GitHub for the npm package tar: 74 advisories (1 critical, 52 high, 16 moderate, 5 low), most recently published 2026-12-30. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=npm&q=tar>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-h4px-73qx-fmc4](https://github.com/advisories/GHSA-h4px-73qx-fmc4) (CVE-2026-161966) | LOW | node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist | introduced 8.2.0, fixed 8.2.2 | 8.2.2 | 2026-12-30 |
+| [GHSA-q375-c72j-q2hj](https://github.com/advisories/GHSA-q375-c72j-q2hj) (CVE-2026-161970) | LOW | node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode() | introduced 0, fixed 8.2.1 | 8.2.1 | 2026-12-30 |
+| [GHSA-4fq2-59rh-c7cw](https://github.com/advisories/GHSA-4fq2-59rh-c7cw) (CVE-2026-162009) | MODERATE | node-tar creates a symlink pointing outside the extraction directory on Linux and macOS | introduced 8.0.0, fixed 8.1.9 | 8.1.9 | 2026-12-29 |
+| [GHSA-fv35-hr65-fh5c](https://github.com/advisories/GHSA-fv35-hr65-fh5c) (CVE-2026-161993) | MODERATE | node-tar: Archive paths of repeated \`c:\` roots cost quadratic CPU on extraction | introduced 4.4.18, fixed 8.0.0 | 8.0.0 | 2026-12-29 |
+| [GHSA-fv35-hr65-fh5c](https://github.com/advisories/GHSA-fv35-hr65-fh5c) (CVE-2026-161993) | MODERATE | node-tar: Archive paths of repeated \`c:\` roots cost quadratic CPU on extraction | introduced 5.0.10, fixed 8.0.0 | 8.0.0 | 2026-12-29 |
+| [GHSA-fv35-hr65-fh5c](https://github.com/advisories/GHSA-fv35-hr65-fh5c) (CVE-2026-161993) | MODERATE | node-tar: Archive paths of repeated \`c:\` roots cost quadratic CPU on extraction | introduced 6.1.9, fixed 8.0.0 | 8.0.0 | 2026-12-29 |
+| [GHSA-8282-h5g3-523j](https://github.com/advisories/GHSA-8282-h5g3-523j) (CVE-2026-162097) | MODERATE | node-tar ignores the ustar path prefix when the version field isn't '00', unlike GNU tar and Python | introduced 0, fixed 8.0.5 | 8.0.5 | 2026-12-29 |
+| [GHSA-844h-fxvq-x544](https://github.com/advisories/GHSA-844h-fxvq-x544) (CVE-2026-162099) | MODERATE | node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile | introduced 0, fixed 8.0.5 | 8.0.5 | 2026-12-29 |
+| [GHSA-p4w4-63wp-74wq](https://github.com/advisories/GHSA-p4w4-63wp-74wq) (CVE-2026-162100) | MODERATE | node-tar: Trailing-slash regular-file header coerced to Directory discards native size, smuggling body bytes as extra entries past GNU tar | introduced 0, fixed 8.0.5 | 8.0.5 | 2026-12-29 |
+| [GHSA-5mp5-f8vr-fwgg](https://github.com/advisories/GHSA-5mp5-f8vr-fwgg) (CVE-2026-162101) | MODERATE | node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations | introduced 0, fixed 8.0.4 | 8.0.4 | 2026-12-29 |
+| [GHSA-qm2x-gh7j-rqqf](https://github.com/advisories/GHSA-qm2x-gh7j-rqqf) (CVE-2026-162102) | MODERATE | node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry | introduced 0, fixed 8.0.3 | 8.0.3 | 2026-12-29 |
+| [GHSA-qxp6-2fh7-hvwj](../../2026/12/GHSA-qxp6-2fh7-hvwj.md) (CVE-2026-162048) | HIGH | node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process | introduced 8.0.0, fixed 8.1.5 | 8.1.5 | 2026-12-29 |
+| [GHSA-2h56-6pjq-xv8m](https://github.com/advisories/GHSA-2h56-6pjq-xv8m) (CVE-2026-162021) | LOW | node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show | introduced 0, fixed 8.1.6 | 8.1.6 | 2026-12-29 |
+| [GHSA-5vw7-xqq4-x9hg](https://github.com/advisories/GHSA-5vw7-xqq4-x9hg) (CVE-2026-162093) | MODERATE | node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes | introduced 7.0.0, fixed 8.1.4 | 8.1.4 | 2026-12-29 |
+| [GHSA-q6pp-gp3x-fc7h](../../2026/12/GHSA-q6pp-gp3x-fc7h.md) (CVE-2026-162092) | HIGH | node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory | introduced 8.0.0, fixed 8.1.4 | 8.1.4 | 2026-12-29 |
+| [GHSA-hjrx-998g-jwmr](https://github.com/advisories/GHSA-hjrx-998g-jwmr) (CVE-2026-162095) | LOW | node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential | introduced 0, fixed 8.1.1 | 8.1.1 | 2026-12-29 |
+| [GHSA-9pfw-68pj-348w](https://github.com/advisories/GHSA-9pfw-68pj-348w) (CVE-2026-162094) | LOW | node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential | introduced 0, fixed 8.1.3 | 8.1.3 | 2026-12-29 |
 | [GHSA-5qxq-cgm8-6j7r](../../2026/12/GHSA-5qxq-cgm8-6j7r.md) (CVE-2026-140119) | HIGH | node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS | introduced 0, fixed 8.0.0 | 8.0.0 | 2026-12-07 |
 | [GHSA-343g-5v7x-x325](../../2026/12/GHSA-343g-5v7x-x325.md) (CVE-2026-140118) | HIGH | node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS | introduced 0, fixed 8.0.0 | 8.0.0 | 2026-12-07 |
 | [GHSA-9239-v992-p74f](../../2026/12/GHSA-9239-v992-p74f.md) (CVE-2026-140229) | HIGH | node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio | introduced 0, fixed 8.0.0 | 8.0.0 | 2026-12-05 |

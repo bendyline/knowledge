@@ -33,10 +33,10 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Support | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 6.4 | 2026-10-22 | No | 6.4.0 | 2026-10-22 | <https://github.com/apache/activemq/releases/tag/activemq-6.4.0> |
+| 6.4 | 2026-10-22 | No | 6.4.1 | 2026-12-20 | <https://github.com/apache/activemq/releases/tag/activemq-6.4.1> |
 | 6.3 | 2026-07-24 | No | 6.3.3 | 2026-10-22 | <https://github.com/apache/activemq/releases/tag/activemq-6.3.3> |
 | 6.2 | 2025-11-09 | 2026-08-10 | 6.2.10 | 2026-09-22 | <https://github.com/apache/activemq/releases/tag/activemq-6.2.10> |
-| 5.19 | 2025-03-07 | No | 5.19.12 | 2026-10-22 | <https://github.com/apache/activemq/releases/tag/activemq-5.19.12> |
+| 5.19 | 2025-03-07 | No | 5.19.13 | 2026-12-20 | <https://github.com/apache/activemq/releases/tag/activemq-5.19.13> |
 | 6.1 | 2024-03-11 | 2025-12-02 | 6.1.8 | 2025-10-19 |  |
 | 6.0 | 2023-11-14 | 2024-03-17 | 6.0.1 | 2023-11-30 |  |
 | 5.18 | 2023-03-18 | 2025-03-11 | 5.18.7 | 2025-03-13 |  |
@@ -89,6 +89,7 @@ Changelog link template: `https://github.com/apache/activemq/releases/tag/active
 - **cpe**: `cpe:/a:apache:activemq`
 - **cpe**: `cpe:2.3:a:apache:activemq`
 - **purl**: `pkg:maven/org.apache.activemq/activemq-broker`
+- **purl**: `pkg:github/apache/activemq`
 
 ### Auto
 

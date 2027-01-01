@@ -130,6 +130,7 @@ APT41 is a prolific cyber threat group that carries out Chinese state-sponsored 
 - similar: cc70bdbd-afa7-4e19-bba2-2443811ef3af (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: f542442e-ba0f-425d-b386-6c10351a468e (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: 2fc42ffc-dd1a-560e-ac97-05e8fa27bbe5 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- similar: 18854f55-ac7c-4634-bd9a-352dd07613b7 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 

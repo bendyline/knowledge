@@ -116,7 +116,6 @@ Since at least 2014, an Iranian threat group tracked by FireEye as APT34 has con
 - similar: [Clever Kitten](clever-kitten.md) (d56c99fa-4710-472c-81a6-41b7a84ea4be) — `estimative-language:likelihood-probability="likely"`
 - similar: [CHRYSENE](chrysene.md) (a0082cfa-32e2-42b8-92d8-5c7a7409dcf1) — `estimative-language:likelihood-probability="likely"`
 - similar: 4ca1929c-7d64-4aab-b849-badbfc0c760d (not in this catalog) — `estimative-language:likelihood-probability="likely"`
-- similar: b96e02f1-4037-463f-b158-5a964352f8d9 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: f9d6633a-55e6-4adc-9263-6ae080421a13 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: [Flying Kitten](flying-kitten.md) (ba724df5-9aa0-45ca-8e0e-7101c208ae48) — `estimative-language:likelihood-probability="likely"`
 - similar: [Charming Kitten](charming-kitten.md) (f98bac6b-12fd-4cad-be84-c84666932232) — `estimative-language:likelihood-probability="likely"`
@@ -146,8 +145,8 @@ Since at least 2014, an Iranian threat group tracked by FireEye as APT34 has con
 - <https://www.gov.il/BlobFolder/reports/attack_il/he/CERT-IL-ALERT-W-120.pdf>
 - <https://www.forbes.com/sites/thomasbrewster/2017/02/15/oilrig-iran-hackers-cyberespionage-us-turkey-saudi-arabia/#56749aa2468a>
 - <https://raw.githubusercontent.com/pan-unit42/playbook_viewer/master/playbook_json/oilrig.json>
-- <https://www.cfr.org/interactive/cyber-operations/oilrig>
-- <https://www.cfr.org/interactive/cyber-operations/apt-34>
+- <https://www.cfr.org/cyber-operations/oilrig>
+- <https://www.cfr.org/cyber-operations/apt-34>
 - <https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-november-helix-kitten/>
 - <https://symantec-blogs.broadcom.com/blogs/threat-intelligence/shamoon-destructive-threat-re-emerges-new-sting-its-tail>
 - <https://web.archive.org/web/20120818235442/https://www.symantec.com/connect/blogs/shamoon-attacks>

@@ -46,7 +46,7 @@ Common applications and websites that were spied on include accounts on Gmail, H
 
 - <https://securelist.com/the-madi-campaign-part-i-5/33693/>
 - <https://securelist.com/the-madi-campaign-part-ii-53/33701/>
-- <https://www.cfr.org/interactive/cyber-operations/madi>
+- <https://www.cfr.org/cyber-operations/madi>
 - <https://www.kaspersky.com/about/press-releases/2012_kaspersky-lab-and-seculert-announce--madi--a-newly-discovered-cyber-espionage-campaign-in-the-middle-east>
 - <https://threatpost.com/new-and-improved-madi-spyware-campaign-continues-072512/76849/>
 - <https://web.archive.org/web/20120718173322/https://www.symantec.com/connect/blogs/madi-attacks-series-social-engineering-campaigns>

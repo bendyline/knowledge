@@ -22,7 +22,7 @@ Not knowing that a product must be deployed differently in production than in st
 
 In `noncompliant01.py`, a monkey patch replaces the `process_payment` method at module level with a debug version that prints sensitive internal state to stdout and logs verbose object details. This type of patch is often introduced during development for troubleshooting and should not be left in the production deployment. This exposes internal data and increasing the attack surface.
 
-*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0021/noncompliant01.py):*
+*[noncompliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0021/noncompliant01.py):*
 
 ```py
 """ Non-compliant Code Example """
@@ -63,7 +63,7 @@ processor.process_payment(99.99)
 
 The `compliant01.py` solution keeps the class method intact and uses Python's `logging` module, and never "print", with an appropriate log level to control verbosity.
 
-*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/7632bc47b928fffc2357f44b57066911a3047bb1/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0021/compliant01.py):*
+*[compliant01.py](https://github.com/ossf/wg-best-practices-os-developers/blob/43f443af0ce43212ea37ce9b365060bc498def5a/docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0021/compliant01.py):*
 
 ```py
 """ Compliant Code Example """

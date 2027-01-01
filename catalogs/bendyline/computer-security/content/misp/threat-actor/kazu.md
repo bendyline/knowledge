@@ -14,8 +14,13 @@ Kazu is a financially motivated ransomware group known for employing a double ex
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/kazu> |
 | UUID | 3bd6b03e-cd3b-4645-918d-4c527975ea52 |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: ebc50ecc-46b4-581e-aa59-841d81ba090a (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

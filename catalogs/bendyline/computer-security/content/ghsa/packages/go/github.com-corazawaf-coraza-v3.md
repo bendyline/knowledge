@@ -9,22 +9,23 @@ aliases:
 ghsaPackage:
   ecosystem: "Go"
   name: "github.com/corazawaf/coraza/v3"
-  advisories: 14
-  moderate: 11
+  advisories: 15
+  moderate: 12
   high: 3
-  latest: "2026-10-08"
+  latest: "2026-10-21"
 ---
 
 # github.com/corazawaf/coraza/v3
 
-Security advisories reviewed by GitHub for the Go package github.com/corazawaf/coraza/v3: 14 advisories (3 high, 11 moderate), most recently published 2026-10-08. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2Fcorazawaf%2Fcoraza%2Fv3>.
+Security advisories reviewed by GitHub for the Go package github.com/corazawaf/coraza/v3: 15 advisories (3 high, 12 moderate), most recently published 2026-10-21. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2Fcorazawaf%2Fcoraza%2Fv3>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-7xj5-pmcw-rwmp](https://github.com/advisories/GHSA-7xj5-pmcw-rwmp) (withdrawn) | MODERATE | Duplicate Advisory: Coraza: Multipart filename\* (RFC 5987) charset restriction lets a decoy filename bypass FILES-based rules | introduced 0 |  | 2026-10-21 |
 | [GHSA-rp9v-7xv3-r6g3](https://github.com/advisories/GHSA-rp9v-7xv3-r6g3) (CVE-2026-107834) | MODERATE | Coraza: Resource exhaustion via deferred file handle accumulation in multipart body processor | introduced 3.0.0, fixed 3.8.0 | 3.8.0 | 2026-10-08 |
-| [GHSA-w253-m66g-rx24](https://github.com/advisories/GHSA-w253-m66g-rx24) | MODERATE | Coraza: URL-encoded form Content-Type parameters bypass Coraza body inspection | introduced 3.0.4, fixed 3.8.1 | 3.8.1 | 2026-10-08 |
+| [GHSA-w253-m66g-rx24](https://github.com/advisories/GHSA-w253-m66g-rx24) | MODERATE | Coraza: URL-encoded form Content-Type parameters bypass Coraza body inspection | introduced 0, fixed 3.8.1 | 3.8.1 | 2026-10-08 |
 | [GHSA-3c6w-j9xm-8h2h](https://github.com/advisories/GHSA-3c6w-j9xm-8h2h) (CVE-2026-107833) | MODERATE | Coraza: Unbounded recursion in JSON response body processor causes CPU exhaustion | introduced 3.0.0, fixed 3.8.0 | 3.8.0 | 2026-10-08 |
-| [GHSA-3wr7-993q-jrff](https://github.com/advisories/GHSA-3wr7-993q-jrff) | MODERATE | Coraza: Multipart filename\* (RFC 5987) charset restriction lets a decoy filename bypass FILES-based rules | introduced 0, fixed 3.8.1 | 3.8.1 | 2026-10-08 |
+| [GHSA-3wr7-993q-jrff](https://github.com/advisories/GHSA-3wr7-993q-jrff) (CVE-2026-114101) | MODERATE | Coraza: Multipart filename\* (RFC 5987) charset restriction lets a decoy filename bypass FILES-based rules | introduced 0, fixed 3.8.1 | 3.8.1 | 2026-10-08 |
 | [GHSA-g4qm-m288-5cp9](https://github.com/advisories/GHSA-g4qm-m288-5cp9) | MODERATE | Coraza has Cookie Parser Confusion | introduced 0, fixed 3.8.1 | 3.8.1 | 2026-10-08 |
 | [GHSA-x26q-wvhg-fh4m](https://github.com/advisories/GHSA-x26q-wvhg-fh4m) (CVE-2026-107825) | MODERATE | Coraza: ProcessURI silently drops QUERY_STRING and ARGS_GET on URI parse failure — defense-in-depth bypass for non-net/http integrations | introduced 3.0.0, fixed 3.8.0 | 3.8.0 | 2026-10-08 |
 | [GHSA-pc5q-qfxp-ggqv](https://github.com/advisories/GHSA-pc5q-qfxp-ggqv) (CVE-2026-104774) | MODERATE | Coraza: jsDecode Off-by-One in Octal Escape Handling Enables WAF Bypass | introduced 3.0.0, fixed 3.8.0 | 3.8.0 | 2026-10-08 |

@@ -69,6 +69,7 @@ Changelog link template: `https://moodledev.io/general/releases/__RELEASE_CYCLE_
 
 ### Identifiers
 
+- **purl**: `pkg:github/moodle/moodle`
 - **repology**: moodle
 - **cpe**: `cpe:/a:moodle:moodle`
 - **cpe**: `cpe:2.3:a:moodle:moodle`

@@ -9,16 +9,16 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.springframework:spring-web"
-  advisories: 37
+  advisories: 39
   moderate: 24
-  high: 12
+  high: 14
   critical: 1
   latest: "2026-08-27"
 ---
 
 # org.springframework\:spring-web
 
-Security advisories reviewed by GitHub for the Maven package org.springframework\:spring-web: 37 advisories (1 critical, 12 high, 24 moderate), most recently published 2026-08-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework%3Aspring-web>.
+Security advisories reviewed by GitHub for the Maven package org.springframework\:spring-web: 39 advisories (1 critical, 14 high, 24 moderate), most recently published 2026-08-27. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.springframework%3Aspring-web>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,8 @@ Security advisories reviewed by GitHub for the Maven package org.springframework
 | [GHSA-549f-4rpc-3rw9](https://github.com/advisories/GHSA-549f-4rpc-3rw9) (CVE-2026-59281) | MODERATE | Spring Framework Cross-site Scripting via EscapedErrors | introduced 6.0.0, last_affected 6.0.23 |  | 2026-08-27 |
 | [GHSA-549f-4rpc-3rw9](https://github.com/advisories/GHSA-549f-4rpc-3rw9) (CVE-2026-59281) | MODERATE | Spring Framework Cross-site Scripting via EscapedErrors | introduced 5.3.0, last_affected 5.3.39 |  | 2026-08-27 |
 | [GHSA-549f-4rpc-3rw9](https://github.com/advisories/GHSA-549f-4rpc-3rw9) (CVE-2026-59281) | MODERATE | Spring Framework Cross-site Scripting via EscapedErrors | introduced 0, last_affected 5.2.25.RELEASE |  | 2026-08-27 |
+| [GHSA-53cv-4frm-9p27](https://github.com/advisories/GHSA-53cv-4frm-9p27) (CVE-2026-47889) | HIGH | Spring Framework Jetty reactive adapter drops the SameSite response-cookie attribute | introduced 7.0.0, fixed 7.0.9 | 7.0.9 | 2026-08-27 |
+| [GHSA-53cv-4frm-9p27](https://github.com/advisories/GHSA-53cv-4frm-9p27) (CVE-2026-47889) | HIGH | Spring Framework Jetty reactive adapter drops the SameSite response-cookie attribute | introduced 6.2.0, last_affected 6.2.19 |  | 2026-08-27 |
 | [GHSA-7m2p-62gw-p8qq](https://github.com/advisories/GHSA-7m2p-62gw-p8qq) (CVE-2026-41854) | MODERATE | Spring Framework Server-Side Request Forgery via UriComponentsBuilder | introduced 7.0.0, fixed 7.0.8 | 7.0.8 | 2026-06-09 |
 | [GHSA-7m2p-62gw-p8qq](https://github.com/advisories/GHSA-7m2p-62gw-p8qq) (CVE-2026-41854) | MODERATE | Spring Framework Server-Side Request Forgery via UriComponentsBuilder | introduced 6.2.0, fixed 6.2.19 | 6.2.19 | 2026-06-09 |
 | [GHSA-6r3c-xf4w-jxjm](https://github.com/advisories/GHSA-6r3c-xf4w-jxjm) (CVE-2025-41234) | MODERATE | Spring Framework vulnerable to a reflected file download (RFD) | introduced 6.2.0, fixed 6.2.8 | 6.2.8 | 2025-06-13 |

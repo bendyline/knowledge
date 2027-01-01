@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the npm package @rsdoctor/rspack-plug
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-jmg2-rcxh-w8q3](../../2026/09/GHSA-jmg2-rcxh-w8q3.md) (CVE-2026-61782) | HIGH | @rsdoctor/rspack-plugin has Unauthenticated HTTP API that Exposes Project Source Code and Build Metadata | introduced 0, fixed 1.5.16 | 1.5.16 | 2026-09-24 |
+| [GHSA-jmg2-rcxh-w8q3](https://github.com/advisories/GHSA-jmg2-rcxh-w8q3) (CVE-2026-61782) | HIGH | @rsdoctor/rspack-plugin has Unauthenticated HTTP API that Exposes Project Source Code and Build Metadata | introduced 0, fixed 1.5.16 | 1.5.16 | 2026-09-24 |

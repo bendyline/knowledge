@@ -26,7 +26,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | End of life |
 | --- | --- | --- |
 | 5.19 | 2025-03-07 | No |
-| 5.18 | 2023-03-18 | No |
+| 5.18 | 2023-03-18 | 2027-03-15 |
 | 5.17 | 2022-03-09 | 2025-06-16 |
 | 5.16 | 2020-06-25 | 2024-11-15 |
 | 5.15 | 2017-06-27 | 2024-09-16 |
@@ -40,3 +40,13 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 - **releasePolicyLink**: <https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html>
 - **latestColumn**: false
 - **staleReleaseThresholdDays**: 1460
+
+### Auto
+
+- **methods**:
+  - release_table: <https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html>
+    - **fields**:
+      - **releaseCycle**:
+        - **column**: Apache ActiveMQ version
+        - **regex**: ^ActiveMQ (?P\<value\>\\d+\\.\\d+).\*\$
+      - **eol**: End of support on Amazon MQ

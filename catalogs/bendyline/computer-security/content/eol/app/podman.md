@@ -67,6 +67,7 @@ Changelog link template: `https://github.com/podman-container-tools/podman/relea
 
 ### Identifiers
 
+- **purl**: `pkg:github/podman-container-tools/podman`
 - **repology**: podman
 - **cpe**: `cpe:2.3:a:podman_project:podman`
 

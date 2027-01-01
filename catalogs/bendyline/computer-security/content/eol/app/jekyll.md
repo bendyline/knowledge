@@ -53,6 +53,7 @@ Changelog link template: `https://github.com/jekyll/jekyll/releases/tag/v__LATES
 
 ### Identifiers
 
+- **purl**: `pkg:github/jekyll/jekyll`
 - **cpe**: `cpe:/a:jekyllrb:jekyll`
 - **cpe**: `cpe:2.3:a:jekyllrb:jekyll`
 - **repology**: `ruby:jekyll`

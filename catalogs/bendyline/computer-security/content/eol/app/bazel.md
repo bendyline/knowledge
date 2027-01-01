@@ -25,7 +25,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 9 | 2026-01-20 | Yes | No | 2028-12-31 | 9.3.3 | 2026-11-19 | <https://github.com/bazelbuild/bazel/releases/tag/9.3.3> |
+| 9 | 2026-01-20 | Yes | No | 2028-12-31 | 9.4.0 | 2026-12-18 | <https://github.com/bazelbuild/bazel/releases/tag/9.4.0> |
 | 8 | 2024-12-09 | Yes | 2026-01-20 | 2027-12-31 | 8.9.0 | 2026-11-19 | <https://github.com/bazelbuild/bazel/releases/tag/8.9.0> |
 | 7 | 2023-12-11 | Yes | 2024-12-09 | 2026-12-31 | 7.7.3 | 2026-11-19 | <https://github.com/bazelbuild/bazel/releases/tag/7.7.3> |
 | 6 | 2022-12-19 | Yes | 2023-12-11 | 2025-12-31 | 6.6.0 | 2026-01-21 | <https://github.com/bazelbuild/bazel/releases/tag/6.6.0> |

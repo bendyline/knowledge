@@ -45,6 +45,7 @@ Changelog link template: `https://github.com/thumbor/thumbor/releases/tag/__LATE
 
 ### Identifiers
 
+- **purl**: `pkg:github/thumbor/thumbor`
 - **repology**: thumbor
 
 ### Auto

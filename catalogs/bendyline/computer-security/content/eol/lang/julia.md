@@ -35,7 +35,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.13 | 2026-09-10 |  | No | 1.13.5 | 2026-12-10 | <https://github.com/JuliaLang/julia/blob/v1.13.5/NEWS.md> |
+| 1.13 | 2026-09-10 |  | No | 1.13.6 | 2026-12-28 | <https://github.com/JuliaLang/julia/blob/v1.13.6/NEWS.md> |
 | 1.12 | 2025-10-08 |  | 2026-09-10 | 1.12.7 | 2026-08-15 | <https://github.com/JuliaLang/julia/blob/v1.12.7/NEWS.md> |
 | 1.11 | 2024-10-07 |  | 2025-10-08 | 1.11.9 | 2026-02-05 | <https://github.com/JuliaLang/julia/blob/v1.11.9/NEWS.md> |
 | 1.10 | 2023-12-25 | 2024-10-08 | No | 1.10.14 | 2026-11-20 | <https://github.com/JuliaLang/julia/blob/v1.10.14/NEWS.md> |
@@ -65,5 +65,6 @@ Changelog link template: `https://github.com/JuliaLang/julia/blob/v__LATEST__/NE
 
 ### Identifiers
 
+- **purl**: `pkg:github/julialang/julia`
 - **repology**: julia
 - **cpe**: `cpe:2.3:a:julialang:julia`

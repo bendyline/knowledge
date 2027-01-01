@@ -23,7 +23,7 @@ Security advisories reviewed by GitHub for the PyPI package bleach: 8 advisories
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-gj48-438w-jh9v](https://github.com/advisories/GHSA-gj48-438w-jh9v) | MODERATE | Bleach clean() / Cleaner() fails to sanitize dangerous URI schemes in allowed formaction attributes | introduced 0, fixed 6.4.0 | 6.4.0 | 2026-06-16 |
-| [GHSA-g75f-g53v-794x](https://github.com/advisories/GHSA-g75f-g53v-794x) | MODERATE | Bleach linkify(parse_email=True) CPU exhaustion via unbounded email regex scanning | versions 6.3.0 |  | 2026-06-16 |
+| [GHSA-g75f-g53v-794x](https://github.com/advisories/GHSA-g75f-g53v-794x) | MODERATE | Bleach linkify(parse_email=True) CPU exhaustion via unbounded email regex scanning | introduced 6.3.0, last_affected 6.4.0 |  | 2026-06-16 |
 | [GHSA-8rfp-98v4-mmr6](https://github.com/advisories/GHSA-8rfp-98v4-mmr6) | LOW | Bleach: URI sanitization allows disallowed URI schemes with Unicode \> U+00A0 in output | introduced 0, fixed 6.4.0 | 6.4.0 | 2026-06-16 |
 | [GHSA-vv2x-vrpj-qqpq](https://github.com/advisories/GHSA-vv2x-vrpj-qqpq) (CVE-2021-23980) | MODERATE | Cross-site scripting in Bleach | introduced 0, fixed 3.3.0 | 3.3.0 | 2021-02-02 |
 | [GHSA-vqhp-cxgc-6wmm](https://github.com/advisories/GHSA-vqhp-cxgc-6wmm) (CVE-2020-6817) | HIGH | regular expression denial-of-service (ReDoS) in Bleach | introduced 0, fixed 3.1.4 | 3.1.4 | 2020-03-30 |

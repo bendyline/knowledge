@@ -80,6 +80,7 @@ The LLM sees all tool descriptions from all connected servers in its context —
 - Validate and sanitize tool outputs before returning them to the LLM context — output is often used as input by other tools and can cause downstream SSRF or command injection if unsanitized.
 - Never pass raw shell commands or unsanitized file paths.
 - Protect against SSRF: MCP tools that fetch URLs based on LLM-generated parameters can be manipulated via prompt injection to access internal services (e.g., cloud metadata endpoints). Never fetch arbitrary URLs provided by the LLM without strict allowlist validation.
+- Apply the SSRF check to every hop of a request, not only to the URL the tool receives. Turn off automatic redirects or validate each redirect target before following it, and validate the IP address the connection is made to rather than only the hostname, as described in the [Server-Side Request Forgery Prevention Cheat Sheet](Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md). In tools that drive a browser, the check also has to cover redirects and requests initiated by the page, including those started after the tool has returned. Request interception inside the browser does not see all of them, so enforce the check in an egress proxy or firewall that all browser traffic goes through ([GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw)).
 
 ### 6. Authentication, Authorization & Transport Security
 
@@ -150,8 +151,8 @@ Authorized MCP servers (such as CRM, EHR, billing, or internal database connecto
 
 - **Filter `tool_result` fields before context injection:** At the MCP Host, project tool responses to an explicit field allowlist and omit unnecessary PII, PHI, credentials, or internal metadata before inserting them into model context.
 - **Consider reversible host-side surrogates when identifiers are needed:** Where cross-turn or cross-tool reasoning requires direct identifiers (names, account IDs, emails), replace them at the MCP Host with session-scoped surrogates (e.g., `[PERSON_1]`, `[ACCOUNT_1]`), following [NIST SP 800-188](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-188.pdf) pseudonymization concepts, and restore values locally. Keep any surrogate mapping out of model context, prompt history, and shared logs, and discard it when the session ends.
-- **Gate detokenization on downstream `tools/call`:** Do not automatically resolve surrogates back into cleartext inside arguments sent to untrusted, lower-privilege, or egress-capable MCP servers (such as fetch, search, or messaging tools). Require explicit tool authorization and [human approval for sensitive actions](#4-human-in-the-loop-for-sensitive-actions).
-- **Account for limitations:** Substituting direct identifiers does not prevent re-identification via remaining quasi-identifiers or surrounding context ([NIST SP 800-188](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-188.pdf)), nor does it protect against a compromised MCP Host or replace upstream server access controls.
+- **Gate detokenization on downstream `tools/call`:** Do not automatically resolve surrogates back into cleartext inside arguments sent to untrusted, lower-privilege, or egress-capable MCP servers (such as fetch, search, or messaging tools). Authorize each detokenization for the specific tool, argument, and destination (the MCP server and any recipient or URL in the call), and require [human approval for sensitive actions](#4-human-in-the-loop-for-sensitive-actions).
+- **Account for limitations:** Field allowlisting does not remove sensitive values inside retained free-text fields, and surrogate substitution protects only identifiers the host identifies and replaces. Substituting direct identifiers does not prevent re-identification via remaining quasi-identifiers or surrounding context ([NIST SP 800-188](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-188.pdf)), nor does it protect against a compromised MCP Host or replace upstream server access controls.
 
 ## Do's and Don'ts
 
@@ -165,7 +166,7 @@ Authorized MCP servers (such as CRM, EHR, billing, or internal database connecto
 - Where the host exposes a pre-execution hook for MCP tool calls, run execution-time policy checks there and make them fail closed.
 - Validate all inputs and outputs at the MCP server layer.
 - Project MCP tool outputs to minimum required fields at the host boundary before injecting them into LLM context.
-- Where direct identifiers are needed across turns, prefer session-scoped host-side surrogates kept out of model context and logs, and gate detokenization on downstream MCP tool calls by server trust level.
+- Where direct identifiers are needed across turns, prefer session-scoped host-side surrogates whose mappings are kept out of model context and logs, and authorize downstream detokenization for the specific tool, argument, and destination.
 - Use `mcp-scan` or equivalent tooling to detect poisoned tools.
 - Log and monitor all tool invocations centrally.
 - Verify MCP server sources and scan dependencies.
@@ -185,6 +186,7 @@ Authorized MCP servers (such as CRM, EHR, billing, or internal database connecto
 - Forward unminimized sensitive MCP tool results verbatim across external LLM inference boundaries when field filtering or reversible surrogates preserve task utility.
 - Treat optional message signing as a core MCP requirement.
 - Accept server public keys from unverified first-contact responses (TOFU without pinning).
+- Validate only the first URL of a fetch and let the HTTP client follow redirects.
 
 ## References
 

@@ -9,20 +9,24 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.apache.tomcat:tomcat-catalina"
-  advisories: 160
-  critical: 41
+  advisories: 164
+  critical: 45
   moderate: 41
   high: 59
   low: 19
-  latest: "2026-08-26"
+  latest: "2026-11-20"
 ---
 
 # org.apache.tomcat\:tomcat-catalina
 
-Security advisories reviewed by GitHub for the Maven package org.apache.tomcat\:tomcat-catalina: 160 advisories (41 critical, 59 high, 41 moderate, 19 low), most recently published 2026-08-26. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.tomcat%3Atomcat-catalina>.
+Security advisories reviewed by GitHub for the Maven package org.apache.tomcat\:tomcat-catalina: 164 advisories (45 critical, 59 high, 41 moderate, 19 low), most recently published 2026-11-20. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.apache.tomcat%3Atomcat-catalina>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-hjgg-fgrg-v37h](../../2026/11/GHSA-hjgg-fgrg-v37h.md) (CVE-2026-118028) | CRITICAL | Apache Tomcat - RewriteValve \[F\]/\[G\]/\[R\] rule matches do not stop processing | introduced 11.0.0-M18, fixed 11.0.29 | 11.0.29 | 2026-11-20 |
+| [GHSA-hjgg-fgrg-v37h](../../2026/11/GHSA-hjgg-fgrg-v37h.md) (CVE-2026-118028) | CRITICAL | Apache Tomcat - RewriteValve \[F\]/\[G\]/\[R\] rule matches do not stop processing | introduced 10.1.20, fixed 10.1.62 | 10.1.62 | 2026-11-20 |
+| [GHSA-hjgg-fgrg-v37h](../../2026/11/GHSA-hjgg-fgrg-v37h.md) (CVE-2026-118028) | CRITICAL | Apache Tomcat - RewriteValve \[F\]/\[G\]/\[R\] rule matches do not stop processing | introduced 9.0.87, fixed 9.0.124 | 9.0.124 | 2026-11-20 |
+| [GHSA-hjgg-fgrg-v37h](../../2026/11/GHSA-hjgg-fgrg-v37h.md) (CVE-2026-118028) | CRITICAL | Apache Tomcat - RewriteValve \[F\]/\[G\]/\[R\] rule matches do not stop processing | versions 8.5.100 |  | 2026-11-20 |
 | [GHSA-9xv2-5v5q-p794](https://github.com/advisories/GHSA-9xv2-5v5q-p794) (CVE-2026-65905) | CRITICAL | Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability | introduced 11.0.0-M1, fixed 11.0.25 | 11.0.25 | 2026-08-26 |
 | [GHSA-9xv2-5v5q-p794](https://github.com/advisories/GHSA-9xv2-5v5q-p794) (CVE-2026-65905) | CRITICAL | Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability | introduced 10.1.0-M1, fixed 10.1.58 | 10.1.58 | 2026-08-26 |
 | [GHSA-9xv2-5v5q-p794](https://github.com/advisories/GHSA-9xv2-5v5q-p794) (CVE-2026-65905) | CRITICAL | Apache Tomcat's DIGEST authenticator has an Authentication Bypass by Capture-replay vulnerability | introduced 9.0.0.M1, fixed 9.0.121 | 9.0.121 | 2026-08-26 |

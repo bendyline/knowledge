@@ -36,4 +36,4 @@ This threat actor compromises civil society groups the Chinese Communist Party v
 
 ## References
 
-- <https://www.cfr.org/interactive/cyber-operations/unnamed-actor>
+- <https://web.archive.org/web/20250715164356/https://www.cfr.org/cyber-operations/unnamed-actor>

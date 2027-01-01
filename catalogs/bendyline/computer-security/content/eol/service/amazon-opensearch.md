@@ -39,6 +39,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Standard Support | Extended Support |
 | --- | --- | --- | --- |
+| 3.9 | 2026-11-23 | No | No |
 | 3.7 | 2026-07-30 | No | No |
 | 3.5 | 2026-03-18 | No | No |
 | 3.3 | 2025-11-24 | No | No |

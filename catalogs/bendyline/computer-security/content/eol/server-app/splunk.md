@@ -20,11 +20,12 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 10.6 | 2026-09-30 | 2028-09-30 | 10.6.2 | 2026-11-19 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.6/> |
-| 10.4 | 2026-05-18 | 2028-05-18 | 10.4.6 | 2026-11-24 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.4/> |
-| 10.2 | 2026-01-15 | 2028-01-15 | 10.2.11 | 2026-11-30 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.2/> |
-| 10.0 | 2025-07-28 | 2027-07-28 | 10.0.13 | 2026-11-24 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.0/> |
-| 9.4 | 2024-12-16 | 2026-12-16 | 9.4.18 | 2026-11-24 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.4/> |
+| 10.9 | 2026-12-18 | 2028-12-18 | 10.9.0 | 2026-12-18 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.9/> |
+| 10.6 | 2026-09-30 | 2028-09-30 | 10.6.3 | 2026-12-23 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.6/> |
+| 10.4 | 2026-05-18 | 2028-05-18 | 10.4.7 | 2026-12-22 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.4/> |
+| 10.2 | 2026-01-15 | 2028-01-15 | 10.2.12 | 2026-12-22 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.2/> |
+| 10.0 | 2025-07-28 | 2027-07-28 | 10.0.14 | 2026-12-22 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.0/> |
+| 9.4 | 2024-12-16 | 2026-12-16 | 9.4.19 | 2026-12-22 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.4/> |
 | 9.3 | 2024-07-24 | 2026-07-24 | 9.3.14 | 2026-06-30 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.3/> |
 | 9.2 | 2024-01-31 | 2026-01-31 | 9.2.12 | 2026-01-28 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.2/> |
 | 9.1 | 2023-06-28 | 2025-06-28 | 9.1.10 | 2025-06-05 | <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/9.1/> |
@@ -56,6 +57,5 @@ Changelog link template: `https://help.splunk.com/en/splunk-enterprise/release-n
 
 ### Auto
 
-- **disabled**: true
 - **methods**:
-  - **splunk**: <https://docs.splunk.com/Documentation/Splunk>
+  - **splunk**: <https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes>; user_agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0

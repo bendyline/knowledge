@@ -9,16 +9,16 @@ aliases:
 ghsaPackage:
   ecosystem: "Go"
   name: "github.com/argoproj/argo-cd/v2"
-  advisories: 101
+  advisories: 104
   critical: 25
   high: 30
-  moderate: 46
+  moderate: 49
   latest: "2026-10-15"
 ---
 
 # github.com/argoproj/argo-cd/v2
 
-Security advisories reviewed by GitHub for the Go package github.com/argoproj/argo-cd/v2: 101 advisories (25 critical, 30 high, 46 moderate), most recently published 2026-10-15. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2Fargoproj%2Fargo-cd%2Fv2>.
+Security advisories reviewed by GitHub for the Go package github.com/argoproj/argo-cd/v2: 104 advisories (25 critical, 30 high, 49 moderate), most recently published 2026-10-15. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Go&q=github.com%2Fargoproj%2Fargo-cd%2Fv2>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
@@ -42,6 +42,9 @@ Security advisories reviewed by GitHub for the Go package github.com/argoproj/ar
 | [GHSA-jmvp-698c-4x3w](https://github.com/advisories/GHSA-jmvp-698c-4x3w) (CVE-2024-40634) | HIGH | Argo CD Unauthenticated Denial of Service (DoS) Vulnerability via /api/webhook Endpoint | introduced 0, fixed 2.9.20 | 2.9.20 | 2024-07-22 |
 | [GHSA-jmvp-698c-4x3w](https://github.com/advisories/GHSA-jmvp-698c-4x3w) (CVE-2024-40634) | HIGH | Argo CD Unauthenticated Denial of Service (DoS) Vulnerability via /api/webhook Endpoint | introduced 2.10.0, fixed 2.10.15 | 2.10.15 | 2024-07-22 |
 | [GHSA-jmvp-698c-4x3w](https://github.com/advisories/GHSA-jmvp-698c-4x3w) (CVE-2024-40634) | HIGH | Argo CD Unauthenticated Denial of Service (DoS) Vulnerability via /api/webhook Endpoint | introduced 2.11.0, fixed 2.11.6 | 2.11.6 | 2024-07-22 |
+| [GHSA-87p9-x75h-p4j2](https://github.com/advisories/GHSA-87p9-x75h-p4j2) (CVE-2024-37152) (known exploited: [CVE-2024-37152](../../../kev/2026/CVE-2024-37152.md)) | MODERATE | Unauthenticated Access to sensitive settings in Argo CD | introduced 2.9.3, fixed 2.9.17 | 2.9.17 | 2024-06-06 |
+| [GHSA-87p9-x75h-p4j2](https://github.com/advisories/GHSA-87p9-x75h-p4j2) (CVE-2024-37152) (known exploited: [CVE-2024-37152](../../../kev/2026/CVE-2024-37152.md)) | MODERATE | Unauthenticated Access to sensitive settings in Argo CD | introduced 2.10.0, fixed 2.10.12 | 2.10.12 | 2024-06-06 |
+| [GHSA-87p9-x75h-p4j2](https://github.com/advisories/GHSA-87p9-x75h-p4j2) (CVE-2024-37152) (known exploited: [CVE-2024-37152](../../../kev/2026/CVE-2024-37152.md)) | MODERATE | Unauthenticated Access to sensitive settings in Argo CD | introduced 2.11.0, fixed 2.11.3 | 2.11.3 | 2024-06-06 |
 | [GHSA-9766-5277-j5hr](https://github.com/advisories/GHSA-9766-5277-j5hr) (CVE-2024-31989) | CRITICAL | ArgoCD Vulnerable to Use of Risky or Missing Cryptographic Algorithms in Redis Cache | introduced 0, fixed 2.8.19 | 2.8.19 | 2024-05-21 |
 | [GHSA-9766-5277-j5hr](https://github.com/advisories/GHSA-9766-5277-j5hr) (CVE-2024-31989) | CRITICAL | ArgoCD Vulnerable to Use of Risky or Missing Cryptographic Algorithms in Redis Cache | introduced 2.9.0-rc1, fixed 2.9.15 | 2.9.15 | 2024-05-21 |
 | [GHSA-9766-5277-j5hr](https://github.com/advisories/GHSA-9766-5277-j5hr) (CVE-2024-31989) | CRITICAL | ArgoCD Vulnerable to Use of Risky or Missing Cryptographic Algorithms in Redis Cache | introduced 2.10.0-rc1, fixed 2.10.10 | 2.10.10 | 2024-05-21 |

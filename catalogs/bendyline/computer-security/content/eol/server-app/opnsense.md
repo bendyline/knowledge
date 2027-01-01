@@ -64,6 +64,7 @@ Changelog link template: `https://docs.opnsense.org/releases/CE___RELEASE_CYCLE_
 
 ### Identifiers
 
+- **purl**: `pkg:github/opnsense/core`
 - **cpe**: `cpe:/a:opnsense:opnsense`
 - **cpe**: `cpe:2.3:a:opnsense:opnsense`
 

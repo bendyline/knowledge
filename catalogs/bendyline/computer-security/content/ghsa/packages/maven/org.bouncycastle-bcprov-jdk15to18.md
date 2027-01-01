@@ -9,8 +9,8 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.bouncycastle:bcprov-jdk15to18"
-  advisories: 19
-  high: 3
+  advisories: 20
+  high: 4
   critical: 4
   moderate: 12
   latest: "2026-08-03"
@@ -18,10 +18,11 @@ ghsaPackage:
 
 # org.bouncycastle\:bcprov-jdk15to18
 
-Security advisories reviewed by GitHub for the Maven package org.bouncycastle\:bcprov-jdk15to18: 19 advisories (4 critical, 3 high, 12 moderate), most recently published 2026-08-03. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.bouncycastle%3Abcprov-jdk15to18>.
+Security advisories reviewed by GitHub for the Maven package org.bouncycastle\:bcprov-jdk15to18: 20 advisories (4 critical, 4 high, 12 moderate), most recently published 2026-08-03. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.bouncycastle%3Abcprov-jdk15to18>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-cggx-vw4r-j93f](https://github.com/advisories/GHSA-cggx-vw4r-j93f) (CVE-2026-12860) | HIGH | Bouncy Castle Java RSA PKCS#1 verification skips final hash bytes for NULL-omitted DigestInfo | introduced 0, fixed 1.85 | 1.85 | 2026-08-03 |
 | [GHSA-qp49-qgx5-5m26](https://github.com/advisories/GHSA-qp49-qgx5-5m26) (CVE-2026-13506) | HIGH | Bouncy Castle: Lazy ASN.1 sequence forcing resets nesting-depth guard | introduced 0, fixed 1.85 | 1.85 | 2026-08-03 |
 | [GHSA-9pwp-9qqc-pr26](https://github.com/advisories/GHSA-9pwp-9qqc-pr26) (CVE-2026-8763) | CRITICAL | Bouncy Castle: Name Constraints bypass via trailing dot in rfc822Name and URI | introduced 0, fixed 1.85 | 1.85 | 2026-08-03 |
 | [GHSA-574f-3g2m-x479](https://github.com/advisories/GHSA-574f-3g2m-x479) (CVE-2025-14813) | CRITICAL | Bouncy Castle for Java GOST 28147 CTR mode reuses keystream after 255 blocks | introduced 1.59, last_affected 1.80.1 |  | 2026-04-17 |

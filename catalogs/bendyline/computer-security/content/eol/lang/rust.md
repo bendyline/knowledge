@@ -146,5 +146,6 @@ Changelog link template: `https://github.com/rust-lang/rust/releases/tag/__LATES
 
 ### Identifiers
 
+- **purl**: `pkg:github/rust-lang/rust`
 - **repology**: rust
 - **cpe**: `cpe:2.3:a:rust-lang:rust`

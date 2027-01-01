@@ -9,19 +9,30 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "org.elasticsearch:elasticsearch"
-  advisories: 66
-  moderate: 51
+  advisories: 77
+  moderate: 62
   high: 13
   low: 2
-  latest: "2025-05-01"
+  latest: "2026-07-22"
 ---
 
 # org.elasticsearch\:elasticsearch
 
-Security advisories reviewed by GitHub for the Maven package org.elasticsearch\:elasticsearch: 66 advisories (13 high, 51 moderate, 2 low), most recently published 2025-05-01. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.elasticsearch%3Aelasticsearch>.
+Security advisories reviewed by GitHub for the Maven package org.elasticsearch\:elasticsearch: 77 advisories (13 high, 62 moderate, 2 low), most recently published 2026-07-22. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=org.elasticsearch%3Aelasticsearch>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-5v5g-hvw6-x2x7](https://github.com/advisories/GHSA-5v5g-hvw6-x2x7) (CVE-2026-63144) | MODERATE | Elasticsearch has Uncontrolled Recursion | introduced 8.19.0, fixed 8.19.19 | 8.19.19 | 2026-07-22 |
+| [GHSA-5v5g-hvw6-x2x7](https://github.com/advisories/GHSA-5v5g-hvw6-x2x7) (CVE-2026-63144) | MODERATE | Elasticsearch has Uncontrolled Recursion | introduced 9.0.0, fixed 9.3.8 | 9.3.8 | 2026-07-22 |
+| [GHSA-5v5g-hvw6-x2x7](https://github.com/advisories/GHSA-5v5g-hvw6-x2x7) (CVE-2026-63144) | MODERATE | Elasticsearch has Uncontrolled Recursion | introduced 9.4.0, fixed 9.4.4 | 9.4.4 | 2026-07-22 |
+| [GHSA-h663-9fgh-w7xf](https://github.com/advisories/GHSA-h663-9fgh-w7xf) (CVE-2026-63140) | MODERATE | Elasticsearch has a Reachable Assertion | introduced 8.0.0, fixed 8.19.19 | 8.19.19 | 2026-07-21 |
+| [GHSA-h663-9fgh-w7xf](https://github.com/advisories/GHSA-h663-9fgh-w7xf) (CVE-2026-63140) | MODERATE | Elasticsearch has a Reachable Assertion | introduced 9.0.0, fixed 9.3.8 | 9.3.8 | 2026-07-21 |
+| [GHSA-h663-9fgh-w7xf](https://github.com/advisories/GHSA-h663-9fgh-w7xf) (CVE-2026-63140) | MODERATE | Elasticsearch has a Reachable Assertion | introduced 9.4.0, fixed 9.4.4 | 9.4.4 | 2026-07-21 |
+| [GHSA-xww7-7gcc-rp5w](https://github.com/advisories/GHSA-xww7-7gcc-rp5w) (CVE-2026-49090) | MODERATE | Elasticsearch has Uncontrolled Resource Consumption | introduced 8.0.0-alpha1, fixed 8.15.0 | 8.15.0 | 2026-07-01 |
+| [GHSA-xww7-7gcc-rp5w](https://github.com/advisories/GHSA-xww7-7gcc-rp5w) (CVE-2026-49090) | MODERATE | Elasticsearch has Uncontrolled Resource Consumption | introduced 7.0.0-alpha1, fixed 7.17.24 | 7.17.24 | 2026-07-01 |
+| [GHSA-j6j2-p5xw-w2j8](https://github.com/advisories/GHSA-j6j2-p5xw-w2j8) (CVE-2026-56148) | MODERATE | Elasticsearch has Uncontrolled Recursion | introduced 8.0.0-alpha1, fixed 8.19.17 | 8.19.17 | 2026-07-01 |
+| [GHSA-j6j2-p5xw-w2j8](https://github.com/advisories/GHSA-j6j2-p5xw-w2j8) (CVE-2026-56148) | MODERATE | Elasticsearch has Uncontrolled Recursion | introduced 9.0.0-beta1, fixed 9.3.6 | 9.3.6 | 2026-07-01 |
+| [GHSA-j6j2-p5xw-w2j8](https://github.com/advisories/GHSA-j6j2-p5xw-w2j8) (CVE-2026-56148) | MODERATE | Elasticsearch has Uncontrolled Recursion | introduced 9.4.0, fixed 9.4.3 | 9.4.3 | 2026-07-01 |
 | [GHSA-mm3m-5497-xggg](https://github.com/advisories/GHSA-mm3m-5497-xggg) (CVE-2024-52979) | MODERATE | Elasticsearch Uncontrolled Resource Consumption Vulnerability | introduced 0, fixed 7.17.25 | 7.17.25 | 2025-05-01 |
 | [GHSA-mm3m-5497-xggg](https://github.com/advisories/GHSA-mm3m-5497-xggg) (CVE-2024-52979) | MODERATE | Elasticsearch Uncontrolled Resource Consumption Vulnerability | introduced 8.0.0-alpha1, fixed 8.16.0 | 8.16.0 | 2025-05-01 |
 | [GHSA-5xm9-x7x4-4j5x](https://github.com/advisories/GHSA-5xm9-x7x4-4j5x) (CVE-2024-52981) | MODERATE | Elasticsearch Vulnerable to Stack Overflow due to a Large Recursion | introduced 7.17.0, fixed 7.17.24 | 7.17.24 | 2025-04-08 |

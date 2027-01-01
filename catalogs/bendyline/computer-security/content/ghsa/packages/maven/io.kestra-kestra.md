@@ -9,18 +9,21 @@ aliases:
 ghsaPackage:
   ecosystem: "Maven"
   name: "io.kestra:kestra"
-  advisories: 6
+  advisories: 9
+  high: 4
   moderate: 5
-  high: 1
-  latest: "2026-12-09"
+  latest: "2026-12-29"
 ---
 
 # io.kestra\:kestra
 
-Security advisories reviewed by GitHub for the Maven package io.kestra\:kestra: 6 advisories (1 high, 5 moderate), most recently published 2026-12-09. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=io.kestra%3Akestra>.
+Security advisories reviewed by GitHub for the Maven package io.kestra\:kestra: 9 advisories (4 high, 5 moderate), most recently published 2026-12-29. Withdrawn advisories are marked and should not be treated as current. To check an exact version, query OSV: <https://osv.dev/list?ecosystem=Maven&q=io.kestra%3Akestra>.
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
+| [GHSA-m65f-q5gj-hg46](../../2026/12/GHSA-m65f-q5gj-hg46.md) (CVE-2026-73246) | HIGH | Kestra: Unauthenticated management \`/worker\` endpoint exposes live task configuration and plaintext credentials | introduced 2.1.0-rc1, fixed 2.1.3 | 2.1.3 | 2026-12-29 |
+| [GHSA-m65f-q5gj-hg46](../../2026/12/GHSA-m65f-q5gj-hg46.md) (CVE-2026-73246) | HIGH | Kestra: Unauthenticated management \`/worker\` endpoint exposes live task configuration and plaintext credentials | introduced 2.0.0-rc1, fixed 2.0.18 | 2.0.18 | 2026-12-29 |
+| [GHSA-m65f-q5gj-hg46](../../2026/12/GHSA-m65f-q5gj-hg46.md) (CVE-2026-73246) | HIGH | Kestra: Unauthenticated management \`/worker\` endpoint exposes live task configuration and plaintext credentials | introduced 0, fixed 1.3.51 | 1.3.51 | 2026-12-29 |
 | [GHSA-52wv-cgfg-4j6x](https://github.com/advisories/GHSA-52wv-cgfg-4j6x) (CVE-2026-123350) | MODERATE | Kestra permits execution of soft-deleted flows | introduced 0, fixed 1.3.39 | 1.3.39 | 2026-12-09 |
 | [GHSA-6wcq-4vx6-rx53](https://github.com/advisories/GHSA-6wcq-4vx6-rx53) (CVE-2026-123349) | MODERATE | Kestra: Unauthenticated flow/namespace enumeration oracle in Kestra webhook endpoint via distinguishable "Flow not found" vs "Webhook not found" responses | introduced 0, fixed 1.3.39 | 1.3.39 | 2026-12-09 |
 | [GHSA-6wcq-4vx6-rx53](https://github.com/advisories/GHSA-6wcq-4vx6-rx53) (CVE-2026-123349) | MODERATE | Kestra: Unauthenticated flow/namespace enumeration oracle in Kestra webhook endpoint via distinguishable "Flow not found" vs "Webhook not found" responses | introduced 2.0.0, fixed 2.0.1; versions 2.0.0 | 2.0.1 | 2026-12-09 |

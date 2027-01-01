@@ -22,11 +22,11 @@ Security advisories reviewed by GitHub for the PyPI package dulwich: 13 advisori
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-8mcx-5rqc-vhmf](../../2026/10/GHSA-8mcx-5rqc-vhmf.md) | HIGH | Dulwich: Arbitrary File Write (RCE) on Windows via Unvalidated Drive Letters in Tree Paths | introduced 0, fixed 1.2.9 | 1.2.9 | 2026-10-02 |
+| [GHSA-8mcx-5rqc-vhmf](https://github.com/advisories/GHSA-8mcx-5rqc-vhmf) | HIGH | Dulwich: Arbitrary File Write (RCE) on Windows via Unvalidated Drive Letters in Tree Paths | introduced 0, fixed 1.2.9 | 1.2.9 | 2026-10-02 |
 | [GHSA-35mr-4567-66vg](https://github.com/advisories/GHSA-35mr-4567-66vg) | MODERATE | Dulwich: Infinite Loop Denial of Service (DoS) in Packfile Object Resolution | introduced 0, fixed 1.2.9 | 1.2.9 | 2026-10-02 |
-| [GHSA-8w8g-wq8h-fq33](../../2026/10/GHSA-8w8g-wq8h-fq33.md) | HIGH | Dulwich: Symlink write-through in checkout(paths=\[\]) via raw os.open bypasses all symlink protections | introduced 0.24.0, fixed 1.2.8 | 1.2.8 | 2026-10-02 |
-| [GHSA-5fqc-mrg8-w798](../../2026/10/GHSA-5fqc-mrg8-w798.md) | HIGH | Dulwich: Symlink directory traversal in filter-branch index_filter via cross-commit state persistence | introduced 0.23.1, fixed 1.2.8 | 1.2.8 | 2026-10-02 |
-| [GHSA-cm62-gvxx-vmxx](../../2026/10/GHSA-cm62-gvxx-vmxx.md) | HIGH | Dulwich: Symlink directory traversal in stash pop allows arbitrary file write via intermediate directory symlinks | introduced 0.22.5, fixed 1.2.8 | 1.2.8 | 2026-10-02 |
+| [GHSA-8w8g-wq8h-fq33](https://github.com/advisories/GHSA-8w8g-wq8h-fq33) | HIGH | Dulwich: Symlink write-through in checkout(paths=\[\]) via raw os.open bypasses all symlink protections | introduced 0.24.0, fixed 1.2.8 | 1.2.8 | 2026-10-02 |
+| [GHSA-5fqc-mrg8-w798](https://github.com/advisories/GHSA-5fqc-mrg8-w798) | HIGH | Dulwich: Symlink directory traversal in filter-branch index_filter via cross-commit state persistence | introduced 0.23.1, fixed 1.2.8 | 1.2.8 | 2026-10-02 |
+| [GHSA-cm62-gvxx-vmxx](https://github.com/advisories/GHSA-cm62-gvxx-vmxx) | HIGH | Dulwich: Symlink directory traversal in stash pop allows arbitrary file write via intermediate directory symlinks | introduced 0.22.5, fixed 1.2.8 | 1.2.8 | 2026-10-02 |
 | [GHSA-gfhv-vqv2-4544](https://github.com/advisories/GHSA-gfhv-vqv2-4544) (CVE-2026-52726) | HIGH | Dulwich's submodule path traversal in porcelain.submodule_update / porcelain.clone(recurse_submodules=True) yields RCE via attacker-dropped .git/hooks payload | introduced 0.23.2, fixed 1.2.5 | 1.2.5 | 2026-07-02 |
 | [GHSA-xrvj-v92f-53gj](https://github.com/advisories/GHSA-xrvj-v92f-53gj) (CVE-2026-47734) | MODERATE | Dulwich has unbounded memory allocation in receive-pack from crafted thin packs | introduced 0.1.0, fixed 1.2.5 | 1.2.5 | 2026-06-08 |
 | [GHSA-555p-6grf-mh7f](https://github.com/advisories/GHSA-555p-6grf-mh7f) (CVE-2026-47712) | LOW | Dulwich doesn't sanitize commit subjects in \`porcelain.format_patch\` | introduced 0.24.0, fixed 1.2.5 | 1.2.5 | 2026-06-08 |

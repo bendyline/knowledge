@@ -30,7 +30,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
 | 3.7 | 2026-03-26 | No | 3.7.11 | 2026-11-27 | <https://github.com/grafana/loki/releases/tag/v3.7.11> |
-| 3.6 | 2025-11-17 | No | 3.6.23 | 2026-11-27 | <https://github.com/grafana/loki/releases/tag/v3.6.23> |
+| 3.6 | 2025-11-17 | No | 3.6.24 | 2026-12-14 | <https://github.com/grafana/loki/releases/tag/v3.6.24> |
 | 3.5 | 2025-04-17 | 2026-03-26 | 3.5.12 | 2026-03-11 | <https://github.com/grafana/loki/releases/tag/v3.5.12> |
 | 3.4 | 2025-02-12 | 2025-11-17 | 3.4.6 | 2025-09-09 | <https://github.com/grafana/loki/releases/tag/v3.4.6> |
 | 3.3 | 2024-11-19 | 2025-04-17 | 3.3.4 | 2025-04-03 | <https://github.com/grafana/loki/releases/tag/v3.3.4> |

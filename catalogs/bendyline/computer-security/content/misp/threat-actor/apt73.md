@@ -16,12 +16,17 @@ APT73 is a ransomware group that has publicly identified 12 victims and launched
 | Field | Value |
 | --- | --- |
 | Name attributed by | `APT73:da5cdcd1-7b15-4371-b7eb-ca32916d2052` |
+| ransomlook-reference | <https://www.ransomlook.io/group/eraleign%20%28apt73%29> |
 | UUID | 84bf7b38-e120-44c9-bfdd-82740593a6c6 |
 | Galaxy cluster | threat-actor |
 
 ## Also known as
 
 - Eraleig
+
+## Related
+
+- related-to: 8855d8b5-7082-5504-aca4-24a83eca1197 (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

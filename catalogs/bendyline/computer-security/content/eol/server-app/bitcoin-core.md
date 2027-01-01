@@ -30,9 +30,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Active support ends | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 32 | 2026-10-27 | 2026-10-27 | No | 32.1 | 2026-10-28 | <https://bitcoincore.org/en/releases/32.1/> |
-| 31 | 2026-04-19 | 2026-04-20 | No | 31.3 | 2026-11-20 | <https://bitcoincore.org/en/releases/31.3/> |
-| 30 | 2025-10-10 | 2025-10-10 | No | 30.5 | 2026-11-20 | <https://bitcoincore.org/en/releases/30.5/> |
+| 32 | 2026-10-27 | 2026-10-27 | No | 32.2 | 2026-12-29 | <https://bitcoincore.org/en/releases/32.2/> |
+| 31 | 2026-04-19 | 2026-04-20 | No | 31.4 | 2026-12-29 | <https://bitcoincore.org/en/releases/31.4/> |
+| 30 | 2025-10-10 | 2025-10-10 | No | 30.6 | 2026-12-29 | <https://bitcoincore.org/en/releases/30.6/> |
 | 29 | 2025-04-14 | 2025-10-10 | 2026-10-27 | 29.5 | 2026-10-28 | <https://bitcoincore.org/en/releases/29.5/> |
 | 28 | 2024-10-02 | 2025-10-10 | 2026-04-19 | 28.4 | 2026-04-06 | <https://bitcoincore.org/en/releases/28.4/> |
 | 27 | 2024-04-16 | 2025-04-14 | 2025-10-10 | 27.2 | 2024-11-04 | <https://bitcoincore.org/en/releases/27.2/> |
@@ -65,6 +65,10 @@ Changelog link template: `https://bitcoincore.org/en/releases/__LATEST__/`
 - **iconSlug**: bitcoin
 - **permalink**: /bitcoin-core
 - **releasePolicyLink**: <https://bitcoincore.org/en/lifecycle/>
+
+### Identifiers
+
+- **purl**: `pkg:github/bitcoin/bitcoin`
 
 ### Auto
 

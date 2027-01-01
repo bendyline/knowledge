@@ -39,6 +39,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 ### Identifiers
 
+- **purl**: `pkg:github/phpbb/phpbb`
 - **repology**: phpbb
 - **cpe**: `cpe:/a:phpbb:phpbb`
 - **cpe**: `cpe:2.3:a:phpbb:phpbb`

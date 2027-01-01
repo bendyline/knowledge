@@ -22,7 +22,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2023-09-07 | No | 1.4.5 | 2026-11-19 | <https://github.com/oven-sh/bun/releases/tag/bun-v1.4.5> |
+| 1 | 2023-09-07 | No | 1.5.0 | 2026-12-18 | <https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0> |
 
 Changelog link template: `https://github.com/oven-sh/bun/releases/tag/bun-v__LATEST__`
 

@@ -22,8 +22,8 @@ Security advisories reviewed by GitHub for the Maven package org.http4k\:http4k-
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
 | [GHSA-p28p-j94q-pg32](https://github.com/advisories/GHSA-p28p-j94q-pg32) (CVE-2026-54148) | HIGH | http4k: \`DigestAuthProvider.verify\` did not bind to request URI | introduced 6.0.0.0, fixed 6.50.0.0 | 6.50.0.0 | 2026-08-17 |
-| [GHSA-p28p-j94q-pg32](https://github.com/advisories/GHSA-p28p-j94q-pg32) (CVE-2026-54148) | HIGH | http4k: \`DigestAuthProvider.verify\` did not bind to request URI | introduced 5.0.0.0, fixed 5.42.0.0 | 5.42.0.0 | 2026-08-17 |
-| [GHSA-p28p-j94q-pg32](https://github.com/advisories/GHSA-p28p-j94q-pg32) (CVE-2026-54148) | HIGH | http4k: \`DigestAuthProvider.verify\` did not bind to request URI | introduced 4.0.0.0, fixed 4.51.0.0 | 4.51.0.0 | 2026-08-17 |
+| [GHSA-p28p-j94q-pg32](https://github.com/advisories/GHSA-p28p-j94q-pg32) (CVE-2026-54148) | HIGH | http4k: \`DigestAuthProvider.verify\` did not bind to request URI | introduced 5.0.0.0, last_affected 5.47.0.0 |  | 2026-08-17 |
+| [GHSA-p28p-j94q-pg32](https://github.com/advisories/GHSA-p28p-j94q-pg32) (CVE-2026-54148) | HIGH | http4k: \`DigestAuthProvider.verify\` did not bind to request URI | introduced 0, last_affected 4.48.2.0 |  | 2026-08-17 |
 | [GHSA-vxxm-wwqh-mh47](https://github.com/advisories/GHSA-vxxm-wwqh-mh47) (CVE-2026-54147) | MODERATE | http4k: \`DigestAuthProvider.verify\` ignored configured algorithm and did not bind to request URI | introduced 6.0.0.0, fixed 6.50.0.0 | 6.50.0.0 | 2026-08-17 |
 | [GHSA-vxxm-wwqh-mh47](https://github.com/advisories/GHSA-vxxm-wwqh-mh47) (CVE-2026-54147) | MODERATE | http4k: \`DigestAuthProvider.verify\` ignored configured algorithm and did not bind to request URI | introduced 5.0.0.0, fixed 5.42.0.0 | 5.42.0.0 | 2026-08-17 |
 | [GHSA-vxxm-wwqh-mh47](https://github.com/advisories/GHSA-vxxm-wwqh-mh47) (CVE-2026-54147) | MODERATE | http4k: \`DigestAuthProvider.verify\` ignored configured algorithm and did not bind to request URI | introduced 0, last_affected 4.48.2.0 |  | 2026-08-17 |

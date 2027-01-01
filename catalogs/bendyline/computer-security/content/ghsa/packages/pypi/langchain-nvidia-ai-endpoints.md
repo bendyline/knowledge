@@ -19,4 +19,4 @@ Security advisories reviewed by GitHub for the PyPI package langchain-nvidia-ai-
 
 | Advisory | Severity | Summary | Affected versions | Fixed in | Published |
 | --- | --- | --- | --- | --- | --- |
-| [GHSA-g28h-2cmm-rj9x](../../2026/09/GHSA-g28h-2cmm-rj9x.md) | HIGH | langchain-nvidia-ai-endpoints has local file disclosure through VLM image inputs | introduced 0, fixed 1.4.2 | 1.4.2 | 2026-09-24 |
+| [GHSA-g28h-2cmm-rj9x](https://github.com/advisories/GHSA-g28h-2cmm-rj9x) | HIGH | langchain-nvidia-ai-endpoints has local file disclosure through VLM image inputs | introduced 0, fixed 1.4.2 | 1.4.2 | 2026-09-24 |

@@ -27,8 +27,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | LTS | Support Status | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3.9 | 2026-10-23 |  | No | 3.9.0 | 2026-10-23 | <https://github.com/tarantool/tarantool/releases/tag/3.9.0> |
-| 3.8 | 2026-07-10 |  | No | 3.8.2 | 2026-10-23 | <https://github.com/tarantool/tarantool/releases/tag/3.8.2> |
+| 3.10 | 2026-12-23 |  | No | 3.10.0 | 2026-12-23 | <https://github.com/tarantool/tarantool/releases/tag/3.10.0> |
+| 3.9 | 2026-10-23 |  | No | 3.9.1 | 2026-12-23 | <https://github.com/tarantool/tarantool/releases/tag/3.9.1> |
+| 3.8 | 2026-07-10 |  | No | 3.8.3 | 2026-12-23 | <https://github.com/tarantool/tarantool/releases/tag/3.8.3> |
 | 3.7 | 2026-04-22 |  | No | 3.7.2 | 2026-10-23 | <https://github.com/tarantool/tarantool/releases/tag/3.7.2> |
 | 3.6 | 2025-12-12 |  | No | 3.6.4 | 2026-07-09 | <https://github.com/tarantool/tarantool/releases/tag/3.6.4> |
 | 3.5 | 2025-08-27 |  | No | 3.5.2 | 2026-05-25 | <https://github.com/tarantool/tarantool/releases/tag/3.5.2> |
@@ -61,6 +62,7 @@ Changelog link template: `https://github.com/tarantool/tarantool/releases/tag/__
 
 ### Identifiers
 
+- **purl**: `pkg:github/tarantool/tarantool`
 - **repology**: tarantool
 - **cpe**: `cpe:/a:tarantool:tarantool`
 - **cpe**: `cpe:2.3:a:tarantool:tarantool`

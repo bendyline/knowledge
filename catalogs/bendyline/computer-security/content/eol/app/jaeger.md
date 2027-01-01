@@ -38,6 +38,7 @@ Changelog link template: `https://github.com/jaegertracing/jaeger/releases/tag/v
 
 ### Identifiers
 
+- **purl**: `pkg:github/jaegertracing/jaeger`
 - **repology**: jaeger
 - **cpe**: `cpe:2.3:a:linuxfoundation:jaeger`
 

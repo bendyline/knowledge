@@ -52,9 +52,13 @@ The Rancor group’s attacks use two primary malware families which are naming D
 - Rancor Taurus\:e9491d3b-2174-47d6-8a15-ecec552d16ae
 - `G0075:a1ad5090-2487-46d2-8237-6151a2dd5063`
 
+## Related
+
+- similar: f40eb8ce-2a74-4e56-89a1-227021410142 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+
 ## References
 
 - <https://unit42.paloaltonetworks.com/unit42-rancor-targeted-attacks-south-east-asia-using-plaintee-ddkong-malware-families/>
-- <https://www.cfr.org/interactive/cyber-operations/rancor>
+- <https://www.cfr.org/cyber-operations/rancor>
 - <https://attack.mitre.org/groups/G0075/>
 - <https://unit42.paloaltonetworks.com/atoms/rancortaurus/>

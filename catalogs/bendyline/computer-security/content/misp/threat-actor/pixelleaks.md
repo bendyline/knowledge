@@ -14,8 +14,13 @@ PixelLeaks is a ransomware group that has claimed attacks on organizations in In
 
 | Field | Value |
 | --- | --- |
+| ransomlook-reference | <https://www.ransomlook.io/group/pixelleaks> |
 | UUID | 89eabfa6-bd41-4365-a4f3-0cd34c7ecb5c |
 | Galaxy cluster | threat-actor |
+
+## Related
+
+- related-to: 2446e2a4-a0ea-5090-87a4-69e3946cebdb (not in this catalog) — `ransomlook:relationship="threat-actor"`
 
 ## References
 

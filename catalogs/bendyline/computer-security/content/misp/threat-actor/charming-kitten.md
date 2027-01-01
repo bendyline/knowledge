@@ -80,8 +80,9 @@ Charming Kitten (aka Parastoo, aka Newscaster) is an group with a suspected nexu
 - similar: [Clever Kitten](clever-kitten.md) (d56c99fa-4710-472c-81a6-41b7a84ea4be) — `estimative-language:likelihood-probability="likely"`
 - similar: [CHRYSENE](chrysene.md) (a0082cfa-32e2-42b8-92d8-5c7a7409dcf1) — `estimative-language:likelihood-probability="likely"`
 - similar: 8f5e8dc7-739d-4f5e-a8a1-a66e004d7063 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
-- similar: b96e02f1-4037-463f-b158-5a964352f8d9 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- similar: 4ca1929c-7d64-4aab-b849-badbfc0c760d (not in this catalog) — `estimative-language:likelihood-probability="likely"`
 - similar: 400cd1b8-52b7-5a5c-984f-9b4af35ea231 (not in this catalog) — `estimative-language:likelihood-probability="likely"`
+- overlaps: [APT35](apt35.md) (b8967b3c-3bc9-11e8-8701-8b1ead8c099e) — `estimative-language:likelihood-probability="likely"`
 
 ## References
 
@@ -93,7 +94,7 @@ Charming Kitten (aka Parastoo, aka Newscaster) is an group with a suspected nexu
 - <https://securelist.com/files/2017/03/Report_Shamoon_StoneDrill_final.pdf>
 - <https://securelist.com/blog/software/74503/freezer-paper-around-free-meat/>
 - <https://www.verfassungsschutz.de/download/broschuere-2016-10-bfv-cyber-brief-2016-04.pdf>
-- <https://www.cfr.org/interactive/cyber-operations/newscaster>
+- <https://www.cfr.org/cyber-operations/charming-kitten>
 - <https://www.washingtontimes.com/news/2014/may/29/iranian-hackers-sucker-punch-us-defense-heads-crea/>
 - <https://securelist.com/freezer-paper-around-free-meat/74503/>
 - <https://www.scmagazine.com/home/security-news/cybercrime/hbo-breach-accomplished-with-hard-work-by-hacker-poor-security-practices-by-victim/>
@@ -106,3 +107,4 @@ Charming Kitten (aka Parastoo, aka Newscaster) is an group with a suspected nexu
 - <https://attack.mitre.org/groups/G0058/>
 - <https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2020CrowdStrikeGlobalThreatReport.pdf>
 - <https://www.volexity.com/blog/2024/02/13/charmingcypress-innovating-persistence/>
+- <https://attack.mitre.org/groups/G0059/>

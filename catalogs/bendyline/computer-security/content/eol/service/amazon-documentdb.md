@@ -40,7 +40,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 - **latestColumn**: false
 - **eolColumn**: Standard Support
 - **eoesColumn**: Extended Support
-- **staleReleaseThresholdDays**: 2200
+- **staleReleaseThresholdDays**: 2500
 
 ### Auto
 
