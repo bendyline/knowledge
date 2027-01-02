@@ -32,8 +32,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 9 | 2017-12-12 |  | 2020-04-30 | 2021-09-30 | 2025-09-30 | 9.5.55 | 2025-09-09 | 7.2 - 8.1 | <https://get.typo3.org/release-notes/9.5.55> |
 | 8 | 2016-03-22 |  | 2018-09-30 | 2020-03-31 | 2024-03-31 | 8.7.58 | 2024-02-14 | 7.0 - 7.4 | <https://get.typo3.org/release-notes/8.7.58> |
 | 7 | 2014-12-02 |  | 2017-04-01 | 2018-11-27 | 2022-11-30 | 7.6.58 | 2022-09-12 | 5.5 - 7.3 | <https://get.typo3.org/release-notes/7.6.58> |
-| 6 | 2012-11-27 |  | Yes | 2013-04-30 | 2016-04-30 | 6.2.57 | 2021-03-16 |  | <https://get.typo3.org/release-notes/6.2.57> |
-| 4 | 2006-04-07 |  | Yes | 2009-07-03 | 2012-07-03 | 4.7.20 | 2014-10-22 |  | <https://get.typo3.org/release-notes/4.7.20> |
+| 6 | 2012-11-27 |  | Yes | 2017-04-04 | 2021-03-31 | 6.2.57 | 2021-03-16 |  | <https://get.typo3.org/release-notes/6.2.57> |
+| 4 | 2006-04-07 |  | Yes | 2012-11-27 | 2015-11-27 | 4.7.20 | 2014-10-22 |  | <https://get.typo3.org/release-notes/4.7.20> |
 
 Changelog link template: `https://get.typo3.org/release-notes/__LATEST__`
 
@@ -74,7 +74,10 @@ Changelog link template: `https://get.typo3.org/release-notes/__LATEST__`
     - **fields**:
       - **releaseCycle**:
         - **selector**: `$.version`
-        - **regex**: `^(?P<value>\d+)\.0$`
+        - **regex**:
+          - `^(?P<value>(?:[7-9]|[1-9]\d+))\.0$`
+          - `^(?P<value>6)\.2$`
+          - `^(?P<value>4)\.7$`
       - **eol**:
         - **selector**: `$.maintained_until`
         - **regex**: `^(?P<value>\d{4}-\d{2}-\d{2})`

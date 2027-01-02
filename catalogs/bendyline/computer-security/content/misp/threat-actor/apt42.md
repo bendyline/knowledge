@@ -55,7 +55,6 @@ Iranian state-sponsored cyber espionage group tasked with conducting information
 - Manufacturing
 - Media
 - NGOs
-- Pharmaceuticals
 
 ## Name attributed by
 

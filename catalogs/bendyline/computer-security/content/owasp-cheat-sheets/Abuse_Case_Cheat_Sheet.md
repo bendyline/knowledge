@@ -448,7 +448,7 @@ All figures were created using <https://www.draw.io/> site and exported (as PNG 
 
 All XML descriptor files for each schema are available below (using XML description, modification of the schema is possible using DRAW.IO site):
 
-[Schemas descriptors archive](https://github.com/OWASP/CheatSheetSeries/blob/eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab/assets/Abuse_Case_Cheat_Sheet_SchemaBundle.zip)
+[Schemas descriptors archive](https://github.com/OWASP/CheatSheetSeries/blob/f5e797f491627c11896226767022847bfc3180c1/assets/Abuse_Case_Cheat_Sheet_SchemaBundle.zip)
 
 ## References
 

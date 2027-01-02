@@ -29,6 +29,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | End of life | Latest version | Latest release date | supportedPythonVersions | Changelog |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2.6 | 2026-12-28 | 2028-12-29 | 2.6.0 | 2026-12-28 | 3.12 - 3.15 | <https://github.com/numpy/numpy/releases/tag/v2.6.0> |
 | 2.5 | 2026-06-21 | 2028-06-22 | 2.5.5 | 2026-11-15 | 3.12 - 3.14 | <https://github.com/numpy/numpy/releases/tag/v2.5.5> |
 | 2.4 | 2025-12-20 | 2027-12-21 | 2.4.6 | 2026-05-18 | 3.11 - 3.14 | <https://github.com/numpy/numpy/releases/tag/v2.4.6> |
 | 2.3 | 2025-06-07 | 2027-06-08 | 2.3.5 | 2025-11-16 | 3.11 - 3.14 | <https://github.com/numpy/numpy/releases/tag/v2.3.5> |

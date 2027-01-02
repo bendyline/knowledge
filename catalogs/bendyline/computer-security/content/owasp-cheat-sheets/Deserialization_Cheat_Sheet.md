@@ -53,7 +53,7 @@ Treat these measures as defense in depth alongside authenticating the data befor
 
 ### Java
 
-For historical research on Java deserialization and defensive allowlisting, see [Java Deserialization Attacks — German OWASP Day 2016](https://github.com/OWASP/CheatSheetSeries/blob/eb2c125e972b211f8eb5e2a4af18e6b0a0f068ab/assets/Deserialization_Cheat_Sheet_GOD16Deserialization.pdf).
+For historical research on Java deserialization and defensive allowlisting, see [Java Deserialization Attacks — German OWASP Day 2016](https://github.com/OWASP/CheatSheetSeries/blob/f5e797f491627c11896226767022847bfc3180c1/assets/Deserialization_Cheat_Sheet_GOD16Deserialization.pdf).
 
 The following techniques can reduce risks when using [Java's Serializable format](https://docs.oracle.com/javase/7/docs/api/java/io/Serializable.html).
 
