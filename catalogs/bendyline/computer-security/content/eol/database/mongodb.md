@@ -66,7 +66,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 3.2 |  | 2015-12-31 | 2018-09-30 | 3.2.22 | 2018-12-26 | <https://web.archive.org/web/20220625104036/https://www.mongodb.com/docs/v4.0/release-notes/3.2/> |
 | 3.0 |  | 2015-03-31 | 2018-02-28 | 3.0.15 | 2017-05-10 | <https://web.archive.org/web/20220625104036/https://www.mongodb.com/docs/v4.0/release-notes/3.0/> |
 | 2.6 |  | 2014-04-07 | 2016-10-31 | 2.6.12 | 2016-03-22 | <https://web.archive.org/web/20220625104036/https://www.mongodb.com/docs/v4.0/release-notes/2.6/> |
-| 2.4 |  | 2013-03-18 | 2013-03-31 | 2.4.14 | 2015-04-27 | <https://web.archive.org/web/20220625104036/https://www.mongodb.com/docs/v4.0/release-notes/2.4/> |
+| 2.4 |  | 2013-03-18 | 2016-03-31 | 2.4.14 | 2015-04-27 | <https://web.archive.org/web/20220625104036/https://www.mongodb.com/docs/v4.0/release-notes/2.4/> |
 | 2.2 |  | 2012-08-28 | 2014-02-28 | 2.2.7 | 2014-01-15 | <https://web.archive.org/web/20220625104036/https://www.mongodb.com/docs/v4.0/release-notes/2.2/> |
 | 2.0 |  | 2011-09-11 | 2013-03-31 | 2.0.9 | 2013-04-02 | <https://web.archive.org/web/20220625104036/https://www.mongodb.com/docs/v4.0/release-notes/2.0/> |
 | 1.8 |  | 2011-03-16 | 2012-09-30 | 1.8.5 | 2012-02-01 | <https://web.archive.org/web/20220626030803/https://www.mongodb.com/docs/v4.0/release-notes/1.8/> |

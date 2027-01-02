@@ -26,6 +26,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Label | Released | Supported | Discontinued | Changelog | supportedIpadOsVersions |
 | --- | --- | --- | --- | --- | --- | --- |
+| mini-8 | iPad Mini (A20 Pro) | 2026-11-06 | No | No | <https://support.apple.com/149482> | 27 |
 | air-8-11 | iPad Air 11-inch (M4) | 2026-03-11 | No | No | <https://support.apple.com/126471> | 26 - 27 |
 | air-8-13 | iPad Air 13-inch (M4) | 2026-03-11 | No | No | <https://support.apple.com/126472> | 26 - 27 |
 | pro-8-11 | iPad Pro 11-inch (M5) | 2025-10-22 | No | No | <https://support.apple.com/125406> | 26 - 27 |
@@ -33,7 +34,7 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 11 | iPad (A16) | 2025-03-12 | No | No | <https://support.apple.com/122240> | 18 - 27 |
 | air-7-11 | iPad Air 11-inch (M3) | 2025-03-12 | No | 2026-03-02 | <https://support.apple.com/122241> | 18 - 27 |
 | air-7-13 | iPad Air 13-inch (M3) | 2025-03-12 | No | 2026-03-02 | <https://support.apple.com/122242> | 18 - 27 |
-| mini-7 | iPad Mini (A17 Pro) | 2024-10-23 | No | No | <https://support.apple.com/121456> | 18 - 27 |
+| mini-7 | iPad Mini (A17 Pro) | 2024-10-23 | No | Yes | <https://support.apple.com/121456> | 18 - 27 |
 | pro-7-11 | iPad Pro 11-inch (M4) | 2024-05-15 | No | 2025-10-15 | <https://support.apple.com/119892> | 17 - 27 |
 | pro-7-13 | iPad Pro 13-inch (M4) | 2024-05-15 | No | 2025-10-15 | <https://support.apple.com/119891> | 17 - 27 |
 | air-6-11 | iPad Air 11-inch (M2) | 2024-05-15 | No | 2025-03-04 | <https://support.apple.com/119894> | 17 - 27 |

@@ -48,8 +48,6 @@ Changelog link template: `https://github.com/jreleaser/jreleaser/releases/tag/v_
 - **purl**: `pkg:docker/jreleaser/jreleaser-slim`
 - **purl**: `pkg:docker/jreleaser/jreleaser-ubi`
 - **purl**: `pkg:maven/org.jreleaser/jreleaser`
-- **purl**: `pkg:rpm/fedora/jreleaser`
-- **purl**: `pkg:scoop/jreleaser`
 - **purl**: `pkg:winget/JReleaser.jreleaser`
 
 ### Auto

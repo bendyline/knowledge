@@ -127,7 +127,6 @@ Since 2009, HIDDEN COBRA actors have leveraged their capabilities to target and 
 - India
 - Germany
 - Brazil
-- Thailand
 - Australia
 - Cryptocurrency exchanges in South Korea
 

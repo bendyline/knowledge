@@ -55,9 +55,9 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 | 7a | Pixel 7a | 2023-05-10 | 2028-05-01 | 2028-05-01 | Yes | <https://en.wikipedia.org/wiki/Pixel_7a> | 13 - 17 |
 | 7pro | Pixel 7 Pro | 2022-10-13 | 2027-10-01 | 2027-10-01 | Yes | <https://en.wikipedia.org/wiki/Pixel_7_Pro> | 13 - 17 |
 | 7 | Pixel 7 | 2022-10-13 | 2027-10-01 | 2027-10-01 | Yes | <https://en.wikipedia.org/wiki/Pixel_7> | 13 - 17 |
-| 6a | Pixel 6a | 2022-07-28 | 2027-07-01 | 2027-07-01 | Yes | <https://en.wikipedia.org/wiki/Pixel_6a> | 12 - 17 |
-| 6pro | Pixel 6 Pro | 2021-10-28 | 2026-10-01 | 2026-10-01 | 2022-10-06 | <https://en.wikipedia.org/wiki/Pixel_6_Pro> | 12 - 17 |
-| 6 | Pixel 6 | 2021-10-28 | 2026-10-01 | 2026-10-01 | 2022-10-06 | <https://en.wikipedia.org/wiki/Pixel_6> | 12 - 17 |
+| 6a | Pixel 6a | 2022-07-28 | 2027-08-01 | 2027-08-01 | Yes | <https://en.wikipedia.org/wiki/Pixel_6a> | 12 - 17 |
+| 6pro | Pixel 6 Pro | 2021-10-28 | 2026-11-01 | 2026-11-01 | 2022-10-06 | <https://en.wikipedia.org/wiki/Pixel_6_Pro> | 12 - 17 |
+| 6 | Pixel 6 | 2021-10-28 | 2026-11-01 | 2026-11-01 | 2022-10-06 | <https://en.wikipedia.org/wiki/Pixel_6> | 12 - 17 |
 | 5a | Pixel 5a | 2021-08-26 | 2024-08-01 | 2024-08-01 | 2022-07-21 | <https://en.wikipedia.org/wiki/Pixel_5a> | 11 - 14 |
 | 4a-5g | Pixel 4a (5G) | 2020-11-05 | 2023-11-05 | 2023-11-05 | 2021-08-20 | <https://en.wikipedia.org/wiki/Pixel_4a> | 11 - 14 |
 | 5 | Pixel 5 | 2020-10-15 | 2023-11-05 | 2023-11-05 | 2021-08-20 | <https://en.wikipedia.org/wiki/Pixel_5> | 11 - 14 |

@@ -48,7 +48,8 @@ Dates are when each phase ends. "Yes" means the phase has ended without a publis
 
 | Release cycle | Released | Supported | Latest version | Latest release date | Changelog |
 | --- | --- | --- | --- | --- | --- |
-| 1.100 | 2026-11-12 | No | 1.100.1 | 2026-11-27 | <https://github.com/rust-lang/rust/releases/tag/1.100.1> |
+| 1.101 | 2026-12-24 | No | 1.101.0 | 2026-12-24 | <https://github.com/rust-lang/rust/releases/tag/1.101.0> |
+| 1.100 | 2026-11-12 | 2026-12-24 | 1.100.1 | 2026-11-27 | <https://github.com/rust-lang/rust/releases/tag/1.100.1> |
 | 1.99 | 2026-10-01 | 2026-11-12 | 1.99.1 | 2026-10-15 | <https://github.com/rust-lang/rust/releases/tag/1.99.1> |
 | 1.98 | 2026-08-20 | 2026-10-01 | 1.98.1 | 2026-09-03 | <https://github.com/rust-lang/rust/releases/tag/1.98.1> |
 | 1.97 | 2026-07-09 | 2026-08-20 | 1.97.1 | 2026-07-16 | <https://github.com/rust-lang/rust/releases/tag/1.97.1> |

@@ -8,7 +8,6 @@ aliases:
 misp:
   cluster: "threat-actor"
   uuid: "eb0b100c-8a4e-4859-b6f8-eebd66c3d20c"
-  country: ""
 ---
 
 # Prophet Spider
@@ -17,7 +16,6 @@ PROPHET SPIDER is an eCrime actor, active since at least May 2017, that primaril
 
 | Field | Value |
 | --- | --- |
-| Country | (empty string) |
 | origin\:GOLD MELODY | Secureworks |
 | origin\:UNC961 | Mandiant |
 | UUID | eb0b100c-8a4e-4859-b6f8-eebd66c3d20c |
